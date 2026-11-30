@@ -1,0 +1,219 @@
+# Technical Guide and Version History
+
+Portuguese variant: [`DEVELOPMENT.pt.md`](DEVELOPMENT.pt.md).
+
+This folder wraps the web app (`www/index.html`) into an installable Android app, with:
+- native HTTP (no CORS restrictions) to talk to your Nextcloud (WebDAV);
+- its own identity, offline recovery vault, invites and a signed member chain (`native/`);
+- in-app updates from a GitHub Release (no store);
+- reception of suggestions through a Google Apps Script of yours (`relay/Code.gs`).
+
+Philosophy: each family manages its own data, keys, copies and costs. Only the app's code is central.
+
+## What Is Tested and What Is Not
+Tested here (Node): encryption, vault, member chain and roles, invites, signed copies against a simulated WebDAV server (`npm test`), and the panel in the browser.
+**Not tested:** building the APK, the installer's Java plugin, secure storage and native HTTP on a real Android. The first build may need small adjustments.
+
+## Step by Step (No Android Studio, Everything on GitHub)
+1. Create a GitHub repository and upload this folder. For in-app updates, Releases must be public (a public repository, or a public repository only for Releases): the app reads them without an account. Your data never goes there.
+2. Edit `www/config.js`: set `repo: "your-user/your-repository"`.
+3. Create the signing key (once; keep it safe: without it you cannot update the app):
+   `keytool -genkeypair -v -keystore smollspenda.jks -alias smollspenda -keyalg RSA -keysize 4096 -validity 36500`
+   Then: `base64 -w0 smollspenda.jks` (Linux/macOS) and copy the result.
+4. On GitHub: Settings › Secrets and variables › Actions › New secret, with: `KEYSTORE_B64`, `KEYSTORE_PASS`, `KEY_ALIAS` (`smollspenda`), `KEY_PASS`.
+5. Change the `VERSION` file (e.g. `v0.32`) and push to `main`: GitHub builds and publishes by itself (or Actions › Build and Publish APK › Run workflow). No need to create tags by hand.
+6. Under Releases you get `smollspenda-<version>.apk` and its `.sha256`. Install the APK on the phone (allow "install unknown apps").
+7. For later versions just change `VERSION`: the app notifies and updates from within (like PipePipe). Android only accepts it if the APK is signed with the same key.
+
+Which values are secret: only the four signing secrets (and the keystore itself). Client IDs (`google.id`, `ms.id`, `dropbox.id`), `repo`, `site` and the relay `/exec` URL in `www/config.js` are public by design.
+
+## Suggestions by Email (Free, on Your Google Account)
+Follow the instructions at the top of `relay/Code.gs` and put the `/exec` URL in `www/config.js` (`relay`). Your email only exists in that script; it has hourly and daily limits, duplicate detection and a honeypot field.
+
+## Nextcloud
+Create a folder (e.g. `SmollSpenda`) and an app password (Settings › Security). In the app: Settings › Data, Copies and Sync.
+
+## 100 % Autonomous Recovery
+- When creating the household, the app gives a **recovery key** and a **vault file** (identity + household key, encrypted). Keep them in different places.
+- New phone: Settings › Recover with the Vault › file + key. Then "Restore Copy" brings the data from Nextcloud.
+- If you lose the vault, the admin can replace your key in the chain (what you signed before stays valid).
+- If you lose the **household** key and all vaults, the encrypted data cannot be recovered. That is the counterpart of nobody but you being able to read it.
+
+## Roles
+Admin, manager, member, junior, read-only. The member chain is signed and chained: any copy or change is checked against the role the author had **at that moment**.
+Without a server, these rules are enforced by the app itself (they protect against mistakes and tampered copies, not against someone recompiling the app).
+
+## Sync Status
+Done: encrypted, signed copy per user, shared member chain, invites, restore and real-time merge between phones, respecting roles (see v0.21).
+
+## Structure
+- `src/` **single source of the interface**: `base.html` (structure and core functions) and `modules/name.js` (one feature per file, English names; the order is in `ORDER`, in `tools/build.py`, and it matters, because a function declared later replaces the earlier one). `empty-data.json` is the data of a new household.
+- `tools/build.py` joins everything and generates `www/index.html` (and updates `www/sw.js` and `package.json` with the version). **Never edit `www/index.html` by hand.** It refuses code with syntax errors and, when playwright is available, really opens the app (`tools/boot_check.cjs`) and fails if there are errors at startup. GitHub checks that `www/` matches `src/` and runs the interface tests before building the APK.
+- `tools/gen_tutorial.js` generates `docs/TUTORIAL.md` (and the translated tutorials) from the app's Help (run it after touching Help).
+- `native/` native modules (encryption, vault, chain, WebDAV, copies, updates), also included by the build and tested in `tests/`.
+- `android-src/` Java installer plugin · `scripts/` adjustments after `cap add` · `.github/workflows/` build and publish.
+
+```
+python3 tools/build.py        # generates www/ (checks syntax and startup)
+npm test                      # tests of the native layer
+npm run test:ui               # interface: years, leap years, year change, errors, fuel, performance, tour of all languages and currencies, startup data by country, multilingual keywords, HTML injection (needs playwright)
+```
+Personal data (Excel history, tax IDs, prototype with your data) stays **outside** the repository: `python3 tools/build.py --pessoal FOLDER --saida file.html` joins a folder of yours (`dados.json`, `seed*.js`) to the prototype.
+
+## Language Convention
+English is the default for documentation, code and comments: `docs/X.md` is the main (English) version and `docs/X.pt.md` the Portuguese variant; READMEs and tutorials exist per language (`README.<l>.md`, `docs/TUTORIAL.<l>.md`). The app shows the detected system language when it is supported and English otherwise (see [`I18N.md`](I18N.md)).
+
+## Versions
+A single source: the `VERSION` file, in the format `v0.MINOR` or `v0.MINOR.PATCH` (towards `v1.0`). From it come the "Installed version" text, the offline cache name, the prototype title, the `package.json` version, the APK (versionName and versionCode) and the Release tag.
+- **Every push to `main` raises the version** (enforced by `.githooks/pre-push`, enable with `git config core.hooksPath .githooks`, and by the *Version Guard* workflow). The APK and its checksum are named `smollspenda-<version>.apk`, and the Release notes list the commits since the previous version.
+- **Bump the MINOR** (`v0.31` → `v0.32`): new feature or a visible change of behavior, or any change in the data format or in sync.
+- **Bump the PATCH** (`v0.31` → `v0.31.1`): fixes, texts, performance, internal cleanup, build. Nothing new for users and fully compatible.
+- Android's `versionCode` is `MAJOR×1,000,000 + MINOR×1,000 + PATCH`, so it always grows. Old `vNN` tags read as `v0.NN`.
+
+## iOS (iPhone/iPad)
+The `.github/workflows/ios.yml` workflow generates an **unsigned** `smollspenda.ipa` (GitHub's macOS runner). Install it with AltStore or SideStore (they sign with your Apple ID; the free certificate renews every 7 days) or sign with an Apple developer account. On iOS the app does not update itself: see the release page on GitHub. It could not be tested here (no network/macOS).
+
+## Online Version (PWA)
+`www/` is a static site (manifest + service worker). Host it on GitHub Pages, Cloudflare Pages or your own server, **always over HTTPS** (browser cryptography requires it). To store copies on Nextcloud from the browser, the Nextcloud server must allow CORS for the app's address; on Android/iOS this is not needed.
+
+## v0.21: What Changed
+- **Real-time merge (Phase 2):** each member publishes an encrypted, signed operation log (`smollspenda-<house>-<member>.ops`); everyone merges it respecting roles (`native/merge-ops.js`, tests in `tests/t_m2.mjs`). Without network, it saves locally and sends later.
+- **Durable local copy:** localStorage + IndexedDB mirror + persistent-storage request; if the browser clears localStorage, it recovers from the mirror.
+- **Destinations:** Nextcloud/WebDAV (shared), Google Drive and OneDrive (the account's private folder, OAuth PKCE; they need `google.id` / `ms.id` in `www/config.js`).
+- Optional **authenticator (TOTP)** for admin actions.
+- **No GitHub for users:** only whoever distributes needs GitHub (or other hosting); the family installs a file or opens an address.
+- **Online version:** `.github/workflows/pages.yml` publishes `www/` to GitHub Pages.
+
+## v0.22: Pyramid, History and Mutual Recovery
+- **Pyramid visibility:** each operation is encrypted with a key of the author's level (or of the entry's owner, if lower). Lists and pantry: everyone. Settings and structure (people, accounts, budgets): adults (member+). Entries and corrections: only who made them and roles above. The admin can choose "shared finances".
+- **Level keys** (`native/keyring.js`): random, delivered to each member by ECDH P-256 + HKDF with their identity key; they rotate by themselves when someone is demoted or removed.
+- **History** of the last 7–90 days with author; each person only sees what their level allows. Older operations are **compacted** (same result, smaller log).
+- **Mutual recovery:** each phone keeps an encrypted copy of everything (every member's files, vaults, keys). With any member's "family recovery pack" and your recovery key, you recover everything, offline. The vault is re-exported and published automatically.
+- **Unique identifiers** per member (time × 1000 + position in the chain): two people never create the same number.
+- **Duplicates between members** detected (same amount, ±1 day, similar name) with a "delete one / they are different" choice; simultaneous edits with a choice.
+- **Protection of admin actions:** authenticator, PIN, or both, with backup codes.
+- **Personal data outside the code:** the app (www) no longer carries the Excel history or tax IDs; they come from the prototype's backup (import) and then sync as encrypted data.
+- **Security/energy:** Content-Security-Policy; the old per-user copy (encrypted only with the household key) was turned off; the chain is only re-verified when it changes.
+- Private repository: in-app updates need public Releases (see the guide). Pages and iOS stayed manual.
+
+## v0.23: Lists Between Households, Lock, Alerts, Physical Cash
+- **Tighter pyramid history:** whoever is below a member does not see what they did (neither the verb, nor the object, nor the amount), only an **action code** (`A-XXXX`) with the author. Enforced in the engine (`native/merge-ops.js`), not just on screen.
+- **Sharing a list with another household** (grandparents, friends…): only the list passes, with its own random key that travels in the invite (`smollspenda-invite.…`). Two ways: encrypted text/file (`smollspenda-list.…`, by WhatsApp or email, no server) or, optionally, a shared Nextcloud folder that syncs by itself. Per-item merge (last change wins; deleting propagates through a removal mark).
+- **App lock:** biometrics (fingerprint/face, plugin `@capgo/capacitor-native-biometric`) and/or PIN. It belongs to this phone: outside copies and sync, and reset when restoring. A UI lock; it does not encrypt data at rest.
+- **Alerts with the app closed:** local notifications (`@capacitor/local-notifications`) for contracts, warranties, vehicles and expiry dates; generic text by default (locked screen). No server; new items from other members only arrive with the app open.
+- **Physical cash and real balance:** where the cash is (wallets, envelopes, piggy banks, USD with its own rate). Real balance = bank + cash + receivable this month, compared with the waterline.
+- **People:** the "Me/Spouse" markers are adopted by the member who joins (no duplicates).
+- **Build without tags:** changing `VERSION` on the `main` branch builds the APK and (with the 4 secrets) publishes the Release.
+- `tests/receipts/`: real test receipts (R01–R04) with the reference truth (`expected.json`).
+
+## v0.26: Reset and Delete Data
+- **Reset and Delete Data** (Settings): by section. From the phone (all roles): Appearance, Lock and Alerts, AI. From the household (manager and admin): Lists, Pantry, Spending, Accounts and Credits, Plans and Agenda, Vehicles and Contracts. Admin only: People, Delete Everything on This Phone and **Delete the Household for Everyone**.
+- **Safeguards:** confirmation box, a word to type (DELETE, or the household name in the purge), authenticator/PIN if active, biometrics if the lock uses it. Each warning says what does not come back and where it may still exist. Household sections have "Undo" for 10 minutes (memory only).
+- **Roles:** the UI hides what is not allowed and the functions refuse even if called directly; in a synced household the merge engine still refuses to delete what the role does not allow.
+- **Remote purge** (`CN.m2.purge`): only the admin (verified in the member chain) deletes records, vaults, keys and the member list from the destination, and leaves a signed mark (`smollspenda-<house>.purged`). The other phones recognize the mark (an admin's signature), stop syncing and choose to delete or keep the local copy.
+- **Identifiers:** entries, lists, items and people use unique, increasing numbers, never reused; categories are archived, not deleted. Tags are free text with no rename/delete, so there are no "slots" to reuse.
+
+## v0.27: Coded Tags, Forced Purge, Copies and Recovery
+- **Tags:** entries store a short code (`g1`…`g19` built-in; `n1a`, `n2a`… created by people, with the member's letter). Codes are never reused: deleting archives. The `S.tgr` registry syncs (same names on every phone). Settings → Tags: rename, create and delete (manager and admin). Old data migrates by itself.
+- **Two-level purge:** Normal (each member decides) and Forced (each phone deletes by itself, without notice, on sync; signed mark with `f`). Shared lists the household created receive a notice sealed with the list's key (`gone`); the destination household stops syncing or removes the list.
+- **Independent sections:** Savings Plans, Meals, Diet Plans and Agenda, Custom Tags, besides the earlier ones. Local and household separate on screen.
+- **Copies and Recovery:** backups, automatic copies, export and recovery pack in one group.
+- **Help and tutorial:** new questions with diagrams; `docs/TUTORIAL.md` is generated from Help (`gen_tut.js`) in each version.
+- Fixed: `tests/t_cloud.mjs` used an absolute path and failed on GitHub Actions.
+
+## v0.28: General Agenda, Gift Cards and Calendars
+- **General Agenda** (Plans → Agenda): calendar by month and by year (« ‹ › », month and year pickers, Today), filters by type with colors and icons, and the list of the chosen day only. Types: meals, contracts, warranties, vehicles, credits, balances and gift cards, fixed bills and reminders.
+- **Space saving:** only planned meals and reminders are stored. Contracts, warranties, vehicles, credits, balances and fixed bills are computed on the spot from existing data. Meals: readable id `YYMMDD`+meal+member letter (e.g. `261121aa`); the people list is no longer copied per meal (it comes from the plan, or from everyone). Reminders: `S.lb`, id `YYMMDD`+letter.
+- **Gift cards and expiry:** Accounts → Gift Cards and Expiry. They appear in the Agenda and in alerts.
+- **Calendars:** single `.ics` export or by type (generic by default; details optional), optional publishing in the household folder (updates on sync, every 6 h). The files are not encrypted. Direct link to Google/Outlook and the Android calendar: to do.
+
+## v0.29: Ask for Review, Clickable Alerts, Essential Items
+- On each entry, "More → 🚩 Ask for Review" leaves a note; whoever has access to finances sees it in Review & Alerts and marks it "Resolved".
+- The ⚠ at the top opens Review & Alerts directly.
+- ★ on shopping-list items creates an alert while they are missing.
+- Suggested categories by keyword on receipts (no AI).
+
+## v0.30: Partial Debts, Savings Plans, Cleanup
+- Purchases made for someone else: "First Person's Total"; partial payment, "Take on the Rest", surplus in their favor and "Return".
+- Savings plans: "Create Plan" from an existing piggy bank (target with no monthly amount) and "Pause"/"Resume" without losing the accumulated amount.
+- Must-have items by catalog (nothing stored); ⚠ only appears with alerts the person can see.
+- Audit: new entries store only what exists (no empty fields); unused code removed; workflows with actions v5.
+
+## v0.32: Endless Years, Comparisons, Fuel and Errors Never Silent
+- Months counted from Jan/26 with no limit of years: the model grows by itself (also at the year change with the app open), pickers grouped by year, dates and labels with the right year (2100 appears with 4 digits), leap years, impossible days fixed (31/02 → 28/02).
+- Finance: "12-Month Average" (last 12 months with data), "Year Average", averages of earlier years, "Year vs 12 Months" and "Year vs Previous Year (same months)" with diverging bars per category, and "Monthly Evolution". Tax return by fiscal year; provisions, budgets, bank statement and receipt dates work in any year.
+- Fuel: liters and km per fill-up (read from receipts, with or without AI), price per liter, consumption L/100 km, cost per 100 km and monthly forecast.
+- Errors: warnings on screen and a log in Help → Logged Errors; values that are not numbers go back to the last accepted one; a screen with an error goes back to Home; a change that prevents the app from opening is undone; damaged data restores the automatic copy (taken only after a good start); wrong types become safe values without changing indices.
+- Fixes: export works in the installed app (Documents/SmollSpenda + share); the copy carries the original base history (it used to carry added categories and duplicate them on import; old copies are cleaned on import); editing an entry no longer loses its identity or fields the form does not show (e.g. debt return).
+
+## v0.33: Savings Coach
+`src/modules/savings-coach.js`. Everything that does not need AI runs on the phone over the last 12 complete months: categories that rose (against the same period last year when there is data), caps for the biggest flexible expenses, contracts to compare, subscriptions and duplicates, cheapest fuel station, pantry waste, food goal and protein swaps (cost per 100 g of protein from receipts). Each category is essential, flexible or protected (only exceptions are stored). "I'll Apply It" stores the average and measures the real saving in the following months.
+AI is optional: off by default, it requires the household policy (Settings → AI), the `ia` and `fin` permissions and an account on the device. What will be sent is shown, there are 3 levels of strictness (the maximum only in AI+) and the AI may ask for more data.
+Receipts now store, per protein source, the spend and (if the line has weight) euros and grams: `pq`. Tests: `tests/ui_smoke.cjs` (66 checks).
+
+## v0.34: Destination Hierarchy, Offline Mode, Migrations and Wizard
+* **Multiple destinations** (`native/multi.js`, `src/modules/sync.js`): order chosen by the user; it writes to all, reads the most recent copy (by `ts` in the records), repairs missing or late copies; time limit per call; a failing destination stays pending (`S.nv.ds`) and retries at 2, 4, 8… min up to the chosen ceiling; `M2.run` gained `env.force` to resend everything to a destination that came back.
+* **Alerts**: more than 1 h with data waiting to be sent → "Not synced since…" on the main screen; destination unreachable for more than 24 h → alert; no destination answers → warning.
+* **Offline mode** (`offline-mode.js`): filtered global `fetch`; temporary or permanent; version policy (nothing / warn / automatic); optional local network; manual update by file (`CN.upd.installFile`); data exchange by file between members.
+* **Migrations** (`base.html`: `SCHEMA`, `MIGS`, `schUp`; `upgrade-compat.js`): versioned data, steps in sequence over a copy, safety copy and rollback, newer data stays read-only, backups converted on restore. See [`UPGRADING.md`](UPGRADING.md).
+* **First-setup wizard** and basic tutorial (`first-run-wizard.js`).
+* CI: the interface job pinned to `ubuntu-24.04` (Playwright 1.52 does not support Ubuntu 26.04).
+* New README with images (`tools/shots.cjs`), logo and concepts in `docs/assets/`.
+
+## v0.35: Destinations Chosen From a List
+* Each position of the hierarchy is a list of types; on choosing, the form opens with Save and Test. Types: Nextcloud/ownCloud, pCloud, Koofr, Hetzner Storage Box, NAS, own VPS/server (WebDAV), S3-compatible (`native/s3.js`, SigV4 tested with the AWS vectors), Google Drive, OneDrive and Dropbox (`native/cloud.js`, OAuth PKCE).
+* Identifiers: `dav`, `google`, `ms`, `dropbox` (= type) and `s1`, `s2`… for the rest (type in `S.nv.dty`, configuration in `smollspenda-dc-<id>` in secure storage).
+* HTTPS only (http:// only on the local network). SFTP/SSH is not supported (there is no way to do it in an app without an intermediate server).
+* Dropbox needs `dropbox:{id:'…'}` in `www/config.js` (a free registered app), like Google and Microsoft.
+
+## Versions and Names
+- A single version in `VERSION` (format `v0.NN`, towards `v1.0`): the APK, the release tag, the "Installed version" text, the offline cache and the prototype title come from there. Old `vNN` versions are read as `v0.NN`.
+- The modules in `src/modules/` (English names, order in `tools/build.py`) are parts of the app, not versions.
+
+## v0.36: App Icon per Theme
+- **One icon per theme.** Icon ids are theme ids (`clean`, `kawaii-pink`, `kawaii-aqua`, `cyber`, `fantasy`); colors live in `THEMES[id].i` (`[light, dark]` and, optionally, the "s" gradient). The drawing is vector (`icSvg` in `src/modules/app-icons.js`): an "s" and a gold dot `#F4B400`, with the background gradient from light to dark. Base: `clean` (cyan-blue → royal blue).
+- **Choice.** `AP.l` = `'a'` (follows the theme) or a theme id. In Settings → Appearance: "Change the Icon with the Theme" checkbox, "Icon" list (mix and match) and a preview of the app and of the home screen. An invalid value goes back to the base icon.
+- **Light and dark version.** Each icon has the light colors in `THEMES[id].i` and the dark ones in `THEMES[id].ie`; `AP.v` = `'a'` (automatic: light → light; dark and OLED → dark), `'c'` or `'e'`. On Android there are 10 aliases (`IconClean`, `IconCleanDark`…). Brand assets (SVG/PNG, light and dark) generated by `tools/gen_brand.py` in `docs/assets/brand/`.
+- **Where it shows.** App header, browser tab (SVG favicon) and, on Android, the home-screen icon.
+- **Android.** `IconSwitchPlugin.java` enables one `activity-alias` per icon (and disables the others, `DONT_KILL_APP`); `scripts/icons-manifest.mjs` (tested in `tests/t_icons.mjs`) adds the aliases to the manifest and `tools/gen_icons.cjs` generates the PNGs (`android-src/res`, adaptive icons included). If the switch fails, the error is logged and the app warns; the state is only saved when Android confirms.
+- **Limits.** iPhone and installed PWA: the home-screen icon is fixed (the base one); it changes only inside the app and in the tab. Regenerate icons: `python3 tools/build.py && node tools/gen_icons.cjs`.
+
+## v0.36: SmollSpenda Name
+* The visible name of the app became SmollSpenda (`APP` in `src/base.html`, title, wizard, biometrics, notifications, `Documents/SmollSpenda/` folder, `capacitor.config.json`, manifest, APK `smollspenda.apk`). "Casa" (Portuguese for "home") remains the name of the **family/household** inside the app (Household People, Delete the Household…).
+* **Internal rename (done before there were installs):** the working name `casa` became `smollspenda` in data keys (`casa4` → `smollspenda4`, `casa-*` → `smollspenda-*`), file names, the Android identifier (`app.smollspenda.family`), the OAuth scheme (`app.smollspenda.family://oauth`), the invite prefix (`SMOLL1`) and the backup marker (`app:'smollspenda'`). On startup the app moves old `casa…` browser keys to the new names; restoring an old backup converts them and files with `"app":"casa"` still import. The internal household constant is now `HOUSE`; the backup now carries it as `house:{id,n}`.
+* **Data schemas 11 and 12 (English everywhere):** `mig11` and `mig12` in `src/base.html` (between the `MIG-BEGIN` / `MIG-END` markers, the only place where legacy Portuguese names are kept on purpose) convert older data on load, import and restore, field by field, never touching text typed by people. Examples: `st.modo`→`st.mode`, `alvo`→`target`, `tipo`→`type`, `conta`→`account`; roles `gestor/membro/leitura/listas`→`manager/member/viewer/lists`; statuses (`ativo`→`active`, `planeado`→`planned`, `livre`→`free`…); credit, vehicle, pantry-move and share types (`loja`→`store`, `carro`→`car`, `compra`→`purchase`, `visita`→`visit`…); alert and permission codes (`dispensa`→`pantry`, `saldos`→`balances`…); top-level collections `cred, ctr, orc, pes, prv, vei, gar, cx` → `credits, contracts, budgets, people, provisions, vehicles, warranties, cash`. Data saved before the schema number existed counts as schema 10. The signed ledger is never rewritten: `native/ledger.js` reads the old role names (`LEGR`) while verifying and the merge engine still accepts the old op type `aprovar`.
+* **Backup and exchange files:** keys are now `house`, `exported`, `data` (backup) and `files`, `from`, `when` (offline exchange). Files with the old Portuguese keys (`casa`, `exportado`, `dados`, `ficheiros`) and the old markers (`app:"casa"`, `smollspenda-troca`) are still accepted. Browser keys `smollspenda-aparencia`/`-erros` moved to `smollspenda-appearance`/`-errors` on start-up; old theme ids (`fantasia`, `kawaii-rosa`, `kawaii-agua`) and modes (`claro`, `escuro`) are converted too.
+* **Short names that are still abbreviations (documented, not Portuguese words):** `ag` agenda, `ct` accounts, `dt` diets, `dz` tithe, `pl` plans, `mp` meal plan, `sd` health thresholds, `tr` trash policy, `bk` backup settings, `nv` vault, `rec` recurring, `mem` members, plus the one-letter fields of entries (`m` month, `d` day, `n` name, `y` kind, `a` amount, `r` category). The AI prompt text and the receipt-reading dictionaries are content, not code, and stay per language.
+* Renaming the repository on GitHub (Settings → General → Repository name) keeps history, Releases and secrets and redirects the old address; then change `repo` in `www/config.js`.
+
+## v0.36: Languages, Currency and Data by Country
+- 9 languages (pt, en, es, fr, de, it, uk, ru, nl) and currencies (€ $ £ ¥ ₴ ₽); dictionaries by key, `TR`/`TRN`, detection in the wizard. See [`I18N.md`](I18N.md).
+- Startup data of the language's country: stores, pantry with local packaging, sample list and recipes by country; receipt chains per country.
+- Keywords for categories, essentials and proteins, and local receipt reading, in all languages (`$ £ ¥ ₴ ₽` amounts and `1,234.56`).
+- Audit: no secrets in the repository, no `eval`, CSP, cleartext HTTP off on Android, `allowBackup` off; injection test (`tests/t_xss.cjs`); accessibility labels on back, alerts and months.
+
+## v0.49: Regions, Data Safety, Hooks
+- **Regions:** 20 (the 9 language countries + UK, Brazil, Angola, Canada, Australia, Switzerland, Austria, Belgium, Mexico, Argentina, Paraguay; 21 chains of receipts added in v0.50; currencies A$, CHF, MX$, AR$ and ₲ (no decimals)). `RGNL` list, `RGNM` language → default region, `RGST` store cards, `RGNC` suggested currency, `PAISN`/`CUIS`/`AIL()` country, cuisine and answer language for the AI prompts (all prompts are written in English), `RCP` recipes (7th field = region; append only, the index is stored), `CHS` receipt chains (hints in English). Tests: `t_region.cjs`, `t_kw.cjs`.
+- **Data safety** (`src/modules/data-safety.js`): daily verified copy outside the app (`Documents/SmollSpenda/auto`, 7 rotating files), status card and alert. Together with local snapshots, pre-migration copies, merge-only sync and "Undo Last Merge" this is the answer to "what is lost if the phone is lost today". Test: `t_data_safety.cjs`.
+- **Sync reads:** conditional reads (`ETag` / `If-None-Match`) in `dav.js`, `s3.js`, `cloud.js`, `merge-ops.js` and adaptive polling (`N2.idle`: x1, x2, x4, x6 while nothing changes). Test: `t_condread.mjs`.
+- **One sync module:** `sync.js` now holds everything that was split with `sync-hierarchy.js`. `nvD`, `nv2Load`, `nv2Return`, `CNdirty`, `nvNewVault` have one definition each.
+- **Hook registries** (`src/base.html`, next to `ALH`): `ALH` alerts, `RH.pre/post` render, `SYU.pre/post` sync screen, `APU.pre/post` appearance screen, `SYH.pre/post` around a sync cycle (a `pre` function returning true cancels the cycle), `CDH` after each local edit, `PKH` before a recovery pack is applied, `SVH {pre,post}` around saving an entry, `EDH` after opening an entry, `ATH` after the theme is applied, `ATH` after the theme is applied, `BKH` back-button handlers (return true to consume), `REVU.pre` extra blocks of the review screen, `TPH {pre,post}` around receipt text parsing. Failures inside a hook are logged, never silent. A module registers with `X.push(fn)`; it never reassigns a function of another module. The order of `ORDER` in `tools/build.py` only decides the order inside a registry.
+- **Title case in every language:** `tools/audit_case.cjs` renders the screens in the 9 languages and lists buttons, labels, headings and options with a word that is not capitalised (articles, prepositions and elisions are exempt); `tools/fix_case.py` and `tools/fix_case_refs.py` apply the rule to the dictionaries and to the help texts that quote a label. Test: `t_case.cjs`.
+- **Checks:** `tests/t_unused.cjs` (TypeScript `noUnusedLocals` over the bundle) and `tools/coverage_all.cjs` (V8 coverage of the whole UI suite through `tools/cov_preload.cjs`; floor in `tools/coverage.floor`, now 56 %).
+
+## v0.50: Restore Flow, More Regions, Settings Groups
+- **Restore from file** (`src/modules/section-backup.js`): one entry point (`sbPick`, also behind "Restore Backup"), one checklist. `SBD` = sections, `SBL` = device-only keys never read (same list as `native/merge-ops.js`, checked by `t_sync_keys.cjs`), `SBN` = permission material never restored (members, visibility, share links, approvals, setup flags), `SBPROT` = person fields kept from the local copy (role, visibility, app access). The role needed to restore a section is the role needed to delete it (`RSD` levels). "Everything" is administrator-only; the member filter adds entries of the chosen members (no deletions, dedupe by `uid` or signature). Another house or a synced household needs the confirmation box (`sbSynced()` can be replaced in tests). Test: `t_restore.cjs`.
+- **Regions:** Australia, Switzerland, Austria, Belgium, Mexico, Argentina, Paraguay (42 recipes, 3 new ingredients: tortilla, cassava, cornmeal).
+- **Tithe/church preset:** the categories Missions and Tithes & Offerings are offered in the category picker only while Tithe is shown (`CHRC` in `base.html`).
+- **Settings:** a new group "Sync and Devices" (split from Data and Backups) and a row of jump buttons at the top.
+- **Upgrade check:** `node tools/upgrade_check.cjs <old www/index.html>` creates data in an older build, opens the same browser profile with the current build and restores the old backup in a clean install.
+- Removed: the `--single` build (one HTML file with a permissive CSP).
+
+## v0.51: Invitations Without Keys, Phone Replacement, Reminder Alerts, Tablets
+- **Build fixed:** no APK had been produced since v0.48 (a second `npm i --no-save` removed TypeScript before the UI tests). One install step now; `tools/req_ts.cjs` finds TypeScript in any install and fails with the fix. Releases are marked pre-release below v1.0; the updater reads the release list (pre-releases count below v1.0, only stable ones from v1.0).
+- **Invitations v2** (`native/backup.js`): no household key, folder access or member list in the code; 48 h, one person, request proof over key, name and "replaces" flag; 60-bit safety code; welcome code wrapped for the new phone. **`swap`** in the ledger replaces a member's phone. Independent review with proof-of-concept scripts; the fixes are covered by `tests/t_invite.mjs`, `tests/t_swap_safety.mjs` and `tests/t_invite_ui.cjs` (see `docs/SECURITY.md`).
+- **Sync safety:** logs signed by a replaced key are only accepted if they match the hash recorded at the replacement; a phone never publishes its own log while it cannot read it in full; edits to a member whose log was skipped are not discarded; existing level keys reach new members in the same pass; a previous-epoch ledger file that does not lead to our chain is never overwritten.
+- **Reminders on Home:** "Alert on Home" (on the day, 1, 2, 3, 7, 14 or 30 days before) with the same hide and per-person rules as the other alerts; phone notifications use the same lead.
+- **Tablets:** from 700 px wide, one centred column (≤ 980 px), tiles in as many columns as fit, bigger bottom bar (`tests/t_tablet.cjs`).
+- **Workflow:** `docs/roadmap.json` → checklist and backlog (`tools/roadmap.cjs`, `--brief`, `--check`); `tools/i18n_add.py`; `docs/WORKFLOW.md`. `tests/t_overrides.cjs` also fails on a function declared twice (it found `alGo` declared in two modules).
+- Ledger role names (manager, member, read-only) were shown untranslated on the members screen; fixed in every language.

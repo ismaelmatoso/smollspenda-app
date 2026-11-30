@@ -1,0 +1,321 @@
+# SmollSpenda – Tutorial e guida
+
+Generato automaticamente dalla sezione Aiuto dell’app (`FAQ`). Si aggiorna a ogni versione: ogni nuova funzione compare qui e nell’Aiuto.
+
+## Attività
+
+**Come registro una spesa?**
+In Attività, tocca Spesa e compila giorno, descrizione, importo e categoria. Il resto (divisione, come ho pagato, credito…) è in pulsanti facoltativi qui sotto.
+
+**A cosa servono i pulsanti facoltativi?**
+Ognuno apre una sezione solo quando serve: dividi tra categorie, metodo di pagamento, articoli della dispensa, tag, credito, acquisto congiunto, imposta sul reddito, garanzia, veicolo e scontrino.
+
+**Come trovo in fretta una categoria?**
+Quando registri una spesa, inizia a scrivere nel campo di ricerca accanto alla categoria: l’elenco salta alla prima corrispondenza, senza badare ad accenti e maiuscole.
+
+## Categorie
+
+**Perché non vedo tutte le categorie?**
+Le categorie si attivano da sole quando ricevono valori e si disattivano quando tornano a zero. Quelle disattivate sono in fondo al selettore, sotto “Altre Categorie”. In Impostazioni puoi forzarne una attiva o disattiva e modificarne la descrizione.
+
+**Posso creare categorie mie?**
+Sì, in Impostazioni → Categorie → Crea Categoria Personalizzata. Dai un gruppo, un nome e una descrizione.
+
+## Scontrini
+
+**Come leggo uno scontrino?**
+Usa Leggi Scontrino con una foto o un PDF, oppure incolla il testo. Conferma categorie e articoli prima di salvare. Nel Laboratorio Scontrini puoi provare, correggere e insegnare all’app.
+
+**Perché uno scontrino non è stato letto?**
+Prova un PDF invece di una foto, o incolla il testo. Se la somma delle righe non corrisponde al totale, correggila nel Laboratorio e tocca Salva Correzioni.
+
+**Come suggerisce l’app la categoria di ogni articolo?**
+Prima da ciò che sa già dalla dispensa e da ciò che hai corretto. Se non conosce l’articolo, usa parole comuni (riso, maiale, banana, detersivo…). Ciò che resta dubbio va nella divisione come suggerimento: conferma e correggi, e l’app impara.
+
+**Come funziona la lettura dello scontrino a ogni livello IA?**
+PDF con testo: letto senza IA, sul telefono stesso, con le regole di ogni negozio. Foto: serve un’IA che legga immagini. OldSchool: solo PDF con testo o testo incollato. IA Lite: il tuo account gratuito (es. Gemini) o, dentro claude.ai, il tuo account Claude. IA+: qualsiasi account, a pagamento o gratuito. La casa può limitare il livello in “Cosa Permette la Casa”.
+
+## Credito e Carte
+
+**Cos’è un tag di credito?**
+Un credito non è una categoria: è un tag su una spesa. La rata resta nella categoria dell’articolo e gli interessi in Interessi e Spese.
+
+**Dove inserisco il tasso nominale, il TAEG o l’interesse 0 %?**
+Sul credito (Pianificazione → Prestiti) e su carte e piattaforme di credito (Conti → Credito e Carte Temporanee).
+
+**Cos’è il saldo di una carta del negozio?**
+È ciò che accumuli con gli acquisti. Può essere perpetuo o avere una scadenza; l’app ti avvisa prima che scada.
+
+## Dispensa
+
+**Come funzionano i minimi?**
+Ogni prodotto ha una scorta minima. Quando scende sotto, compare negli avvisi e viene suggerito per la lista della spesa.
+
+## Liste
+
+**Come condivido una lista?**
+In Impostazioni → Condivisione. Puoi dare accesso in sola lettura o permettere anche di spuntare e aggiungere, con un codice e una scadenza.
+
+**Cos’è la stella ★ sugli articoli delle liste?**
+Segna un articolo come indispensabile. Finché non viene comprato, compare negli avvisi, in rosso, per chi ha accesso alle liste.
+
+**Quali articoli sono indispensabili per impostazione predefinita?**
+I prodotti essenziali di ogni giorno (acqua, latte, pane, uova, riso, pasta, olio d’oliva, carta igienica, pannolini, detersivi, igiene, medicinali, caffè, burro…) hanno già ★ senza che tu debba segnarli. Tocca ★ per disattivarlo o attivarlo su un altro articolo. Finché mancano, generano un avviso.
+
+**Come funzionano più liste della spesa?**
+Con una sola lista, la schermata Liste la apre subito. Con più liste compare prima un selettore: ne scegli una e resta aperta. Per cambiare usa “Cambia Lista”. La freccia indietro porta sempre direttamente al menu principale, senza passare dal selettore.
+
+**Che tipi di lista esistono?**
+Spesa (alimenta avvisi e dispensa), Futuro (idee per dopo), Checklist (attività o cose da portare: non tocca mai dispensa né avvisi) e Donazione (spuntare un articolo in dispensa lo toglie senza spreco; ciò che resta da comprare è solo spuntato).
+
+## Decima
+
+**Come si calcola la decima?**
+Sulle entrate segnate come “conta per la decima”. Rimborsi, interessi e correzioni non contano.
+
+**Come imposto la decima?**
+In Impostazioni, nella scheda «Decima»: scegli la percentuale (10, 11, 15, 20 % o un valore tuo), l’arrotondamento (nessuno, allo 0,10 più vicino, per eccesso a 0,50 o a 1 €) e il giorno abituale della consegna. Puoi consegnare la decima a rate, in giorni diversi: il resto resta dovuto. «Nascondi Decima» toglie ogni riferimento nell’app dopo un avviso; puoi mostrarla di nuovo quando vuoi senza perdere dati.
+
+## Casa e Persone
+
+**Quali ruoli esistono?**
+Amministratore (tutto), Gestore (quasi tutto; eliminare ciò che ha creato un altro richiede approvazione), Membro (vede e aggiunge), Junior (solo ciò che non è sensibile, con la possibilità di aggiungere articoli) e Sola lettura.
+
+**Cosa succede se due telefoni modificano la stessa spesa?**
+L’app unisce le modifiche. Spese diverse vengono intercalate per data e ora; una spesa che sembra duplicata genera un avviso per entrambe le persone, e decide chi ha più privilegi.
+
+## Dati
+
+**Come faccio un backup?**
+In Impostazioni → Dati: esporta un file firmato o salva un’istantanea. Prima di ripristinare, l’app verifica che il file sia della stessa casa.
+
+**I miei dati lasciano il telefono?**
+Va solo alla destinazione che scegli (il tuo server o il tuo cloud). L’IA viene chiamata solo se la attivi, con i tuoi account.
+
+**Perché i negozi, i prodotti e le ricette di esempio cambiano con la lingua?**
+Al primo avvio l’app crea dati di esempio per il paese della tua lingua (Portogallo, USA, Spagna, Francia, Germania, Italia, Ucraina, Russia o Paesi Bassi): negozi, prodotti della dispensa con confezioni locali, una lista della spesa e ricette. Sono solo esempi: modificali o eliminali liberamente. Cambiare lingua in seguito non riscrive i tuoi dati, ma i suggerimenti di ricette passano ai piatti del nuovo paese.
+
+**Cosa succede quando qualcosa va storto?**
+L’app non fallisce mai in silenzio: ti avvisa in fondo allo schermo e registra l’errore in Aiuto → Errori Registrati. Se digiti un valore che non è un numero, torna all’ultimo valore accettato. Se una schermata dà errore, torna alla Home; se l’ultima modifica impedisce all’app di aprirsi, viene annullata. Se i dati del dispositivo sono danneggiati, ripristina la copia automatica del giorno (ne vengono conservate 3) e tieni da parte l’originale.
+
+**Come sposto i miei dati su un altro telefono o sull’app installata?**
+In Impostazioni → Backup e Ripristino, “Esporta Backup (JSON)” salva tutto (con lo storico Excel). Sull’altro dispositivo, “Ripristina Backup” con quel file: nell’app installata finisce in Documenti/SmollSpenda e puoi condividerlo. Poi attiva la sincronizzazione e invita la famiglia.
+
+## Trasporti
+
+**Come tengo traccia del carburante (prezzo, consumo e previsione)?**
+Quando registri un rifornimento, apri “Altro → ⛽ Carburante” e inserisci i litri (su uno scontrino scansionato l’app li compila da sola). Se inserisci anche i km del contachilometri, l’app calcola il consumo in L/100 km. In Contratti e Scadenze → Veicoli vedi il prezzo al litro di ogni rifornimento, la media, il consumo, il costo ogni 100 km e, da 3 mesi di dati, la previsione di spesa mensile. Con più veicoli, scegli il veicolo a ogni rifornimento.
+
+## Finanza e Tasse
+
+**Come funzionano gli anni? L’app continua dopo il 2026?**
+Sì, senza limite: ogni nuovo mese compare da solo, anche al cambio d’anno, e i selettori dei mesi sono raggruppati per anno. Niente di ciò che hai registrato si sposta.
+
+**Quali medie mostra l’app e come confronto gli anni?**
+In Finanze: “Media a 12 Mesi” usa gli ultimi 12 mesi con dati (i mesi vuoti vengono ignorati); “Media 2027” usa solo i mesi dell’anno corrente; gli anni precedenti hanno la propria media. In “Confronta”, “2027 vs 12 Mesi” e “2027 vs 2026” (stessi mesi) mostrano, per categoria, quanto spendi di più ora (barra rossa, a destra) o di meno (verde, a sinistra): utile per vedere l’effetto di tasse, ritenute sul reddito, prezzi e stipendi a inizio anno. L’“Andamento Mensile” mostra le spese mese per mese, con l’anno corrente evidenziato.
+
+**Quale anno mostra la vista dell’imposta sul reddito?**
+Le fatture con codice fiscale sono raggruppate per anno fiscale. Fino a giugno l’app mostra prima l’anno precedente (quello della dichiarazione); puoi scegliere un altro anno nel selettore.
+
+## Sincronizzazione
+
+**Che cosa sincronizza l'account di un adolescente o di un bambino?**
+Tutto ciò che fa viene salvato sul suo telefono e sincronizzato come per qualsiasi membro. Con il ruolo Liste (il solito per bambini e adolescenti) vede le liste condivise e può aggiungere e spuntare articoli e prodotti; nuove liste, spese e impostazioni della casa vengono rifiutate: compare un avviso e la modifica viene annullata su quel telefono. Con il ruolo Membro crea anche liste e registra le proprie spese, che gli adulti vedono. Solo gli adulti modificano le impostazioni della casa. Aspetto, lingua, paese e valuta restano su ogni telefono.
+
+**La sincronizzazione consuma molti dati o batteria?**
+Pochissimo. Si invia solo ciò che è cambiato (una voce, un movimento, un'impostazione) e, durante il controllo, si scarica solo il file di chi ha davvero modificato qualcosa: se nulla è cambiato, non si scarica nulla. Il controllo funziona solo con l'app aperta e online; se più controlli di fila non trovano novità, l'intervallo si allunga (fino a 6 volte quello scelto) e torna normale quando modifichi, torni nell'app o la rete ritorna. «Sincronizza Ora» legge sempre tutto.
+
+**Posso salvare in più di un posto e scegliere l’ordine?**
+Sì. In Impostazioni → Dati → Destinazioni di Sincronizzazione, ogni posizione (1ª, 2ª…) ha un elenco in cui scegli il tipo; sceglierne uno apre la sua configurazione, con “Salva” e “Prova”. Usa le frecce per cambiare l’ordine. L’app scrive su tutte, una dopo l’altra.
+
+**Cosa succede se una destinazione non funziona?**
+L’app non si ferma: scrive sulle altre, registra quella come in sospeso e riprova da sola (di default dopo 2 min, poi 4, 8… fino al massimo che scegli). Quando torna, riceve tutto ciò che ha perso. Se nessuna risponde, vedi un avviso e i dati restano al sicuro sul telefono.
+
+**Quando ricevo gli avvisi di sincronizzazione?**
+Se dati aggiornati attendono di essere inviati da più di 1 ora, nella schermata principale compare “Non sincronizzato da…” con data e ora dell’ultima sincronizzazione. Se una destinazione resta irraggiungibile per più di 24 ore, ricevi un avviso dedicato. Toccando “Riprova Ora” forzi un nuovo tentativo.
+
+**Quali tipi di destinazione posso usare e quali sono sicuri?**
+Nextcloud/ownCloud, pCloud, Koofr, Hetzner Storage Box, NAS (Synology/QNAP), il tuo VPS o server (WebDAV con HTTPS), compatibili S3 (Backblaze B2, Cloudflare R2, MinIO, AWS…), Google Drive, OneDrive e Dropbox. Tutto ciò che lascia il telefono è cifrato con la chiave della casa, quindi il fornitore non può leggere i tuoi dati. Sono accettati solo indirizzi https:// (http:// solo sulla rete locale). Usa un utente o una chiave dedicati alla casa.
+
+**Come collego pCloud?**
+Scegli pCloud in una posizione, la regione (Europa o USA, quella del tuo account), la cartella (creala prima in pCloud), l’email e la password dell’account, tocca Salva e poi Prova. Se hai la verifica in due passaggi, pCloud ti chiede di confermare l’accesso via email.
+
+**Come uso il mio VPS o server come destinazione?**
+Scegli VPS / Server Proprio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatibile S3 (MinIO). Inserisci indirizzo, cartella, utente e password (o chiave), salva e prova. SFTP/SSH non è supportato: le app non possono usarlo senza un server intermedio.
+
+**Posso salvare o ripristinare solo una parte dei dati?**
+Sì. In Impostazioni › Dati, «Backup per Sezione» esporta le sezioni scelte (liste, dispensa, spese, conti, piani, pasti, agenda, veicoli, persone…) in un solo file, o un file per sezione. Per ripristinare scegli un qualsiasi file di backup o di sezione: l’amministratore può ripristinare Tutto o spuntare solo le sezioni che servono; il gestore ripristina le sezioni della casa; chi ha il ruolo Liste non può ripristinare. Se il file contiene più membri, puoi recuperare solo i movimenti di quelli che spunti (nulla viene eliminato). Ruoli, permessi, link di condivisione e approvazioni non vengono mai ripristinati da un file. Un file di un’altra casa, o un ripristino in una casa sincronizzata, chiede la tua conferma e puoi aprirlo come casa separata. Prima di ogni ripristino viene conservata una copia di sicurezza.
+
+**Come sono protetti i miei dati dalla perdita?**
+Ogni modifica viene salvata prima sul telefono, quindi nulla dipende dalla rete. Un file danneggiato viene ripristinato dalle copie giornaliere (3) o dalla copia fatta prima di ogni aggiornamento. La sincronizzazione unisce soltanto, non sovrascrive mai, e «Annulla l’Ultima Unione» annulla l'ultima; con due o più destinazioni, ognuna conserva la casa completa. Inoltre l'app Android salva una volta al giorno un file di backup verificato (7 file a rotazione in Documenti/SmollSpenda/auto, conservati anche se disinstalli l'app), e Impostazioni → Dati mostra cosa è protetto e avvisa quando non lo è. Per essere al sicuro dalla perdita del telefono, tieni attiva la sincronizzazione o copia ogni tanto quei file altrove.
+
+**Come uso l’app al 100 % offline?**
+In Impostazioni → Dati → Modalità Offline, attiva la modalità (finché non la disattivi, oppure per 1 ora, 1 giorno o 1 settimana). Sincronizzazione, account collegati, IA online e lettori scaricati vengono disattivati. Scegli tu se l’app può avvisarti delle nuove versioni, aggiornarsi da sola o restare completamente in silenzio. Backup e scambio tramite file continuano a funzionare.
+
+**Come unisco i dati di più telefoni senza internet?**
+In Modalità Offline → Scambio Dati tramite File: ognuno tocca “Crea File di Scambio”, passa il file agli altri (cavo, scheda, messaggio) e tutti toccano “Unisci Ora”. Tutto è cifrato e i permessi continuano a valere.
+
+## Piani
+
+**A cosa serve l’Agenda?**
+L’Agenda è il calendario dei pasti della casa: mostra, giorno per giorno e pasto per pasto (colazione, pranzo, merenda, cena), cosa è previsto cucinare, da 7 giorni prima a 21 dopo. È alimentata da piani pasto, piani alimentari e ricette programmate a mano nella Dispensa. Quando programmi, gli ingredienti mancanti vanno nella lista della spesa; “Cucinato” scala dalla dispensa.
+
+**Come funziona l’Agenda Generale?**
+Mostra pasti, contratti, garanzie, veicoli, prestiti, saldi delle carte in scadenza, spese fisse e i tuoi promemoria in un unico calendario. Si sfoglia per mese e anno (« ‹ › »), si filtra per tipo e si tocca un giorno per vedere solo ciò che c’è. Si salvano solo pasti e promemoria; il resto viene calcolato al momento dai dati che hai già, quindi non occupa spazio. _(nell’app c’è uno schema)_
+
+**Come esporto l’agenda nel calendario del telefono?**
+Nell’Agenda, in “Esporta e Sincronizza con i Calendari”: scegli i tipi e scarica un unico .ics o uno per tipo, poi aprilo con Google, Outlook o Calendario Apple. Con una cartella di casa puoi pubblicare i calendari e farli aggiornare da soli. I file non sono cifrati, quindi escono con titoli generici a meno che tu non attivi i dettagli.
+
+**Un promemoria di famiglia può comparire negli avvisi della Home?**
+Sì. In Piani → Agenda, tocca Promemoria (una visita medica, un giorno di spesa, un'offerta…), scegli la data, facoltativamente l'ora e la ripetizione, e in «Avviso nella Home» con quanti giorni di anticipo deve comparire (il giorno stesso, 1, 2, 3, 7, 14 o 30 giorni). Da quel momento fino al giorno compare negli avvisi della Home, con ✕ per nasconderlo per un po'; ogni persona può disattivare gli avvisi dei Promemoria nelle proprie impostazioni degli avvisi. I promemoria si sincronizzano con la casa come le altre voci e, con le notifiche attive, il telefono ti avvisa nel giorno scelto.
+
+## Elimina e Reimposta
+
+**Posso eliminare solo una parte dei dati?**
+Sì. In Impostazioni → Reimposta ed Elimina i Dati scegli la sezione (per esempio solo la Dispensa, solo i Piani Alimentari, solo Spese). Ogni sezione è indipendente e mostra cosa cessa di esistere e dove possono ancora esistere copie.
+
+**Qual è la differenza tra eliminare in locale ed eliminare la casa?**
+Locale tocca solo questo telefono (utile se un aggiornamento va storto). I dati della casa vengono eliminati per tutti i membri, entro ciò che ogni ruolo consente. Solo l’amministratore può eliminare l’intera casa. _(nell’app c’è uno schema)_
+
+**Cos’è l’eliminazione forzata?**
+Per le emergenze (telefono perso, qualcuno che ha lasciato la casa). L’amministratore segna la destinazione e, quando ogni telefono si sincronizza, elimina tutto da solo senza chiedere. I telefoni spenti eliminano solo quando tornano online; i backup esportati non vengono eliminati.
+
+**Chi può eliminare cosa?**
+Aspetto, blocco e IA: tutti, solo sul proprio telefono. Sezioni della casa: gestore e amministratore. Persone, eliminazione dei dati locali ed eliminazione della casa: solo l’amministratore. L’app nasconde ciò che il tuo ruolo non consente e lo rifiuta comunque.
+
+## Tag
+
+**Come rinomino o elimino un tag?**
+In Impostazioni → Tag (gestore e amministratore). Rinominare lo cambia in tutte le voci e per tutti i membri. Eliminare rimuove il tag da tutte le voci; i codici interni non vengono mai riutilizzati.
+
+## Liste Condivise
+
+**Cosa succede se l’altra casa elimina la lista?**
+Se la casa che ha creato la lista elimina tutto, l’altra casa viene avvisata alla sincronizzazione successiva: con l’eliminazione normale la lista resta solo da loro; con quella forzata viene rimossa. La cartella condivisa deve essere raggiungibile.
+
+## Sicurezza
+
+**Come sblocco l’app? E se ripristino un backup?**
+Biometria o PIN, solo su questo telefono. Quando ripristini un backup o un pacchetto, il blocco viene reimpostato, così nessuno resta chiuso fuori dalla propria app. Il PIN dell’autenticatore (amministratore) è un’altra cosa: conferma le azioni sensibili.
+
+**Ho perso il telefono. Cosa faccio?**
+In Impostazioni → Sincronizzazione → “Ho Perso un Telefono”. Se era il tuo (e sei amministratore): ripristina la tua identità sul nuovo telefono con la cassaforte e la chiave di recupero, poi tocca “Invalida il Telefono Perso”. Se era di un altro membro: rimuovilo subito (le chiavi ruotano) e, quando ha il telefono nuovo, invitalo e approvando scegli «Sostituire il Telefono di …»: mantiene la sua cronologia. Se era del proprietario e non c’è una cassaforte, l’erede usa la chiave di successione. Non serve alcun cloud: i passaggi viaggiano nel registro firmato della casa e raggiungono gli altri telefoni alla sincronizzazione successiva o con lo scambio di file.
+
+**Come entra qualcuno nella casa, e perché è sicuro?**
+1) Un amministratore (o un gestore, per i ruoli inferiori) genera un invito in Impostazioni → Sincronizzazione: un codice e una password, da inviare con due canali diversi. Vale 48 ore e per una sola persona, e non contiene la chiave della casa. 2) Sul telefono nuovo incolla entrambi: l'app mostra una richiesta e un codice di sicurezza. 3) L'amministratore incolla la richiesta, chiede alla persona di leggere il codice di sicurezza con una chiamata o di persona, conferma che corrisponde e sceglie il ruolo, oppure «Sostituire il Telefono di …» se sostituisce un telefono perso. 4) L'amministratore rimanda il codice di benvenuto: solo quel telefono può aprirlo. Chi intercetta il codice e la password non ottiene nulla di leggibile e non può entrare senza che l'amministratore confermi il codice di sicurezza. Il codice di benvenuto dà anche accesso alla cartella della casa: l'invito da solo non lo dà mai.
+
+**Cosa succede alle chiavi quando qualcuno viene rimosso?**
+Quando un membro viene rimosso, l’amministratore ruota le chiavi della casa (una nuova “epoca”): solo i membri attivi ricevono la nuova chiave. La persona rimossa può ancora leggere ciò che aveva già, ma nulla di nuovo. Un telefono rimasto offline per settimane recupera tutte le epoche in una volta al ritorno.
+
+**Posso ruotare le chiavi senza rimuovere nessuno?**
+Sì. In Impostazioni → Sincronizzazione → “Ruota le Chiavi della Casa” (solo amministratore). Usalo se sospetti che una chiave sia trapelata. È saggio avere due amministratori e un erede designato, così la casa non dipende da un solo telefono.
+
+**Chi è il proprietario della casa e cosa significa?**
+Il proprietario è la persona che ha creato la casa. Solo il proprietario crea, declassa o rimuove amministratori, cede la proprietà o elimina la casa dal cloud. Nessun amministratore promosso dal proprietario può rimuovere, declassare o cambiare la chiave del proprietario, e nessuno può promuovere sé stesso. Un amministratore può farsi da parte solo se un altro si è già sincronizzato.
+
+**E se il proprietario perde il telefono o non può più agire?**
+1) Con la cassaforte e la chiave di recupero, l’identità viene ripristinata su un nuovo telefono (“Ho Perso un Telefono”). 2) Se il proprietario ha nominato un erede (un amministratore) e conservato la chiave di successione, l’erede digita quella chiave e diventa proprietario, poi rimuove il vecchio e ruota le chiavi. 3) Senza l’una né l’altra, gli amministratori continuano a gestire la casa ma nessuno può aggiungere o rimuovere amministratori: un amministratore lascia la casa conservando i dati, crea una nuova casa e invita tutti.
+
+**Posso cedere la casa a qualcun altro?**
+Sì. In Impostazioni → Sincronizzazione → “Proprietà della Casa” → “Cedi la Proprietà”, a un amministratore che si è già sincronizzato. Resti amministratore, ma ordinario.
+
+**Devo usare un blocco o un codice?**
+No. Il blocco dell’app (biometria o PIN) e il codice per le azioni di amministrazione sono facoltativi per tutti, amministratore compreso. Senza di essi l’app ti avvisa dei rischi (chiunque prenda il telefono sbloccato vede e modifica tutto) e ti lascia proseguire a tuo rischio. Puoi attivare l’uno o l’altro in qualsiasi momento in Impostazioni.
+
+## Diagnostica
+
+**Qualcosa non funziona. Come invio i dettagli perché venga risolto?**
+In fondo a questo Aiuto c’è la Diagnostica. Tocca Copia il Report e incollalo in un messaggio, oppure Salva File per inviarlo come allegato. Il report contiene versione, dispositivo, spazio usato, stato di avvio e sincronizzazione e gli ultimi errori. Non contiene password, chiavi, PIN, nomi, importi o indirizzi, quindi si può condividere in sicurezza. Leggilo prima di inviarlo, se vuoi.
+
+## Saldo Reale
+
+**Come si calcola il saldo reale?**
+Banca + contanti fisici (euro, e dollari se indichi il cambio) + ciò che è in scadenza questo mese. La posizione del contante serve solo a contare dove si trova il denaro. _(nell’app c’è uno schema)_
+
+## Backup e Ripristino
+
+**Dove sono i backup e il ripristino?**
+In Impostazioni → Backup e Ripristino: backup, copie automatiche, esportazione e pacchetto di recupero, tutto in un posto. Eliminare i dati non elimina i backup già esportati.
+
+## Conti e Carte
+
+**Come registro un buono regalo con scadenza?**
+In Conti → Buoni Regalo e Scadenza → “Nuovo Buono Regalo”: negozio, importo, scadenza e chi l’ha regalato. Il saldo va nella carta di quel negozio e la scadenza compare nell’Agenda e negli avvisi.
+
+## Avvisi e Revisione
+
+**A cosa serve il contatore ⚠ nell’angolo in alto?**
+Mostra quanti avvisi hai. Toccalo per aprire Revisione e Avvisi: saldi in scadenza, dispensa sotto il minimo, richieste di revisione e articoli indispensabili non ancora comprati. Ogni avviso può essere nascosto per un po’.
+
+**Come chiedo a qualcuno di rivedere una voce?**
+Nella voce, apri “Altro” e scegli “Richiedi Revisione”, poi scrivi di cosa non sei sicuro (per esempio “Non so la categoria”). Chi ha accesso alle finanze vede la richiesta negli avvisi e in Revisione, la apre, la corregge e segna “Risolto”.
+
+## Acquisti e Debiti
+
+**Ho comprato qualcosa per qualcun altro. Come viene registrato?**
+Nella voce, attiva “Acquisto congiunto o fatto per qualcun altro”, scrivi chi è e premi “Totale del Primo”. L’importo intero esce dal tuo conto, ma solo la tua parte va nelle categorie (zero, se è tutto suo). Il debito compare in “Dovuto a Noi”.
+
+**E se pagano solo una parte, o troppo?**
+Parte: il resto resta aperto finché non lo ricevi o premi “Assumi il Resto”, che lo trasforma in un tuo costo nella categoria dell’acquisto. Troppo: compare “in credito” e viene detratto dal prossimo acquisto di quella persona, oppure premi “Rimborsa”.
+
+## Risparmi
+
+**Ho già dei risparmi. Come li collego a un piano con un obiettivo?**
+In Conti e Carte, sul salvadanaio, premi “Crea Piano”. Il piano si apre già collegato a quel conto: imposti l’obiettivo e la scadenza (l’importo mensile è facoltativo). Quanto c’è già conta subito per l’obiettivo.
+
+**Posso fermare un piano senza perdere ciò che ho risparmiato?**
+Sì: “Ferma” blocca il trasferimento mensile, ma il conto e l’importo restano come sono. “Riprendi” continua dall’importo attuale, senza contare i mesi fermi come in ritardo. “Annulla Piano” è ciò che chiude il piano e chiede dove va il denaro.
+
+**Come suggerisce l’app dove risparmiare, senza IA?**
+In Risparmi (schermata Home → scheda 💡) l’app usa solo calcoli fatti sul tuo telefono, sugli ultimi 12 mesi completi: categorie aumentate (rispetto allo stesso periodo dell’anno scorso o alla media precedente), tetti per le spese flessibili più grandi, contratti da confrontare (energia, telecomunicazioni, assicurazioni, banca), abbonamenti e duplicati, distributore di carburante più economico, sprechi in dispensa, obiettivo alimentare e sostituzioni di proteine. Ogni misura mostra il risparmio stimato al mese e all’anno.
+
+**Cosa sono le categorie essenziali, flessibili e protette?**
+L’app classifica ogni categoria per parole chiave e puoi correggerla in Risparmi → Essenziale, Flessibile o Protetta. Solo quelle flessibili ricevono suggerimenti di taglio; quelle essenziali (affitto, acqua, elettricità, salute, supermercato…) ricevono solo suggerimenti di confronto di prezzo o fornitore; quelle protette (decime, offerte, missioni) non vengono mai toccate. Vengono memorizzate solo le tue correzioni.
+
+**Come funziona la sostituzione delle proteine?**
+Usando gli articoli degli scontrini (l’app li legge o incolli il testo) calcola quanto spendi al mese in carne rossa, maiale, pollame, salumi, pesce, pesce in scatola, uova e legumi, e quanto costano 100 g di proteine di ciascuno. Propone di sostituirne una parte (25%, o 35% se scegli “Risparmia di Più”) con una fonte più economica con la stessa proteina e mostra chili ed euro. Può mettere gli articoli nella lista della spesa. Rispetta la tua priorità alimentare e le diete attive. Senza scontrini scansionati usa prezzi di riferimento approssimativi, contrassegnati “rif.”.
+
+**Come imposto gli obiettivi e vedo il risultato delle misure?**
+In Risparmi → Obiettivi imposti quanto vuoi risparmiare al mese e/o il budget alimentare, e la priorità alimentare (equilibrio, risparmiare di più o mangiare più sano). Quando tocchi “Lo Applico” (o “Imposta Tetto”) l’app memorizza la media di quel mese e, nei mesi successivi, mostra quanto risparmi davvero in Misure Applicate.
+
+**Come uso l’IA per i consigli di risparmio e cosa le viene inviato?**
+È facoltativa e parte disattivata. Un amministratore la attiva in Impostazioni → Intelligenza Artificiale → Cosa Permette la Casa (Coach del Risparmio), la persona ha bisogno dei permessi “Usa IA” e “Attività e finanze”, e il dispositivo ha bisogno di un account IA (livello Lite o IA+). Scegli il rigore (Base, Dettagliato, Massimo solo con IA+) e puoi vedere esattamente cosa verrà inviato prima di chiedere: solo numeri aggregati e nomi di categorie, abbonamenti e articoli, mai nomi di persone, codici fiscali, IBAN o note. L’IA può chiedere più dati: rispondi e la risposta entra nella prossima analisi.
+
+**Quali dati rendono migliori i suggerimenti?**
+Più mesi di attività (con 12, confronta con lo stesso periodo dell’anno scorso), scontrini del supermercato con gli articoli letti, litri nei rifornimenti, abbonamenti seguiti in Contratti, un obiettivo impostato e categorie ben classificate. La sezione “Per Suggerimenti Più Completi” dice cosa manca in ogni momento.
+
+## Aggiornamenti
+
+**Come aggiorno l’app senza collegarmi a internet?**
+Scarica il nuovo file (.apk) altrove, copialo sul telefono e sceglilo in Modalità Offline → Aggiorna l’App Manualmente. L’app confronta le versioni, ti dice se puoi installare sopra o se conviene fare backup e ripristino, e apre l’installer di Android. I tuoi dati restano.
+
+**Posso installare un aggiornamento sopra quello attuale, o devo fare backup e ripristino?**
+In Impostazioni → Dati → Note di Compatibilità vedi la tabella. Di regola si installa sopra; solo quando la tua versione è molto vecchia, o quando salti diverse versioni principali, è meglio fare backup e ripristino. In ogni caso, l’app converte da sola i vecchi dati alla nuova architettura e prima salva una copia di backup.
+
+## Per Iniziare
+
+**Esiste una configurazione guidata al primo avvio?**
+Sì. Su una nuova installazione l’app apre un breve assistente: lingua e valuta, esempi o partire vuoti, il tuo nome e le altre persone della famiglia, dove restano i dati (solo sul telefono, sincronizzati o 100 % offline), un primo passo e un tutorial di base. Puoi saltarlo e rivederlo quando vuoi in Aiuto → Assistente di configurazione. Se l’app si chiude a metà, l’assistente si riapre finché non lo termini o lo salti.
+
+## Aspetto
+
+**Come cambio l’icona dell’app? Posso mescolare temi e icone?**
+In Impostazioni → Aspetto, in fondo all’elenco dei temi, trovi “Icona dell’App”. Attiva “Cambia l’Icona con il Tema” perché l’icona segua il tema, oppure disattivalo e scegli qualsiasi icona dall’elenco (mescola come vuoi: per esempio il tema Cyberpunk con l’icona Base). Ogni icona ha una versione chiara e una scura: sotto “Versione”, Automatica usa quella chiara in modalità chiara e quella scura nelle modalità scura e OLED (oppure ne forza una). L’anteprima mostra l’app e la schermata Home. Su Android l’icona della schermata Home cambia davvero; su iPhone e nella versione web cambia solo dentro l’app e nella scheda del browser. È un’impostazione di questo telefono. _(nell’app c’è uno schema)_
+
+**Posso leggere scontrini in un’altra lingua?**
+Sì. Il lettore integrato riconosce scontrini in portoghese, inglese, spagnolo, francese, tedesco, italiano, olandese, ucraino e russo, qualunque sia la lingua dell’app. Per un’altra lingua (cinese, hindi, arabo, polacco, turco…) l’app la rileva dal testo, ti avvisa e ti lascia confermare la lingua; con l’IA attiva, legge lo scontrino in qualsiasi lingua. Una foto senza IA non viene letta come testo: solo PDF o testo incollato.
+
+**Come insegno parole di un’altra lingua?**
+Mentre leggi uno scontrino, scegli la categoria di una riga: l’app conserva la parola più significativa di quella riga per la lingua dello scontrino e la riconosce la volta successiva. In Impostazioni → Aspetto → “Parole degli Scontrini” puoi vedere, aggiungere o rimuovere parole per lingua. Le tue parole hanno la priorità su quelle integrate e sono condivise con la casa.
+
+**In quali lingue è l’app e come la cambio?**
+Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский e Nederlands. Al primo avvio l’app usa la lingua del telefono; se non è una di queste, usa l’inglese. Per cambiare: Aspetto → Lingua. L’app si ricarica e i dati restano. I nomi che hai già salvato (categorie, liste, articoli) non vengono tradotti: sono tuoi.
+
+**Cosa succede ai miei dati e ai miei piani se cambio lingua?**
+Non si perde nulla: cambia solo la lingua dello schermo. Ciò che hai digitato (nomi di liste, prodotti, piani, conti, note) resta esattamente come l’hai scritto. I nomi che l’app fornisce (categorie, ricette, ingredienti, orari dei pasti) e i testi che genera, come “Piano: Vacanza” nei trasferimenti automatici o il nome predefinito di un pasto o di un piano alimentare, compaiono nella nuova lingua. Le voci già registrate sono storia e non vengono riscritte. Importi, date e valuta non cambiano, solo il modo in cui vengono mostrati. In casa, ogni persona può usare la propria lingua sul proprio telefono: nessuno modifica o traduce i dati degli altri.
+
+**Come cambio il paese usato per le ricette e l’IA?**
+In Impostazioni → Aspetto → Paese. Per impostazione predefinita segue la lingua (inglese → Stati Uniti, portoghese → Portogallo, ecc.). Scegli il paese in cui vivi: l’app si ricarica e i tuoi dati non vengono toccati. Puoi anche tornare ad «Automatico».
+
+**Come cambio la valuta (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
+In Aspetto → Valuta (o nella procedura guidata). Cambia solo il simbolo e la formattazione; i valori non vengono convertiti. La scelta appartiene a questo telefono.

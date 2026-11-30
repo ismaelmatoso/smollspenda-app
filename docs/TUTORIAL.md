@@ -1,0 +1,321 @@
+# SmollSpenda – Tutorial and Help
+
+Generated automatically from the app’s Help section (`FAQ`). It is refreshed with every version: any new feature appears here and in Help.
+
+## Activity
+
+**How do I log an expense?**
+In Activity, tap Expense and fill in the day, description, amount and category. The rest (split, how I paid, credit…) is in optional buttons below.
+
+**What are the optional buttons for?**
+Each one opens a section only when you need it: split across categories, payment method, pantry items, tags, credit, joint purchase, income tax, warranty, vehicle and receipt.
+
+**How do I find a category quickly?**
+When logging an expense, start typing in the search box next to the category: the list jumps to the first match, ignoring accents and capitals.
+
+## Categories
+
+**Why can’t I see all the categories?**
+Categories switch themselves on when they receive values and off when they drop to zero. The ones that are off are at the end of the picker, under “Other Categories”. In Settings you can force one on or off and edit its description.
+
+**Can I create my own categories?**
+Yes, in Settings → Categories → Create Custom Category. Give it a group, a name and a description.
+
+## Receipts
+
+**How do I read a receipt?**
+Use Read Receipt with a photo or PDF, or paste the text. Confirm categories and items before saving. In the Receipt Lab you can test, correct and teach the app.
+
+**Why did a receipt fail?**
+Try a PDF instead of a photo, or paste the text. If the sum of the lines does not match the total, correct it in the Lab and tap Save Corrections.
+
+**How does the app suggest the category of each item?**
+First from what it already knows from the pantry and from what you corrected. If it doesn't know the item, it uses common words (rice, pork, banana, detergent…). Whatever stays doubtful goes in split as a suggestion: confirm and correct, and the app learns.
+
+**How does receipt reading work at each AI level?**
+PDF with text: read without AI, on the phone itself, with each store's rules. Photo: needs AI that reads images. OldSchool: only PDF with text or pasted text. AI Lite: your free account (e.g. Gemini) or, inside claude.ai, your Claude account. AI+: any account, paid or free. The household can limit the level in “What SmollSpenda Allows”.
+
+## Credit and Cards
+
+**What is a credit tag?**
+A credit is not a category: it is a tag on an expense. The installment stays in the category of the item and the interest in Interest & Charges.
+
+**Where do I enter the nominal rate, APR or 0 % interest?**
+On the credit (Planning → Loans) and on cards and credit platforms (Accounts → Credit and Temporary Cards).
+
+**What is a store card balance?**
+It is what you accumulate from purchases. It can be perpetual or have an expiry; the app warns you before it expires.
+
+## Pantry
+
+**How do minimums work?**
+Each product has a minimum stock. When it drops below, it shows up in alerts and is suggested for the shopping list.
+
+## Lists
+
+**How do I share a list?**
+In Settings → Sharing. You can give read-only access or also allow ticking and adding, with a code and a deadline.
+
+**What is the star ★ on list items?**
+Marks an item as a must-have. As long as it isn't bought, it shows up in the alerts, in red, for whoever has access to the lists.
+
+**Which items are must-haves by default?**
+Everyday essentials (water, milk, bread, eggs, rice, pasta, olive oil, toilet paper, diapers, detergents, hygiene, medicines, coffee, butter…) already come with ★ without you having to mark them. Tap ★ to turn it off or on for another item. While they are still missing, they raise an alert.
+
+**How do multiple shopping lists work?**
+With a single list, the Lists screen opens it straight away. With several, a picker opens first: choose one and it stays open. To change, use “Switch List”. The back arrow always goes straight to the main menu, without passing through the picker.
+
+**What kinds of list are there?**
+Shopping (the ones that feed alerts and the pantry), Future (ideas for later), Checklist (tasks or things to pack: never touches the pantry or alerts) and Donation (ticking a pantry item takes it out of stock without counting as waste; things you still need to buy are just ticked).
+
+## Tithe
+
+**How is the tithe calculated?**
+On income marked as “counts toward the tithe”. Refunds, interest and adjustments do not count.
+
+**How do I set up the tithe?**
+In Settings, on the “Tithe” card: choose the percentage (10, 11, 15, 20 % or your own value), the rounding (none, nearest 0.10, up to the next 0.50 or up to the next €1) and the usual day of the week for the offering. You can give the tithe in parts on different days: what is left stays owed. “Hide Tithe” removes every reference in the app after a warning; you can show it again any time without losing data.
+
+## Household and People
+
+**What roles are there?**
+Administrator (everything), Manager (almost everything; deleting what someone else created needs approval), Member (views and adds), Junior (only what is not sensitive, with the option to add items) and Read-only.
+
+**What happens when two phones edit the same expense?**
+The app merges the changes. Different expenses are interleaved by date and time; an expense that looks duplicated raises a warning to both people, and whoever has more privileges decides.
+
+## Data
+
+**How do I make a backup?**
+In Settings → Data: export a signed file or save a snapshot. Before restoring, the app checks that the file is from the same household.
+
+**Does my data leave the phone?**
+It only goes to the destination you choose (your own server or cloud). AI is only called if you turn it on, with your own accounts.
+
+**Why do the sample stores, products and recipes change with the language?**
+On first run the app creates sample data for the country of your language (Portugal, US, Spain, France, Germany, Italy, Ukraine, Russia or the Netherlands): stores, pantry products with local pack sizes, a shopping list and recipes. They are only samples: edit or delete them freely. Changing language later doesn’t rewrite your data, but recipe suggestions switch to the new country’s dishes.
+
+**What happens when something goes wrong?**
+The app never fails silently: it warns you at the bottom of the screen and logs the error in Help → Logged Errors. If you type a value that is not a number, it goes back to the last accepted value. If a screen errors, it goes back to Home; if the last change stops the app from opening, it is undone. If the device data is damaged, restore the day’s automatic copy (3 are kept) and keep the original aside.
+
+**How do I move my data to another phone or to the installed app?**
+In Settings → Backups and Recovery, “Export Backup (JSON)” saves everything (with the Excel history). On the other device, “Restore Backup” with that file: in the installed app it ends up in Documents/SmollSpenda and you can share it. Then turn on sync and invite the family.
+
+## Transport
+
+**How do I track fuel (price, consumption and forecast)?**
+When logging a fill-up, open “More → ⛽ Fuel” and enter the liters (on a scanned receipt, the app fills them in by itself). If you also enter the odometer km, the app calculates consumption in L/100 km. Under Contracts & Deadlines → Vehicles you see the price per liter of each fill-up, the average, the consumption, the cost per 100 km and, from 3 months of data, the monthly spending forecast. With several vehicles, pick the vehicle on each fill-up.
+
+## Finance & Taxes
+
+**How do years work? Does the app continue after 2026?**
+Yes, with no limit: each new month appears by itself, including at the turn of the year, and the month pickers are grouped by year. Nothing you logged moves.
+
+**Which averages does the app show and how do I compare years?**
+In Finances: “12-Month Average” uses the last 12 months with data (empty months are ignored); “2027 Average” uses only the months of the current year; earlier years have their own average. In “Compare”, “2027 vs 12 Months” and “2027 vs 2026” (same months) show, per category, how much more you are now spending (red bar, on the right) or less (green, on the left): useful to see the effect of taxes, income tax withholding, prices and salaries at the start of the year. The “Monthly Trend” shows spending month by month, with the current year highlighted.
+
+**Which year does the income tax view show?**
+Invoices with a tax ID are grouped by tax year. Until June the app shows the previous year first (the one for filing the return); you can pick another year in the selector.
+
+## Sync
+
+**What does a teen or child account sync?**
+Everything they do is saved on their own phone and synced like any member's. With the Lists role (the usual one for children and teens) they see the shared lists and can add and tick items and products; new lists, expenses and household settings are refused: a notice appears and the change is undone on that phone. With the Member role they can also create lists and log their own expenses, which adults can see. Only adults change household settings. Appearance, language, country and currency stay on each phone.
+
+**Does sync use a lot of data or battery?**
+Very little. Only what changed is sent (one entry, one movement, one setting) and, when checking, only the file of someone who actually changed something is downloaded: if nothing changed, nothing is downloaded. Checks only run while the app is open and online; if several checks in a row find nothing new, the interval grows (up to 6 times the one you chose) and goes back to normal when you edit, return to the app or the network comes back. “Sync Now” always reads everything.
+
+**Can I save in more than one place and choose the order?**
+Yes. In Settings → Data → Sync Destinations, each position (1st, 2nd…) has a list where you choose the type; picking one opens its configuration, with “Save” and “Test”. Use the arrows to change the order. The app writes to all of them, one after another.
+
+**What happens if a destination is down?**
+The app doesn’t stop: it writes to the others, records that one as pending and retries on its own (by default after 2 min, then 4, 8… up to the ceiling you choose). When it comes back, it receives everything it missed. If none responds, you see a warning and the data stays safe on the phone.
+
+**When do I get sync alerts?**
+If updated data has been waiting to be sent for more than 1 hour, “Not synced since…” appears on the main screen with the date and time of the last sync. If a destination stays unreachable for more than 24 hours, you get its own notice. Tapping “Try Now” forces a new attempt.
+
+**Which destination types can I use and which are safe?**
+Nextcloud/ownCloud, pCloud, Koofr, Hetzner Storage Box, NAS (Synology/QNAP), your VPS or server (WebDAV with HTTPS), S3-compatible (Backblaze B2, Cloudflare R2, MinIO, AWS…), Google Drive, OneDrive and Dropbox. Everything that leaves the phone is encrypted with the household key, so the provider can’t read your data. Only https:// addresses are accepted (http:// only on the local network). Use a user or key just for the household.
+
+**How do I connect pCloud?**
+Choose pCloud in a position, the region (Europe or US, your account’s), the folder (create it first in pCloud), the account email and password, tap Save and then Test. If you have two-step verification, pCloud asks you to confirm the sign-in by email.
+
+**How do I use my VPS or server as a destination?**
+Choose VPS / Own Server (WebDAV with HTTPS: Caddy, nginx, Apache, rclone serve webdav) or S3-Compatible (MinIO). Enter address, folder, user and password (or key), save and test. SFTP/SSH is not supported: apps can’t use it without an intermediate server.
+
+**Can I save or restore only part of my data?**
+Yes. In Settings › Data, “Backup by Section” exports the sections you choose (lists, pantry, expenses, accounts, plans, meals, agenda, vehicles, people…) into one file, or one file per section. To restore, pick any backup or section file: administrators can restore Everything or tick only the sections they need; managers restore household sections; members with the Lists role cannot restore. If the file has several members you can bring back only the entries of the ones you tick (nothing is deleted). Roles, permissions, share links and approvals are never restored from a file. A file from another household, or a restore into a synced household, needs your confirmation, and you can open it as a separate household instead. A safety copy is kept before every restore.
+
+**How is my data protected against loss?**
+Every change is saved on the phone first, so nothing depends on the network. A damaged file is restored from the daily copies (3) or the copy taken before each update. Sync only merges, it never overwrites, and "Undo Last Merge" reverses the last one; with two or more destinations each one holds the full household. On top of that, the Android app saves a verified backup file once a day (7 rotating files in Documents/SmollSpenda/auto, kept even if the app is uninstalled), and Settings → Data shows what is protected and warns when it isn't. To be safe against losing the phone, keep sync on or copy those files to another place now and then.
+
+**How do I use the app 100 % offline?**
+In Settings → Data → Offline Mode, turn the mode on (until you turn it off, or for 1 hour, 1 day or 1 week). Sync, linked accounts, online AI and downloaded readers are switched off. You choose whether the app may notify you of new versions, update itself or stay completely silent. Backups and exchange by file keep working.
+
+**How do I merge data from several phones without internet?**
+In Offline Mode → Data Exchange by File: each person taps “Create Exchange File”, passes the file to the others (cable, card, message) and everyone taps “Merge Now”. Everything is encrypted and permissions still apply.
+
+## Plans
+
+**What is the Agenda for?**
+The Agenda is the household meal calendar: it shows, day by day and meal by meal (breakfast, lunch, snack, dinner), what is planned to cook, from 7 days back to 21 ahead. It is fed by meal plans, diet plans and recipes scheduled by hand in the Pantry. When you schedule, missing ingredients go to the Shopping list; “Cooked” deducts from the pantry.
+
+**How does the General Agenda work?**
+Shows meals, contracts, warranties, vehicles, loans, expiring card balances, fixed bills and your reminders in a single calendar. You browse by month and year (« ‹ › »), filter by type and tap a day to see only what’s there. Only meals and reminders are stored; the rest is calculated on the spot from the data you already have, so it takes no space. _(the app has a diagram for this)_
+
+**How do I export the agenda to my phone’s calendar?**
+In the Agenda, under “Export and Sync With Calendars”: choose the types and download a single .ics or one per type, and open it with Google, Outlook or Apple Calendar. With a household folder you can publish the calendars and let them update on their own. The files are not encrypted, so they go out with generic titles unless you turn on the details.
+
+**Can a family reminder show up in the Home alerts?**
+Yes. In Plans → Agenda, tap Reminder (a doctor's appointment, a shopping day, a sale…), choose the date, optionally the time and the repetition, and in «Alert on Home» how many days before it should appear (on the day, 1, 2, 3, 7, 14 or 30 days). From then until the day it shows in the Home alerts, with ✕ to hide it for a while; each person can turn the Reminders alerts off in their alert settings. Reminders sync with the household like the other entries, and with notifications on the phone warns you on the same day you chose.
+
+## Delete and Reset
+
+**Can I delete only part of the data?**
+Yes. In Settings → Reset and Delete Data you choose the section (for example only the Pantry, only Diet Plans, only Expenses). Each section is independent and shows what ceases to exist and where copies may still exist.
+
+**What's the difference between deleting locally and deleting the household?**
+Local only touches this phone (useful if an update goes wrong). Household data is deleted for all members, within what each role allows. Only the administrator can delete the whole household. _(the app has a diagram for this)_
+
+**What is forced deletion?**
+For emergencies (lost phone, someone who left the household). The administrator marks the destination and, when each phone syncs, it deletes everything by itself without asking. Phones that are off only delete when they come back online; exported backups are not deleted.
+
+**Who can delete what?**
+Appearance, lock and AI: everyone, only on their own phone. Household sections: manager and administrator. People, deleting local data and deleting the household: only the administrator. The app hides what your role doesn't allow and refuses it anyway.
+
+## Tags
+
+**How do I rename or delete a tag?**
+In Settings → Tags (manager and administrator). Renaming changes it in all entries and members. Deleting removes the tag from all entries; internal codes are never reused.
+
+## Shared Lists
+
+**What happens if the other household deletes the list?**
+If the household that created the list deletes everything, the other household is notified on the next sync: with normal deletion the list stays only with them; with forced deletion it is removed. The shared folder needs to be reachable.
+
+## Security
+
+**How do I unlock the app? And what if I restore a backup?**
+Biometrics or PIN, only on this phone. When you restore a backup or pack, the lock is reset, so nobody gets locked out of their own app. The authenticator PIN (administrator) is something else: it confirms sensitive actions.
+
+**I lost my phone. What do I do?**
+In Settings → Sync → "Lost a Phone". If it was yours (and you are an administrator): restore your identity on the new phone with the vault and recovery key, then tap "Invalidate the Lost Phone". If it was another member's: remove them right away (the keys rotate) and, when they have a new phone, invite them and on approval choose «Replace the Phone of …»: they keep their history. If it was the owner's and there is no vault, the heir uses the succession key. No cloud needed: the steps travel in the household's signed record and reach the other phones on the next sync or exchange file.
+
+**How does someone join the household, and why is it safe?**
+1) An administrator (or a manager, for lower roles) generates an invitation in Settings → Sync: a code and a password, to send through two different channels. It is valid for 48 hours and for one person, and it does not contain the household key. 2) On the new phone, paste both: the app shows a request and a safety code. 3) The administrator pastes the request, asks the person to read the safety code by phone call or in person, confirms it matches and chooses the role, or «Replace the Phone of …» if it replaces a lost phone. 4) The administrator sends back the welcome code: only that phone can open it. Someone who intercepts the code and the password gets nothing readable and cannot join without the administrator confirming the safety code. The welcome code also gives access to the household folder: the invitation itself never does.
+
+**What happens to the keys when someone is removed?**
+When a member is removed, the administrator rotates the household keys (a new "epoch"): only active members receive the new key. The removed person can still read what they already had but nothing new. A phone that has been offline for weeks catches up on all epochs at once when it returns.
+
+**Can I rotate the keys without removing anyone?**
+Yes. In Settings → Sync → "Rotate the Household Keys" (administrator only). Use it if you suspect a key leaked. It is wise to have two administrators and a named heir so the household doesn't depend on a single phone.
+
+**Who is the household owner and what does that mean?**
+The owner is the person who created the household. Only the owner creates, demotes or removes administrators, hands over ownership or deletes the household from the cloud. No administrator the owner promotes can remove, demote or change the owner's key, and nobody can promote themselves. An administrator can only step down if another one has already synced.
+
+**What if the owner loses their phone or can no longer act?**
+1) With the vault and recovery key, the identity is restored on a new phone ("Lost a Phone"). 2) If the owner named an heir (an administrator) and kept the succession key, the heir types that key and becomes the owner, then removes the old one and rotates the keys. 3) Without either, the administrators keep running the household but nobody can add or remove administrators: one administrator leaves the household keeping the data, creates a new household and invites everyone.
+
+**Can I hand the household over to someone else?**
+Yes. In Settings → Sync → "Household Ownership" → "Hand Over Ownership", to an administrator who has already synced. You stay an administrator, but an ordinary one.
+
+**Do I have to use a lock or a code?**
+No. The app lock (biometrics or PIN) and the code for admin actions are optional for everyone, administrator included. Without them the app warns you of the risks (anyone who picks up the unlocked phone sees and changes everything) and lets you carry on at your own risk. You can turn either on at any time in Settings.
+
+## Diagnostics
+
+**Something does not work. How do I send the details so it can be fixed?**
+At the bottom of this Help is Diagnostics. Tap Copy Report and paste it into a message, or Save File to send it as an attachment. The report has the version, device, space used, startup and sync state and the latest errors. It carries no passwords, keys, PINs, names, amounts or addresses, so it is safe to share. Read it before sending if you like.
+
+## Real Balance
+
+**How is the real balance calculated?**
+Bank + physical cash (euros, and dollars if you give the rate) + what is due this month. The cash location is only for counting where the money is. _(the app has a diagram for this)_
+
+## Backups and Recovery
+
+**Where are the backups and recovery?**
+In Settings → Backups and Recovery: backups, automatic copies, export and recovery pack, all in one place. Deleting data does not delete backups already exported.
+
+## Accounts and Cards
+
+**How do I log a gift card with an expiry?**
+In Accounts → Gift Cards and Expiry → “New Gift Card”: store, amount, deadline and who gave it. The balance goes into that store’s card and the expiry shows in the Agenda and in the alerts.
+
+## Alerts and Review
+
+**What does the ⚠ counter in the top corner do?**
+It shows how many alerts you have. Tap it to open Review and Alerts: expiring balances, pantry below minimum, review requests and must-buy items not yet bought. Each alert can be hidden for a while.
+
+**How do I ask someone to review an entry?**
+In the entry, open “More” and choose “Request Review”, then write what you're unsure about (for example “I don't know the category”). Whoever has access to finances sees the request in the alerts and in Review, opens it, fixes it and marks “Resolved”.
+
+## Purchases and Debts
+
+**I bought something for someone else. How is it recorded?**
+In the entry, turn on “Joint purchase or made for someone else”, write who it is and press “First Person's Total”. The full amount leaves your account, but only your share goes to the categories (zero, if it is all theirs). The debt shows up in “Owed to Us”.
+
+**What if they pay me only part, or too much?**
+Part: the rest stays open until you receive it or press “Take Over the Rest”, which turns it into your cost under the purchase's category. Too much: it shows “in credit” and is deducted from that person's next purchase, or you press “Refund”.
+
+## Savings
+
+**I already have savings. How do I link them to a plan with a target?**
+In Accounts & Cards, on the piggy bank, press “Create Plan”. The plan opens already linked to that account: you set the target and the deadline (the monthly amount is optional). What is already there counts toward the target right away.
+
+**Can I stop a plan without losing what I've saved?**
+Yes: “Stop” halts the monthly transfer, but the account and the amount stay as they are. “Resume” continues from the current amount, without counting the stopped months as late. “Cancel Plan” is what closes the plan and asks where the money goes.
+
+**How does the app suggest where to save, without AI?**
+In Savings (home screen → 💡 card) the app uses only calculations made on your phone, over the last 12 full months: categories that went up (compared with the same period last year or with the earlier average), caps for the biggest flexible expenses, contracts worth comparing (energy, telecoms, insurance, bank), subscriptions and duplicates, cheapest fuel station, pantry waste, food goal and protein swaps. Each measure shows the estimated saving per month and per year.
+
+**What are essential, flexible and protected categories?**
+The app classifies each category by keywords and you can correct it in Savings → Essential, Flexible or Protected. Only flexible ones get cut suggestions; essential ones (rent, water, electricity, health, supermarket…) only get price or provider comparison suggestions; protected ones (tithes, offerings, missions) are never touched. Only your corrections are stored.
+
+**How does the protein swap work?**
+Using the items from receipts (the app reads them or you paste the text) it calculates how much you spend per month on red meat, pork, poultry, deli meats, fish, canned fish, eggs and legumes, and what 100 g of protein from each costs. It proposes swapping a part (25%, or 35% if you pick “Save More”) for a cheaper source with the same protein and shows kilos and euros. It can put the items on the Shopping list. It respects your food priority and active diets. Without scanned receipts, it uses approximate reference prices, marked “ref.”.
+
+**How do I set goals and see the result of the measures?**
+In Savings → Goals you set how much you want to save per month and/or the food budget, and the food priority (balance, save more or eat healthier). When you tap “I’ll Apply It” (or “Set Cap”) the app stores that month’s average and, in the following months, shows how much you really save under Applied Measures.
+
+**How do I use AI for savings advice and what is sent to it?**
+It is optional and starts off. An administrator enables it in Settings → Artificial Intelligence → What SmollSpenda Allows (Savings Coach), the person needs the “Use AI” and “Activity and finances” permissions, and the device needs an AI account (Lite or AI+ level). You choose the rigor (Basic, Detailed, Maximum only on AI+) and can see exactly what will be sent before asking: only aggregated numbers and names of categories, subscriptions and items, never people’s names, tax IDs, IBANs or notes. The AI may ask for more data: you answer and the answer goes into the next analysis.
+
+**What data makes the suggestions better?**
+More months of activity (with 12, it compares with the same period last year), supermarket receipts with the items read, liters in fill-ups, subscriptions tracked in Contracts, a goal set and categories well classified. The “For More Complete Suggestions” section says what is missing at any moment.
+
+## Updates
+
+**How do I update the app without connecting to the internet?**
+Download the new file (.apk) elsewhere, copy it to the phone and choose it in Offline Mode → Update the App Manually. The app compares versions, tells you whether you can install over it or should back up and restore, and opens the Android installer. Your data stays.
+
+**Can I install an update over the current one, or do I have to back up and restore?**
+In Settings → Data → Compatibility Notes you'll see the table. As a rule you install over it; only when your version is very old, or when jumping several major versions, is backup and restore better. In any case, the app converts old data to the new architecture by itself and saves a backup copy first.
+
+## Getting Started
+
+**Is there a first-time setup wizard?**
+Yes. On a new install the app opens a short wizard: language and currency, examples or start empty, your name and the other people in your household, where your data is kept (only on the phone, synced or 100 % offline), a first step and a basic tutorial. You can skip it and review it any time in Help → Setup Wizard. If the app closes midway, the wizard opens again until you finish or skip it.
+
+## Appearance
+
+**How do I change the app icon? Can I mix themes and icons?**
+In Settings → Appearance, at the end of the theme list, you'll find “App Icon”. Turn on “Change the Icon with the Theme” so the icon follows the theme, or turn it off and pick any icon from the list (mix and match: for example the Cyberpunk theme with the Base icon). Each icon has a light and a dark version: under “Version”, Automatic uses the light one in light mode and the dark one in dark and OLED modes (or forces one of them). The preview shows the app and the home screen. On Android the home-screen icon really changes; on iPhone and in the web version it changes only inside the app and in the browser tab. It is a setting of this phone. _(the app has a diagram for this)_
+
+**Can I read receipts in another language?**
+Yes. The built-in reader recognises receipts in Portuguese, English, Spanish, French, German, Italian, Dutch, Ukrainian and Russian, whatever language the app is in. For another language (Chinese, Hindi, Arabic, Polish, Turkish…) the app detects it from the text, warns you and lets you confirm the language; with AI on, it reads the receipt in any language. A photo without AI is not read as text: only PDFs or pasted text.
+
+**How do I teach words from another language?**
+While reading a receipt, pick the category of a line: the app keeps the most telling word of that line for the receipt's language and recognises it next time. In Settings → Appearance → "Receipt Words" you can see, add or remove words per language. Your words take priority over the built-in ones and are shared with the household.
+
+**Which languages is the app in and how do I change it?**
+Portuguese (Portugal), English (US), Spanish (Spain), French, German, Italian, Ukrainian, Russian and Dutch. On first launch the app uses your phone's language; if it isn't one of these, it uses English. To change: Appearance → Language. The app reloads and your data stays. Names you have already saved (categories, lists, items) are not translated: they are yours.
+
+**What happens to my data and plans if I change the language?**
+Nothing is lost: only the screen language changes. What you typed (names of lists, products, plans, accounts, notes) stays exactly as you wrote it. The names the app ships with (categories, recipes, ingredients, meal times) and the texts it generates, such as “Plan: Holiday” on automatic transfers or the default name of a meal or diet plan, appear in the new language. Entries already logged are history and are not rewritten. Amounts, dates and currency do not change, only how they are shown. At home, each person can use their own language on their own phone: nobody changes or translates the other's data.
+
+**How do I change the country used for recipes and the AI?**
+In Settings → Appearance → Country. By default it follows the language (English → United States, Portuguese → Portugal, and so on). Pick the country you live in: the app reloads and your data is not touched. You can also go back to “Automatic”.
+
+**How do I change the currency (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
+In Appearance → Currency (or in the setup wizard). It only changes the symbol and formatting; values are not converted. The choice belongs to this phone.

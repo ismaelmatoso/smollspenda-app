@@ -1,0 +1,323 @@
+# SmollSpenda – Tutorial y ayuda
+
+Generado automáticamente a partir de la sección Ayuda de la app (`FAQ`). Se actualiza en cada versión: cualquier función nueva aparece aquí y en Ayuda.
+
+## Movimientos
+
+**¿Cómo registro un gasto?**
+En Mov., pulsa Gasto y rellena día, descripción, importe y categoría. Lo demás (dividir, cómo pagué, crédito…) está en botones opcionales debajo.
+
+**¿Para qué sirven los botones opcionales?**
+Cada uno abre una sección solo cuando la necesitas: dividir entre categorías, forma de pago, artículos de la despensa, etiquetas, crédito, compra conjunta, IRS, garantía, vehículo y ticket.
+
+## Categorías
+
+**¿Por qué no veo todas las categorías?**
+Las categorías se activan solas cuando reciben valores y se desactivan cuando quedan a cero. Las desactivadas están al final del selector, en «Otras categorías». En Ajustes puedes forzar una activada o desactivada y editar su explicación.
+
+**¿Puedo crear mis propias categorías?**
+Sí, en Ajustes → Categorías → Crear categoría propia. Dale grupo, nombre y una explicación.
+
+## Tickets
+
+**¿Cómo leo un ticket?**
+Usa Leer ticket con foto o PDF, o pega el texto. Confirma categorías y artículos antes de guardar. En el Laboratorio de tickets puedes probar, corregir y enseñar a la app.
+
+**¿Por qué falló un ticket?**
+Prueba con un PDF en vez de una foto, o pega el texto. Si la suma de las líneas no coincide con el total, corrígelo en el Laboratorio y pulsa Guardar correcciones.
+
+**¿Cómo sugiere la app la categoría de cada artículo?**
+Primero por lo que ya sabe de la despensa y de lo que corregiste. Si no conoce el artículo, usa palabras comunes (arroz, cerdo, plátano, detergente…). Lo que quede dudoso entra dividido como sugerencia: confirma y corrige, y la app aprende.
+
+**¿Cómo funciona la lectura de tickets en cada nivel de IA?**
+PDF con texto: se lee sin IA, en el propio teléfono, con las reglas de cada tienda. Foto: necesita una IA que lea imágenes. OldSchool: solo PDF con texto o texto pegado. IA Lite: tu cuenta gratuita (p. ej., Gemini) o, dentro de claude.ai, tu cuenta de Claude. IA+: cualquier cuenta, de pago o gratuita. La casa puede limitar el nivel en “Lo que Permite la Casa”.
+
+## Créditos y Tarjetas
+
+**¿Qué es una etiqueta de crédito?**
+Un crédito no es una categoría: es una etiqueta en un gasto. La cuota queda en la categoría del bien y los intereses en Intereses y Cargos.
+
+**¿Dónde indico el TIN, la TAE o el 0 % de intereses?**
+En el crédito (Planificación → Créditos) y en las tarjetas y plataformas de crédito (Cuentas → Crédito y tarjetas temporales).
+
+**¿Qué es el saldo de una tarjeta de tienda?**
+Es lo que acumulas con las compras. Puede ser perpetuo o tener caducidad; la app avisa antes de que caduque.
+
+## Despensa
+
+**¿Cómo funcionan los mínimos?**
+Cada producto tiene un stock mínimo. Cuando baja de él, aparece en las alertas y se sugiere en la lista de la compra.
+
+## Listas
+
+**¿Cómo comparto una lista?**
+En Ajustes → Compartir. Puedes dar solo lectura o también marcar y añadir, con código y plazo.
+
+**¿Qué es la estrella ★ en los artículos de la lista?**
+Marca un artículo como imprescindible. Mientras no esté comprado, aparece en los avisos, en rojo, para quien tiene acceso a las listas.
+
+**¿Qué artículos son imprescindibles por defecto?**
+Los esenciales del día a día (agua, leche, pan, huevos, arroz, pasta, aceite de oliva, papel higiénico, pañales, detergentes, higiene, medicamentos, café, mantequilla…) ya vienen con ★ sin que tengas que marcarlos. Toca la ★ para quitarla o ponerla en otro artículo. Mientras falten por comprar, generan un aviso.
+
+**¿Cómo funcionan varias listas de la compra?**
+Con una sola lista, la pantalla Listas la abre directamente. Con varias, primero aparece un selector: eliges una y queda abierta. Para cambiar, usa “Cambiar de Lista”. La flecha atrás va siempre directo al menú principal, sin pasar por el selector.
+
+**¿Qué tipos de lista hay?**
+Compras (las que alimentan avisos y despensa), Futuro (ideas para después), Checklist (tareas o cosas que llevar: nunca toca la despensa ni los avisos) y Donación (marcar un elemento de la despensa lo quita del stock sin contar como desperdicio; lo que aún debes comprar solo se marca).
+
+## Diezmo
+
+**¿Cómo se calcula el diezmo?**
+Sobre los ingresos marcados como «cuenta para el diezmo». Los reembolsos, intereses y ajustes no cuentan.
+
+**¿Cómo configuro el diezmo?**
+En Ajustes, en la tarjeta «Diezmo»: elige el porcentaje (10, 11, 15, 20 % u otro valor), el redondeo (ninguno, al 0,10 más cercano, al 0,50 siguiente o al 1 € siguiente) y el día habitual de la entrega. Puedes entregar el diezmo en partes, en días distintos: lo que falta sigue pendiente. «Ocultar Diezmo» quita todas las referencias en la app tras un aviso; puedes volver a mostrarlo cuando quieras sin perder datos.
+
+## Casa y Personas
+
+**¿Qué roles existen?**
+Administrador (todo), Gestor (casi todo; borrar lo que creó otra persona necesita aprobación), Miembro (ve y añade), Júnior (solo lo que no es sensible, con la opción de añadir artículos) y Solo lectura.
+
+**¿Qué pasa cuando dos móviles tocan el mismo gasto?**
+La app une los cambios. Los gastos distintos se intercalan por fecha y hora; un gasto que parece repetido genera un aviso a ambos y decide quien tiene más privilegios.
+
+## Datos
+
+**¿Cómo hago una copia de seguridad?**
+En Ajustes → Datos: exportar un archivo firmado o guardar una instantánea. Antes de restaurar, la app confirma que el archivo es de la misma casa.
+
+**¿Mis datos salen del móvil?**
+Solo van al destino que elijas (tu propio servidor o tu nube). La IA solo se llama si la activas, con tus cuentas.
+
+**¿Por qué las tiendas, productos y recetas de ejemplo cambian con el idioma?**
+En el primer arranque la app crea datos de ejemplo del país de tu idioma (Portugal, EE. UU., España, Francia, Alemania, Italia, Ucrania, Rusia o Países Bajos): tiendas, productos de la despensa con envases locales, lista de la compra y recetas. Son solo ejemplos: edítalos o bórralos sin problema. Cambiar de idioma después no reescribe tus datos, pero las sugerencias de recetas pasan a ser del nuevo país.
+
+**¿Qué pasa cuando algo sale mal?**
+La app nunca falla en silencio: avisa en la parte inferior de la pantalla y registra el error en Ayuda → Errores registrados. Si escribes un valor que no es un número, vuelve al último valor aceptado. Si una pantalla da error, vuelve al Inicio; si el último cambio impide que la app se abra, se deshace. Si los datos del dispositivo están dañados, restaura la copia automática del día (se guardan 3) y guarda el original aparte.
+
+**¿Cómo paso mis datos a otro móvil o a la app instalada?**
+En Ajustes → Copias y Recuperación, «Exportar copia (JSON)» guarda todo (con el historial de Excel). En el otro dispositivo, «Restaurar Copia» con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después activa la sincronización e invita a la familia.
+
+## Transporte
+
+**¿Cómo sigo el combustible (precio, consumo y previsión)?**
+Al registrar un repostaje, abre «Más → ⛽ Combustible» e indica los litros (en un ticket leído, la app los rellena sola). Si indicas también los km del cuentakilómetros, la app calcula el consumo en L/100 km. En Contratos y Plazos → Vehículos ves el precio por litro de cada repostaje, la media, el consumo, el coste por 100 km y, a partir de 3 meses de datos, la previsión del gasto mensual. Con varios vehículos, elige el vehículo en cada repostaje.
+
+## Finanzas e Impuestos
+
+**¿Cómo funcionan los años? ¿La app continúa después de 2026?**
+Sí, sin límite: cada mes nuevo aparece solo, también en el cambio de año, y los selectores de mes están agrupados por año. Nada de lo que registraste cambia de sitio.
+
+**¿Qué medias muestra la app y cómo comparo años?**
+En Finanzas: «Media 12 Meses» usa los últimos 12 meses con datos (ignora los meses vacíos); «Media de 2027» usa solo los meses del año en curso; los años anteriores tienen su media. En «Comparar», «2027 vs 12 meses» y «2027 vs 2026» (mismos meses) muestran, por categoría, cuánto has pasado a gastar de más (barra roja, a la derecha) o de menos (verde, a la izquierda): útil para ver el efecto de impuestos, retenciones del IRS, precios y salarios a principios de año. La «Evolución Mensual» muestra los gastos mes a mes, con el año en curso destacado.
+
+**¿Qué año muestra el IRS?**
+Las facturas con NIF se agrupan por año fiscal. Hasta junio la app muestra primero el año anterior (el de la presentación de la declaración); puedes elegir otro año en el selector.
+
+## Sincronización
+
+**¿Qué sincroniza la cuenta de un adolescente o un niño?**
+Todo lo que hace se guarda en su propio teléfono y se sincroniza como el de cualquier miembro. Con el rol Listas (el habitual para niños y adolescentes) ve las listas compartidas y puede añadir y marcar artículos y productos; las listas nuevas, los gastos y los ajustes del hogar se rechazan: aparece un aviso y el cambio se deshace en ese teléfono. Con el rol Miembro también crea listas y registra sus gastos, que los adultos ven. Solo los adultos cambian los ajustes del hogar. Apariencia, idioma, país y moneda se quedan en cada teléfono.
+
+**¿La sincronización gasta muchos datos o batería?**
+Muy poco. Solo se envía lo que cambió (una entrada, un movimiento, un ajuste) y, al comprobar, solo se descarga el archivo de quien realmente cambió algo: si nada cambió, no se descarga nada. La comprobación solo se ejecuta con la app abierta y con conexión; si varias comprobaciones seguidas no encuentran novedades, el intervalo aumenta (hasta 6 veces el elegido) y vuelve a la normalidad cuando editas, vuelves a la app o regresa la red. «Sincronizar ahora» siempre lee todo.
+
+**¿Puedo guardar en más de un sitio y elegir el orden?**
+Sí. En Configuración → Datos → Destinos de sincronización, cada posición (1.º, 2.º…) tiene una lista donde eliges el tipo; al elegir se abre la configuración, con «Guardar» y «Probar». Usa las flechas para cambiar el orden. La app graba en todos, uno tras otro.
+
+**¿Qué pasa si un destino está caído?**
+La app no se detiene: graba en los demás, registra que ese quedó pendiente y reintenta sola (por defecto a los 2 min, luego 4, 8… hasta el tope que elijas). Cuando vuelve, recibe todo lo que le faltaba. Si ninguno responde, ves un aviso y los datos quedan seguros en el móvil.
+
+**¿Cuándo recibo alertas de sincronización?**
+Si hay datos actualizados por enviar desde hace más de 1 hora, aparece en la pantalla principal «Sin sincronizar desde…» con la fecha y hora de la última sincronización. Si un destino queda inaccesible más de 24 horas, recibes un aviso propio. Tocar «Intentar Ahora» fuerza un nuevo intento.
+
+**¿Qué tipos de destino puedo usar y cuáles son seguros?**
+Nextcloud/ownCloud, pCloud, Koofr, Hetzner Storage Box, NAS (Synology/QNAP), tu VPS o servidor (WebDAV con HTTPS), compatible con S3 (Backblaze B2, Cloudflare R2, MinIO, AWS…), Google Drive, OneDrive y Dropbox. Todo lo que sale del móvil va cifrado con la clave de la casa, así que el proveedor no lee tus datos. Solo se aceptan direcciones https:// (http:// solo en la red local). Usa un usuario o clave solo para la casa.
+
+**¿Cómo conecto pCloud?**
+Elige pCloud en una posición, la región (Europa o EE. UU., la de tu cuenta), la carpeta (créala antes en pCloud), el correo y la contraseña de la cuenta, toca Guardar y después Probar. Si tienes verificación en dos pasos, pCloud te pide confirmar el inicio de sesión por correo.
+
+**¿Cómo uso mi VPS o servidor como destino?**
+Elige VPS / Servidor propio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatible con S3 (MinIO). Indica dirección, carpeta, usuario y contraseña (o clave), guarda y prueba. SFTP/SSH no está soportado: las apps no pueden usarlo sin un servidor intermedio.
+
+**¿Puedo guardar o restaurar solo una parte de los datos?**
+Sí. En Ajustes › Datos, «Copia por Sección» exporta las secciones que elijas (listas, despensa, gastos, cuentas, planes, comidas, agenda, vehículos, personas…) en un solo archivo, o un archivo por sección. Para restaurar, elige cualquier archivo de copia o de sección: el administrador puede restaurar Todo o marcar solo las secciones que necesita; el gestor restaura las secciones del hogar; quien tiene el rol Listas no puede restaurar. Si el archivo tiene varios miembros, puedes recuperar solo los apuntes de los que marques (no se borra nada). Los roles, permisos, enlaces compartidos y aprobaciones nunca se restauran desde un archivo. Un archivo de otro hogar, o restaurar en un hogar sincronizado, pide tu confirmación, y puedes abrirlo como hogar aparte. Antes de cada restauración se guarda una copia de seguridad.
+
+**¿Cómo se protegen mis datos contra pérdidas?**
+Cada cambio se guarda primero en el teléfono, así que nada depende de la red. Un archivo dañado se recupera de las copias diarias (3) o de la copia hecha antes de cada actualización. La sincronización solo combina, nunca sobrescribe, y «Deshacer la Última Fusión» revierte la última; con dos o más destinos, cada uno guarda el hogar completo. Además, la app de Android guarda una vez al día un archivo de copia verificado (7 archivos rotativos en Documentos/SmollSpenda/auto, que se conservan aunque desinstales la app), y Ajustes → Datos muestra qué está protegido y avisa cuando no lo está. Para estar a salvo si pierdes el teléfono, mantén la sincronización activa o copia esos archivos a otro sitio de vez en cuando.
+
+**¿Cómo uso la app 100 % sin conexión?**
+En Ajustes → Datos → Modo sin Conexión activa el modo (hasta que lo desactives, o durante 1 hora, 1 día o 1 semana). La sincronización, las cuentas vinculadas, la IA en línea y los lectores descargados quedan desactivados. Tú eliges si la app puede avisar de versiones nuevas, actualizarse sola o quedarse totalmente callada. Las copias y el intercambio por archivo siguen funcionando.
+
+**¿Cómo junto los datos de varios teléfonos sin internet?**
+En Modo sin Conexión → Intercambio de Datos por Archivo: cada uno toca “Crear Archivo de Intercambio”, pasa el archivo a los demás (cable, tarjeta, mensaje) y todos tocan “Fusionar Ahora”. Todo va cifrado y los permisos siguen valiendo.
+
+## Planes
+
+**¿Para qué sirve la Agenda?**
+La Agenda es el calendario de comidas de la casa: muestra, día a día y por comida (desayuno, almuerzo, merienda, cena), lo que está planeado cocinar, de 7 días atrás a 21 por delante. Se alimenta de planes de comidas, planes de dieta y recetas agendadas a mano en la Despensa. Al agendar, los ingredientes que faltan van a la lista de la Compra; “Cociné” da de baja en la despensa.
+
+**¿Cómo funciona la Agenda general?**
+Muestra en un solo calendario comidas, contratos, garantías, vehículos, créditos, saldos de tarjeta a punto de caducar, cuentas fijas y tus recordatorios. Navegas por mes y por año (« ‹ › »), filtras por tipo y tocas un día para ver solo lo que hay. Solo las comidas y los recordatorios se guardan; lo demás se calcula al momento con los datos que ya tienes, por lo que no ocupa espacio. _(en la app hay un esquema)_
+
+**¿Cómo exporto la agenda al calendario del móvil?**
+En la Agenda, en «Exportar y Sincronizar con Calendarios»: elige los tipos y descarga un .ics único o uno por tipo, y ábrelo con Google, Outlook o Apple Calendar. Con carpeta de la casa puedes publicar los calendarios y dejar que se actualicen solos. Los archivos no están cifrados, por lo que salen con títulos genéricos salvo que actives los detalles.
+
+**¿Puede un recordatorio familiar aparecer en los avisos de Inicio?**
+Sí. En Planes → Agenda, toca Recordatorio (una cita médica, un día de compras, una oferta…), elige la fecha, opcionalmente la hora y la repetición, y en «Aviso en Inicio» con cuántos días de antelación debe aparecer (el mismo día, 1, 2, 3, 7, 14 o 30 días). Desde entonces y hasta el día aparece en los avisos de Inicio, con ✕ para ocultarlo un tiempo; cada persona puede desactivar los avisos de Recordatorios en sus ajustes de avisos. Los recordatorios se sincronizan con la casa como los demás registros y, con las notificaciones activadas, el teléfono te avisa el mismo día que elegiste.
+
+## Borrar y Restablecer
+
+**¿Puedo borrar solo una parte de los datos?**
+Sí. En Ajustes → Restablecer y Borrar Datos eliges la sección (por ejemplo solo la Despensa, solo los Planes de Dieta, solo los Gastos). Cada sección es independiente y muestra lo que deja de existir y dónde aún puede haber copias.
+
+**¿Cuál es la diferencia entre borrar en local y borrar la casa?**
+Local solo afecta a este teléfono (útil si una actualización sale mal). Los datos de la casa se borran para todos los miembros, dentro de lo que permite el rol de cada uno. Solo el administrador puede borrar la casa entera. _(en la app hay un esquema)_
+
+**¿Qué es el borrado forzado?**
+Para emergencias (teléfono perdido, persona que dejó la casa). El administrador marca el destino y, cuando cada teléfono sincroniza, borra todo solo sin preguntar. Los teléfonos apagados solo borran cuando vuelvan a conectarse; las copias exportadas no se borran.
+
+**¿Quién puede borrar qué?**
+Apariencia, bloqueo e IA: todos, solo en su teléfono. Secciones de la casa: gestor y administrador. Personas, borrar datos locales y borrar la casa: solo el administrador. La app oculta lo que tu rol no permite y lo rechaza igualmente.
+
+## Etiquetas
+
+**¿Cómo cambio el nombre o borro una etiqueta?**
+En Ajustes → Etiquetas (gestor y administrador). Cambiar el nombre lo cambia en todos los registros y miembros. Borrar quita la etiqueta de todos los registros; los códigos internos nunca se reutilizan.
+
+## Listas Compartidas
+
+**¿Qué pasa si la otra casa borra la lista?**
+Si la casa que creó la lista borra todo, la otra casa es avisada en la próxima sincronización: en el borrado normal la lista queda solo en ella; en el forzado se elimina. Hace falta que la carpeta común sea accesible.
+
+## Seguridad
+
+**¿Cómo desbloqueo la app? ¿Y si restauro una copia?**
+Biometría o PIN, solo en este teléfono. Al restaurar una copia o paquete el bloqueo se restablece, para que nadie se quede fuera de su propia app. El PIN del autenticador (administrador) es otra cosa: confirma acciones sensibles.
+
+**He perdido el móvil. ¿Qué hago?**
+En Ajustes → Sincronización → «Perdí un Móvil». Si era el tuyo (y eres administrador): restaura tu identidad en el móvil nuevo con la caja fuerte y la clave de recuperación y pulsa «Invalidar el Móvil Perdido». Si era de otro miembro: elimínalo ya (las claves rotan) y, cuando tenga móvil nuevo, invítalo y al aprobar elige «Sustituir el Teléfono de …»: conserva su historial. Si era el del propietario y no hay caja fuerte, el heredero usa la clave de sucesión. No hace falta nube: los pasos viajan en el registro firmado del hogar y llegan a los demás móviles en la próxima sincronización o archivo de intercambio.
+
+**¿Cómo entra alguien en la casa y por qué es seguro?**
+1) Un administrador (o un gestor, para roles inferiores) genera una invitación en Ajustes → Sincronización: un código y una contraseña, para enviar por dos canales distintos. Es válida 48 horas y para una sola persona, y no contiene la clave de la casa. 2) En el teléfono nuevo, pega ambos: la app muestra una solicitud y un código de seguridad. 3) El administrador pega la solicitud, pide a la persona que lea el código de seguridad por llamada o en persona, confirma que coincide y elige el rol, o «Sustituir el Teléfono de …» si sustituye a un teléfono perdido. 4) El administrador devuelve el código de bienvenida: solo ese teléfono puede abrirlo. Quien intercepte el código y la contraseña no obtiene nada legible ni puede entrar sin que el administrador confirme el código de seguridad. El código de bienvenida también da acceso a la carpeta de la casa: la invitación, por sí sola, nunca lo da.
+
+**¿Qué pasa con las claves cuando se elimina a alguien?**
+Al eliminar a un miembro, el administrador rota las claves del hogar (una «época» nueva): solo los miembros activos reciben la clave nueva. Quien fue eliminado sigue leyendo lo que ya tenía, pero nada nuevo. Un móvil sin sincronizar durante semanas recupera todas las épocas de golpe al volver.
+
+**¿Puedo rotar las claves sin eliminar a nadie?**
+Sí. En Ajustes → Sincronización → «Rotar las Claves del Hogar» (solo administrador). Úsalo si sospechas que se filtró una clave. Conviene tener dos administradores y un heredero designado para que el hogar no dependa de un único móvil.
+
+**¿Quién es el propietario del hogar y qué significa?**
+El propietario es quien creó el hogar. Solo él crea, degrada o quita administradores, entrega la propiedad o borra el hogar de la nube. Ningún administrador a quien él ascienda puede quitarlo, degradarlo ni cambiarle la clave, y nadie se asciende a sí mismo. Un administrador solo puede dejar de serlo si hay otro ya sincronizado.
+
+**¿Y si el propietario pierde el móvil o ya no puede actuar?**
+1) Con la caja fuerte y la clave de recuperación se restaura la identidad en un móvil nuevo («Perdí un Móvil»). 2) Si el propietario designó un heredero (un administrador) y guardó la clave de sucesión, el heredero escribe esa clave y pasa a ser propietario; luego quita al anterior y rota las claves. 3) Sin nada de esto, los administradores siguen gestionando el hogar, pero nadie añade ni quita administradores: un administrador sale del hogar conservando los datos, crea un hogar nuevo e invita a todos.
+
+**¿Puedo entregar el hogar a otra persona?**
+Sí. En Ajustes → Sincronización → «Propiedad del Hogar» → «Entregar la Propiedad», a un administrador que ya se ha sincronizado. Sigues siendo administrador, pero uno normal.
+
+**¿Estoy obligado a usar un bloqueo o un código?**
+No. El bloqueo de la app (biometría o PIN) y el código para acciones de administración son opcionales para todos, administrador incluido. Sin ellos, la app te avisa de los riesgos (quien coja el móvil desbloqueado lo ve y cambia todo) y te deja continuar bajo tu responsabilidad. Puedes activar cualquiera en Ajustes cuando quieras.
+
+## Diagnóstico
+
+**Algo no funciona. ¿Cómo envío los detalles para resolverlo?**
+Al final de esta Ayuda está Diagnóstico. Toca Copiar Informe y pégalo en un mensaje, o Guardar Archivo para enviarlo adjunto. El informe tiene la versión, el dispositivo, el espacio usado, el estado del arranque y de la sincronización y los últimos errores. No lleva contraseñas, claves, PIN, nombres, importes ni direcciones, así que puedes compartirlo sin problema. Léelo antes de enviar si quieres.
+
+## Saldo Real
+
+**¿Cómo se calcula el saldo real?**
+Banco + dinero físico (euros, y dólares si indicas el tipo) + lo que está por cobrar este mes. La ubicación del efectivo solo sirve para contar dónde está el dinero. _(en la app hay un esquema)_
+
+## Copias y Recuperación
+
+**¿Dónde están las copias y la recuperación?**
+En Ajustes → Copias y Recuperación: copias, copias automáticas, exportar y paquete de recuperación, todo en el mismo sitio. Borrar datos no borra copias ya exportadas.
+
+## Cuentas y Tarjetas
+
+**¿Cómo registro una tarjeta regalo con caducidad?**
+En Cuentas → Tarjetas regalo y caducidad → «Nueva tarjeta regalo»: tienda, importe, fecha límite y quién la regaló. El saldo entra en la tarjeta de esa tienda y la caducidad aparece en la Agenda y en los avisos.
+
+## Avisos y Revisión
+
+**¿Qué hace el contador ⚠ de la esquina superior?**
+Muestra cuántos avisos tienes. Al tocarlo se abre Revisión y Avisos: saldos por caducar, despensa por debajo del mínimo, solicitudes de revisión y artículos imprescindibles sin comprar. Cada aviso se puede ocultar durante un tiempo.
+
+**¿Cómo le pido a alguien que revise un registro?**
+En el registro, abre “Más” y elige “Pedir Revisión”, escribe lo que no sabes (por ejemplo “no sé la categoría”). Quien tiene acceso a las finanzas ve la solicitud en los avisos y en Revisión, la abre, la corrige y marca “Resuelto”.
+
+## Compras y Deudas
+
+**Compré algo para otra persona. ¿Cómo queda registrado?**
+En el registro, activa “Compra conjunta o hecha para otra persona”, escribe quién es y pulsa “Total de la 1.ª Persona”. De tu cuenta sale el importe completo, pero en las categorías queda solo tu parte (cero, si es todo suyo). La deuda aparece en “Nos Deben”.
+
+**¿Y si me pagan solo una parte, o de más?**
+Una parte: el resto queda abierto hasta que lo recibas o pulses “Asumir el Resto”, que lo pasa a coste tuyo en la categoría de la compra. De más: aparece “a favor”, se descuenta de la próxima compra de esa persona, o pulsas “Devolver”.
+
+## Ahorro
+
+**Ya tengo un ahorro. ¿Cómo lo vinculo a un plan con objetivo?**
+En Cuentas y Tarjetas, en la hucha, pulsa “Crear Plan”. El plan se abre ya vinculado a esa cuenta: indicas el objetivo y el plazo (el importe mensual es opcional). Lo que ya hay cuenta enseguida para el objetivo.
+
+**¿Puedo parar un plan sin perder lo que he juntado?**
+Sí: “Interrumpir” detiene la transferencia mensual, pero la cuenta y el importe quedan como están. “Retomar” continúa desde el importe actual, sin contar los meses parados como retraso. “Cancelar Plan” es lo que cierra el plan y pregunta adónde va el dinero.
+
+**¿Cómo sugiere la app dónde ahorrar, sin IA?**
+En Ahorro (pantalla de inicio → tarjeta 💡) la app usa solo cálculos hechos en tu móvil, sobre los últimos 12 meses completos: categorías que subieron (frente al mismo período del año pasado o a la media anterior), topes para los mayores gastos flexibles, contratos que conviene comparar (energía, comunicaciones, seguros, banco), suscripciones y duplicados, gasolinera más barata, desperdicio de la despensa, objetivo de alimentación y cambios de proteína. Cada medida muestra el ahorro estimado por mes y por año.
+
+**¿Qué son las categorías esenciales, flexibles y protegidas?**
+La app clasifica cada categoría por palabras y puedes corregirlo en Ahorro → Esencial, Flexible o Protegida. Solo las flexibles reciben sugerencias de recorte; las esenciales (alquiler, agua, luz, salud, supermercado…) solo reciben sugerencias de comparación de precio o proveedor; las protegidas (diezmos, ofrendas, misiones) nunca se tocan. Solo guardamos tus correcciones.
+
+**¿Cómo funciona el cambio de proteína?**
+Con los artículos de los tickets (la app los lee o pegas el texto) calcula cuánto gastas al mes en carne roja, cerdo, aves, charcutería, pescado, conservas, huevos y legumbres y cuánto cuestan 100 g de proteína de cada uno. Propone cambiar una parte (25 %, o 35 % si eliges «Ahorrar Más») por una fuente más barata con la misma proteína y muestra kilos y euros. Puede poner los artículos en la lista de la compra. Respeta tu prioridad alimentaria y las dietas activas. Sin tickets leídos, usa precios de referencia aproximados, marcados como «ref.».
+
+**¿Cómo defino objetivos y veo el resultado de las medidas?**
+En Ahorro → Objetivos defines cuánto quieres ahorrar al mes y/o el presupuesto de alimentación, y la prioridad alimentaria (equilibrar, ahorrar más o comer más sano). Al pulsar «Lo Aplicaré» (o «Fijar Tope») la app guarda la media de ese mes y, en los meses siguientes, muestra cuánto ahorras realmente en Medidas aplicadas.
+
+**¿Cómo uso la IA para consejos de ahorro y qué se le envía?**
+Es opcional y empieza desactivada. Un administrador la activa en Ajustes → Inteligencia artificial → Lo que SmollSpenda Permite (Asesor de Ahorro), la persona necesita los permisos «Usar IA» y «Movimientos y finanzas», y el dispositivo necesita una cuenta de IA (nivel Lite o IA+). Eliges el rigor (Básico, Detallado, Máximo solo en IA+) y puedes ver exactamente lo que se enviará antes de pedir: solo números agregados y nombres de categorías, suscripciones y artículos, nunca nombres de personas, NIF, IBAN ni notas. La IA puede pedir más datos: respondes y la respuesta entra en el análisis siguiente.
+
+**¿Qué datos mejoran las sugerencias?**
+Más meses de movimientos (con 12, compara con el mismo período del año pasado), tickets del supermercado con los artículos leídos, litros en los repostajes, suscripciones seguidas en Contratos, un objetivo definido y las categorías bien clasificadas. La sección «Para Sugerencias Más Completas» dice qué falta en cada momento.
+
+## Actualizaciones
+
+**¿Cómo actualizo la app sin conectarme a internet?**
+Descarga el archivo nuevo (.apk) en otro sitio, pásalo al teléfono y elígelo en Modo sin Conexión → Actualizar la App Manualmente. La app compara versiones, te dice si puedes instalar encima o debes hacer copia y restauración, y abre el instalador de Android. Tus datos se conservan.
+
+**¿Puedo instalar una actualización encima o tengo que hacer copia y restaurar?**
+En Ajustes → Datos → Notas de Compatibilidad ves la tabla. Por regla general se instala encima; solo cuando tu versión es muy antigua, o al saltar varias versiones principales, es mejor copia y restauración. En cualquier caso, la app convierte sola los datos antiguos a la nueva arquitectura y antes guarda una copia de seguridad.
+
+## Primeros Pasos
+
+**¿Existe un asistente de primera configuración?**
+Sí. En una instalación nueva la app abre un asistente breve: idioma y moneda, ejemplos o empezar vacío, tu nombre y las demás personas del hogar, dónde se guardan los datos (solo en el teléfono, sincronizados o 100 % sin conexión), un primer paso y un tutorial básico. Puedes saltarlo y revisarlo cuando quieras en Ayuda → Asistente de Configuración. Si la app se cierra a mitad, el asistente vuelve a abrirse hasta que lo termines u omitas.
+
+## Apariencia
+
+**¿Cómo cambio el icono de la app? ¿Puedo combinar temas e iconos?**
+En Ajustes → Apariencia, al final de la lista de temas, está “Icono de la App”. Activa “Cambiar el Icono con el Tema” para que el icono siga al tema, o desactívalo y elige cualquier icono de la lista (mix and match: por ejemplo el tema Cyberpunk con el icono Base). Cada icono tiene versión clara y oscura: en “Versión”, Automática usa la clara en modo claro y la oscura en los modos oscuro y OLED (o fuerza una de ellas). La vista previa muestra la app y la pantalla de inicio. En Android el icono de la pantalla de inicio cambia de verdad; en iPhone y en la versión web cambia solo dentro de la app y en la pestaña del navegador. Es un ajuste de este teléfono. _(en la app hay un esquema)_
+
+**¿Puedo leer tickets en otro idioma?**
+Sí. La lectura local reconoce tickets en portugués, inglés, español, francés, alemán, italiano, neerlandés, ucraniano y ruso, sea cual sea el idioma de la app. En otro idioma (chino, hindi, árabe, polaco, turco…) la app lo detecta por el texto, avisa y te deja confirmar el idioma; con la IA activada, lee el ticket en cualquier idioma. Una foto sin IA no se lee como texto: solo PDF o texto pegado.
+
+**¿Cómo enseño palabras de otro idioma?**
+Al leer un ticket, elige la categoría de una línea: la app guarda la palabra más característica de esa línea para el idioma del ticket y la reconoce la próxima vez. En Ajustes → Apariencia → «Palabras de los Tickets» ves, añades o quitas palabras por idioma. Tus palabras van por delante de las de origen y se comparten con el hogar.
+
+**¿En qué idiomas está la app y cómo lo cambio?**
+Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский y Nederlands. En el primer arranque la app usa el idioma del teléfono; si no es uno de estos, usa inglés. Para cambiarlo: Apariencia → Idioma. La app se recarga y tus datos se mantienen. Los nombres que ya guardaste (categorías, listas, artículos) no se traducen: son tuyos.
+
+**¿Qué pasa con mis datos y planes si cambio de idioma?**
+No se pierde nada: solo cambia el idioma de la pantalla. Lo que escribiste (nombres de listas, productos, planes, cuentas, notas) queda exactamente como lo escribiste. Los nombres que trae la app (categorías, recetas, ingredientes, horarios de comidas) y los textos que genera, como “Plan: Vacaciones” en las transferencias automáticas o el nombre por defecto de un plan de comidas o de dieta, pasan a verse en el nuevo idioma. Los movimientos ya registrados son historial y no se reescriben. Importes, fechas y moneda no cambian, solo cómo se muestran. En casa, cada persona puede usar su idioma en su móvil: nadie cambia ni traduce los datos de otra.
+
+**¿Cómo cambio el país que se usa en las recetas y la IA?**
+En Ajustes → Apariencia → País. Por defecto sigue el idioma (inglés → Estados Unidos, portugués → Portugal, etc.). Elige el país donde vives: la app se recarga y tus datos no se tocan. También puedes volver a «Automático».
+
+**¿Cómo cambio la moneda (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
+En Apariencia → Moneda (o en el asistente inicial). Solo cambia el símbolo y el formato; los valores no se convierten. La elección es de este móvil.
+
+## Mov.
+
+**¿Cómo encuentro una categoría rápido?**
+Al registrar un gasto, empieza a escribir en el cuadro de búsqueda junto a la categoría: la lista salta a la primera coincidencia, sin distinguir acentos ni mayúsculas.

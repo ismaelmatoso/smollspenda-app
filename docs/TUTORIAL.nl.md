@@ -1,0 +1,321 @@
+# SmollSpenda – Tutorial en help
+
+Automatisch gegenereerd uit het Help-gedeelte van de app (`FAQ`). Wordt bij elke versie bijgewerkt: elke nieuwe functie verschijnt hier en in Help.
+
+## Activiteit
+
+**Hoe leg ik een uitgave vast?**
+Tik bij Activiteit op Uitgave en vul dag, omschrijving, bedrag en categorie in. De rest (splitsen, hoe ik betaalde, krediet…) staat in optionele knoppen hieronder.
+
+**Waar dienen de optionele knoppen voor?**
+Elke opent alleen een sectie wanneer je die nodig hebt: splitsen over categorieën, betaalmethode, artikelen voor de voorraadkast, tags, krediet, gezamenlijke aankoop, inkomstenbelasting, garantie, voertuig en bon.
+
+**Hoe vind ik snel een rubriek?**
+Typ bij het boeken van een uitgave in het zoekveld naast de rubriek: de lijst springt naar de eerste treffer, zonder op accenten of hoofdletters te letten.
+
+## Categorieën
+
+**Waarom zie ik niet alle categorieën?**
+Categorieën gaan vanzelf aan wanneer ze waarden krijgen en uit wanneer ze op nul komen. De uitgeschakelde staan onderaan de keuzelijst, onder “Overige Categorieën”. In Instellingen kun je er een aan of uit forceren en de omschrijving bewerken.
+
+**Kan ik mijn eigen categorieën aanmaken?**
+Ja, in Instellingen → Categorieën → Eigen Categorie Aanmaken. Geef een groep, een naam en een omschrijving op.
+
+## Bonnen
+
+**Hoe lees ik een bon?**
+Gebruik Bon Lezen met een foto of pdf, of plak de tekst. Bevestig categorieën en artikelen voordat je opslaat. In het Bonnenlab kun je testen, corrigeren en de app iets leren.
+
+**Waarom is een bon mislukt?**
+Probeer een pdf in plaats van een foto, of plak de tekst. Komt de som van de regels niet overeen met het totaal, corrigeer dat dan in het Lab en tik op Correcties Opslaan.
+
+**Hoe stelt de app de categorie van elk artikel voor?**
+Eerst op basis van wat het al weet uit de voorraadkast en van wat je hebt gecorrigeerd. Kent het het artikel niet, dan gebruikt het gewone woorden (rijst, varkensvlees, banaan, wasmiddel…). Wat twijfelachtig blijft komt als suggestie in de verdeling: bevestig en corrigeer, en de app leert.
+
+**Hoe werkt het lezen van bonnen op elk AI-niveau?**
+Pdf met tekst: gelezen zonder AI, op de telefoon zelf, met de regels van elke winkel. Foto: vereist een AI die afbeeldingen leest. OldSchool: alleen pdf met tekst of geplakte tekst. AI Lite: je gratis account (bijv. Gemini) of, binnen claude.ai, je Claude-account. AI+: elk account, betaald of gratis. Het huishouden kan het niveau beperken bij “Wat SmollSpenda Toestaat”.
+
+## Krediet en Kaarten
+
+**Wat is een kredittag?**
+Een krediet is geen categorie: het is een tag op een uitgave. De termijn blijft in de categorie van het artikel en de rente in Rente en Kosten.
+
+**Waar voer ik de nominale rente, het JKP of 0 % rente in?**
+Bij het krediet (Plannen → Leningen) en bij kaarten en kredietplatforms (Rekeningen → Krediet en Tijdelijke Kaarten).
+
+**Wat is het saldo van een winkelkaart?**
+Het is wat je met aankopen opbouwt. Het kan eeuwig geldig zijn of een vervaldatum hebben; de app waarschuwt je voordat het vervalt.
+
+## Voorraadkast
+
+**Hoe werken minimumvoorraden?**
+Elk product heeft een minimumvoorraad. Zakt het eronder, dan verschijnt het in de meldingen en wordt het voorgesteld voor de boodschappenlijst.
+
+## Lijsten
+
+**Hoe deel ik een lijst?**
+Via Instellingen → Delen. Je kunt alleen-lezentoegang geven of ook afvinken en toevoegen toestaan, met een code en een einddatum.
+
+**Wat is de ster ★ bij artikelen op lijsten?**
+Markeert een artikel als onmisbaar. Zolang het niet is gekocht, staat het in rood in de meldingen voor wie toegang heeft tot de lijsten.
+
+**Welke artikelen zijn standaard onmisbaar?**
+De dagelijkse basisproducten (water, melk, brood, eieren, rijst, pasta, olijfolie, toiletpapier, luiers, wasmiddelen, hygiëne, medicijnen, koffie, boter…) hebben al ★ zonder dat je ze hoeft te markeren. Tik op ★ om het voor een ander artikel uit of aan te zetten. Zolang ze ontbreken, geven ze een melding.
+
+**Hoe werken meerdere boodschappenlijsten?**
+Met één lijst opent het scherm Lijsten die meteen. Met meerdere verschijnt eerst een keuzelijst: kies er een en die blijft open. Om te wisselen gebruik je “Andere Lijst”. De terugpijl gaat altijd rechtstreeks naar het hoofdmenu, zonder langs de keuzelijst.
+
+**Welke soorten lijsten zijn er?**
+Boodschappen (voeden meldingen en voorraad), Later (ideeën), Checklist (taken of mee te nemen: raakt nooit voorraad of meldingen) en Donatie (een voorraadartikel afvinken boekt het zonder verspilling af; wat je nog moet kopen wordt alleen afgevinkt).
+
+## Tiende
+
+**Hoe wordt de tiende berekend?**
+Over inkomsten gemarkeerd als “telt mee voor de tiende”. Terugbetalingen, rente en aanpassingen tellen niet mee.
+
+**Hoe stel ik de tiende in?**
+In Instellingen, op de kaart “Tiende”: kies het percentage (10, 11, 15, 20 % of een eigen waarde), de afronding (geen, dichtstbijzijnde 0,10, naar boven op 0,50 of op € 1) en de gebruikelijke dag van overhandiging. Je kunt de tiende in delen op verschillende dagen geven; wat overblijft blijft verschuldigd. “Tiende Verbergen” haalt na een waarschuwing alle verwijzingen uit de app; je kunt hem altijd weer tonen zonder gegevens te verliezen.
+
+## Huishouden en Mensen
+
+**Welke rollen zijn er?**
+Beheerder (alles), Manager (bijna alles; het verwijderen van wat een ander heeft gemaakt heeft goedkeuring nodig), Lid (bekijkt en voegt toe), Junior (alleen wat niet gevoelig is, met de mogelijkheid artikelen toe te voegen) en Alleen-lezen.
+
+**Wat gebeurt er als twee telefoons dezelfde uitgave bewerken?**
+De app voegt de wijzigingen samen. Verschillende uitgaven worden op datum en tijd door elkaar gezet; een uitgave die dubbel lijkt geeft beide mensen een waarschuwing, en wie meer rechten heeft beslist.
+
+## Gegevens
+
+**Hoe maak ik een back-up?**
+Via Instellingen → Gegevens: exporteer een ondertekend bestand of bewaar een momentopname. Vóór het herstellen controleert de app of het bestand van hetzelfde huishouden is.
+
+**Verlaten mijn gegevens de telefoon?**
+Ze gaan alleen naar de bestemming die je kiest (je eigen server of cloud). AI wordt alleen aangeroepen als je het aanzet, met je eigen accounts.
+
+**Waarom veranderen de voorbeeldwinkels, -producten en -recepten met de taal?**
+Bij de eerste start maakt de app voorbeeldgegevens voor het land van je taal (Portugal, VS, Spanje, Frankrijk, Duitsland, Italië, Oekraïne, Rusland of Nederland): winkels, voorraadproducten met lokale verpakkingen, een boodschappenlijst en recepten. Het zijn alleen voorbeelden: pas ze vrij aan of verwijder ze. Later van taal wisselen herschrijft je gegevens niet, maar de receptsuggesties schakelen over op de gerechten van het nieuwe land.
+
+**Wat gebeurt er als er iets misgaat?**
+De app faalt nooit in stilte: ze waarschuwt je onderaan het scherm en legt de fout vast in Help → Vastgelegde Fouten. Typ je een waarde die geen getal is, dan keert ze terug naar de laatst geaccepteerde waarde. Geeft een scherm een fout, dan ga je terug naar Home; belet de laatste wijziging dat de app opent, dan wordt die ongedaan gemaakt. Zijn de gegevens van het apparaat beschadigd, herstel dan de automatische kopie van de dag (er worden 3 bewaard) en bewaar het origineel apart.
+
+**Hoe verplaats ik mijn gegevens naar een andere telefoon of naar de geïnstalleerde app?**
+Via Instellingen → Back-ups en Herstel slaat “Back-up Exporteren (JSON)” alles op (met de Excel-geschiedenis). Op het andere apparaat gebruik je “Back-up Herstellen” met dat bestand: in de geïnstalleerde app komt het in Documenten/SmollSpenda en kun je het delen. Zet daarna de synchronisatie aan en nodig het gezin uit.
+
+## Vervoer
+
+**Hoe houd ik brandstof bij (prijs, verbruik en prognose)?**
+Open bij het vastleggen van een tankbeurt “Meer → ⛽ Brandstof” en voer de liters in (bij een gescande bon vult de app ze zelf in). Voer je ook de kilometerstand in, dan berekent de app het verbruik in L/100 km. Onder Contracten en Termijnen → Voertuigen zie je de literprijs van elke tankbeurt, het gemiddelde, het verbruik, de kosten per 100 km en, vanaf 3 maanden aan gegevens, de prognose van de maandelijkse uitgaven. Kies bij meerdere voertuigen het voertuig bij elke tankbeurt.
+
+## Financiën en Belastingen
+
+**Hoe werken jaren? Gaat de app door na 2026?**
+Ja, zonder limiet: elke nieuwe maand verschijnt vanzelf, ook bij de jaarwisseling, en de maandkiezers zijn per jaar gegroepeerd. Niets van wat je hebt vastgelegd verschuift.
+
+**Welke gemiddelden toont de app en hoe vergelijk ik jaren?**
+In Financiën: “Gemiddelde over 12 Maanden” gebruikt de laatste 12 maanden met gegevens (lege maanden worden genegeerd); “Gemiddelde 2027” gebruikt alleen de maanden van het huidige jaar; eerdere jaren hebben hun eigen gemiddelde. In “Vergelijken” tonen “2027 vs 12 Maanden” en “2027 vs 2026” (dezelfde maanden) per categorie hoeveel meer je nu uitgeeft (rode balk, rechts) of minder (groen, links): handig om het effect van belastingen, inhouding van inkomstenbelasting, prijzen en salarissen aan het begin van het jaar te zien. Het “Maandelijks Verloop” toont de uitgaven maand na maand, met het huidige jaar gemarkeerd.
+
+**Welk jaar toont het overzicht van de inkomstenbelasting?**
+Facturen met een belastingnummer worden per belastingjaar gegroepeerd. Tot juni toont de app eerst het vorige jaar (dat van de aangifte); in de keuzelijst kun je een ander jaar kiezen.
+
+## Synchronisatie
+
+**Wat synchroniseert het account van een tiener of kind?**
+Alles wat hij of zij doet, wordt op de eigen telefoon bewaard en gesynchroniseerd zoals bij elk lid. Met de rol Lijsten (gebruikelijk voor kinderen en tieners) zien ze de gedeelde lijsten en kunnen ze artikelen en producten toevoegen en afvinken; nieuwe lijsten, uitgaven en huishoudinstellingen worden geweigerd: er verschijnt een melding en de wijziging wordt op die telefoon ongedaan gemaakt. Met de rol Lid maken ze ook lijsten en leggen ze eigen uitgaven vast, die volwassenen zien. Alleen volwassenen wijzigen huishoudinstellingen. Uiterlijk, taal, land en valuta blijven op elke telefoon.
+
+**Gebruikt synchronisatie veel data of batterij?**
+Heel weinig. Alleen wat is gewijzigd wordt verzonden (één item, één boeking, één instelling) en bij het controleren wordt alleen het bestand gedownload van iemand die echt iets heeft gewijzigd: is er niets veranderd, dan wordt niets gedownload. Controles lopen alleen als de app open en online is; vinden meerdere controles achter elkaar niets nieuws, dan wordt het interval langer (tot 6 keer het gekozen) en keert het terug naar normaal als je iets wijzigt, terugkeert naar de app of het netwerk terugkomt. “Nu Synchroniseren” leest altijd alles.
+
+**Kan ik op meer dan één plek opslaan en de volgorde kiezen?**
+Ja. Bij Instellingen → Gegevens → Synchronisatiebestemmingen heeft elke positie (1e, 2e…) een lijst waarin je het type kiest; kiezen opent de configuratie, met “Opslaan” en “Testen”. Gebruik de pijlen om de volgorde te wijzigen. De app schrijft naar alle, na elkaar.
+
+**Wat gebeurt er als een bestemming uitvalt?**
+De app stopt niet: ze schrijft naar de andere, legt die ene vast als wachtend en probeert het zelf opnieuw (standaard na 2 min, dan 4, 8… tot het maximum dat je kiest). Als die terugkomt, ontvangt ze alles wat ze miste. Reageert er geen, dan zie je een waarschuwing en blijven de gegevens veilig op de telefoon.
+
+**Wanneer krijg ik synchronisatiemeldingen?**
+Wachten bijgewerkte gegevens al langer dan 1 uur om te worden verstuurd, dan verschijnt op het hoofdscherm “Niet gesynchroniseerd sinds…” met de datum en tijd van de laatste synchronisatie. Blijft een bestemming langer dan 24 uur onbereikbaar, dan krijg je een eigen melding. Tikken op “Nu Proberen” forceert een nieuwe poging.
+
+**Welke typen bestemmingen kan ik gebruiken en welke zijn veilig?**
+Nextcloud/ownCloud, pCloud, Koofr, Hetzner Storage Box, NAS (Synology/QNAP), je VPS of server (WebDAV met HTTPS), S3-compatibele (Backblaze B2, Cloudflare R2, MinIO, AWS…), Google Drive, OneDrive en Dropbox. Alles wat de telefoon verlaat is versleuteld met de sleutel van het huishouden, dus de aanbieder kan je gegevens niet lezen. Alleen https://-adressen worden geaccepteerd (http:// alleen op het lokale netwerk). Gebruik een gebruiker of sleutel alleen voor het huishouden.
+
+**Hoe koppel ik pCloud?**
+Kies pCloud bij een positie, de regio (Europa of VS, die van je account), de map (maak die eerst aan in pCloud), het e-mailadres en wachtwoord van het account, tik op Opslaan en daarna op Testen. Heb je verificatie in twee stappen, dan vraagt pCloud je de aanmelding via e-mail te bevestigen.
+
+**Hoe gebruik ik mijn VPS of server als bestemming?**
+Kies VPS / Eigen Server (WebDAV met HTTPS: Caddy, nginx, Apache, rclone serve webdav) of S3-Compatibel (MinIO). Voer adres, map, gebruiker en wachtwoord (of sleutel) in, sla op en test. SFTP/SSH wordt niet ondersteund: apps kunnen het niet gebruiken zonder tussenserver.
+
+**Kan ik maar een deel van mijn gegevens bewaren of herstellen?**
+Ja. Onder Instellingen › Gegevens exporteert “Back-up per Sectie” de gekozen secties (lijsten, voorraad, uitgaven, rekeningen, plannen, maaltijden, agenda, voertuigen, personen…) in één bestand, of één bestand per sectie. Kies om te herstellen een willekeurig back-up- of sectiebestand: beheerders kunnen Alles herstellen of alleen de nodige secties aanvinken; managers herstellen huishoudsecties; leden met de rol Lijsten kunnen niet herstellen. Bevat het bestand meerdere leden, dan kun je alleen de boekingen van de aangevinkte leden terughalen (er wordt niets verwijderd). Rollen, rechten, deellinks en goedkeuringen worden nooit uit een bestand hersteld. Een bestand van een ander huishouden, of herstel in een gesynchroniseerd huishouden, vraagt om je bevestiging; je kunt het ook als apart huishouden openen. Vóór elk herstel wordt een veiligheidskopie bewaard.
+
+**Hoe zijn mijn gegevens beschermd tegen verlies?**
+Elke wijziging wordt eerst op de telefoon opgeslagen, dus niets hangt van het netwerk af. Een beschadigd bestand wordt hersteld uit de dagelijkse kopieën (3) of de kopie van vóór elke update. Synchronisatie voegt alleen samen en overschrijft nooit, en 'Laatste Samenvoeging Ongedaan Maken' draait de laatste terug; met twee of meer bestemmingen bewaart elke het volledige huishouden. Daarnaast slaat de Android-app één keer per dag een gecontroleerd back-upbestand op (7 roterende bestanden in Documenten/SmollSpenda/auto, die blijven bestaan als je de app verwijdert), en Instellingen → Gegevens toont wat beschermd is en waarschuwt als dat niet zo is. Om veilig te zijn bij verlies van de telefoon: houd synchronisatie aan of kopieer die bestanden af en toe naar een andere plek.
+
+**Hoe gebruik ik de app 100 % offline?**
+Zet bij Instellingen → Gegevens → Offlinemodus de modus aan (tot je hem uitzet, of voor 1 uur, 1 dag of 1 week). Synchronisatie, gekoppelde accounts, online AI en gedownloade lezers worden uitgeschakeld. Jij kiest of de app je nieuwe versies mag melden, zichzelf mag bijwerken of helemaal stil moet blijven. Back-ups en uitwisseling via bestand blijven werken.
+
+**Hoe voeg ik gegevens van meerdere telefoons samen zonder internet?**
+Bij Offlinemodus → Gegevensuitwisseling via Bestand: ieder tikt op “Uitwisselingsbestand Aanmaken”, geeft het bestand door aan de anderen (kabel, kaart, bericht) en iedereen tikt op “Nu Samenvoegen”. Alles is versleuteld en de rechten blijven gelden.
+
+## Plannen
+
+**Waar dient de Agenda voor?**
+De Agenda is de maaltijdkalender van het huishouden: ze toont, dag voor dag en maaltijd voor maaltijd (ontbijt, lunch, tussendoortje, diner), wat er gekookt gaat worden, van 7 dagen terug tot 21 vooruit. Ze wordt gevoed door maaltijdplannen, dieetplannen en recepten die je handmatig in de Voorraadkast plant. Wanneer je plant, komen ontbrekende ingrediënten op de boodschappenlijst; “Gekookt” boekt af van de voorraad.
+
+**Hoe werkt de Algemene Agenda?**
+Toont maaltijden, contracten, garanties, voertuigen, leningen, aflopende kaartsaldi, vaste lasten en je herinneringen in één agenda. Je bladert per maand en jaar (« ‹ › »), filtert op type en tikt op een dag om alleen te zien wat er op staat. Alleen maaltijden en herinneringen worden opgeslagen; de rest wordt ter plekke berekend uit de gegevens die je al hebt, dus het neemt geen ruimte in. _(in de app staat hier een schema voor)_
+
+**Hoe exporteer ik de agenda naar de agenda van mijn telefoon?**
+In de Agenda, onder “Exporteren en Synchroniseren met Agenda’s”: kies de typen en download één .ics of één per type, en open die met Google, Outlook of Apple Agenda. Met een huishoudmap kun je de agenda’s publiceren en vanzelf laten bijwerken. De bestanden zijn niet versleuteld, dus ze gaan met algemene titels de deur uit tenzij je de details aanzet.
+
+**Kan een gezinsherinnering bij de meldingen op Start verschijnen?**
+Ja. Tik in Plannen → Agenda op Herinnering (een doktersafspraak, een boodschappendag, een aanbieding…), kies de datum, eventueel tijd en herhaling, en bij «Melding op Start» hoeveel dagen vooraf die moet verschijnen (op de dag zelf, 1, 2, 3, 7, 14 of 30 dagen). Vanaf dan tot de dag zelf staat ze bij de meldingen op Start, met ✕ om ze even te verbergen; iedereen kan de meldingen van Herinneringen uitzetten in de eigen meldingsinstellingen. Herinneringen synchroniseren met het huishouden zoals andere invoer, en met meldingen aan waarschuwt de telefoon je op de gekozen dag.
+
+## Verwijderen en Resetten
+
+**Kan ik maar een deel van de gegevens verwijderen?**
+Ja. Bij Instellingen → Resetten en Gegevens Verwijderen kies je de sectie (bijvoorbeeld alleen de Voorraadkast, alleen Dieetplannen, alleen Uitgaven). Elke sectie is onafhankelijk en toont wat ophoudt te bestaan en waar nog kopieën kunnen bestaan.
+
+**Wat is het verschil tussen lokaal verwijderen en het huishouden verwijderen?**
+Lokaal raakt alleen deze telefoon (handig als een update misgaat). Huishoudgegevens worden voor alle leden verwijderd, binnen wat elke rol toestaat. Alleen de beheerder kan het hele huishouden verwijderen. _(in de app staat hier een schema voor)_
+
+**Wat is geforceerd verwijderen?**
+Voor noodgevallen (verloren telefoon, iemand die het huishouden heeft verlaten). De beheerder markeert de bestemming en wanneer elke telefoon synchroniseert, verwijdert hij alles zelf zonder te vragen. Telefoons die uit staan verwijderen pas als ze weer online komen; geëxporteerde back-ups worden niet verwijderd.
+
+**Wie kan wat verwijderen?**
+Uiterlijk, vergrendeling en AI: iedereen, alleen op de eigen telefoon. Secties van het huishouden: manager en beheerder. Mensen, het verwijderen van lokale gegevens en het verwijderen van het huishouden: alleen de beheerder. De app verbergt wat je rol niet toestaat en weigert het sowieso.
+
+## Tags
+
+**Hoe hernoem of verwijder ik een tag?**
+Via Instellingen → Tags (manager en beheerder). Hernoemen wijzigt hem in alle boekingen en bij alle leden. Verwijderen haalt de tag uit alle boekingen; interne codes worden nooit hergebruikt.
+
+## Gedeelde Lijsten
+
+**Wat gebeurt er als het andere huishouden de lijst verwijdert?**
+Verwijdert het huishouden dat de lijst heeft gemaakt alles, dan wordt het andere huishouden bij de volgende synchronisatie gewaarschuwd: bij normaal verwijderen blijft de lijst alleen bij hen; bij geforceerd verwijderen wordt hij weggehaald. De gedeelde map moet bereikbaar zijn.
+
+## Beveiliging
+
+**Hoe ontgrendel ik de app? En wat als ik een back-up herstel?**
+Biometrie of pincode, alleen op deze telefoon. Wanneer je een back-up of pakket herstelt, wordt de vergrendeling gereset, zodat niemand buiten de eigen app komt te staan. De authenticator-pincode (beheerder) is iets anders: die bevestigt gevoelige acties.
+
+**Ik ben mijn telefoon kwijt. Wat nu?**
+Via Instellingen → Synchronisatie → “Ik Ben Een Telefoon Kwijt”. Was het die van jou (en ben je beheerder): herstel je identiteit op de nieuwe telefoon met de kluis en de herstelsleutel en tik dan op “Verloren Telefoon Ongeldig Maken”. Was het van een ander lid: verwijder die persoon meteen (de sleutels worden vernieuwd) en nodig die met de nieuwe telefoon uit; kies bij goedkeuring «Telefoon van … Vervangen»: de geschiedenis blijft. Was het van de eigenaar en is er geen kluis, dan gebruikt de erfgenaam de opvolgingssleutel. Geen cloud nodig: de stappen reizen mee in het ondertekende grootboek van het huishouden en bereiken de andere telefoons bij de volgende synchronisatie of bestandsuitwisseling.
+
+**Hoe komt iemand bij het huishouden, en waarom is dat veilig?**
+1) Een beheerder (of een manager, voor lagere rollen) maakt een uitnodiging in Instellingen → Synchronisatie: een code en een wachtwoord, te sturen via twee verschillende kanalen. Ze is 48 uur geldig, voor één persoon, en bevat de sleutel van het huishouden niet. 2) Plak op de nieuwe telefoon beide: de app toont een verzoek en een veiligheidscode. 3) De beheerder plakt het verzoek, laat de persoon de veiligheidscode telefonisch of persoonlijk voorlezen, bevestigt dat die klopt en kiest de rol, of «Telefoon van … Vervangen» als die een verloren telefoon vervangt. 4) De beheerder stuurt de welkomstcode terug: alleen die telefoon kan hem openen. Wie code en wachtwoord onderschept, krijgt niets leesbaars en kan niet binnenkomen zonder dat de beheerder de veiligheidscode bevestigt. De welkomstcode geeft ook toegang tot de map van het huishouden: de uitnodiging zelf nooit.
+
+**Wat gebeurt er met de sleutels als iemand wordt verwijderd?**
+Wanneer een lid wordt verwijderd, roteert de beheerder de sleutels van het huishouden (een nieuw “tijdperk”): alleen actieve leden ontvangen de nieuwe sleutel. De verwijderde persoon kan nog lezen wat die al had, maar niets nieuws. Een telefoon die weken offline was, haalt bij terugkomst alle tijdperken in één keer in.
+
+**Kan ik de sleutels roteren zonder iemand te verwijderen?**
+Ja. Via Instellingen → Synchronisatie → “Sleutels van het Huishouden Roteren” (alleen beheerder). Gebruik het als je vermoedt dat een sleutel is uitgelekt. Het is verstandig twee beheerders en een benoemde erfgenaam te hebben, zodat het huishouden niet van één telefoon afhangt.
+
+**Wie is de eigenaar van het huishouden en wat betekent dat?**
+De eigenaar is de persoon die het huishouden heeft aangemaakt. Alleen de eigenaar maakt beheerders aan, degradeert of verwijdert ze, draagt het eigendom over of verwijdert het huishouden uit de cloud. Geen enkele beheerder die de eigenaar bevordert kan de sleutel van de eigenaar verwijderen, degraderen of wijzigen, en niemand kan zichzelf bevorderen. Een beheerder kan alleen terugtreden als een andere al gesynchroniseerd is.
+
+**Wat als de eigenaar de telefoon kwijtraakt of niet meer kan handelen?**
+1) Met de kluis en de herstelsleutel wordt de identiteit op een nieuwe telefoon hersteld (“Ik Ben Een Telefoon Kwijt”). 2) Heeft de eigenaar een erfgenaam (een beheerder) benoemd en de opvolgingssleutel bewaard, dan typt de erfgenaam die sleutel en wordt eigenaar, verwijdert daarna de oude en roteert de sleutels. 3) Zonder een van beide blijven de beheerders het huishouden besturen maar kan niemand beheerders toevoegen of verwijderen: één beheerder verlaat het huishouden met behoud van de gegevens, maakt een nieuw huishouden aan en nodigt iedereen uit.
+
+**Kan ik het huishouden aan iemand anders overdragen?**
+Ja. Via Instellingen → Synchronisatie → “Eigendom van het Huishouden” → “Eigendom Overdragen”, aan een beheerder die al gesynchroniseerd is. Je blijft beheerder, maar een gewone.
+
+**Moet ik een slot of een code gebruiken?**
+Nee. De appvergrendeling (biometrie of pincode) en de code voor beheeracties zijn voor iedereen optioneel, ook voor de beheerder. Zonder die twee waarschuwt de app je voor de risico’s (iedereen die de ontgrendelde telefoon pakt ziet en wijzigt alles) en laat ze je op eigen risico doorgaan. Je kunt het een of het ander op elk moment aanzetten in Instellingen.
+
+## Diagnostiek
+
+**Iets werkt niet. Hoe stuur ik de details zodat het kan worden opgelost?**
+Onderaan deze Help staat Diagnostiek. Tik op Rapport Kopiëren en plak het in een bericht, of op Bestand Opslaan om het als bijlage te versturen. Het rapport bevat de versie, het apparaat, het gebruikte geheugen, de status van opstarten en synchronisatie en de laatste fouten. Het bevat geen wachtwoorden, sleutels, pincodes, namen, bedragen of adressen, dus het is veilig te delen. Lees het vooraf als je wilt.
+
+## Werkelijk Saldo
+
+**Hoe wordt het werkelijke saldo berekend?**
+Bank + fysiek contant geld (euro’s, en dollars als je de koers opgeeft) + wat deze maand verschuldigd is. De locatie van het contante geld dient alleen om te tellen waar het geld ligt. _(in de app staat hier een schema voor)_
+
+## Back-ups en Herstel
+
+**Waar staan de back-ups en het herstel?**
+Via Instellingen → Back-ups en Herstel: back-ups, automatische kopieën, export en herstelpakket, alles op één plek. Het verwijderen van gegevens verwijdert reeds geëxporteerde back-ups niet.
+
+## Rekeningen en Kaarten
+
+**Hoe registreer ik een cadeaubon met vervaldatum?**
+In Rekeningen → Cadeaubonnen en Vervaldatum → “Nieuwe Cadeaubon”: winkel, bedrag, einddatum en wie hem gaf. Het saldo komt op de kaart van die winkel en de vervaldatum verschijnt in de Agenda en in de meldingen.
+
+## Meldingen en Controle
+
+**Waar dient de ⚠-teller in de bovenhoek voor?**
+Toont hoeveel meldingen je hebt. Tik erop om Controle en Meldingen te openen: aflopende saldi, voorraadkast onder het minimum, controleverzoeken en onmisbare artikelen die nog niet gekocht zijn. Elke melding kan een tijdje verborgen worden.
+
+**Hoe vraag ik iemand een boeking na te kijken?**
+Open bij de boeking “Meer” en kies “Controle Aanvragen”, en schrijf waar je niet zeker van bent (bijvoorbeeld “Ik weet de categorie niet”). Wie toegang heeft tot de financiën ziet het verzoek in de meldingen en bij Controle, opent het, corrigeert het en markeert “Opgelost”.
+
+## Aankopen en Schulden
+
+**Ik heb iets voor een ander gekocht. Hoe wordt het vastgelegd?**
+Zet in de boeking “Gezamenlijke aankoop of voor een ander gedaan” aan, schrijf wie het is en druk op “Totaal van de Eerste”. Het volledige bedrag gaat van je rekening, maar alleen jouw deel gaat naar de categorieën (nul als het helemaal van de ander is). De schuld verschijnt in “Aan Ons Verschuldigd”.
+
+**Wat als ze maar een deel betalen, of te veel?**
+Een deel: de rest blijft openstaan tot je het ontvangt of op “Rest Overnemen” drukt, waarmee het jouw kost wordt onder de categorie van de aankoop. Te veel: het toont “tegoed” en wordt van de volgende aankoop van die persoon afgetrokken, of je drukt op “Terugbetalen”.
+
+## Spaargeld
+
+**Ik heb al spaargeld. Hoe koppel ik het aan een plan met een doel?**
+Druk bij Rekeningen en Kaarten op de spaarpot op “Plan Aanmaken”. Het plan opent al gekoppeld aan die rekening: je stelt het doel en de einddatum in (het maandbedrag is optioneel). Wat er al is telt meteen mee voor het doel.
+
+**Kan ik een plan stoppen zonder te verliezen wat ik heb gespaard?**
+Ja: “Stoppen” zet de maandelijkse overboeking stil, maar de rekening en het bedrag blijven zoals ze zijn. “Hervatten” gaat verder vanaf het huidige bedrag, zonder de gestopte maanden als achterstallig te tellen. “Plan Annuleren” sluit het plan en vraagt waar het geld heen gaat.
+
+**Hoe suggereert de app waar ik kan besparen, zonder AI?**
+Bij Besparen (startscherm → 💡-kaart) gebruikt de app alleen berekeningen op je telefoon, over de laatste 12 volledige maanden: categorieën die zijn gestegen (vergeleken met dezelfde periode van vorig jaar of met het eerdere gemiddelde), plafonds voor de grootste flexibele uitgaven, contracten om te vergelijken (energie, telecom, verzekeringen, bank), abonnementen en dubbelingen, goedkoopste tankstation, verspilling in de voorraadkast, voedingsdoel en eiwitvervangingen. Elke maatregel toont de geschatte besparing per maand en per jaar.
+
+**Wat zijn essentiële, flexibele en beschermde categorieën?**
+De app deelt elke categorie in op trefwoorden en je kunt dat corrigeren bij Besparen → Essentieel, Flexibel of Beschermd. Alleen flexibele krijgen bezuinigingssuggesties; essentiële (huur, water, elektriciteit, gezondheid, supermarkt…) krijgen alleen suggesties om prijzen of aanbieders te vergelijken; beschermde (tienden, giften, missies) worden nooit aangeraakt. Alleen je correcties worden opgeslagen.
+
+**Hoe werkt de eiwitvervanging?**
+Met de artikelen van bonnen (de app leest ze of je plakt de tekst) berekent ze hoeveel je per maand uitgeeft aan rood vlees, varkensvlees, gevogelte, vleeswaren, vis, ingeblikte vis, eieren en peulvruchten, en wat 100 g eiwit van elk kost. Ze stelt voor een deel (25%, of 35% als je “Meer Besparen” kiest) te vervangen door een goedkopere bron met hetzelfde eiwit en toont kilo’s en euro’s. Ze kan de artikelen op de boodschappenlijst zetten. Ze houdt rekening met je voedingsprioriteit en actieve diëten. Zonder gescande bonnen gebruikt ze benaderende referentieprijzen, gemarkeerd met “ref.”.
+
+**Hoe stel ik doelen in en zie ik het resultaat van de maatregelen?**
+Bij Besparen → Doelen stel je in hoeveel je per maand wilt sparen en/of het voedingsbudget, en de voedingsprioriteit (balans, meer besparen of gezonder eten). Als je op “Ik Pas Het Toe” (of “Plafond Instellen”) tikt, slaat de app het gemiddelde van die maand op en toont ze in de volgende maanden hoeveel je echt bespaart onder Toegepaste Maatregelen.
+
+**Hoe gebruik ik AI voor spaaradvies en wat wordt eraan verstuurd?**
+Het is optioneel en staat standaard uit. Een beheerder zet het aan in Instellingen → Kunstmatige Intelligentie → Wat SmollSpenda Toestaat (Spaarcoach), de persoon heeft de rechten “AI Gebruiken” en “Activiteit en financiën” nodig, en het apparaat heeft een AI-account nodig (niveau Lite of AI+). Je kiest de strengheid (Basis, Gedetailleerd, Maximaal alleen met AI+) en kunt precies zien wat er wordt verstuurd voordat je erom vraagt: alleen geaggregeerde getallen en namen van categorieën, abonnementen en artikelen, nooit namen van personen, belastingnummers, IBAN’s of notities. De AI kan om meer gegevens vragen: jij antwoordt en het antwoord gaat mee in de volgende analyse.
+
+**Welke gegevens maken de suggesties beter?**
+Meer maanden activiteit (met 12 wordt vergeleken met dezelfde periode van vorig jaar), supermarktbonnen met gelezen artikelen, liters bij tankbeurten, abonnementen die in Contracten worden gevolgd, een ingesteld doel en goed ingedeelde categorieën. In het onderdeel “Voor Completere Suggesties” staat wat er op elk moment ontbreekt.
+
+## Updates
+
+**Hoe werk ik de app bij zonder verbinding met internet?**
+Download het nieuwe bestand (.apk) elders, kopieer het naar de telefoon en kies het bij Offlinemodus → App Handmatig Bijwerken. De app vergelijkt de versies, vertelt je of je eroverheen kunt installeren of beter een back-up en herstel kunt doen, en opent het Android-installatieprogramma. Je gegevens blijven.
+
+**Kan ik een update over de huidige installeren, of moet ik een back-up maken en herstellen?**
+Bij Instellingen → Gegevens → Compatibiliteitsnotities zie je de tabel. In de regel installeer je eroverheen; alleen als je versie heel oud is, of als je meerdere hoofdversies overslaat, is back-up en herstel beter. In elk geval converteert de app oude gegevens zelf naar de nieuwe architectuur en slaat ze eerst een back-upkopie op.
+
+## Aan de Slag
+
+**Is er een installatiewizard bij de eerste keer?**
+Ja. Bij een nieuwe installatie opent de app een korte wizard: taal en valuta, voorbeelden of leeg beginnen, je naam en de andere personen in je huishouden, waar je gegevens staan (alleen op de telefoon, gesynchroniseerd of 100 % offline), een eerste stap en een korte handleiding. Je kunt hem overslaan en op elk moment opnieuw bekijken via Help → Installatiewizard. Sluit de app halverwege, dan opent de wizard opnieuw totdat je klaar bent of hem overslaat.
+
+## Uiterlijk
+
+**Hoe wijzig ik het app-pictogram? Kan ik thema’s en pictogrammen mengen?**
+Bij Instellingen → Uiterlijk vind je aan het eind van de themalijst “App-pictogram”. Zet “Pictogram met het Thema Laten Wijzigen” aan zodat het pictogram het thema volgt, of zet het uit en kies een willekeurig pictogram uit de lijst (meng zoals je wilt: bijvoorbeeld het thema Cyberpunk met het pictogram Base). Elk pictogram heeft een lichte en een donkere versie: onder “Versie” gebruikt Automatisch de lichte in de lichte modus en de donkere in de donkere en OLED-modus (of forceert er een). Het voorbeeld toont de app en het startscherm. Op Android verandert het pictogram op het startscherm echt; op iPhone en in de webversie verandert het alleen in de app en op het browsertabblad. Het is een instelling van deze telefoon. _(in de app staat hier een schema voor)_
+
+**Kan ik bonnen in een andere taal lezen?**
+Ja. De ingebouwde lezer herkent bonnen in het Portugees, Engels, Spaans, Frans, Duits, Italiaans, Nederlands, Oekraïens en Russisch, ongeacht de taal van de app. Voor een andere taal (Chinees, Hindi, Arabisch, Pools, Turks…) herkent de app hem aan de tekst, waarschuwt je en laat je de taal bevestigen; met AI aan leest ze de bon in elke taal. Een foto zonder AI wordt niet als tekst gelezen: alleen pdf’s of geplakte tekst.
+
+**Hoe leer ik woorden uit een andere taal aan?**
+Kies tijdens het lezen van een bon de categorie van een regel: de app bewaart het meest veelzeggende woord van die regel voor de taal van de bon en herkent het de volgende keer. Bij Instellingen → Uiterlijk → “Bonwoorden” kun je woorden per taal bekijken, toevoegen of verwijderen. Jouw woorden hebben voorrang op de ingebouwde en worden gedeeld met het huishouden.
+
+**In welke talen is de app beschikbaar en hoe wijzig ik de taal?**
+Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский en Nederlands. Bij de eerste start gebruikt de app de taal van je telefoon; als die er niet bij zit, gebruikt ze Engels. Wijzigen: Uiterlijk → Taal. De app laadt opnieuw en je gegevens blijven. Namen die je al hebt opgeslagen (rubrieken, lijsten, items) worden niet vertaald: ze zijn van jou.
+
+**Wat gebeurt er met mijn gegevens en plannen als ik van taal wissel?**
+Er gaat niets verloren: alleen de taal van het scherm verandert. Wat je hebt getypt (namen van lijsten, producten, plannen, rekeningen, notities) blijft precies zoals je het schreef. De namen die de app meelevert (categorieën, recepten, ingrediënten, maaltijdtijden) en de teksten die ze genereert, zoals “Plan: Vakantie” bij automatische overboekingen of de standaardnaam van een maaltijd- of dieetplan, verschijnen in de nieuwe taal. Reeds vastgelegde boekingen zijn geschiedenis en worden niet herschreven. Bedragen, datums en valuta veranderen niet, alleen hoe ze worden getoond. Thuis kan elke persoon op de eigen telefoon de eigen taal gebruiken: niemand wijzigt of vertaalt de gegevens van een ander.
+
+**Hoe wijzig ik het land voor recepten en AI?**
+Via Instellingen → Uiterlijk → Land. Standaard volgt het de taal (Engels → Verenigde Staten, Portugees → Portugal enz.). Kies het land waar je woont: de app herlaadt en je gegevens blijven onaangeroerd. Je kunt ook terug naar “Automatisch”.
+
+**Hoe wijzig ik de valuta (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
+Via Uiterlijk → Valuta (of in de installatiewizard). Alleen het symbool en de opmaak veranderen; waarden worden niet omgerekend. De keuze hoort bij deze telefoon.

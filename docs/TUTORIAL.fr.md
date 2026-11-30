@@ -1,0 +1,323 @@
+# SmollSpenda – Tutoriel et aide
+
+Généré automatiquement à partir de la section Aide de l’appli (`FAQ`). Il est mis à jour à chaque version : toute nouvelle fonctionnalité apparaît ici et dans l’Aide.
+
+## Mouvements
+
+**Comment saisir une dépense ?**
+Dans Mouv., appuyez sur Dépense et renseignez le jour, la description, le montant et la rubrique. Le reste (répartir, comment j’ai payé, crédit…) se trouve dans des boutons facultatifs en dessous.
+
+**À quoi servent les boutons facultatifs ?**
+Chacun ouvre une section seulement quand vous en avez besoin : répartir entre rubriques, moyen de paiement, articles du garde-manger, étiquettes, crédit, achat commun, IRS, garantie, véhicule et ticket.
+
+## Rubriques
+
+**Pourquoi ne vois-je pas toutes les rubriques ?**
+Les rubriques s’activent toutes seules quand elles reçoivent des valeurs et se désactivent quand elles retombent à zéro. Les rubriques désactivées sont à la fin du sélecteur, dans « Autres rubriques ». Dans Réglages, vous pouvez en forcer une activée ou désactivée et modifier son explication.
+
+**Puis-je créer mes propres rubriques ?**
+Oui, dans Réglages → Rubriques → Créer une rubrique personnalisée. Donnez-lui un groupe, un nom et une explication.
+
+## Tickets de Caisse
+
+**Comment lire un ticket ?**
+Utilisez Lire le ticket avec une photo ou un PDF, ou collez le texte. Confirmez les rubriques et les articles avant d’enregistrer. Dans le Laboratoire de tickets, vous pouvez tester, corriger et former l’app.
+
+**Pourquoi un ticket a-t-il échoué ?**
+Essayez un PDF au lieu d’une photo, ou collez le texte. Si la somme des lignes ne correspond pas au total, corrigez dans le Laboratoire et appuyez sur Enregistrer les corrections.
+
+**Comment l'appli suggère-t-elle la rubrique de chaque article ?**
+D'abord d'après ce qu'elle sait déjà du garde-manger et de vos corrections. Si elle ne connaît pas l'article, elle utilise des mots courants (riz, porc, banane, détergent…). Ce qui reste douteux entre divisé comme suggestion : confirmez et corrigez, et l'appli apprend.
+
+**Comment fonctionne la lecture des tickets à chaque niveau d'IA ?**
+PDF avec texte : lu sans IA, sur le téléphone lui-même, avec les règles de chaque magasin. Photo : nécessite une IA qui lit les images. OldSchool : seulement PDF avec texte ou texte collé. IA Lite : votre compte gratuit (p. ex. Gemini) ou, dans claude.ai, votre compte Claude. IA+ : n'importe quel compte, payant ou gratuit. Le foyer peut limiter le niveau dans « Ce que le Foyer Autorise ».
+
+## Crédits et Cartes
+
+**Qu’est-ce qu’une étiquette de crédit ?**
+Un crédit n’est pas une rubrique : c’est une étiquette sur une dépense. La mensualité reste dans la rubrique du bien et les intérêts dans Intérêts & Frais.
+
+**Où indiquer le TAN, le TAEG ou 0 % d’intérêts ?**
+Sur le crédit (Planification → Crédits) et sur les cartes et plateformes de crédit (Comptes → Crédit et cartes temporaires).
+
+**Qu’est-ce que le solde d’une carte de magasin ?**
+C’est ce que vous accumulez avec vos achats. Il peut être permanent ou avoir une validité ; l’app vous prévient avant l’expiration.
+
+## Garde-manger
+
+**Comment fonctionnent les minimums ?**
+Chaque produit a un stock minimum. Quand il passe en dessous, il apparaît dans les alertes et est suggéré dans la liste de courses.
+
+## Listes
+
+**Comment partager une liste ?**
+Dans Réglages → Partage. Vous pouvez donner un accès en lecture seule ou aussi permettre de cocher et d’ajouter, avec un code et une échéance.
+
+**À quoi sert l'étoile ★ sur les articles de la liste ?**
+Marque un article comme indispensable. Tant qu'il n'est pas acheté, il apparaît dans les alertes, en rouge, pour ceux qui ont accès aux listes.
+
+**Quels articles sont indispensables par défaut ?**
+Les essentiels du quotidien (eau, lait, pain, œufs, riz, pâtes, huile d'olive, papier toilette, couches, détergents, hygiène, médicaments, café, beurre…) viennent déjà avec ★ sans qu'il faille les marquer. Appuyez sur ★ pour la retirer ou la mettre sur un autre article. Tant qu'ils restent à acheter, ils génèrent une alerte.
+
+**Comment fonctionnent plusieurs listes de courses ?**
+Avec une seule liste, l’écran Listes l’ouvre directement. Avec plusieurs, un sélecteur s’ouvre d’abord : tu en choisis une et elle reste ouverte. Pour changer, utilise « Changer de Liste ». La flèche retour va toujours directement au menu principal, sans repasser par le sélecteur.
+
+**Quels types de liste existe-t-il ?**
+Courses (celles qui alimentent alertes et garde-manger), Futur (idées pour plus tard), Checklist (tâches ou choses à emporter : ne touche jamais au garde-manger ni aux alertes) et Don (cocher un article du garde-manger le retire du stock sans gaspillage ; ce qu’il reste à acheter est seulement coché).
+
+## Dîme
+
+**Comment la dîme est-elle calculée ?**
+Sur les revenus marqués « compte pour la dîme ». Les remboursements, intérêts et ajustements ne comptent pas.
+
+**Comment configurer la dîme ?**
+Dans Réglages, sur la carte « Dîme » : choisis le pourcentage (10, 11, 15, 20 % ou une valeur libre), l’arrondi (aucun, au 0,10 le plus proche, au 0,50 supérieur ou au 1 € supérieur) et le jour habituel de la remise. Tu peux remettre la dîme en plusieurs fois, à des jours différents : le reste demeure dû. « Masquer la Dîme » retire toute référence dans l’appli après un avertissement ; tu peux la réafficher à tout moment sans perdre de données.
+
+## Maison et Personnes
+
+**Quels rôles existe-t-il ?**
+Administrateur (tout), Gestionnaire (presque tout ; supprimer ce qu’une autre personne a créé nécessite une approbation), Membre (voit et ajoute), Junior (uniquement ce qui n’est pas sensible, avec l’option d’ajouter des articles) et Lecture seule.
+
+**Que se passe-t-il quand deux téléphones modifient la même dépense ?**
+L’app fusionne les modifications. Les dépenses différentes s’intercalent par date et heure ; une dépense qui semble en double génère un avertissement pour les deux et c’est la personne ayant le plus de privilèges qui décide.
+
+## Données
+
+**Comment faire une sauvegarde ?**
+Dans Réglages → Données : exportez un fichier signé ou enregistrez un instantané. Avant de restaurer, l’app vérifie que le fichier provient de la même maison.
+
+**Mes données quittent-elles le téléphone ?**
+Elles ne vont que vers la destination que vous choisissez (votre propre serveur ou cloud). L’IA n’est appelée que si vous l’activez, avec vos propres comptes.
+
+**Pourquoi les magasins, produits et recettes d’exemple changent-ils avec la langue ?**
+Au premier lancement, l’appli crée des données d’exemple pour le pays de ta langue (Portugal, États-Unis, Espagne, France, Allemagne, Italie, Ukraine, Russie ou Pays-Bas) : magasins, produits du garde-manger avec conditionnements locaux, liste de courses et recettes. Ce ne sont que des exemples : modifie-les ou supprime-les librement. Changer de langue ensuite ne réécrit pas tes données, mais les suggestions de recettes passent à celles du nouveau pays.
+
+**Que se passe-t-il quand quelque chose tourne mal ?**
+L’app n’échoue jamais en silence : elle vous prévient en bas de l’écran et enregistre l’erreur dans Aide → Erreurs enregistrées. Si vous saisissez une valeur qui n’est pas un nombre, elle revient à la dernière valeur acceptée. Si un écran plante, elle revient à l’Accueil ; si la dernière modification empêche l’app de s’ouvrir, elle est annulée. Si les données de l’appareil sont endommagées, restaurez la copie automatique du jour (3 sont conservées) et gardez l’original à part.
+
+**Comment transférer mes données vers un autre téléphone ou vers l’app installée ?**
+Dans Réglages → Sauvegardes et Récupération, « Exporter la sauvegarde (JSON) » enregistre tout (avec l’historique Excel). Sur l’autre appareil, « Restaurer la Sauvegarde » avec ce fichier : dans l’app installée, il se trouve dans Documents/SmollSpenda et vous pouvez le partager. Activez ensuite la synchronisation et invitez la famille.
+
+## Transports
+
+**Comment suivre le carburant (prix, consommation et prévision) ?**
+Lors de la saisie d’un plein, ouvrez « Plus → ⛽ Carburant » et indiquez les litres (sur un ticket lu, l’app les remplit seule). Si vous indiquez aussi les km du compteur, l’app calcule la consommation en L/100 km. Dans Contrats & Échéances → Véhicules, vous voyez le prix au litre de chaque plein, la moyenne, la consommation, le coût aux 100 km et, à partir de 3 mois de données, la prévision de dépense mensuelle. Avec plusieurs véhicules, choisissez le véhicule à chaque plein.
+
+## Finances & Impôts
+
+**Comment fonctionnent les années ? L’app continue-t-elle après 2026 ?**
+Oui, sans limite : chaque nouveau mois apparaît tout seul, y compris au changement d’année, et les sélecteurs de mois sont regroupés par année. Rien de ce que vous avez saisi ne bouge.
+
+**Quelles moyennes l’app affiche-t-elle et comment comparer les années ?**
+Dans Finances : « Moyenne 12 Mois » utilise les 12 derniers mois avec des données (les mois vides sont ignorés) ; « Moyenne de 2027 » utilise uniquement les mois de l’année en cours ; les années précédentes ont leur propre moyenne. Dans « Comparer », « 2027 vs 12 mois » et « 2027 vs 2026 » (mêmes mois) montrent, par rubrique, combien vous dépensez en plus (barre rouge, à droite) ou en moins (verte, à gauche) : utile pour voir l’effet des impôts, des retenues d’IRS, des prix et des salaires en début d’année. L’« Évolution Mensuelle » montre les dépenses mois par mois, avec l’année en cours mise en évidence.
+
+**Quelle année l’IRS affiche-t-il ?**
+Les factures avec NIF sont regroupées par année fiscale. Jusqu’en juin, l’app affiche d’abord l’année précédente (celle du dépôt de la déclaration) ; vous pouvez choisir une autre année dans le sélecteur.
+
+## Synchronisation
+
+**Que synchronise le compte d'un adolescent ou d'un enfant ?**
+Tout ce qu'il fait est enregistré sur son propre téléphone et synchronisé comme pour n'importe quel membre. Avec le rôle Listes (le plus courant pour enfants et adolescents), il voit les listes partagées et peut ajouter et cocher des articles et des produits ; les nouvelles listes, les dépenses et les réglages du foyer sont refusés : un avis s'affiche et la modification est annulée sur ce téléphone. Avec le rôle Membre, il crée aussi des listes et saisit ses propres dépenses, que les adultes voient. Seuls les adultes modifient les réglages du foyer. Apparence, langue, pays et devise restent sur chaque téléphone.
+
+**La synchronisation consomme-t-elle beaucoup de données ou de batterie ?**
+Très peu. Seul ce qui a changé est envoyé (une entrée, un mouvement, un réglage) et, lors de la vérification, seul le fichier de la personne qui a réellement modifié quelque chose est téléchargé : si rien n'a changé, rien n'est téléchargé. La vérification ne s'exécute que lorsque l'appli est ouverte et en ligne ; si plusieurs vérifications de suite ne trouvent rien de nouveau, l'intervalle s'allonge (jusqu'à 6 fois celui choisi) et revient à la normale quand vous modifiez, revenez dans l'appli ou que le réseau revient. « Synchroniser maintenant » lit toujours tout.
+
+**Puis-je enregistrer à plusieurs endroits et choisir l’ordre ?**
+Oui. Dans Réglages → Données → Destinations de synchronisation, chaque position (1re, 2e…) a une liste où vous choisissez le type ; en choisissant, la configuration s’ouvre, avec « Enregistrer » et « Tester ». Utilisez les flèches pour changer l’ordre. L’app écrit sur toutes, l’une après l’autre.
+
+**Que se passe-t-il si une destination est hors service ?**
+L’app ne s’arrête pas : elle écrit sur les autres, note que celle-là est en attente et réessaie toute seule (par défaut après 2 min, puis 4, 8… jusqu’au plafond que vous choisissez). Quand elle revient, elle reçoit tout ce qui lui manquait. Si aucune ne répond, vous voyez un avertissement et les données restent en sécurité sur le téléphone.
+
+**Quand reçois-je des alertes de synchronisation ?**
+Si des données à jour attendent d’être envoyées depuis plus d’1 heure, « Pas de synchronisation depuis… » apparaît sur l’écran principal avec la date et l’heure de la dernière synchronisation. Si une destination reste inaccessible plus de 24 heures, vous recevez un avis dédié. Toucher « Réessayer Maintenant » force une nouvelle tentative.
+
+**Quels types de destination puis-je utiliser et lesquels sont sûrs ?**
+Nextcloud/ownCloud, pCloud, Koofr, Hetzner Storage Box, NAS (Synology/QNAP), votre VPS ou serveur (WebDAV avec HTTPS), compatible S3 (Backblaze B2, Cloudflare R2, MinIO, AWS…), Google Drive, OneDrive et Dropbox. Tout ce qui quitte le téléphone est chiffré avec la clé de la maison, donc le fournisseur ne lit pas vos données. Seules les adresses https:// sont acceptées (http:// uniquement sur le réseau local). Utilisez un utilisateur ou une clé réservé à la maison.
+
+**Comment connecter pCloud ?**
+Choisissez pCloud dans une position, la région (Europe ou États-Unis, celle de votre compte), le dossier (créez-le d’abord dans pCloud), l’e-mail et le mot de passe du compte, touchez Enregistrer puis Tester. Si vous avez la vérification en deux étapes, pCloud vous demande de confirmer la connexion par e-mail.
+
+**Comment utiliser mon VPS ou serveur comme destination ?**
+Choisissez VPS / Serveur personnel (WebDAV avec HTTPS : Caddy, nginx, Apache, rclone serve webdav) ou Compatible S3 (MinIO). Indiquez adresse, dossier, utilisateur et mot de passe (ou clé), enregistrez et testez. SFTP/SSH n’est pas pris en charge : les apps ne peuvent pas l’utiliser sans serveur intermédiaire.
+
+**Puis-je enregistrer ou restaurer seulement une partie des données ?**
+Oui. Dans Réglages › Données, « Sauvegarde par Section » exporte les sections choisies (listes, garde-manger, dépenses, comptes, plans, repas, agenda, véhicules, personnes…) dans un seul fichier, ou un fichier par section. Pour restaurer, choisissez n’importe quel fichier de sauvegarde ou de section : l’administrateur peut tout restaurer ou cocher seulement les sections voulues ; le gestionnaire restaure les sections du foyer ; avec le rôle Listes on ne peut pas restaurer. Si le fichier contient plusieurs membres, vous pouvez ne récupérer que les écritures de ceux que vous cochez (rien n’est supprimé). Les rôles, autorisations, liens de partage et approbations ne sont jamais restaurés depuis un fichier. Un fichier d’un autre foyer, ou une restauration dans un foyer synchronisé, demande votre confirmation, et vous pouvez l’ouvrir comme foyer séparé. Une copie de sécurité est conservée avant chaque restauration.
+
+**Comment mes données sont-elles protégées contre la perte ?**
+Chaque modification est d'abord enregistrée sur le téléphone, rien ne dépend donc du réseau. Un fichier endommagé est restauré à partir des copies quotidiennes (3) ou de la copie faite avant chaque mise à jour. La synchronisation ne fait que fusionner, jamais écraser, et « Annuler la Dernière Fusion » annule la dernière ; avec deux destinations ou plus, chacune conserve le foyer complet. De plus, l'appli Android enregistre une fois par jour un fichier de sauvegarde vérifié (7 fichiers tournants dans Documents/SmollSpenda/auto, conservés même si vous désinstallez l'appli), et Réglages → Données montre ce qui est protégé et prévient quand ce n'est pas le cas. Pour être à l'abri de la perte du téléphone, gardez la synchronisation activée ou copiez ces fichiers ailleurs de temps en temps.
+
+**Comment utiliser l'appli 100 % hors ligne ?**
+Dans Réglages → Données → Mode Hors Ligne, activez le mode (jusqu'à ce que vous le désactiviez, ou pendant 1 heure, 1 jour ou 1 semaine). La synchronisation, les comptes liés, l'IA en ligne et les lecteurs téléchargés sont désactivés. Vous choisissez si l'appli peut signaler les nouvelles versions, se mettre à jour seule ou rester totalement muette. Les sauvegardes et l'échange par fichier continuent de fonctionner.
+
+**Comment fusionner les données de plusieurs téléphones sans internet ?**
+Dans Mode Hors Ligne → Échange de Données par Fichier : chacun appuie sur « Créer le Fichier d'Échange », transmet le fichier aux autres (câble, carte, message) et tous appuient sur « Fusionner Maintenant ». Tout est chiffré et les permissions restent valables.
+
+## Plans
+
+**À quoi sert l'Agenda ?**
+L'Agenda est le calendrier des repas du foyer : il montre, jour par jour et repas par repas (petit-déjeuner, déjeuner, goûter, dîner), ce qui est prévu de cuisiner, de 7 jours en arrière à 21 jours devant. Il est alimenté par les plans de repas, les plans de régime et les recettes programmées à la main dans le Garde-manger. En programmant, les ingrédients manquants vont dans la liste Courses ; « J'ai cuisiné » déduit du garde-manger.
+
+**Comment fonctionne l’Agenda général ?**
+Affiche dans un seul calendrier repas, contrats, garanties, véhicules, crédits, soldes de carte bientôt expirés, factures fixes et vos rappels. Vous naviguez par mois et par année (« ‹ › »), filtrez par type et touchez un jour pour ne voir que ce qui s’y trouve. Seuls les repas et les rappels sont enregistrés ; le reste est calculé à la volée à partir des données que vous avez déjà, donc cela ne prend pas de place. _(un schéma est disponible dans l’appli)_
+
+**Comment exporter l’agenda vers le calendrier du téléphone ?**
+Dans l’Agenda, sous « Exporter et Synchroniser avec les Calendriers » : choisissez les types et téléchargez un .ics unique ou un par type, puis ouvrez-le avec Google, Outlook ou Apple Calendar. Avec un dossier de maison, vous pouvez publier les calendriers et les laisser se mettre à jour tout seuls. Les fichiers ne sont pas chiffrés, donc ils sortent avec des titres génériques sauf si vous activez les détails.
+
+**Un rappel familial peut-il apparaître dans les alertes de l'Accueil ?**
+Oui. Dans Plans → Agenda, touche Rappel (un rendez-vous médical, un jour de courses, une promotion…), choisis la date, éventuellement l'heure et la répétition, et dans « Alerte sur l'Accueil » combien de jours avant elle doit apparaître (le jour même, 1, 2, 3, 7, 14 ou 30 jours). Dès lors et jusqu'au jour, elle s'affiche dans les alertes de l'Accueil, avec ✕ pour la masquer un moment ; chaque personne peut désactiver les alertes Rappels dans ses réglages d'alertes. Les rappels se synchronisent avec le foyer comme les autres saisies et, avec les notifications activées, le téléphone te prévient le jour choisi.
+
+## Supprimer et Réinitialiser
+
+**Puis-je supprimer seulement une partie des données ?**
+Oui. Dans Réglages → Réinitialiser et Supprimer les Données, vous choisissez la section (par exemple seulement le Garde-manger, seulement les Plans de Régime, seulement les Dépenses). Chaque section est indépendante et montre ce qui cesse d'exister et où il peut encore y avoir des copies.
+
+**Quelle différence entre supprimer en local et supprimer le foyer ?**
+Local ne touche que ce téléphone (utile si une mise à jour se passe mal). Les données du foyer sont supprimées pour tous les membres, dans la limite de ce que permet le rôle de chacun. Seul l'administrateur peut supprimer le foyer entier. _(un schéma est disponible dans l’appli)_
+
+**Qu'est-ce que la suppression forcée ?**
+Pour les urgences (téléphone perdu, personne ayant quitté le foyer). L'administrateur marque la destination et, quand chaque téléphone se synchronise, il supprime tout tout seul sans demander. Les téléphones éteints ne suppriment qu'à leur reconnexion ; les sauvegardes exportées ne sont pas supprimées.
+
+**Qui peut supprimer quoi ?**
+Apparence, verrouillage et IA : tout le monde, uniquement sur son téléphone. Sections du foyer : gestionnaire et administrateur. Personnes, suppression des données locales et suppression du foyer : seul l'administrateur. L'appli masque ce que votre rôle n'autorise pas et le refuse de toute façon.
+
+## Étiquettes
+
+**Comment renommer ou supprimer une étiquette ?**
+Dans Réglages → Étiquettes (gestionnaire et administrateur). Renommer le change dans toutes les écritures et chez tous les membres. Supprimer retire l'étiquette de toutes les écritures ; les codes internes ne sont jamais réutilisés.
+
+## Listes Partagées
+
+**Que se passe-t-il si l'autre foyer supprime la liste ?**
+Si le foyer qui a créé la liste supprime tout, l'autre foyer en est informé à la prochaine synchronisation : lors d'une suppression normale, la liste ne reste que chez lui ; lors d'une suppression forcée, elle est retirée. Le dossier commun doit être accessible.
+
+## Sécurité
+
+**Comment déverrouiller l'appli ? Et si je restaure une sauvegarde ?**
+Biométrie ou code PIN, uniquement sur ce téléphone. Lors de la restauration d'une sauvegarde ou d'un pack, le verrouillage est réinitialisé, pour que personne ne soit exclu de sa propre appli. Le code PIN de l'authentificateur (administrateur) est autre chose : il confirme les actions sensibles.
+
+**J'ai perdu mon téléphone. Que faire ?**
+Dans Réglages → Synchronisation → « J'ai Perdu un Téléphone ». Si c'était le vôtre (et que vous êtes administrateur) : restaurez votre identité sur le nouveau téléphone avec le coffre et la clé de récupération, puis appuyez sur « Invalider le Téléphone Perdu ». Si c'était celui d'un autre membre : retirez-le tout de suite (les clés sont renouvelées) et, quand il a un nouveau téléphone, invitez-le et, en approuvant, choisissez « Remplacer le Téléphone de … » : il garde son historique. Si c'était celui du propriétaire et qu'il n'y a pas de coffre, l'héritier utilise la clé de succession. Pas besoin de cloud : les étapes voyagent dans le registre signé du foyer et arrivent aux autres téléphones à la prochaine synchronisation ou au prochain fichier d'échange.
+
+**Comment quelqu'un rejoint-il le foyer, et pourquoi est-ce sûr ?**
+1) Un administrateur (ou un gestionnaire, pour les rôles inférieurs) crée une invitation dans Réglages → Synchronisation : un code et un mot de passe, à envoyer par deux canaux différents. Elle est valable 48 heures et pour une seule personne, et ne contient pas la clé du foyer. 2) Sur le nouveau téléphone, colle les deux : l'app affiche une demande et un code de sécurité. 3) L'administrateur colle la demande, demande à la personne de lire le code de sécurité par appel ou en personne, confirme qu'il correspond et choisit le rôle, ou « Remplacer le Téléphone de … » s'il remplace un téléphone perdu. 4) L'administrateur renvoie le code de bienvenue : seul ce téléphone peut l'ouvrir. Qui intercepte le code et le mot de passe n'obtient rien de lisible et ne peut pas entrer sans que l'administrateur confirme le code de sécurité. Le code de bienvenue donne aussi accès au dossier du foyer : l'invitation seule ne le donne jamais.
+
+**Que deviennent les clés quand quelqu'un est retiré ?**
+Quand un membre est retiré, l'administrateur renouvelle les clés du foyer (une nouvelle « époque ») : seuls les membres actifs reçoivent la nouvelle clé. La personne retirée lit encore ce qu'elle avait déjà, mais rien de nouveau. Un téléphone resté des semaines sans synchroniser rattrape toutes les époques d'un coup à son retour.
+
+**Puis-je renouveler les clés sans retirer personne ?**
+Oui. Dans Réglages → Synchronisation → « Renouveler les Clés du Foyer » (administrateur uniquement). À utiliser si vous soupçonnez une fuite de clé. Mieux vaut avoir deux administrateurs et un héritier désigné pour que le foyer ne dépende pas d'un seul téléphone.
+
+**Qui est le propriétaire du foyer et que cela signifie-t-il ?**
+Le propriétaire est la personne qui a créé le foyer. Lui seul crée, rétrograde ou retire des administrateurs, transmet la propriété ou supprime le foyer du cloud. Aucun administrateur qu’il promeut ne peut le retirer, le rétrograder ni changer sa clé, et personne ne se promeut soi-même. Un administrateur ne peut quitter son rôle que si un autre est déjà synchronisé.
+
+**Et si le propriétaire perd son téléphone ou ne peut plus agir ?**
+1) Avec le coffre et la clé de récupération, l’identité est restaurée sur un nouveau téléphone (« J’ai Perdu un Téléphone »). 2) Si le propriétaire a désigné un héritier (un administrateur) et gardé la clé de succession, l’héritier saisit cette clé et devient propriétaire, puis retire l’ancien et renouvelle les clés. 3) Sans rien de cela, les administrateurs continuent à gérer le foyer mais personne n’ajoute ni ne retire d’administrateurs : un administrateur quitte le foyer en gardant les données, crée un nouveau foyer et invite tout le monde.
+
+**Puis-je transmettre le foyer à quelqu’un d’autre ?**
+Oui. Dans Réglages → Synchronisation → « Propriété du Foyer » → « Transmettre la Propriété », à un administrateur déjà synchronisé. Vous restez administrateur, mais un administrateur ordinaire.
+
+**Dois-je obligatoirement utiliser un verrouillage ou un code ?**
+Non. Le verrouillage de l'appli (biométrie ou PIN) et le code pour les actions d'administration sont facultatifs pour tous, administrateur compris. Sans eux, l'appli vous avertit des risques (quiconque prend le téléphone déverrouillé voit et modifie tout) et vous laisse continuer à vos risques. Vous pouvez activer l'un ou l'autre à tout moment dans les Réglages.
+
+## Diagnostic
+
+**Quelque chose ne fonctionne pas. Comment envoyer les détails pour le corriger ?**
+En bas de cette aide se trouve Diagnostic. Touchez Copier le Rapport et collez-le dans un message, ou Enregistrer le Fichier pour l'envoyer en pièce jointe. Le rapport contient la version, l'appareil, l'espace utilisé, l'état du démarrage et de la synchronisation et les dernières erreurs. Il ne contient ni mots de passe, ni clés, ni PIN, ni noms, ni montants, ni adresses : vous pouvez le partager sans risque. Relisez-le avant l'envoi si vous le souhaitez.
+
+## Solde Réel
+
+**Comment le solde réel est-il calculé ?**
+Banque + argent liquide (euros, et dollars si vous indiquez le taux) + ce qui est à recevoir ce mois-ci. L'emplacement des espèces ne sert qu'à savoir où se trouve l'argent. _(un schéma est disponible dans l’appli)_
+
+## Sauvegardes et Récupération
+
+**Où sont les sauvegardes et la récupération ?**
+Dans Réglages → Sauvegardes et Récupération : sauvegardes, copies automatiques, export et pack de récupération, tout au même endroit. Supprimer des données ne supprime pas les sauvegardes déjà exportées.
+
+## Comptes et Cartes
+
+**Comment enregistrer une carte cadeau avec une validité ?**
+Dans Comptes → Cartes cadeaux et validité → « Nouvelle carte cadeau » : magasin, montant, date limite et qui l’a offerte. Le solde entre dans la carte de ce magasin et la validité apparaît dans l’Agenda et dans les alertes.
+
+## Alertes et Révision
+
+**À quoi sert le compteur ⚠ dans le coin supérieur ?**
+Il indique combien d'alertes vous avez. Un appui ouvre Révision et Alertes : soldes sur le point d'expirer, garde-manger sous le minimum, demandes de révision et articles indispensables pas encore achetés. Chaque alerte peut être masquée un moment.
+
+**Comment demander à quelqu'un de revoir une écriture ?**
+Dans l'écriture, ouvrez « Plus » et choisissez « Demander une Révision », puis écrivez ce que vous ignorez (par exemple « je ne connais pas la rubrique »). Celui qui a accès aux finances voit la demande dans les alertes et dans Révision, l'ouvre, la corrige et marque « Résolu ».
+
+## Achats et Dettes
+
+**J'ai acheté quelque chose pour quelqu'un d'autre. Comment est-ce enregistré ?**
+Dans l'écriture, activez « Achat commun ou fait pour quelqu'un d'autre », écrivez qui c'est et appuyez sur « Total de la 1re Personne ». Le montant total sort de votre compte, mais dans les rubriques il ne reste que votre part (zéro si tout est pour l'autre). La dette apparaît dans « On Nous Doit ».
+
+**Et s'ils ne me paient qu'une partie, ou trop ?**
+Une partie : le reste reste ouvert jusqu'à ce que vous le receviez ou appuyiez sur « Prendre le Reste en Charge », qui le transforme en coût pour vous dans la rubrique de l'achat. Trop : « en sa faveur » apparaît, déduit du prochain achat de cette personne, ou vous appuyez sur « Rembourser ».
+
+## Épargne
+
+**J'ai déjà une épargne. Comment la lier à un plan avec un objectif ?**
+Dans Comptes et Cartes, sur la tirelire, appuyez sur « Créer un Plan ». Le plan s'ouvre déjà lié à ce compte : vous indiquez l'objectif et l'échéance (le montant mensuel est facultatif). Ce qui s'y trouve déjà compte tout de suite pour l'objectif.
+
+**Puis-je arrêter un plan sans perdre ce que j'ai mis de côté ?**
+Oui : « Interrompre » arrête le virement mensuel, mais le compte et le montant restent tels quels. « Reprendre » continue à partir du montant actuel, sans compter les mois arrêtés comme du retard. « Annuler le Plan » est ce qui clôt le plan et demande où va l'argent.
+
+**Comment l’app suggère-t-elle où économiser, sans IA ?**
+Dans Économies (écran d’accueil → carte 💡), l’app utilise uniquement des calculs faits sur votre téléphone, sur les 12 derniers mois complets : rubriques en hausse (par rapport à la même période de l’an dernier ou à la moyenne précédente), plafonds pour les plus grosses dépenses flexibles, contrats à comparer (énergie, télécoms, assurances, banque), abonnements et doublons, station-service la moins chère, gaspillage du garde-manger, objectif alimentation et remplacements de protéines. Chaque mesure indique l’économie estimée par mois et par an.
+
+**Que sont les rubriques essentielles, flexibles et protégées ?**
+L’app classe chaque rubrique par mots-clés et vous pouvez corriger dans Économies → Essentielle, Flexible ou Protégée. Seules les flexibles reçoivent des suggestions de réduction ; les essentielles (loyer, eau, électricité, santé, supermarché…) ne reçoivent que des suggestions de comparaison de prix ou de fournisseur ; les protégées (dîmes, offrandes, missions) ne sont jamais touchées. Nous ne conservons que vos corrections.
+
+**Comment fonctionne le remplacement de protéines ?**
+À partir des articles des tickets (l’app les lit ou vous collez le texte), elle calcule combien vous dépensez par mois en viande rouge, porc, volaille, charcuterie, poisson, conserves, œufs et légumineuses, et combien coûtent 100 g de protéines de chacun. Elle propose de remplacer une partie (25 %, ou 35 % si vous choisissez « Économiser Plus ») par une source moins chère avec les mêmes protéines et montre kilos et euros. Elle peut mettre les articles sur la liste de courses. Elle respecte votre priorité alimentaire et les régimes actifs. Sans tickets lus, elle utilise des prix de référence approximatifs, marqués « réf. ».
+
+**Comment définir des objectifs et voir le résultat des mesures ?**
+Dans Économies → Objectifs, vous définissez combien vous voulez épargner par mois et/ou le budget alimentation, ainsi que la priorité alimentaire (équilibrer, économiser plus ou manger plus sainement). En appuyant sur « Je Vais l’Appliquer » (ou « Fixer un Plafond »), l’app enregistre la moyenne de ce mois et, les mois suivants, montre combien vous économisez réellement dans Mesures appliquées.
+
+**Comment utiliser l’IA pour des conseils d’économies et que lui envoie-t-on ?**
+Elle est facultative et démarre désactivée. Un administrateur l’active dans Réglages → Intelligence artificielle → Ce que SmollSpenda Autorise (Conseiller d’Épargne), la personne a besoin des autorisations « Utiliser l’IA » et « Mouvements et finances », et l’appareil a besoin d’un compte IA (niveau Lite ou IA+). Vous choisissez la rigueur (Basique, Détaillé, Maximum uniquement en IA+) et pouvez voir exactement ce qui sera envoyé avant de demander : uniquement des chiffres agrégés et des noms de rubriques, d’abonnements et d’articles, jamais de noms de personnes, de NIF, d’IBAN ni de notes. L’IA peut demander plus de données : vous répondez et la réponse entre dans l’analyse suivante.
+
+**Quelles données améliorent les suggestions ?**
+Plus de mois de mouvements (avec 12, elle compare avec la même période de l’an dernier), tickets de supermarché avec les articles lus, litres aux pleins, abonnements suivis dans Contrats, un objectif défini et des rubriques bien classées. La section « Pour des Suggestions Plus Complètes » indique ce qui manque à chaque moment.
+
+## Mises à Jour
+
+**Comment mettre à jour l'appli sans connexion internet ?**
+Téléchargez le nouveau fichier (.apk) ailleurs, copiez-le sur le téléphone et choisissez-le dans Mode Hors Ligne → Mettre à Jour l'Appli Manuellement. L'appli compare les versions, vous dit si vous pouvez installer par-dessus ou devez sauvegarder et restaurer, et ouvre l'installateur Android. Vos données restent.
+
+**Puis-je installer une mise à jour par-dessus, ou dois-je sauvegarder et restaurer ?**
+Dans Réglages → Données → Notes de Compatibilité, vous voyez le tableau. En règle générale on installe par-dessus ; seulement quand votre version est très ancienne, ou en sautant plusieurs versions majeures, sauvegarde et restauration sont préférables. Dans tous les cas, l'appli convertit seule les anciennes données vers la nouvelle architecture et enregistre d'abord une copie de sécurité.
+
+## Premiers Pas
+
+**Existe-t-il un assistant de première configuration ?**
+Oui. Sur une nouvelle installation, l’app ouvre un court assistant : langue et devise, exemples ou départ à vide, votre nom et les autres personnes du foyer, où sont conservées vos données (seulement sur le téléphone, synchronisées ou 100 % hors ligne), une première étape et un tutoriel de base. Vous pouvez l’ignorer et le revoir à tout moment dans Aide → Assistant de configuration. Si l’app se ferme en cours de route, l’assistant se rouvre jusqu’à ce que vous le terminiez ou l’ignoriez.
+
+## Apparence
+
+**Comment changer l'icône de l'appli ? Puis-je associer thèmes et icônes ?**
+Dans Réglages → Apparence, à la fin de la liste des thèmes, se trouve « Icône de l'Appli ». Activez « Changer l'Icône avec le Thème » pour que l'icône suive le thème, ou désactivez-le et choisissez n'importe quelle icône dans la liste (mix and match : par exemple le thème Cyberpunk avec l'icône Base). Chaque icône existe en version claire et sombre : sous « Version », Automatique utilise la claire en mode clair et la sombre en modes sombre et OLED (ou impose l'une des deux). L'aperçu montre l'appli et l'écran d'accueil. Sur Android, l'icône de l'écran d'accueil change réellement ; sur iPhone et dans la version web, elle ne change que dans l'appli et dans l'onglet du navigateur. C'est un réglage propre à ce téléphone. _(un schéma est disponible dans l’appli)_
+
+**Puis-je lire des tickets dans une autre langue ?**
+Oui. La lecture locale reconnaît les tickets en portugais, anglais, espagnol, français, allemand, italien, néerlandais, ukrainien et russe, quelle que soit la langue de l’app. Pour une autre langue (chinois, hindi, arabe, polonais, turc…) l’app la détecte d’après le texte, vous prévient et vous laisse confirmer la langue ; avec l’IA activée, elle lit le ticket dans n’importe quelle langue. Une photo sans IA n’est pas lue comme texte : seulement un PDF ou du texte collé.
+
+**Comment enseigner des mots d’une autre langue ?**
+En lisant un ticket, choisissez la catégorie d’une ligne : l’app garde le mot le plus caractéristique de cette ligne pour la langue du ticket et le reconnaît la fois suivante. Dans Réglages → Apparence → « Mots des Tickets » vous voyez, ajoutez ou retirez des mots par langue. Vos mots passent avant ceux d’origine et sont partagés avec le foyer.
+
+**Dans quelles langues l'appli est-elle disponible et comment la changer ?**
+Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский et Nederlands. Au premier lancement, l’app utilise la langue du téléphone ; si ce n’en est pas une, elle utilise l’anglais. Pour changer : Apparence → Langue. L’app se recharge et vos données restent. Les noms déjà enregistrés (rubriques, listes, articles) ne sont pas traduits : ils sont à vous.
+
+**Que deviennent mes données et mes plans si je change de langue ?**
+Rien n'est perdu : seule la langue de l'écran change. Ce que vous avez saisi (noms de listes, produits, plans, comptes, notes) reste exactement tel que vous l'avez écrit. Les noms fournis par l'appli (catégories, recettes, ingrédients, horaires des repas) et les textes qu'elle génère, comme « Plan : Vacances » sur les virements automatiques ou le nom par défaut d'un plan de repas ou de régime, s'affichent dans la nouvelle langue. Les écritures déjà enregistrées sont de l'historique et ne sont pas réécrites. Montants, dates et devise ne changent pas, seule leur présentation change. À la maison, chacun peut utiliser sa langue sur son téléphone : personne ne modifie ni ne traduit les données d'un autre.
+
+**Comment changer le pays utilisé pour les recettes et l’IA ?**
+Dans Réglages → Apparence → Pays. Par défaut, il suit la langue (anglais → États-Unis, portugais → Portugal, etc.). Choisissez le pays où vous vivez : l’appli se recharge et vos données ne sont pas touchées. Vous pouvez aussi revenir à « Automatique ».
+
+**Comment changer la devise (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲) ?**
+Dans Apparence → Devise (ou dans l’assistant initial). Cela ne change que le symbole et le format ; les valeurs ne sont pas converties. Le choix est propre à ce téléphone.
+
+## Mouv.
+
+**Comment trouver vite une catégorie ?**
+En saisissant une dépense, commence à écrire dans le champ de recherche à côté de la catégorie : la liste saute à la première correspondance, sans tenir compte des accents ni des majuscules.

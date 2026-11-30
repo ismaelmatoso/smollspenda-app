@@ -1,0 +1,218 @@
+# Guia técnico e histórico de versões
+
+Esta pasta embrulha a app web (`www/index.html`) numa app Android instalável, com:
+- HTTP nativo (sem restrições CORS) para falar com o teu Nextcloud (WebDAV);
+- identidade própria, cofre de recuperação offline, convites e corrente de membros assinada (`native/`);
+- atualizações dentro da app a partir de uma Release no GitHub (sem loja);
+- receção de sugestões por um Google Apps Script teu (`relay/Code.gs`).
+
+Filosofia: cada família gere os seus dados, chaves, cópias e custos. Só o código da app é central.
+
+## O que está testado e o que não está
+Testado aqui (Node): cifra, cofre, corrente de membros e papéis, convites, cópias assinadas contra um servidor WebDAV simulado (93 testes: `npm test`), e o painel no navegador.
+**Não testado:** a compilação do APK, o plugin Java do instalador, o armazenamento seguro e o HTTP nativo num Android real. O primeiro build pode pedir pequenos ajustes.
+
+## Passo a passo (sem Android Studio, tudo no GitHub)
+1. Cria um repositório no GitHub e carrega esta pasta. Para as atualizações dentro da app, as Releases têm de ser públicas (repositório público, ou um repositório público só para as Releases): a app lê-as sem conta. Os teus dados nunca vão para lá.
+2. Edita `www/config.js`: põe `repo: "o-teu-utilizador/o-teu-repositorio"`.
+3. Cria a chave de assinatura (uma só vez, guarda-a bem: sem ela não consegues atualizar a app):
+   `keytool -genkeypair -v -keystore smollspenda.jks -alias smollspenda -keyalg RSA -keysize 4096 -validity 36500`
+   Depois: `base64 -w0 smollspenda.jks` (Linux/macOS) e copia o resultado.
+4. No GitHub: Settings › Secrets and variables › Actions › New secret, com: `KEYSTORE_B64`, `KEYSTORE_PASS`, `KEY_ALIAS` (`smollspenda`), `KEY_PASS`.
+5. Muda o ficheiro `VERSION` (ex.: `v0.32`) e faz push para o `main`: o GitHub compila e publica sozinho (ou Actions › Compilar e publicar APK › Run workflow). Não é preciso criar etiquetas à mão.
+6. Em Releases aparece `smollspenda-<versão>.apk` e o respetivo `.sha256`. Instala o APK no telemóvel (autorizar “instalar apps desconhecidas”).
+7. Nas versões seguintes basta mudar o `VERSION`: a app avisa e atualiza por dentro (como o PipePipe). O Android só aceita se o APK vier assinado com a mesma chave.
+
+## Sugestões por email (gratuito, na tua conta Google)
+Segue as instruções no topo de `relay/Code.gs` e põe o URL `/exec` em `www/config.js` (`relay`). O teu email só existe nesse script; tem limites por hora e por dia, deteção de duplicados e campo isca.
+
+## Nextcloud
+Cria uma pasta (ex.: `SmollSpenda`) e uma palavra-passe de aplicação (Definições › Segurança). Na app: Configurações › Dados, cópias e sincronização.
+
+## Recuperação 100 % autónoma
+- Ao criar a casa, a app dá uma **chave de recuperação** e um **ficheiro de cofre** (identidade + chave da casa, cifrados). Guarda-os em sítios diferentes.
+- Telemóvel novo: Configurações › Recuperar com o cofre › ficheiro + chave. Depois “Repor cópia” traz os dados do Nextcloud.
+- Se perderes o cofre, o administrador pode trocar a tua chave na corrente (o que assinaste antes continua válido).
+- Se perderes a chave da **casa** e todos os cofres, os dados cifrados não se recuperam. É a contrapartida de ninguém, além de vocês, os poder ler.
+
+## Papéis
+Administrador, gestor, membro, júnior, só leitura. A corrente de membros é assinada e encadeada: qualquer cópia ou alteração é verificada contra o papel que o autor tinha **nesse momento**.
+Sem servidor, estas regras são aplicadas pela própria app (protegem contra enganos e contra cópias adulteradas, não contra quem recompile a app).
+
+## Estado da sincronização
+Feita: cópia cifrada e assinada por utilizador, corrente de membros partilhada, convites, restauro e fusão em tempo real entre telemóveis, respeitando os papéis (ver v0.21).
+
+## Estrutura
+- `src/` **código-fonte único da interface**: `base.html` (estrutura e funções centrais) e `modules/nome.js` (uma funcionalidade por ficheiro, nomes em inglês; a ordem está em `ORDER`, em `tools/build.py`, e importa, porque uma função declarada mais tarde substitui a anterior). `empty-data.json` são os dados de uma casa nova.
+- `tools/build.py` junta tudo e gera `www/index.html` (e atualiza `www/sw.js` e `package.json` com a versão). **Nunca se edita `www/index.html` à mão.** Recusa código com erros de sintaxe e, quando há playwright, abre a app a sério (`tools/boot_check.cjs`) e falha se der erros ao arrancar. O GitHub verifica que `www/` corresponde a `src/` e corre os testes de interface antes de compilar o APK.
+- `tools/gen_tutorial.js` gera `docs/TUTORIAL.md` a partir da Ajuda da app (corre-se depois de mexer na Ajuda).
+- `native/` módulos nativos (cifra, cofre, corrente, WebDAV, cópias, atualizações), também incluídos pela construção e testados em `tests/`.
+- `android-src/` plugin Java do instalador · `scripts/` ajustes pós `cap add` · `.github/workflows/` compilação e publicação.
+
+```
+python3 tools/build.py        # gera www/ (verifica sintaxe e arranque)
+npm test                      # testes da camada nativa
+npm run test:ui               # interface: anos, bissextos, mudança de ano, erros, combustível, desempenho, volta por todos os idiomas e moedas, dados de arranque por país, palavras-chave multilingues, injeção de HTML (precisa de playwright)
+```
+Dados pessoais (histórico do Excel, NIFs, protótipo com os teus dados) ficam **fora** do repositório: `python3 tools/build.py --pessoal PASTA --saida ficheiro.html` junta uma pasta tua (`dados.json`, `seed*.js`) ao protótipo.
+
+## Versões
+Uma só fonte: o ficheiro `VERSION`, no formato `v0.MINOR` ou `v0.MINOR.PATCH` (rumo à `v1.0`). Dele saem o texto “Versão instalada”, o nome do cache offline, o título do protótipo, a versão do `package.json`, o APK (versionName e versionCode) e a etiqueta da Release.
+- **Cada push para `main` sobe a versão** (garantido pelo `.githooks/pre-push`, ativar com `git config core.hooksPath .githooks`, e pelo workflow *Version Guard*). O APK e o checksum chamam-se `smollspenda-<versão>.apk` e as notas da Release listam os commits desde a versão anterior.
+- **Sobe o MINOR** (`v0.31` → `v0.32`): funcionalidade nova ou mudança de comportamento que se vê, ou qualquer mudança no formato dos dados ou na sincronização.
+- **Sobe o PATCH** (`v0.31` → `v0.31.1`): correções, textos, desempenho, limpeza interna, compilação. Nada de novo para quem usa e totalmente compatível.
+- O `versionCode` do Android é `MAJOR×1 000 000 + MINOR×1 000 + PATCH`, por isso cresce sempre. Etiquetas antigas `vNN` leem-se como `v0.NN`.
+
+## iOS (iPhone/iPad)
+O fluxo `.github/workflows/ios.yml` gera `smollspenda.ipa` **sem assinatura** (runner macOS do GitHub). Instala-se com AltStore ou SideStore (assinam com o teu Apple ID; certificado gratuito renova de 7 em 7 dias) ou assinas com conta de programador Apple. No iOS a app não se autoatualiza: vê a página da versão no GitHub. Não foi possível testar aqui (sem rede/macOS).
+
+## Versão online (PWA)
+`www/` é um site estático (manifest + service worker). Alojar em GitHub Pages, Cloudflare Pages ou no teu servidor, **sempre em HTTPS** (a criptografia do navegador exige-o). Para guardar cópias no Nextcloud a partir do navegador, o servidor Nextcloud tem de permitir CORS para o endereço da app; na app Android/iOS isso não é preciso.
+
+## v0.21 – o que mudou
+- **Fusão em tempo real (Fase 2):** cada membro publica um registo de operações cifrado e assinado (`smollspenda-<casa>-<membro>.ops`); todos o fundem respeitando os papéis (`native/merge-ops.js`, testes em `tests/t_m2.mjs`). Sem rede, guarda localmente e envia depois.
+- **Cópia local duradoura:** localStorage + espelho em IndexedDB + pedido de armazenamento persistente; se o navegador apagar o localStorage, recupera do espelho.
+- **Destinos:** Nextcloud/WebDAV (partilhado), Google Drive e OneDrive (pasta privada da conta, OAuth PKCE; precisam de `google.id` / `ms.id` em `www/config.js`).
+- **Autenticador (TOTP)** opcional para ações de administração.
+- **Sem GitHub para os utilizadores:** só quem distribui precisa de GitHub (ou outro alojamento); a família instala um ficheiro ou abre um endereço.
+- **Versão online:** `.github/workflows/pages.yml` publica `www/` em GitHub Pages.
+
+## v0.22 – pirâmide, histórico e recuperação mútua
+- **Visibilidade em pirâmide:** cada operação é cifrada com uma chave do nível do autor (ou do dono da entrada, se for mais baixo). Listas e dispensa: todos. Definições e estrutura (pessoas, contas, orçamentos): adultos (membro+). Movimentos e correções: só quem os fez e papéis acima. O administrador pode escolher “finanças partilhadas”.
+- **Chaves por nível** (`native/keyring.js`): aleatórias, entregues a cada membro por ECDH P-256 + HKDF com a chave da sua identidade; rodam sozinhas quando alguém é despromovido ou removido.
+- **Histórico** dos últimos 7–90 dias com autor; cada um só vê o que o seu nível permite. Operações mais antigas são **compactadas** (mesmo resultado, registo menor).
+- **Recuperação mútua:** cada telemóvel guarda cópia cifrada de tudo (ficheiros de todos os membros, cofres, chaves). Com o “pacote de recuperação da família” de qualquer membro e a tua chave de recuperação, recuperas tudo, sem rede. O cofre é re-exportado e publicado sozinho.
+- **Identificadores únicos** por membro (tempo × 1000 + posição na corrente): duas pessoas nunca criam o mesmo número.
+- **Duplicados entre membros** detetados (mesmo valor, ±1 dia, nome parecido) com escolha “apagar um / são diferentes”; edições simultâneas com escolha.
+- **Proteção de ações de administração:** autenticador, PIN, ou os dois, com códigos de reserva.
+- **Dados pessoais fora do código:** a app (www) já não leva o histórico do Excel nem NIFs; vêm do backup do protótipo (importar) e passam a sincronizar como dados cifrados.
+- **Segurança/energia:** Content-Security-Policy; a cópia antiga por utilizador (cifrada só com a chave da casa) foi desligada; a corrente só é reverificada quando muda.
+- Repositório privado: as atualizações dentro da app precisam de Releases públicas (ver guia). Pages e iOS ficaram manuais.
+
+## v0.23 – listas entre casas, bloqueio, avisos, dinheiro físico
+- **Histórico em pirâmide mais fechado:** quem está abaixo de um membro não vê o que ele fez (nem o verbo, nem o objeto, nem o valor), só um **código da ação** (`A-XXXX`) com o autor. Aplicado no motor (`native/merge-ops.js`), não só no ecrã.
+- **Partilha de uma lista com outra casa** (avós, amigos…): só a lista passa, com chave própria aleatória que vai no convite (`smollspenda-invite.…`). Duas vias: texto/ficheiro cifrado (`smollspenda-list.…`, por WhatsApp ou e-mail, sem servidor) ou, opcionalmente, uma pasta Nextcloud comum que sincroniza sozinha. Fusão por item (última alteração ganha; apagar propaga por marca de remoção).
+- **Bloqueio da app:** biometria (impressão digital/rosto, plugin `@capgo/capacitor-native-biometric`) e/ou PIN. É deste telemóvel: fora das cópias e da sincronização, e reposto ao restaurar. Bloqueio de interface, não cifra dados em repouso.
+- **Avisos com a app fechada:** notificações locais (`@capacitor/local-notifications`) para contratos, garantias, veículos e validades; texto genérico por omissão (ecrã bloqueado). Sem servidor; itens novos de outros membros só chegam com a app aberta.
+- **Dinheiro físico e saldo real:** onde está o numerário (carteiras, envelopes, mealheiros, USD com taxa própria). Saldo real = banco + numerário + a receber este mês, comparado com a linha d’água.
+- **Pessoas:** os marcadores “Eu/Esposa” são adotados pelo membro que entra (sem duplicados).
+- **Compilação sem etiquetas:** alterar `VERSION` no ramo `main` compila o APK e (com os 4 segredos) publica a Release.
+- `tests/receipts/`: talões reais de teste (R01–R04) com a verdade de referência (`expected.json`).
+
+## v0.26 – repor e apagar dados
+- **Repor e Apagar Dados** (Configurações): por secções. Do telemóvel (todos os papéis): Aparência, Bloqueio e Avisos, IA. Da casa (gestor e administrador): Listas, Dispensa, Gastos, Contas e Créditos, Planos e Agenda, Veículos e Contratos. Só o administrador: Pessoas, Apagar Tudo Neste Telemóvel e **Apagar a Casa Para Todos**.
+- **Salvaguardas:** caixa de confirmação, palavra a escrever (APAGAR, ou o nome da casa no purge), autenticador/PIN se ativos, biometria se o bloqueio a usa. Cada aviso diz o que não volta e onde ainda pode existir. As secções da casa têm “Desfazer” durante 10 minutos (só em memória).
+- **Papéis:** a UI esconde o que não é permitido e as funções recusam mesmo se chamadas diretamente; numa casa sincronizada o motor de fusão continua a recusar apagar o que o papel não permite.
+- **Purge remoto** (`CN.m2.purge`): só o administrador (verificado na corrente de membros) apaga do destino registos, cofres, chaves e lista de membros, e deixa uma marca assinada (`smollspenda-<casa>.purged`). Os outros telemóveis reconhecem a marca (assinatura de um administrador), param de sincronizar e escolhem apagar ou manter a cópia local.
+- **Identificadores:** movimentos, listas, itens e pessoas usam números únicos e crescentes, nunca reutilizados; rubricas arquivam-se, não se apagam. As etiquetas são texto livre sem renomear/apagar, por isso não há “casas” a reutilizar.
+
+## v0.27 – etiquetas com código, purge forçado, cópias e recuperação
+- **Etiquetas:** os lançamentos guardam um código curto (`g1`…`g19` de origem; `n1a`, `n2a`… criadas por pessoas, com a letra do membro). Os códigos nunca se reutilizam: apagar arquiva. O registo `S.tgr` sincroniza (nomes iguais em todos os telemóveis). Configurações → Etiquetas: renomear, criar e apagar (gestor e administrador). Dados antigos migram sozinhos.
+- **Purge em dois níveis:** Normal (cada membro decide) e Forçado (cada telemóvel apaga sozinho, sem avisar, ao sincronizar; marca assinada com `f`). Listas partilhadas que a casa criou recebem um aviso selado com a chave da lista (`gone`), a casa de destino deixa de sincronizar ou remove a lista.
+- **Secções independentes:** Planos de Poupança, Refeições, Planos de Dieta e Agenda, Etiquetas Personalizadas, além das anteriores. Local e casa separados no ecrã.
+- **Cópias e Recuperação:** backups, cópias automáticas, exportar e pacote de recuperação num só grupo.
+- **Ajuda e tutorial:** novas perguntas com esquemas; `docs/TUTORIAL.md` é gerado a partir da Ajuda (`gen_tut.js`) em cada versão.
+- Corrigido: `tests/t_cloud.mjs` usava um caminho absoluto e falhava no GitHub Actions.
+
+## v0.28 – Agenda Geral, giftcards e calendários
+- **Agenda Geral** (Planos → Agenda): calendário por mês e por ano (« ‹ › », seletores de mês e ano, Hoje), filtros por tipo com cores e ícones, e a lista só do dia escolhido. Tipos: refeições, contratos, garantias, veículos, créditos, saldos e giftcards, contas fixas e lembretes.
+- **Poupança de espaço:** só se guardam as refeições planeadas e os lembretes. Contratos, garantias, veículos, créditos, saldos e contas fixas calculam-se na hora a partir dos dados existentes. Refeições: id legível `AAMMDD`+refeição+letra do membro (ex. `261121aa`); a lista de pessoas deixa de se copiar por refeição (vem do plano, ou de todos). Lembretes: `S.lb`, id `AAMMDD`+letra.
+- **Giftcards e validade:** Contas → Giftcards e Validade. Aparecem na Agenda e nos avisos.
+- **Calendários:** exportação `.ics` única ou por tipo (genérico por defeito; detalhes opcionais), publicação opcional na pasta da casa (atualiza ao sincronizar, a cada 6 h). Os ficheiros não são cifrados. Ligação direta a Google/Outlook e ao calendário do Android: por fazer.
+
+## v0.29 – pedir revisão, alertas clicáveis, artigos essenciais
+- Em cada lançamento, "Mais → 🚩 Pedir Revisão" deixa uma nota; quem tem acesso às finanças vê-a em Revisão & Alertas e marca "Resolvido".
+- O ⚠ do topo abre diretamente Revisão & Alertas.
+- ★ nos artigos da lista de compras cria um alerta enquanto faltar.
+- Rubricas sugeridas por palavras-chave nos talões (sem IA).
+
+## v0.30 – dívidas parciais, planos de poupança, limpeza
+- Compras feitas para outra pessoa: "Total da 1ª Pessoa"; pagamento parcial, "Assumir o Resto", excesso a favor e "Devolver".
+- Planos de poupança: "Criar Plano" a partir de um mealheiro existente (alvo sem valor mensal) e "Interromper"/"Retomar" sem perder o acumulado.
+- Artigos imprescindíveis por catálogo (nada guardado); ⚠ só aparece com alertas que a pessoa pode ver.
+- Auditoria: lançamentos novos guardam só o que existe (sem campos vazios); removido código sem uso; workflows com actions v5.
+
+## v0.32 – anos sem fim, comparações, combustível e erros nunca em silêncio
+- Meses contados desde Jan/26 sem limite de anos: o modelo cresce sozinho (também na mudança de ano com a app aberta), seletores agrupados por ano, datas e rótulos com o ano certo (2100 aparece com 4 dígitos), anos bissextos, dias impossíveis corrigidos (31/02 → 28/02).
+- Finanças: “Média 12 Meses” (últimos 12 meses com dados), “Média do Ano”, médias de anos anteriores, “Ano vs 12 Meses” e “Ano vs Ano Anterior (mesmos meses)” com barras divergentes por rubrica, e “Evolução Mensal”. IRS por ano fiscal; provisões, orçamentos, extrato bancário e datas dos talões funcionam em qualquer ano.
+- Combustível: litros e km por abastecimento (lidos dos talões, com ou sem IA), preço por litro, consumo L/100 km, custo por 100 km e previsão mensal.
+- Erros: avisos no ecrã e registo em Ajuda → Erros Registados; valores que não são número voltam ao último aceite; ecrã com erro volta ao Início; alteração que impede a app de abrir é desfeita; dados danificados repõem a cópia automática (tirada só depois de um arranque bom); tipos errados passam a valores seguros sem mudar índices.
+- Correções: exportar funciona na app instalada (Documentos/SmollSpenda + partilhar); a cópia leva o histórico base original (antes trazia rubricas acrescentadas e duplicava-as ao importar; cópias antigas são limpas ao importar); editar um lançamento já não perde a identidade nem campos que o formulário não mostra (ex.: devolução de dívida).
+
+## v0.33 – Conselheiro de poupança
+
+`src/modules/savings-coach.js`. Tudo o que não precisa de IA corre no telemóvel sobre os últimos 12 meses completos: rubricas que subiram (face ao mesmo período do ano passado quando há dados), tetos para as maiores despesas flexíveis, contratos a comparar, assinaturas e duplicados, posto de combustível mais barato, desperdício da dispensa, objetivo de alimentação e trocas de proteína (custo por 100 g de proteína a partir dos talões). Cada rubrica é essencial, flexível ou protegida (só se guardam as exceções). "Vou Aplicar" guarda a média e mede a poupança real nos meses seguintes.
+A IA é opcional: desligada por defeito, exige a política da casa (Configurações → IA), as permissões `ia` e `fin` e uma conta no dispositivo. Mostra-se o que será enviado, há 3 níveis de rigor (o máximo só em IA+) e a IA pode pedir mais dados.
+Os talões guardam agora, por fonte de proteína, o gasto e (se a linha tem peso) euros e gramas: `pq`. Testes: `tests/ui_smoke.cjs` (66 verificações).
+
+## v0.34 – hierarquia de destinos, modo offline, migrações e assistente
+
+* **Destinos múltiplos** (`native/multi.js`, `src/modules/sync.js`): ordem escolhida pelo utilizador; grava em todos, lê a cópia mais recente (por `ts` nos registos), repara cópias em falta ou atrasadas; limite de tempo por chamada; destino em falha fica pendente (`S.nv.ds`) e repete a 2, 4, 8… min até ao teto escolhido; `M2.run` ganhou `env.force` para reenviar tudo a um destino que voltou.
+* **Alertas**: mais de 1 h com dados por enviar → “Sem sincronizar desde…” no ecrã principal; destino inacessível mais de 24 h → alerta; nenhum destino responde → aviso.
+* **Modo offline** (`offline-mode.js`): `fetch` global filtrado; temporário ou permanente; política de versões (nada / avisar / sozinha); rede local opcional; atualização manual por ficheiro (`CN.upd.installFile`); troca de dados por ficheiro entre membros.
+* **Migrações** (`base.html`: `SCHEMA`, `MIGS`, `schUp`; `upgrade-compat.js`): dados com versão, passos em sequência sobre cópia, cópia de segurança e reversão, dados mais recentes ficam só de leitura, backups convertidos ao repor. Ver `docs/UPGRADING.md`.
+* **Assistente de primeira configuração** e tutorial básico (`first-run-wizard.js`).
+* CI: job de interface fixado em `ubuntu-24.04` (o Playwright 1.52 não suporta o Ubuntu 26.04).
+* README novo com imagens (`tools/shots.cjs`), logótipo e conceitos em `docs/assets/`.
+
+## v0.35 – destinos escolhidos por lista
+
+* Cada posição da hierarquia é uma lista de tipos; ao escolher, abre-se o formulário com Guardar e Testar. Tipos: Nextcloud/ownCloud, pCloud, Koofr, Hetzner Storage Box, NAS, VPS/servidor próprio (WebDAV), S3 compatível (`native/s3.js`, SigV4 testado com os vetores da AWS), Google Drive, OneDrive e Dropbox (`native/cloud.js`, OAuth PKCE).
+* Identificadores: `dav`, `google`, `ms`, `dropbox` (= tipo) e `s1`, `s2`… para os restantes (tipo em `S.nv.dty`, configuração em `smollspenda-dc-<id>` no armazenamento seguro).
+* Só HTTPS (http:// apenas na rede local). SFTP/SSH não é suportado (não há forma de o fazer numa app sem servidor intermédio).
+* Dropbox precisa de `dropbox:{id:'…'}` em `www/config.js` (app registada gratuitamente), como Google e Microsoft.
+
+## Versões e nomes
+- Versão única em `VERSION` (formato `v0.NN`, rumo à `v1.0`): é daí que vêm o APK, a etiqueta da publicação, o texto “Versão instalada”, o cache offline e o título do protótipo. As versões antigas `vNN` são lidas como `v0.NN`.
+- Os módulos em `src/modules/` (nomes em inglês, ordem em `tools/build.py`) são partes da app, não versões.
+
+
+## v0.36 · Ícone da App por Tema
+
+- **Um ícone por tema.** Os ids dos ícones são os ids dos temas (`clean`, `kawaii-pink`, `kawaii-aqua`, `cyber`, `fantasy`); as cores ficam em `THEMES[id].i` (`[claro, escuro]` e, opcionalmente, o degradê do "s"). O desenho é vetorial (`icSvg` em `src/modules/app-icons.js`): um "s" e um ponto ouro `#F4B400`, com o degradê do fundo de claro para escuro. Base: `clean` (azul-ciano → azul real).
+- **Escolha.** `AP.l` = `'a'` (acompanha o tema) ou o id de um tema. Em Configurações → Aparência: caixa "Mudar o Ícone com o Tema", lista "Ícone" (mix and match) e pré-visualização da app e do ecrã inicial. Valor inválido volta ao ícone base.
+- **Versão clara e escura.** Cada ícone tem as cores claras em `THEMES[id].i` e as escuras em `THEMES[id].ie`; `AP.v` = `'a'` (automática: claro → clara; escuro e OLED → escura), `'c'` ou `'e'`. No Android há 10 aliases (`IconClean`, `IconCleanDark`…). Marca (SVG/PNG, claro e escuro) gerada por `tools/gen_brand.py` em `docs/assets/brand/`.
+- **Onde se vê.** Cabeçalho da app, separador do navegador (favicon SVG) e, no Android, o ícone do ecrã inicial.
+- **Android.** `IconSwitchPlugin.java` ativa um `activity-alias` por ícone (e desativa os outros, `DONT_KILL_APP`); `scripts/icons-manifest.mjs` (testado em `tests/t_icons.mjs`) acrescenta os aliases ao manifesto e `tools/gen_icons.cjs` gera os PNG (`android-src/res`, ícones adaptativos incluídos). Se a mudança falhar, o erro fica registado e a app avisa; o estado só é guardado quando o Android confirma.
+- **Limites.** iPhone e PWA instalada: o ícone do ecrã inicial é fixo (o base); muda só dentro da app e no separador. Regenerar ícones: `python3 tools/build.py && node tools/gen_icons.cjs`.
+
+## v0.36 · Nome SmollSpenda
+
+* O nome visível da app passou a SmollSpenda (`APP` em `src/base.html`, título, assistente, biometria, notificações, pasta `Documentos/SmollSpenda/`, `capacitor.config.json`, manifesto, APK `smollspenda.apk`). “Casa” continua a ser o nome da **família/casa** dentro da app (Pessoas da Casa, Apagar a Casa…).
+* **Renome interno (feito antes de haver instalações):** o nome de trabalho `casa` passou a `smollspenda` nas chaves de dados (`casa4` → `smollspenda4`, `casa-*` → `smollspenda-*`), nos nomes de ficheiros, no identificador Android (`app.smollspenda.family`), no esquema OAuth (`app.smollspenda.family://oauth`), no prefixo dos convites (`SMOLL1`) e no marcador dos backups (`app:'smollspenda'`). Ao arrancar, a app move chaves antigas `casa…` do navegador para os nomes novos; repor um backup antigo converte-as e ficheiros com `"app":"casa"` continuam a importar. A constante interna do agregado é agora `HOUSE`; o backup leva-o agora como `house:{id,n}`.
+* **Esquemas de dados 11 e 12 (tudo em inglês):** `mig11` e `mig12` em `src/base.html` (entre os marcadores `MIG-BEGIN` / `MIG-END`, o único sítio onde os nomes antigos em português ficam de propósito) convertem dados antigos ao abrir, importar e restaurar, campo a campo, sem tocar no texto escrito pelas pessoas. Exemplos: `st.modo`→`st.mode`, `alvo`→`target`, `tipo`→`type`, `conta`→`account`; papéis `gestor/membro/leitura/listas`→`manager/member/viewer/lists`; estados (`ativo`→`active`, `planeado`→`planned`, `livre`→`free`…); tipos de crédito, veículo, movimento de dispensa e partilha (`loja`→`store`, `carro`→`car`, `compra`→`purchase`, `visita`→`visit`…); códigos de alertas e permissões (`dispensa`→`pantry`, `saldos`→`balances`…); coleções de topo `cred, ctr, orc, pes, prv, vei, gar, cx` → `credits, contracts, budgets, people, provisions, vehicles, warranties, cash`. Dados guardados antes de existir número de esquema contam como esquema 10. O registo assinado nunca é reescrito: `native/ledger.js` lê os papéis antigos (`LEGR`) ao verificar e o motor de fusão ainda aceita o tipo de operação `aprovar`.
+* **Ficheiros de backup e de troca:** as chaves são agora `house`, `exported`, `data` (backup) e `files`, `from`, `when` (troca offline). Ficheiros com as chaves antigas (`casa`, `exportado`, `dados`, `ficheiros`) e os marcadores antigos (`app:"casa"`, `smollspenda-troca`) continuam a ser aceites. As chaves do navegador `smollspenda-aparencia`/`-erros` passaram a `smollspenda-appearance`/`-errors` no arranque; os temas antigos (`fantasia`, `kawaii-rosa`, `kawaii-agua`) e modos (`claro`, `escuro`) também são convertidos.
+* **Nomes curtos que continuam abreviaturas (documentado, não são palavras portuguesas):** `ag` agenda, `ct` contas (accounts), `dt` dietas, `dz` dízimo (tithe), `pl` planos, `mp` plano de refeições, `sd` limiares de saúde, `tr` política do lixo, `bk` backup, `nv` cofre, `rec` recorrentes, `mem` membros, e os campos de uma letra dos lançamentos (`m` mês, `d` dia, `n` nome, `y` tipo, `a` valor, `r` rubrica). O texto dos prompts de IA e os dicionários de leitura de talões são conteúdo e não código, e ficam por idioma.
+* Renomear o repositório no GitHub (Settings → General → Repository name) mantém histórico, Releases, segredos e redireciona o endereço antigo; depois mudar `repo` em `www/config.js`.
+
+## v0.36 · Idiomas, Moeda e Dados por País
+- 5 idiomas (pt, en, es, fr, de) e moeda (€ $ £ ¥); dicionários por chave, `TR`/`TRN`, deteção no assistente. Ver [`I18N.md`](I18N.md).
+- Dados de arranque do país do idioma: lojas, dispensa com embalagens locais, lista de exemplo e receitas por país; cadeias de talões de 5 países.
+- Palavras-chave de rubricas, essenciais e proteínas, e leitura local de talões, em en/es/fr/de (valores `$ £ ¥` e `1,234.56`).
+- Auditoria: sem segredos no repositório, sem `eval`, CSP, HTTP em claro desligado no Android, `allowBackup` desligado; teste de injeção (`tests/t_xss.cjs`); etiquetas de acessibilidade em voltar, alertas e meses.
+
+## v0.49: Regiões, Segurança dos Dados, Hooks
+- **Regiões:** 20 (os 9 países dos idiomas + Reino Unido, Brasil, Angola, Canadá, Austrália, Suíça, Áustria, Bélgica, México, Argentina, Paraguai; 21 cadeias de talões acrescentadas na v0.50; moedas A$, CHF, MX$, AR$ e ₲ (sem decimais)). Lista `RGNL`, `RGNM` idioma → região por omissão, `RGST` cartões de lojas, `RGNC` moeda sugerida, `PAISN`/`CUIS`/`AIL()` país, cozinha e idioma de resposta nos pedidos à IA (todos os pedidos estão escritos em inglês), `RCP` receitas (7.º campo = região; só se acrescenta, o índice fica guardado), `CHS` cadeias de talões (dicas em inglês). Testes: `t_region.cjs`, `t_kw.cjs`.
+- **Segurança dos dados** (`src/modules/data-safety.js`): cópia diária verificada fora da app (`Documents/SmollSpenda/auto`, 7 ficheiros rotativos), cartão de estado e alerta. Junto com as cópias locais, as cópias antes de migrar, a sincronização só por fusão e "Desfazer a Última Fusão", responde a "o que se perde se o telemóvel se perder hoje". Teste: `t_data_safety.cjs`.
+- **Leituras de sincronização:** leituras condicionais (`ETag` / `If-None-Match`) em `dav.js`, `s3.js`, `cloud.js`, `merge-ops.js` e verificação adaptativa (`N2.idle`: x1, x2, x4, x6 enquanto nada muda). Teste: `t_condread.mjs`.
+- **Um só módulo de sincronização:** `sync.js` tem agora tudo o que estava dividido com `sync-hierarchy.js`. `nvD`, `nv2Load`, `nv2Return`, `CNdirty`, `nvNewVault` têm uma só definição cada.
+- **Registos de hooks** (`src/base.html`, junto a `ALH`): `ALH` alertas, `RH.pre/post` desenho, `SYU.pre/post` ecrã de sincronização, `APU.pre/post` ecrã de aparência, `SYH.pre/post` à volta de um ciclo de sincronização (uma função `pre` que devolve true cancela o ciclo), `CDH` depois de cada edição local, `PKH` antes de aplicar um pacote de recuperação, `SVH {pre,post}` à volta de guardar um movimento, `EDH` depois de abrir um movimento, `ATH` depois de aplicar o tema, `ATH` depois de aplicar o tema, `BKH` tratadores do botão voltar (devolvem true para o consumir), `REVU.pre` blocos extra do ecrã de revisão, `TPH {pre,post}` à volta da leitura de texto de talões. As falhas dentro de um hook ficam registadas, nunca em silêncio. Um módulo regista-se com `X.push(fn)`; nunca reatribui uma função de outro módulo. A ordem de `ORDER` em `tools/build.py` só decide a ordem dentro de cada registo.
+- **Maiúsculas em todos os idiomas:** `tools/audit_case.cjs` desenha os ecrãs nos 9 idiomas e lista botões, etiquetas, títulos e opções com uma palavra sem maiúscula (artigos, preposições e elisões ficam de fora); `tools/fix_case.py` e `tools/fix_case_refs.py` aplicam a regra aos dicionários e aos textos de ajuda que citam uma etiqueta. Teste: `t_case.cjs`.
+- **Verificações:** `tests/t_unused.cjs` (TypeScript `noUnusedLocals` sobre o bundle) e `tools/coverage_all.cjs` (cobertura V8 de toda a bateria de testes de interface através de `tools/cov_preload.cjs`; mínimo em `tools/coverage.floor`, agora 56 %).
+
+## v0.50: Restauro, Mais Regiões, Grupos nas Definições
+- **Restauro a partir de ficheiro** (`src/modules/section-backup.js`): uma só entrada (`sbPick`, também por trás de "Restaurar Backup") e uma só lista de escolhas. `SBD` = secções, `SBL` = chaves só do aparelho que nunca se leem (a mesma lista de `native/merge-ops.js`, verificada por `t_sync_keys.cjs`), `SBN` = material de permissões que nunca se restaura (membros, visibilidade, ligações de partilha, aprovações, marcas de configuração), `SBPROT` = campos de uma pessoa que se mantêm da cópia local (papel, visibilidade, acesso à app). O papel necessário para restaurar uma secção é o necessário para a apagar (níveis de `RSD`). "Tudo" é só para administradores; o filtro de membros acrescenta os lançamentos dos membros escolhidos (sem apagar, sem duplicar, por `uid` ou assinatura). Outra casa ou uma casa sincronizada pede a caixa de confirmação (`sbSynced()` pode ser substituída nos testes). Teste: `t_restore.cjs`.
+- **Regiões:** Austrália, Suíça, Áustria, Bélgica, México, Argentina, Paraguai (42 receitas, 3 ingredientes novos: tortilha, mandioca, farinha de milho).
+- **Predefinição dízimo/igreja:** as rubricas Missões e Dízimos & Ofertas só aparecem no seletor de rubricas enquanto o Dízimo estiver visível (`CHRC` em `base.html`).
+- **Definições:** novo grupo "Sincronização e Aparelhos" (separado de Dados e Backups) e uma fila de botões de salto no topo.
+- **Verificação de atualização:** `node tools/upgrade_check.cjs <www/index.html antigo>` cria dados numa versão antiga, abre o mesmo perfil do navegador com a versão atual e restaura o backup antigo numa instalação limpa.
+- Removida: a compilação `--single` (um só HTML com CSP permissiva).
+
+## v0.51: Convites Sem Chaves, Substituição de Telemóvel, Alertas de Lembretes, Tablets
+- **Compilação corrigida:** desde a v0.48 não saía nenhum APK (um segundo `npm i --no-save` removia o TypeScript antes dos testes de interface). Agora há um só passo de instalação; `tools/req_ts.cjs` encontra o TypeScript em qualquer instalação e falha com a solução. As releases ficam como pré-lançamento abaixo da v1.0; a atualização lê a lista de releases (abaixo da v1.0 contam os pré-lançamentos, a partir da v1.0 só as estáveis).
+- **Convites v2** (`native/backup.js`): sem chave da casa, acesso à pasta nem lista de membros no código; 48 h, uma pessoa, prova do pedido sobre a chave, o nome e a indicação «substitui»; código de segurança de 60 bits; código de boas-vindas embrulhado para o telemóvel novo. **`swap`** na lista de membros substitui o telemóvel de um membro. Revisão independente com scripts de prova; as correções estão cobertas por `tests/t_invite.mjs`, `tests/t_swap_safety.mjs` e `tests/t_invite_ui.cjs` (ver `docs/SECURITY.pt.md`).
+- **Segurança da sincronização:** registos assinados por uma chave substituída só são aceites se coincidirem com o hash registado na substituição; um telemóvel nunca publica o seu registo enquanto não o conseguir ler por inteiro; as alterações a entradas de um membro cujo registo foi ignorado não são descartadas; as chaves de nível existentes chegam aos membros novos na mesma passagem; um ficheiro da lista de membros de uma época anterior que não leve à nossa lista nunca é sobrescrito.
+- **Lembretes no Início:** «Alerta no Início» (no próprio dia, 1, 2, 3, 7, 14 ou 30 dias antes) com as mesmas regras de ocultar e por pessoa dos outros alertas; as notificações do telemóvel usam a mesma antecedência.
+- **Tablets:** a partir de 700 px de largura, uma coluna centrada (≤ 980 px), mosaicos em tantas colunas quantas couberem, barra inferior maior (`tests/t_tablet.cjs`).
+- **Fluxo de trabalho:** `docs/roadmap.json` → checklist e backlog (`tools/roadmap.cjs`, `--brief`, `--check`); `tools/i18n_add.py`; `docs/WORKFLOW.pt.md`. `tests/t_overrides.cjs` também falha com uma função declarada duas vezes (encontrou `alGo` declarada em dois módulos).
+- Os nomes dos papéis na lista de membros (gestor, membro, só leitura) apareciam sem tradução no ecrã de membros; corrigido em todos os idiomas.

@@ -1,0 +1,321 @@
+# SmollSpenda – Anleitung und Hilfe
+
+Automatisch aus dem Hilfe-Bereich der App (`FAQ`) erzeugt. Wird mit jeder Version aktualisiert: Jede neue Funktion erscheint hier und in der Hilfe.
+
+## Umsätze
+
+**Wie erfasse ich eine Ausgabe?**
+Tippe unter Umsätze auf Ausgabe und fülle Tag, Beschreibung, Betrag und Kategorie aus. Der Rest (aufteilen, wie ich bezahlt habe, Kredit…) steckt in optionalen Schaltflächen darunter.
+
+**Wofür sind die optionalen Schaltflächen?**
+Jede öffnet nur dann einen Bereich, wenn du ihn brauchst: auf Kategorien aufteilen, Zahlungsart, Vorratsartikel, Tags, Kredit, gemeinsamer Kauf, Einkommensteuer, Garantie, Fahrzeug und Kassenbon.
+
+**Wie finde ich schnell eine Rubrik?**
+Beim Erfassen einer Ausgabe tippe im Suchfeld neben der Rubrik: Die Liste springt zum ersten Treffer, ohne auf Akzente oder Großschreibung zu achten.
+
+## Kategorien
+
+**Warum sehe ich nicht alle Kategorien?**
+Kategorien schalten sich von selbst ein, wenn sie Werte erhalten, und aus, wenn sie auf null fallen. Ausgeschaltete stehen am Ende der Auswahl unter „Weitere Kategorien“. In den Einstellungen kannst du eine erzwungen ein- oder ausschalten und ihre Beschreibung bearbeiten.
+
+**Kann ich eigene Kategorien erstellen?**
+Ja, unter Einstellungen → Kategorien → Eigene Kategorie erstellen. Gib ihr eine Gruppe, einen Namen und eine Beschreibung.
+
+## Kassenbons
+
+**Wie lese ich einen Kassenbon?**
+Nutze Kassenbon lesen mit Foto oder PDF, oder füge den Text ein. Bestätige Kategorien und Artikel vor dem Speichern. Im Kassenbon-Labor kannst du testen, korrigieren und der App etwas beibringen.
+
+**Warum ist ein Kassenbon fehlgeschlagen?**
+Probiere ein PDF statt eines Fotos oder füge den Text ein. Wenn die Summe der Zeilen nicht mit der Gesamtsumme übereinstimmt, korrigiere sie im Labor und tippe auf Korrekturen speichern.
+
+**Wie schlägt die App die Rubrik jedes Artikels vor?**
+Zuerst nach dem, was sie schon aus dem Vorrat und aus deinen Korrekturen weiß. Kennt sie den Artikel nicht, nutzt sie gängige Wörter (Reis, Schwein, Banane, Spülmittel…). Was zweifelhaft bleibt, kommt geteilt als Vorschlag: bestätigen und korrigieren, und die App lernt.
+
+**Wie funktioniert das Auslesen von Kassenbons auf jeder KI-Stufe?**
+PDF mit Text: wird ohne KI direkt auf dem Handy gelesen, mit den Regeln des jeweiligen Geschäfts. Foto: braucht eine KI, die Bilder liest. OldSchool: nur PDF mit Text oder eingefügter Text. KI Lite: dein kostenloses Konto (z. B. Gemini) oder, innerhalb von claude.ai, dein Claude-Konto. KI+: jedes Konto, bezahlt oder kostenlos. Der Haushalt kann die Stufe unter „Was der Haushalt Erlaubt“ begrenzen.
+
+## Kredite und Karten
+
+**Was ist ein Kredit-Tag?**
+Ein Kredit ist keine Kategorie: Er ist ein Tag an einer Ausgabe. Die Rate bleibt in der Kategorie des Gegenstands und die Zinsen unter Zinsen & Gebühren.
+
+**Wo gebe ich Sollzins, Effektivzins oder 0 % Zinsen an?**
+Beim Kredit (Planung → Kredite) und bei Karten und Kreditplattformen (Konten → Kredit und temporäre Karten).
+
+**Was ist das Guthaben einer Kundenkarte?**
+Das ist, was du durch Einkäufe ansammelst. Es kann unbefristet sein oder ein Ablaufdatum haben; die App warnt dich vor dem Verfall.
+
+## Vorrat
+
+**Wie funktionieren die Mindestbestände?**
+Jedes Produkt hat einen Mindestbestand. Fällt er darunter, erscheint er in den Hinweisen und wird für die Einkaufsliste vorgeschlagen.
+
+## Listen
+
+**Wie teile ich eine Liste?**
+Unter Einstellungen → Teilen. Du kannst nur Lesezugriff geben oder auch Abhaken und Hinzufügen erlauben, mit Code und Frist.
+
+**Was bedeutet der Stern ★ bei Listenartikeln?**
+Markiert einen Artikel als unverzichtbar. Solange er nicht gekauft ist, erscheint er in den Hinweisen, in Rot, für alle mit Zugriff auf die Listen.
+
+**Welche Artikel sind standardmäßig unverzichtbar?**
+Die Alltagsartikel (Wasser, Milch, Brot, Eier, Reis, Nudeln, Olivenöl, Toilettenpapier, Windeln, Reinigungsmittel, Hygiene, Medikamente, Kaffee, Butter…) haben schon ★, ohne dass du sie markieren musst. Tippe auf ★, um sie bei einem anderen Artikel aus- oder einzuschalten. Solange sie noch zu kaufen sind, lösen sie einen Hinweis aus.
+
+**Wie funktionieren mehrere Einkaufslisten?**
+Bei nur einer Liste öffnet der Bildschirm Listen sie sofort. Bei mehreren erscheint zuerst eine Auswahl: Wähle eine, sie bleibt geöffnet. Zum Wechseln nutze „Liste Wechseln“. Der Zurück-Pfeil führt immer direkt ins Hauptmenü, ohne über die Auswahl.
+
+**Welche Listenarten gibt es?**
+Einkauf (speist Hinweise und Vorrat), Später (Ideen), Checkliste (Aufgaben oder Reisegepäck: berührt nie Vorrat oder Hinweise) und Spende (ein Vorratsartikel wird beim Abhaken ohne Verderb ausgebucht; Noch-zu-Kaufendes wird nur abgehakt).
+
+## Zehnt
+
+**Wie wird der Zehnt berechnet?**
+Auf Einnahmen, die als „zählt für den Zehnten“ markiert sind. Erstattungen, Zinsen und Anpassungen zählen nicht.
+
+**Wie richte ich den Zehnten ein?**
+In den Einstellungen auf der Karte „Zehnter“: Prozentsatz wählen (10, 11, 15, 20 % oder eigener Wert), Rundung (keine, nächste 0,10, aufwärts auf 0,50 oder auf 1 €) und den üblichen Abgabetag. Der Zehnte kann in Teilen an verschiedenen Tagen abgegeben werden; der Rest bleibt offen. „Zehnten Ausblenden“ entfernt nach einer Warnung alle Verweise in der App; du kannst ihn jederzeit ohne Datenverlust wieder einblenden.
+
+## Haushalt und Personen
+
+**Welche Rollen gibt es?**
+Administrator (alles), Manager (fast alles; Löschen von Einträgen anderer braucht eine Genehmigung), Mitglied (sieht und ergänzt), Junior (nur nicht Sensibles, mit der Option, Artikel hinzuzufügen) und Nur Lesen.
+
+**Was passiert, wenn zwei Handys dieselbe Ausgabe bearbeiten?**
+Die App führt die Änderungen zusammen. Verschiedene Ausgaben werden nach Datum und Uhrzeit eingeordnet; eine scheinbar doppelte Ausgabe löst bei beiden eine Warnung aus, und wer mehr Rechte hat, entscheidet.
+
+## Daten
+
+**Wie mache ich ein Backup?**
+Unter Einstellungen → Daten: eine signierte Datei exportieren oder einen Snapshot speichern. Vor dem Wiederherstellen prüft die App, ob die Datei vom selben Haushalt stammt.
+
+**Verlassen meine Daten das Handy?**
+Sie gehen nur an das Ziel, das du wählst (dein eigener Server oder deine Cloud). KI wird nur aufgerufen, wenn du sie einschaltest, mit deinen eigenen Konten.
+
+**Warum ändern sich die Beispielgeschäfte, -produkte und -rezepte mit der Sprache?**
+Beim ersten Start erstellt die App Beispieldaten für das Land deiner Sprache (Portugal, USA, Spanien, Frankreich, Deutschland, Italien, Ukraine, Russland oder Niederlande): Geschäfte, Vorratsprodukte mit lokalen Packungsgrößen, eine Einkaufsliste und Rezepte. Es sind nur Beispiele: Bearbeite oder lösche sie nach Belieben. Ein späterer Sprachwechsel schreibt deine Daten nicht um, aber die Rezeptvorschläge wechseln zu den Gerichten des neuen Landes.
+
+**Was passiert, wenn etwas schiefgeht?**
+Die App scheitert nie stillschweigend: Sie warnt dich unten am Bildschirm und protokolliert den Fehler unter Hilfe → Protokollierte Fehler. Wenn du einen Wert eingibst, der keine Zahl ist, springt sie auf den zuletzt akzeptierten Wert zurück. Wenn ein Bildschirm einen Fehler hat, geht sie zurück zum Start; wenn die letzte Änderung das Öffnen der App verhindert, wird sie rückgängig gemacht. Wenn die Gerätedaten beschädigt sind, stelle die automatische Kopie des Tages wieder her (3 werden aufbewahrt) und bewahre das Original separat auf.
+
+**Wie übertrage ich meine Daten auf ein anderes Handy oder in die installierte App?**
+Unter Einstellungen → Backups und Wiederherstellung speichert „Backup exportieren (JSON)“ alles (mit dem Excel-Verlauf). Auf dem anderen Gerät „Backup Wiederherstellen“ mit dieser Datei: In der installierten App liegt sie unter Dokumente/SmollSpenda und du kannst sie teilen. Schalte danach die Synchronisierung ein und lade die Familie ein.
+
+## Verkehr
+
+**Wie verfolge ich den Kraftstoff (Preis, Verbrauch und Prognose)?**
+Öffne beim Erfassen einer Tankung „Mehr → ⛽ Kraftstoff“ und gib die Liter an (bei einem gelesenen Kassenbon füllt die App sie selbst aus). Wenn du auch die Kilometer vom Tacho angibst, berechnet die App den Verbrauch in L/100 km. Unter Verträge & Fristen → Fahrzeuge siehst du den Preis pro Liter jeder Tankung, den Durchschnitt, den Verbrauch, die Kosten pro 100 km und, ab 3 Monaten Daten, die Prognose der monatlichen Ausgaben. Bei mehreren Fahrzeugen wählst du bei jeder Tankung das Fahrzeug.
+
+## Finanzen & Steuern
+
+**Wie funktionieren die Jahre? Läuft die App nach 2026 weiter?**
+Ja, ohne Grenze: Jeder neue Monat erscheint von selbst, auch beim Jahreswechsel, und die Monatsauswahlen sind nach Jahr gruppiert. Nichts von dem, was du erfasst hast, wandert an einen anderen Ort.
+
+**Welche Durchschnitte zeigt die App und wie vergleiche ich Jahre?**
+Unter Finanzen: „12-Monats-Durchschnitt“ nutzt die letzten 12 Monate mit Daten (leere Monate werden ignoriert); „Durchschnitt 2027“ nutzt nur die Monate des laufenden Jahres; frühere Jahre haben ihren eigenen Durchschnitt. Unter „Vergleichen“ zeigen „2027 vs. 12 Monate“ und „2027 vs. 2026“ (gleiche Monate) pro Kategorie, wie viel mehr du jetzt ausgibst (roter Balken, rechts) oder weniger (grün, links): nützlich, um die Wirkung von Steuern, Einkommensteuer-Einbehalten, Preisen und Gehältern zu Jahresbeginn zu sehen. Die „Monatliche Entwicklung“ zeigt die Ausgaben Monat für Monat, mit dem laufenden Jahr hervorgehoben.
+
+**Welches Jahr zeigt die Einkommensteuer an?**
+Rechnungen mit Steuernummer werden nach Steuerjahr gruppiert. Bis Juni zeigt die App zuerst das Vorjahr (das der Abgabe der Steuererklärung); du kannst im Auswahlfeld ein anderes Jahr wählen.
+
+## Synchronisierung
+
+**Was synchronisiert das Konto eines Teenagers oder Kindes?**
+Alles, was er tut, wird auf seinem eigenen Telefon gespeichert und wie bei jedem Mitglied synchronisiert. Mit der Rolle Listen (üblich für Kinder und Teenager) sieht er die gemeinsamen Listen und kann Artikel und Produkte hinzufügen und abhaken; neue Listen, Ausgaben und Haushaltseinstellungen werden abgelehnt: Es erscheint ein Hinweis und die Änderung wird auf diesem Telefon rückgängig gemacht. Mit der Rolle Mitglied kann er auch Listen anlegen und eigene Ausgaben erfassen, die Erwachsene sehen. Haushaltseinstellungen ändern nur Erwachsene. Darstellung, Sprache, Land und Währung bleiben auf jedem Telefon.
+
+**Verbraucht die Synchronisierung viel Datenvolumen oder Akku?**
+Sehr wenig. Es wird nur gesendet, was sich geändert hat (ein Eintrag, eine Buchung, eine Einstellung), und beim Prüfen wird nur die Datei von jemandem geladen, der tatsächlich etwas geändert hat: Hat sich nichts geändert, wird nichts geladen. Geprüft wird nur bei geöffneter App und Verbindung; finden mehrere Prüfungen hintereinander nichts Neues, wird der Abstand größer (bis zum 6-Fachen des gewählten) und kehrt zurück, wenn Sie etwas ändern, zur App zurückkehren oder das Netz wieder da ist. „Jetzt synchronisieren“ liest immer alles.
+
+**Kann ich an mehreren Orten speichern und die Reihenfolge wählen?**
+Ja. Unter Einstellungen → Daten → Synchronisierungsziele hat jede Position (1., 2.…) eine Liste, in der du den Typ wählst; beim Auswählen öffnet sich die Konfiguration mit „Speichern“ und „Testen“. Mit den Pfeilen änderst du die Reihenfolge. Die App schreibt in alle, eins nach dem anderen.
+
+**Was passiert, wenn ein Ziel ausfällt?**
+Die App hält nicht an: Sie schreibt in die anderen, vermerkt dieses als ausstehend und versucht es selbst erneut (standardmäßig nach 2 Min., dann 4, 8… bis zur gewählten Obergrenze). Kehrt es zurück, bekommt es alles Fehlende. Antwortet keines, siehst du eine Warnung und die Daten bleiben sicher auf dem Handy.
+
+**Wann erhalte ich Synchronisierungshinweise?**
+Wenn aktualisierte Daten seit mehr als 1 Stunde auf das Senden warten, erscheint auf dem Hauptbildschirm „Seit … nicht synchronisiert“ mit Datum und Uhrzeit der letzten Synchronisierung. Bleibt ein Ziel mehr als 24 Stunden nicht erreichbar, erhältst du eine eigene Meldung. Ein Tippen auf „Jetzt Versuchen“ erzwingt einen neuen Versuch.
+
+**Welche Zieltypen kann ich nutzen und welche sind sicher?**
+Nextcloud/ownCloud, pCloud, Koofr, Hetzner Storage Box, NAS (Synology/QNAP), dein VPS oder Server (WebDAV mit HTTPS), S3-kompatibel (Backblaze B2, Cloudflare R2, MinIO, AWS…), Google Drive, OneDrive und Dropbox. Alles, was das Handy verlässt, wird mit dem Haushaltsschlüssel verschlüsselt, der Anbieter kann deine Daten also nicht lesen. Es werden nur https://-Adressen akzeptiert (http:// nur im lokalen Netzwerk). Nutze einen Benutzer oder Schlüssel nur für den Haushalt.
+
+**Wie verbinde ich pCloud?**
+Wähle pCloud an einer Position, die Region (Europa oder USA, die deines Kontos), den Ordner (vorher in pCloud anlegen), E-Mail und Passwort des Kontos, tippe auf Speichern und dann auf Testen. Bei Zwei-Faktor-Bestätigung bittet pCloud dich, die Anmeldung per E-Mail zu bestätigen.
+
+**Wie nutze ich meinen VPS oder Server als Ziel?**
+Wähle VPS / Eigener Server (WebDAV mit HTTPS: Caddy, nginx, Apache, rclone serve webdav) oder S3-kompatibel (MinIO). Gib Adresse, Ordner, Benutzer und Passwort (oder Schlüssel) an, speichere und teste. SFTP/SSH wird nicht unterstützt: Apps können es ohne Zwischenserver nicht nutzen.
+
+**Kann ich nur einen Teil der Daten sichern oder wiederherstellen?**
+Ja. Unter Einstellungen › Daten exportiert „Sicherung nach Abschnitt“ die gewählten Abschnitte (Listen, Vorrat, Ausgaben, Konten, Pläne, Mahlzeiten, Agenda, Fahrzeuge, Personen …) in eine Datei oder je Abschnitt eine Datei. Zum Wiederherstellen wählen Sie eine beliebige Sicherungs- oder Abschnittsdatei: Administratoren können Alles wiederherstellen oder nur die benötigten Abschnitte ankreuzen; Manager stellen Haushaltsabschnitte wieder her; Mitglieder mit der Rolle Listen können nicht wiederherstellen. Enthält die Datei mehrere Mitglieder, können Sie nur die Buchungen der angekreuzten zurückholen (nichts wird gelöscht). Rollen, Berechtigungen, Freigabelinks und Genehmigungen werden nie aus einer Datei wiederhergestellt. Eine Datei aus einem anderen Haushalt oder eine Wiederherstellung in einem synchronisierten Haushalt braucht Ihre Bestätigung; Sie können sie auch als getrennten Haushalt öffnen. Vor jeder Wiederherstellung bleibt eine Sicherheitskopie.
+
+**Wie sind meine Daten gegen Verlust geschützt?**
+Jede Änderung wird zuerst auf dem Telefon gespeichert, nichts hängt also vom Netzwerk ab. Eine beschädigte Datei wird aus den täglichen Kopien (3) oder der vor jedem Update erstellten Kopie wiederhergestellt. Die Synchronisierung führt nur zusammen und überschreibt nie, und „Letzten Abgleich Rückgängig Machen“ macht die letzte rückgängig; bei zwei oder mehr Zielen hält jedes den vollständigen Haushalt. Zusätzlich speichert die Android-App einmal täglich eine geprüfte Sicherungsdatei (7 rotierende Dateien in Dokumente/SmollSpenda/auto, die auch nach Deinstallation der App erhalten bleiben), und Einstellungen → Daten zeigt, was geschützt ist, und warnt, wenn nicht. Um gegen den Verlust des Telefons gewappnet zu sein, lassen Sie die Synchronisierung an oder kopieren Sie diese Dateien ab und zu an einen anderen Ort.
+
+**Wie nutze ich die App 100 % offline?**
+Aktiviere unter Einstellungen → Daten → Offline-Modus den Modus (bis du ihn ausschaltest, oder für 1 Stunde, 1 Tag oder 1 Woche). Synchronisierung, verknüpfte Konten, Online-KI und heruntergeladene Reader sind dann aus. Du wählst, ob die App auf neue Versionen hinweisen, sich selbst aktualisieren oder ganz stumm bleiben darf. Backups und der Austausch per Datei funktionieren weiter.
+
+**Wie führe ich Daten mehrerer Handys ohne Internet zusammen?**
+Unter Offline-Modus → Datenaustausch per Datei: Jeder tippt auf „Austauschdatei Erstellen“, gibt die Datei an die anderen weiter (Kabel, Karte, Nachricht) und alle tippen auf „Jetzt Zusammenführen“. Alles ist verschlüsselt, und die Berechtigungen gelten weiter.
+
+## Pläne
+
+**Wofür ist die Agenda da?**
+Die Agenda ist der Mahlzeitenkalender des Haushalts: Sie zeigt Tag für Tag und Mahlzeit für Mahlzeit (Frühstück, Mittagessen, Snack, Abendessen), was zum Kochen geplant ist, von 7 Tagen zurück bis 21 voraus. Sie speist sich aus Essensplänen, Diätplänen und von Hand im Vorrat eingeplanten Rezepten. Beim Einplanen landen fehlende Zutaten auf der Einkaufsliste; „Gekocht“ bucht vom Vorrat ab.
+
+**Wie funktioniert der allgemeine Kalender?**
+Zeigt Mahlzeiten, Verträge, Garantien, Fahrzeuge, Kredite, ablaufende Kartenguthaben, Fixkosten und deine Erinnerungen in einem einzigen Kalender. Du blätterst nach Monat und Jahr (« ‹ › »), filterst nach Typ und tippst auf einen Tag, um nur das dort Befindliche zu sehen. Nur Mahlzeiten und Erinnerungen werden gespeichert; der Rest wird sofort aus den vorhandenen Daten berechnet und braucht daher keinen Platz. _(in der App gibt es dazu ein Schema)_
+
+**Wie exportiere ich den Kalender in den Handy-Kalender?**
+Im Kalender unter „Exportieren und mit Kalendern Synchronisieren“: Wähle die Typen und lade eine einzelne .ics oder eine pro Typ herunter und öffne sie mit Google, Outlook oder Apple Kalender. Mit einem Haushaltsordner kannst du die Kalender veröffentlichen und sie sich selbst aktualisieren lassen. Die Dateien sind nicht verschlüsselt, daher erscheinen sie mit allgemeinen Titeln, sofern du die Details nicht einschaltest.
+
+**Kann eine Familienerinnerung bei den Hinweisen auf der Startseite erscheinen?**
+Ja. Tippe unter Planungen → Agenda auf Erinnerung (ein Arzttermin, ein Einkaufstag, ein Angebot…), wähle das Datum, optional Uhrzeit und Wiederholung, und unter «Hinweis auf der Startseite», wie viele Tage vorher er erscheinen soll (am Tag selbst, 1, 2, 3, 7, 14 oder 30 Tage). Ab dann bis zum Tag erscheint er bei den Hinweisen auf der Startseite, mit ✕ zum zeitweisen Ausblenden; jede Person kann die Erinnerungshinweise in ihren Hinweis-Einstellungen ausschalten. Erinnerungen werden wie andere Einträge mit dem Haushalt synchronisiert, und mit eingeschalteten Benachrichtigungen warnt dich das Handy am gewählten Tag.
+
+## Löschen und Zurücksetzen
+
+**Kann ich nur einen Teil der Daten löschen?**
+Ja. Unter Einstellungen → Daten Zurücksetzen und Löschen wählst du den Bereich (zum Beispiel nur den Vorrat, nur Diätpläne, nur Ausgaben). Jeder Bereich ist unabhängig und zeigt, was nicht mehr existiert und wo noch Kopien vorhanden sein können.
+
+**Was ist der Unterschied zwischen lokal löschen und den Haushalt löschen?**
+Lokal betrifft nur dieses Handy (nützlich, wenn ein Update schiefgeht). Haushaltsdaten werden für alle Mitglieder gelöscht, im Rahmen dessen, was die jeweilige Rolle erlaubt. Nur der Administrator kann den ganzen Haushalt löschen. _(in der App gibt es dazu ein Schema)_
+
+**Was ist erzwungenes Löschen?**
+Für Notfälle (verlorenes Handy, jemand hat den Haushalt verlassen). Der Administrator markiert das Ziel, und sobald jedes Handy synchronisiert, löscht es alles selbst, ohne zu fragen. Ausgeschaltete Handys löschen erst, wenn sie wieder online sind; exportierte Backups werden nicht gelöscht.
+
+**Wer kann was löschen?**
+Darstellung, Sperre und KI: alle, nur auf dem eigenen Handy. Haushaltsbereiche: Manager und Administrator. Personen, lokale Daten löschen und Haushalt löschen: nur der Administrator. Die App blendet aus, was deine Rolle nicht erlaubt, und lehnt es trotzdem ab.
+
+## Tags
+
+**Wie benenne ich einen Tag um oder lösche ihn?**
+Unter Einstellungen → Tags (Manager und Administrator). Umbenennen ändert den Namen in allen Einträgen und bei allen Mitgliedern. Löschen entfernt den Tag aus allen Einträgen; interne Codes werden nie wiederverwendet.
+
+## Geteilte Listen
+
+**Was passiert, wenn der andere Haushalt die Liste löscht?**
+Löscht der Haushalt, der die Liste angelegt hat, alles, wird der andere Haushalt bei der nächsten Synchronisierung benachrichtigt: Beim normalen Löschen bleibt die Liste nur bei ihm; beim erzwungenen wird sie entfernt. Der gemeinsame Ordner muss erreichbar sein.
+
+## Sicherheit
+
+**Wie entsperre ich die App? Und was, wenn ich ein Backup wiederherstelle?**
+Biometrie oder PIN, nur auf diesem Handy. Beim Wiederherstellen eines Backups oder Pakets wird die Sperre zurückgesetzt, damit niemand aus der eigenen App ausgesperrt wird. Die Authenticator-PIN (Administrator) ist etwas anderes: Sie bestätigt sensible Aktionen.
+
+**Ich habe mein Handy verloren. Was tun?**
+Unter Einstellungen → Synchronisierung → „Handy Verloren“. War es deins (und du bist Administrator): Stelle deine Identität auf dem neuen Handy mit Tresor und Wiederherstellungsschlüssel wieder her und tippe auf „Verlorenes Handy Sperren“. War es das eines anderen Mitglieds: Entferne es sofort (die Schlüssel werden erneuert) und lade es mit dem neuen Handy ein; wähle bei der Genehmigung «Handy von … Ersetzen»: der Verlauf bleibt erhalten. War es das des Eigentümers und gibt es keinen Tresor, nutzt der Erbe den Nachfolgeschlüssel. Keine Cloud nötig: Die Schritte reisen im signierten Haushaltsprotokoll und erreichen die anderen Handys bei der nächsten Synchronisierung oder per Austauschdatei.
+
+**Wie tritt jemand dem Haushalt bei, und warum ist das sicher?**
+1) Ein Administrator (oder ein Verwalter, für niedrigere Rollen) erstellt unter Einstellungen → Synchronisierung eine Einladung: einen Code und ein Passwort, über zwei verschiedene Kanäle zu senden. Sie gilt 48 Stunden und für eine Person und enthält nicht den Haushaltsschlüssel. 2) Auf dem neuen Handy beides einfügen: die App zeigt eine Anfrage und einen Sicherheitscode. 3) Der Administrator fügt die Anfrage ein, lässt sich den Sicherheitscode per Anruf oder persönlich vorlesen, bestätigt die Übereinstimmung und wählt die Rolle oder «Handy von … Ersetzen», wenn es ein verlorenes Handy ersetzt. 4) Der Administrator schickt den Willkommenscode zurück: nur dieses Handy kann ihn öffnen. Wer Code und Passwort abfängt, bekommt nichts Lesbares und kann nicht beitreten, ohne dass der Administrator den Sicherheitscode bestätigt. Der Willkommenscode gibt auch Zugang zum Haushaltsordner: die Einladung allein nie.
+
+**Was passiert mit den Schlüsseln, wenn jemand entfernt wird?**
+Beim Entfernen eines Mitglieds erneuert der Administrator die Haushaltsschlüssel (eine neue „Epoche"): Nur aktive Mitglieder erhalten den neuen Schlüssel. Die entfernte Person liest weiter, was sie schon hatte, aber nichts Neues. Ein Handy, das wochenlang nicht synchronisiert hat, holt bei der Rückkehr alle Epochen auf einmal nach.
+
+**Kann ich die Schlüssel erneuern, ohne jemanden zu entfernen?**
+Ja. Unter Einstellungen → Synchronisierung → „Haushaltsschlüssel Erneuern“ (nur Administrator). Nutze es, wenn du einen Schlüsselverlust vermutest. Zwei Administratoren und ein benannter Erbe sind ratsam, damit der Haushalt nicht von einem einzigen Handy abhängt.
+
+**Wer ist der Eigentümer des Haushalts und was bedeutet das?**
+Eigentümer ist, wer den Haushalt angelegt hat. Nur er legt Administratoren an, stuft sie herab oder entfernt sie, übergibt das Eigentum oder löscht den Haushalt in der Cloud. Kein von ihm beförderter Administrator kann ihn entfernen, herabstufen oder seinen Schlüssel ändern, und niemand befördert sich selbst. Ein Administrator kann nur zurücktreten, wenn bereits ein anderer synchronisiert hat.
+
+**Was, wenn der Eigentümer das Handy verliert oder nicht mehr handeln kann?**
+1) Mit Tresor und Wiederherstellungsschlüssel wird die Identität auf einem neuen Handy wiederhergestellt („Handy Verloren“). 2) Hat der Eigentümer einen Erben (einen Administrator) benannt und den Nachfolgeschlüssel aufbewahrt, gibt der Erbe diesen Schlüssel ein und wird Eigentümer, entfernt dann den alten und erneuert die Schlüssel. 3) Ohne beides verwalten die Administratoren den Haushalt weiter, aber niemand fügt Administratoren hinzu oder entfernt sie: Ein Administrator verlässt den Haushalt mit den Daten, legt einen neuen an und lädt alle ein.
+
+**Kann ich den Haushalt an jemand anderen übergeben?**
+Ja. Unter Einstellungen → Synchronisierung → „Eigentum am Haushalt“ → „Eigentum Übergeben“, an einen Administrator, der bereits synchronisiert hat. Du bleibst Administrator, aber ein gewöhnlicher.
+
+**Muss ich eine Sperre oder einen Code verwenden?**
+Nein. Die App-Sperre (Biometrie oder PIN) und der Code für Admin-Aktionen sind für alle optional, auch für Administratoren. Ohne sie warnt die App vor den Risiken (wer das entsperrte Handy nimmt, sieht und ändert alles) und lässt dich auf eigenes Risiko weitermachen. Du kannst beides jederzeit in den Einstellungen aktivieren.
+
+## Diagnose
+
+**Etwas funktioniert nicht. Wie sende ich die Details, damit es behoben werden kann?**
+Am Ende dieser Hilfe steht Diagnose. Tippe auf Bericht Kopieren und füge ihn in eine Nachricht ein, oder auf Datei Speichern, um ihn als Anhang zu senden. Der Bericht enthält Version, Gerät, belegten Speicher, Start- und Sync-Status und die letzten Fehler. Er enthält keine Passwörter, Schlüssel, PINs, Namen, Beträge oder Adressen und kann daher bedenkenlos geteilt werden. Lies ihn vor dem Senden, wenn du möchtest.
+
+## Echter Saldo
+
+**Wie wird der echte Saldo berechnet?**
+Bank + Bargeld (Euro, und Dollar, wenn du den Kurs angibst) + das, was diesen Monat noch eingeht. Der Aufbewahrungsort des Bargelds dient nur dazu, zu zählen, wo das Geld liegt. _(in der App gibt es dazu ein Schema)_
+
+## Backups und Wiederherstellung
+
+**Wo sind Backups und Wiederherstellung?**
+Unter Einstellungen → Backups und Wiederherstellung: Backups, automatische Kopien, Export und Wiederherstellungspaket, alles an einem Ort. Daten löschen löscht bereits exportierte Backups nicht.
+
+## Konten und Karten
+
+**Wie erfasse ich eine Geschenkkarte mit Ablauf?**
+In Konten → Geschenkkarten und Ablauf → „Neue Geschenkkarte“: Geschäft, Betrag, Frist und wer sie geschenkt hat. Das Guthaben geht auf die Karte dieses Geschäfts und der Ablauf erscheint im Kalender und in den Hinweisen.
+
+## Hinweise und Prüfung
+
+**Was macht der ⚠-Zähler in der oberen Ecke?**
+Er zeigt, wie viele Hinweise du hast. Ein Tipp öffnet Prüfung und Hinweise: verfallende Guthaben, Vorrat unter dem Minimum, Prüfanfragen und noch nicht gekaufte unverzichtbare Artikel. Jeden Hinweis kannst du eine Weile ausblenden.
+
+**Wie bitte ich jemanden, einen Eintrag zu prüfen?**
+Öffne im Eintrag „Mehr“ und wähle „Prüfung Anfragen“, dann schreibe, was du nicht weißt (zum Beispiel „Ich kenne die Rubrik nicht“). Wer Zugriff auf die Finanzen hat, sieht die Anfrage in den Hinweisen und unter Prüfung, öffnet sie, korrigiert und markiert „Erledigt“.
+
+## Käufe und Schulden
+
+**Ich habe etwas für jemand anderen gekauft. Wie wird das erfasst?**
+Aktiviere im Eintrag „Gemeinsamer Kauf oder für jemand anderen gemacht“, schreibe, wer es ist, und tippe auf „Summe der 1. Person“. Von deinem Konto geht der volle Betrag ab, aber in den Rubriken bleibt nur dein Anteil (null, wenn alles ihm/ihr gehört). Die Schuld erscheint unter „Uns Geschuldet“.
+
+**Und wenn man mir nur einen Teil zahlt, oder zu viel?**
+Teilzahlung: Der Rest bleibt offen, bis du ihn erhältst oder auf „Rest Übernehmen“ tippst, wodurch er zu deinen Kosten in der Rubrik des Kaufs wird. Zu viel: Es erscheint „Guthaben“, es wird vom nächsten Kauf dieser Person abgezogen, oder du tippst auf „Zurückzahlen“.
+
+## Sparen
+
+**Ich habe schon Erspartes. Wie verknüpfe ich es mit einem Plan mit Ziel?**
+Tippe unter Konten & Karten bei der Spardose auf „Plan Erstellen“. Der Plan öffnet sich bereits mit diesem Konto verknüpft: Du gibst Ziel und Frist an (der Monatsbetrag ist optional). Was schon dort liegt, zählt sofort für das Ziel.
+
+**Kann ich einen Plan anhalten, ohne das Gesparte zu verlieren?**
+Ja: „Anhalten“ stoppt die monatliche Überweisung, aber Konto und Betrag bleiben, wie sie sind. „Fortsetzen“ macht ab dem aktuellen Betrag weiter, ohne die angehaltenen Monate als Rückstand zu zählen. „Plan Abbrechen“ schließt den Plan und fragt, wohin das Geld geht.
+
+**Wie schlägt die App ohne KI vor, wo gespart werden kann?**
+Unter Einsparungen (Startbildschirm → 💡-Karte) nutzt die App nur Berechnungen auf deinem Handy, über die letzten 12 vollständigen Monate: gestiegene Kategorien (verglichen mit demselben Zeitraum im Vorjahr oder dem früheren Durchschnitt), Obergrenzen für die größten flexiblen Ausgaben, Verträge, die sich zu vergleichen lohnen (Energie, Telekommunikation, Versicherungen, Bank), Abos und Doppelungen, günstigste Tankstelle, Verschwendung im Vorrat, Ernährungsziel und Protein-Tausch. Jede Maßnahme zeigt die geschätzte Einsparung pro Monat und pro Jahr.
+
+**Was sind notwendige, flexible und geschützte Kategorien?**
+Die App stuft jede Kategorie nach Stichwörtern ein, und du kannst das unter Einsparungen → Notwendig, Flexibel oder Geschützt korrigieren. Nur flexible erhalten Kürzungsvorschläge; notwendige (Miete, Wasser, Strom, Gesundheit, Supermarkt…) erhalten nur Vorschläge zum Preis- oder Anbietervergleich; geschützte (Zehnten, Opfergaben, Missionen) werden nie angetastet. Wir speichern nur deine Korrekturen.
+
+**Wie funktioniert der Protein-Tausch?**
+Anhand der Artikel von Kassenbons (die App liest sie oder du fügst den Text ein) berechnet sie, wie viel du pro Monat für rotes Fleisch, Schwein, Geflügel, Wurst, Fisch, Fischkonserven, Eier und Hülsenfrüchte ausgibst und was 100 g Protein jeweils kosten. Sie schlägt vor, einen Teil (25 %, oder 35 %, wenn du „Mehr Sparen“ wählst) durch eine günstigere Quelle mit demselben Protein zu ersetzen, und zeigt Kilo und Euro. Sie kann die Artikel auf die Einkaufsliste setzen. Sie berücksichtigt deine Ernährungspriorität und aktive Diäten. Ohne gelesene Kassenbons nutzt sie ungefähre Referenzpreise, gekennzeichnet als „Ref.“.
+
+**Wie lege ich Ziele fest und sehe das Ergebnis der Maßnahmen?**
+Unter Einsparungen → Ziele legst du fest, wie viel du pro Monat sparen willst und/oder das Lebensmittelbudget sowie die Ernährungspriorität (ausgleichen, mehr sparen oder gesünder essen). Wenn du auf „Ich Setze Es Um“ (oder „Obergrenze Festlegen“) tippst, speichert die App den Durchschnitt dieses Monats und zeigt in den Folgemonaten, wie viel du wirklich sparst, unter Umgesetzte Maßnahmen.
+
+**Wie nutze ich KI für Spartipps und was wird an sie gesendet?**
+Sie ist optional und startet ausgeschaltet. Ein Administrator aktiviert sie unter Einstellungen → Künstliche Intelligenz → Was SmollSpenda Erlaubt (Spar-Coach), die Person braucht die Berechtigungen „KI verwenden“ und „Umsätze und Finanzen“, und das Gerät braucht ein KI-Konto (Stufe Lite oder KI+). Du wählst die Genauigkeit (Basis, Detailliert, Maximum nur bei KI+) und kannst vor der Anfrage genau sehen, was gesendet wird: nur aggregierte Zahlen und Namen von Kategorien, Abos und Artikeln, nie Namen von Personen, Steuernummern, IBANs oder Notizen. Die KI kann um weitere Daten bitten: Du antwortest, und die Antwort fließt in die nächste Analyse ein.
+
+**Welche Daten verbessern die Vorschläge?**
+Mehr Monate an Umsätzen (mit 12 vergleicht sie mit demselben Zeitraum im Vorjahr), Supermarkt-Kassenbons mit gelesenen Artikeln, Liter bei den Tankungen, in Verträgen verfolgte Abos, ein festgelegtes Ziel und gut eingestufte Kategorien. Der Abschnitt „Für Vollständigere Vorschläge“ sagt, was jeweils fehlt.
+
+## Updates
+
+**Wie aktualisiere ich die App ohne Internetverbindung?**
+Lade die neue Datei (.apk) anderswo herunter, kopiere sie aufs Handy und wähle sie unter Offline-Modus → App Manuell Aktualisieren. Die App vergleicht die Versionen, sagt dir, ob du darüber installieren kannst oder ein Backup mit Wiederherstellung machen solltest, und öffnet den Android-Installer. Deine Daten bleiben.
+
+**Kann ich ein Update einfach darüber installieren, oder muss ich ein Backup anlegen und wiederherstellen?**
+Unter Einstellungen → Daten → Hinweise zur Kompatibilität siehst du die Tabelle. In der Regel installiert man darüber; nur wenn deine Version sehr alt ist oder du mehrere Hauptversionen überspringst, ist Backup und Wiederherstellung besser. In jedem Fall wandelt die App alte Daten selbst in die neue Architektur um und legt vorher eine Sicherungskopie an.
+
+## Erste Schritte
+
+**Gibt es einen Einrichtungsassistenten für den ersten Start?**
+Ja. Bei einer Neuinstallation öffnet die App einen kurzen Assistenten: Sprache und Währung, Beispiele oder leer starten, dein Name und die anderen Personen im Haushalt, wo die Daten liegen (nur auf dem Handy, synchronisiert oder 100 % offline), ein erster Schritt und eine kurze Einführung. Du kannst ihn überspringen und jederzeit unter Hilfe → Einrichtungsassistent erneut ansehen. Schließt sich die App mittendrin, öffnet sich der Assistent erneut, bis du ihn beendest oder überspringst.
+
+## Darstellung
+
+**Wie ändere ich das App-Symbol? Kann ich Designs und Symbole mischen?**
+Unter Einstellungen → Darstellung findest du am Ende der Designliste „App-Symbol“. Aktiviere „Symbol mit dem Design Wechseln“, damit das Symbol dem Design folgt, oder deaktiviere es und wähle ein beliebiges Symbol aus der Liste (Mix and Match: zum Beispiel das Cyberpunk-Design mit dem Basis-Symbol). Jedes Symbol gibt es hell und dunkel: Unter „Version“ nutzt Automatisch das helle im hellen Modus und das dunkle im dunklen und im OLED-Modus (oder erzwingt eines davon). Die Vorschau zeigt die App und den Startbildschirm. Unter Android ändert sich das Symbol auf dem Startbildschirm wirklich; auf dem iPhone und in der Web-Version nur in der App und im Browser-Tab. Das ist eine Einstellung dieses Handys. _(in der App gibt es dazu ein Schema)_
+
+**Kann ich Belege in einer anderen Sprache lesen?**
+Ja. Das lokale Lesen erkennt Belege auf Portugiesisch, Englisch, Spanisch, Französisch, Deutsch, Italienisch, Niederländisch, Ukrainisch und Russisch, egal in welcher Sprache die App läuft. Bei einer anderen Sprache (Chinesisch, Hindi, Arabisch, Polnisch, Türkisch…) erkennt die App sie am Text, warnt dich und lässt dich die Sprache bestätigen; mit eingeschalteter KI liest sie den Beleg in jeder Sprache. Ein Foto ohne KI wird nicht als Text gelesen: nur PDF oder eingefügter Text.
+
+**Wie bringe ich der App Wörter aus einer anderen Sprache bei?**
+Wähle beim Lesen eines Belegs die Kategorie einer Zeile: Die App merkt sich das aussagekräftigste Wort dieser Zeile für die Sprache des Belegs und erkennt es beim nächsten Mal. Unter Einstellungen → Darstellung → „Belegwörter“ siehst du Wörter pro Sprache, fügst sie hinzu oder entfernst sie. Deine Wörter haben Vorrang vor den eingebauten und werden mit dem Haushalt geteilt.
+
+**In welchen Sprachen gibt es die App und wie wechsle ich?**
+Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский und Nederlands. Beim ersten Start verwendet die App die Sprache des Telefons; ist sie nicht dabei, nimmt sie Englisch. Ändern: Darstellung → Sprache. Die App lädt neu, deine Daten bleiben. Bereits gespeicherte Namen (Rubriken, Listen, Artikel) werden nicht übersetzt: sie gehören dir.
+
+**Was passiert mit meinen Daten und Plänen, wenn ich die Sprache ändere?**
+Nichts geht verloren: Es ändert sich nur die Sprache der Anzeige. Was du eingegeben hast (Namen von Listen, Produkten, Plänen, Konten, Notizen), bleibt genau so, wie du es geschrieben hast. Die mitgelieferten Namen (Kategorien, Rezepte, Zutaten, Essenszeiten) und die erzeugten Texte, etwa „Plan: Urlaub“ bei automatischen Überweisungen oder der Standardname eines Essens- oder Diätplans, erscheinen in der neuen Sprache. Bereits gebuchte Einträge sind Historie und werden nicht umgeschrieben. Beträge, Daten und Währung ändern sich nicht, nur ihre Darstellung. Zu Hause kann jede Person auf ihrem Handy ihre eigene Sprache nutzen: Niemand ändert oder übersetzt die Daten einer anderen.
+
+**Wie ändere ich das Land für Rezepte und KI?**
+Unter Einstellungen → Darstellung → Land. Standardmäßig folgt es der Sprache (Englisch → USA, Portugiesisch → Portugal usw.). Wähle das Land, in dem du lebst: Die App lädt neu und deine Daten bleiben unberührt. Du kannst auch zu „Automatisch“ zurückkehren.
+
+**Wie ändere ich die Währung (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
+Unter Darstellung → Währung (oder im Einrichtungsassistenten). Es ändert nur Symbol und Format; Werte werden nicht umgerechnet. Die Wahl gilt für dieses Handy.
