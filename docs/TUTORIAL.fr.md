@@ -152,6 +152,16 @@ Dans Réglages → Données → Mode Hors Ligne, activez le mode (jusqu'à ce qu
 **Comment fusionner les données de plusieurs téléphones sans internet ?**
 Dans Mode Hors Ligne → Échange de Données par Fichier : chacun appuie sur « Créer le Fichier d'Échange », transmet le fichier aux autres (câble, carte, message) et tous appuient sur « Fusionner Maintenant ». Tout est chiffré et les permissions restent valables.
 
+## Réglages
+
+**Où se trouve chaque réglage ?**
+Les réglages sont regroupés selon ce que vous voulez faire, et les boutons du haut mènent à chaque groupe. Foyer et Personnes : nom du foyer, personnes, membres, invitations, propriété du foyer, véhicules et partage. Apparence et Alertes : langue, thème, taille du texte et alertes app fermée. Catégories et Règles : catégories, étiquettes, dîme, IRS, épargne et automatismes. Fonctions Intelligentes : IA, reçus et photos. Sécurité et Accès : verrouillage de l’appli, confirmation des actions d’administrateur et qui voit les finances. Synchronisation et Appareils : destinations, synchroniser maintenant, mode hors ligne et échange de données par fichier. Ce Téléphone et Récupération : créer ou rejoindre un foyer, coffre de récupération et téléphone perdu. Données et Sauvegardes : état des copies, restauration, export et sauvegarde par section. Avancé : mises à jour, historique et suppression des données.
+
+## Dépense
+
+**Comment enregistrer un pourboire ?**
+Sur une dépense de restaurant, coiffeur ou barbier, bien-être, garage ou taxi, touchez Pourboire et saisissez le montant donné (déjà inclus dans le total payé). Ce montant compte dans Générosité et le reste reste dans la catégorie de la dépense.
+
 ## Plans
 
 **À quoi sert l'Agenda ?**

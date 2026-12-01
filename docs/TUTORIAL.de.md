@@ -155,6 +155,16 @@ Aktiviere unter Einstellungen → Daten → Offline-Modus den Modus (bis du ihn 
 **Wie führe ich Daten mehrerer Handys ohne Internet zusammen?**
 Unter Offline-Modus → Datenaustausch per Datei: Jeder tippt auf „Austauschdatei Erstellen“, gibt die Datei an die anderen weiter (Kabel, Karte, Nachricht) und alle tippen auf „Jetzt Zusammenführen“. Alles ist verschlüsselt, und die Berechtigungen gelten weiter.
 
+## Einstellungen
+
+**Wo finde ich welche Einstellung?**
+Die Einstellungen sind danach gruppiert, was Sie tun möchten, und die Schaltflächen oben springen zu jeder Gruppe. Haushalt und Personen: Haushaltsname, Personen, Mitglieder, Einladungen, Haushaltseigentum, Fahrzeuge und Freigaben. Darstellung und Hinweise: Sprache, Design, Textgröße und Hinweise bei geschlossener App. Kategorien und Regeln: Kategorien, Tags, Zehnt, IRS, Sparziele und Automatiken. Intelligente Funktionen: KI, Belege und Fotos. Sicherheit und Zugriff: App-Sperre, Bestätigung von Admin-Aktionen und wer die Finanzen sieht. Synchronisierung und Geräte: Ziele, jetzt synchronisieren, Offline-Modus und Datenaustausch per Datei. Dieses Telefon und Wiederherstellung: Haushalt erstellen oder beitreten, Wiederherstellungstresor und verlorenes Telefon. Daten und Sicherungen: Zustand der Kopien, Wiederherstellung, Export und Sicherung nach Bereich. Erweitert: Updates, Verlauf und Daten löschen.
+
+## Ausgabe
+
+**Wie erfasse ich ein Trinkgeld?**
+Tippen Sie bei einer Ausgabe für Restaurant, Friseur oder Barbier, Wellness, Werkstatt oder Taxi auf Trinkgeld und geben Sie den gegebenen Betrag ein (bereits im gezahlten Gesamtbetrag enthalten). Dieser Betrag zählt zu Großzügigkeit, der Rest bleibt in der Kategorie der Ausgabe.
+
 ## Pläne
 
 **Wofür ist die Agenda da?**

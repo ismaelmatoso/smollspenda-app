@@ -155,6 +155,16 @@ In Impostazioni → Dati → Modalità Offline, attiva la modalità (finché non
 **Come unisco i dati di più telefoni senza internet?**
 In Modalità Offline → Scambio Dati tramite File: ognuno tocca “Crea File di Scambio”, passa il file agli altri (cavo, scheda, messaggio) e tutti toccano “Unisci Ora”. Tutto è cifrato e i permessi continuano a valere.
 
+## Impostazioni
+
+**Dove si trova ogni impostazione?**
+Le impostazioni sono raggruppate per ciò che vuole fare, e i pulsanti in alto saltano a ogni gruppo. Casa e Persone: nome della casa, persone, membri, inviti, proprietà della casa, veicoli e condivisioni. Aspetto e Avvisi: lingua, tema, dimensione del testo e avvisi con l’app chiusa. Categorie e Regole: categorie, etichette, decima, IRS, risparmi e automatismi. Funzioni Intelligenti: IA, ricevute e foto. Sicurezza e Accesso: blocco dell’app, conferma delle azioni di amministratore e chi vede le finanze. Sincronizzazione e Dispositivi: destinazioni, sincronizza ora, modalità offline e scambio di dati tramite file. Questo Telefono e Recupero: creare o unirsi a una casa, cassaforte di recupero e telefono perso. Dati e Copie: stato delle copie, ripristino, esportazione e copia per sezione. Avanzate: aggiornamenti, cronologia e cancellazione dei dati.
+
+## Spesa
+
+**Come registro una mancia?**
+In una spesa di ristorante, parrucchiere o barbiere, benessere, officina o taxi, tocchi Mancia e inserisca l’importo dato (già incluso nel totale pagato). Quell’importo conta in Generosità e il resto resta nella categoria della spesa.
+
 ## Piani
 
 **A cosa serve l’Agenda?**

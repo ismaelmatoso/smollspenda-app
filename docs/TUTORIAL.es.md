@@ -152,6 +152,16 @@ En Ajustes → Datos → Modo sin Conexión activa el modo (hasta que lo desacti
 **¿Cómo junto los datos de varios teléfonos sin internet?**
 En Modo sin Conexión → Intercambio de Datos por Archivo: cada uno toca “Crear Archivo de Intercambio”, pasa el archivo a los demás (cable, tarjeta, mensaje) y todos tocan “Fusionar Ahora”. Todo va cifrado y los permisos siguen valiendo.
 
+## Ajustes
+
+**¿Dónde está cada ajuste?**
+Los ajustes están agrupados por lo que quiere hacer, y los botones de arriba saltan a cada grupo. Casa y Personas: nombre de la casa, personas, miembros, invitaciones, propiedad de la casa, vehículos y compartir. Aspecto y Avisos: idioma, tema, tamaño del texto y avisos con la app cerrada. Categorías y Reglas: categorías, etiquetas, diezmo, IRS, ahorros y automatismos. Funciones Inteligentes: IA, recibos y fotos. Seguridad y Acceso: bloqueo de la app, confirmación de acciones de administrador y quién ve las finanzas. Sincronización y Dispositivos: destinos, sincronizar ahora, modo sin conexión e intercambio de datos por archivo. Este Teléfono y Recuperación: crear o unirse a una casa, caja fuerte de recuperación y teléfono perdido. Datos y Copias: estado de las copias, restauración, exportación y copia por sección. Avanzado: actualizaciones, historial y borrar datos.
+
+## Gasto
+
+**¿Cómo registro una propina?**
+En un gasto de restaurante, peluquería o barbería, bienestar, taller o taxi, toque Propina e introduzca el valor que dio (ya incluido en el total pagado). Ese valor cuenta en Generosidad y el resto queda en la categoría del gasto.
+
 ## Planes
 
 **¿Para qué sirve la Agenda?**

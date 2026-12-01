@@ -155,6 +155,16 @@ In Settings → Data → Offline Mode, turn the mode on (until you turn it off, 
 **How do I merge data from several phones without internet?**
 In Offline Mode → Data Exchange by File: each person taps “Create Exchange File”, passes the file to the others (cable, card, message) and everyone taps “Merge Now”. Everything is encrypted and permissions still apply.
 
+## Settings
+
+**Where is each setting?**
+Settings are grouped by what you want to do, and the buttons at the top jump to each group. Household and People: household name, people, members, invitations, household ownership, vehicles and sharing. Look and Alerts: language, theme, text size and alerts with the app closed. Categories and Rules: categories, tags, tithe, IRS, savings and automations. Smart Features: AI, receipts and photos. Security and Access: app lock, confirmation of admin actions and who sees the finances. Sync and Devices: destinations, sync now, offline mode and data exchange by file. This Phone and Recovery: create or join a household, recovery vault and lost phone. Data and Backups: copy status, restore, export and backup by section. Advanced: updates, history and deleting data.
+
+## Expense
+
+**How do I record a tip?**
+On a restaurant, hairdresser or barber, wellness, garage or taxi expense, tap Tip and enter the amount you gave (already included in the total paid). That amount counts under Generosity and the rest stays in the expense’s category.
+
 ## Plans
 
 **What is the Agenda for?**

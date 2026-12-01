@@ -152,6 +152,16 @@ Em Configurações → Dados → Modo Offline liga o modo (até desligares, ou p
 **Como junto os dados de vários telemóveis sem internet?**
 Em Modo Offline → Troca de Dados por Ficheiro: cada um toca em “Criar Ficheiro de Troca”, passa o ficheiro aos outros (cabo, cartão, mensagem) e todos tocam em “Fundir Agora”. Vai tudo cifrado e as permissões continuam a valer.
 
+## Configurações
+
+**Onde está cada definição?**
+As Definições estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo. Casa e Pessoas: nome da casa, pessoas, membros, convites, propriedade da casa, veículos e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos com a app fechada. Categorias e Regras: categorias, etiquetas, dízimo, IRS, poupanças e automatismos. Funções Inteligentes: IA, recibos e fotos. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: destinos, sincronizar agora, modo offline e troca de dados por ficheiro. Este Telemóvel e Recuperação: criar ou juntar-se a uma casa, cofre de recuperação e telemóvel perdido. Dados e Cópias: estado das cópias, restauro, exportação e cópia por secção. Avançado: atualizações, histórico e apagar dados.
+
+## Gasto
+
+**Como registo uma gorjeta?**
+Numa despesa de restaurante, cabeleireiro ou barbeiro, bem-estar, oficina ou táxi, toca em Gorjeta e escreve o valor que deste (já incluído no total pago). Esse valor conta em Generosidade e o resto fica na rubrica da despesa.
+
 ## Planos
 
 **Para que serve a Agenda?**

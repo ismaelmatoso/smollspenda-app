@@ -155,6 +155,16 @@ Zet bij Instellingen → Gegevens → Offlinemodus de modus aan (tot je hem uitz
 **Hoe voeg ik gegevens van meerdere telefoons samen zonder internet?**
 Bij Offlinemodus → Gegevensuitwisseling via Bestand: ieder tikt op “Uitwisselingsbestand Aanmaken”, geeft het bestand door aan de anderen (kabel, kaart, bericht) en iedereen tikt op “Nu Samenvoegen”. Alles is versleuteld en de rechten blijven gelden.
 
+## Instellingen
+
+**Waar vind ik welke instelling?**
+De instellingen zijn gegroepeerd naar wat u wilt doen, en de knoppen bovenaan springen naar elke groep. Huishouden en Personen: naam van het huishouden, personen, leden, uitnodigingen, eigendom van het huishouden, voertuigen en delen. Uiterlijk en Meldingen: taal, thema, tekstgrootte en meldingen met de app gesloten. Categorieën en Regels: categorieën, labels, tiende, IRS, spaardoelen en automatiseringen. Slimme Functies: AI, bonnen en foto’s. Beveiliging en Toegang: appvergrendeling, bevestiging van beheerdersacties en wie de financiën ziet. Synchronisatie en Apparaten: bestemmingen, nu synchroniseren, offlinemodus en gegevensuitwisseling via bestand. Deze Telefoon en Herstel: een huishouden maken of toetreden, herstelkluis en verloren telefoon. Gegevens en Back-ups: status van de kopieën, herstel, export en back-up per onderdeel. Geavanceerd: updates, geschiedenis en gegevens verwijderen.
+
+## Uitgave
+
+**Hoe leg ik een fooi vast?**
+Tik bij een uitgave voor restaurant, kapper of barbier, wellness, garage of taxi op Fooi en voer het gegeven bedrag in (al inbegrepen in het totaal betaalde). Dat bedrag telt mee onder Vrijgevigheid en de rest blijft in de categorie van de uitgave.
+
 ## Plannen
 
 **Waar dient de Agenda voor?**
