@@ -310,7 +310,7 @@ Sì. Su una nuova installazione l’app apre un breve assistente: lingua e valut
 ## Schermo Occupato e Suggerimenti
 
 **Perché lo schermo si oscura e a cosa serve l'icona in alto?**
-Quando un'azione richiede tempo (sincronizzare, ripristinare, leggere uno scontrino o un estratto), lo schermo si oscura con un indicatore per bloccare tocchi accidentali; torna normale da solo alla fine, o dopo 45 s con un avviso. Un secondo tocco sullo stesso pulsante entro mezzo secondo viene ignorato. Tieni premuto un pulsante per vedere il nome della funzione. L'icona in alto compare solo quando c'è qualcosa da sapere: ↻ in corso, ⏸ destinazione in attesa, ! errore; toccala per aprire le impostazioni di sincronizzazione.
+Quando un'azione richiede tempo (sincronizzare, ripristinare, leggere uno scontrino o un estratto), lo schermo si oscura con un indicatore per bloccare tocchi accidentali; torna normale da solo alla fine, o dopo 45 s con un avviso. Un secondo tocco sullo stesso pulsante entro mezzo secondo viene ignorato. Tieni premuto un pulsante per vedere il nome della funzione. L'icona in alto compare solo quando c'è qualcosa da sapere: ↻ in corso, ⏸ destinazione in attesa, ! errore; toccala per aprire le impostazioni di sincronizzazione. Quando c’è una nuova versione, l’avviso nella Home ha il pulsante Aggiorna Ora; durante il download lo schermo si scurisce e mostra “Aggiornamento in corso…” finché si apre l’installatore di Android.
 
 ## Aspetto
 

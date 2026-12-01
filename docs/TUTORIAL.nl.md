@@ -310,7 +310,7 @@ Ja. Bij een nieuwe installatie opent de app een korte wizard: taal en valuta, vo
 ## Bezet Scherm en Tips
 
 **Waarom wordt het scherm donker en wat doet het pictogram bovenaan?**
-Duurt een actie even (synchroniseren, herstellen, een bon of afschrift lezen), dan wordt het scherm donker met een spinner zodat per ongeluk tikken wordt geblokkeerd; het gaat vanzelf terug als het klaar is, of na 45 s met een waarschuwing. Een tweede tik op dezelfde knop binnen een halve seconde wordt genegeerd. Houd een knop ingedrukt om de naam van de functie te zien. Het pictogram bovenaan verschijnt alleen als er iets te weten valt: ↻ bezig, ⏸ bestemming wacht, ! mislukt; tik erop om de synchronisatie-instellingen te openen.
+Duurt een actie even (synchroniseren, herstellen, een bon of afschrift lezen), dan wordt het scherm donker met een spinner zodat per ongeluk tikken wordt geblokkeerd; het gaat vanzelf terug als het klaar is, of na 45 s met een waarschuwing. Een tweede tik op dezelfde knop binnen een halve seconde wordt genegeerd. Houd een knop ingedrukt om de naam van de functie te zien. Het pictogram bovenaan verschijnt alleen als er iets te weten valt: ↻ bezig, ⏸ bestemming wacht, ! mislukt; tik erop om de synchronisatie-instellingen te openen. Is er een nieuwe versie, dan heeft de melding op het startscherm de knop Nu Bijwerken; tijdens het downloaden wordt het scherm donker met “Bezig met bijwerken…” tot het Android-installatieprogramma opent.
 
 ## Uiterlijk
 

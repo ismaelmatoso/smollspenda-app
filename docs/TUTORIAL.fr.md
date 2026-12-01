@@ -307,7 +307,7 @@ Oui. Sur une nouvelle installation, l’app ouvre un court assistant : langue et
 ## Écran Occupé et Astuces
 
 **Pourquoi l'écran s'assombrit-il et à quoi sert l'icône en haut ?**
-Quand une action prend du temps (synchroniser, restaurer, lire un ticket ou un relevé), l'écran s'assombrit avec un indicateur pour bloquer les appuis par erreur ; il revient seul à la fin, ou après 45 s avec un avertissement. Un second appui sur le même bouton en moins d'une demi-seconde est ignoré. Maintiens un bouton pour voir le nom de sa fonction. L'icône en haut n'apparaît que s'il y a quelque chose à savoir : ↻ en cours, ⏸ destination en attente, ! échec ; touche-la pour ouvrir les réglages de synchronisation.
+Quand une action prend du temps (synchroniser, restaurer, lire un ticket ou un relevé), l'écran s'assombrit avec un indicateur pour bloquer les appuis par erreur ; il revient seul à la fin, ou après 45 s avec un avertissement. Un second appui sur le même bouton en moins d'une demi-seconde est ignoré. Maintiens un bouton pour voir le nom de sa fonction. L'icône en haut n'apparaît que s'il y a quelque chose à savoir : ↻ en cours, ⏸ destination en attente, ! échec ; touche-la pour ouvrir les réglages de synchronisation. Quand une nouvelle version existe, l’alerte de l’Accueil a le bouton Mettre à Jour ; pendant le téléchargement, l’écran s’assombrit et affiche « Mise à jour… » jusqu’à l’ouverture de l’installateur Android.
 
 ## Apparence
 

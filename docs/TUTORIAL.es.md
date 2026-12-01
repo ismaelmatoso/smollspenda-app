@@ -307,7 +307,7 @@ Sí. En una instalación nueva la app abre un asistente breve: idioma y moneda, 
 ## Pantalla Ocupada y Pistas
 
 **¿Por qué se oscurece la pantalla y qué hace el icono de arriba?**
-Cuando una acción tarda (sincronizar, restaurar, leer un ticket o extracto), la pantalla se oscurece y muestra un indicador para bloquear toques por error; vuelve sola al terminar, o a los 45 s con un aviso. Un segundo toque en el mismo botón en menos de medio segundo se ignora. Mantén pulsado un botón para ver el nombre de su función. El icono de arriba solo aparece cuando hay algo que saber: ↻ trabajando, ⏸ destino en espera, ! fallo; púlsalo para abrir los ajustes de sincronización.
+Cuando una acción tarda (sincronizar, restaurar, leer un ticket o extracto), la pantalla se oscurece y muestra un indicador para bloquear toques por error; vuelve sola al terminar, o a los 45 s con un aviso. Un segundo toque en el mismo botón en menos de medio segundo se ignora. Mantén pulsado un botón para ver el nombre de su función. El icono de arriba solo aparece cuando hay algo que saber: ↻ trabajando, ⏸ destino en espera, ! fallo; púlsalo para abrir los ajustes de sincronización. Cuando hay una versión nueva, el aviso de Inicio tiene el botón Actualizar Ya; mientras se descarga, la pantalla se oscurece y dice “Actualizando…” hasta que se abre el instalador de Android.
 
 ## Apariencia
 

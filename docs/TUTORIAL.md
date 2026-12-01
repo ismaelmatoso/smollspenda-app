@@ -310,7 +310,7 @@ Yes. On a new install the app opens a short wizard: language and currency, examp
 ## Busy Screen and Hints
 
 **Why does the screen dim, and what does the icon at the top do?**
-When an action takes a while (syncing, restoring, reading a receipt or statement), the screen dims and shows a spinner so accidental taps are blocked; it returns to normal by itself when done, or after 45 s with a warning. A second tap on the same button within half a second is ignored. Hold a button to see the name of its function. The icon at the top only appears when there is something to know: ↻ working, ⏸ destination waiting, ! failed; tap it to open the sync settings.
+When an action takes a while (syncing, restoring, reading a receipt or statement), the screen dims and shows a spinner so accidental taps are blocked; it returns to normal by itself when done, or after 45 s with a warning. A second tap on the same button within half a second is ignored. Hold a button to see the name of its function. The icon at the top only appears when there is something to know: ↻ working, ⏸ destination waiting, ! failed; tap it to open the sync settings. When there is a new version, the alert on the Home screen has an Update Now button; while the update downloads, the screen dims and says “Updating…” until Android’s installer opens.
 
 ## Appearance
 
