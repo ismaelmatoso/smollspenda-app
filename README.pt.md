@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <b>Português</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.54.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.55.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -86,6 +86,7 @@ Cinco temas, cada um com o **seu ícone** em versão clara e escura. O tema **Cl
 
 * **Acompanha o tema** (opcional): ao mudar de tema, o ícone muda também. Ou escolhes um ícone à parte (*mix and match*: por exemplo, o tema Fantasy com o ícone Cyberpunk).
 * **Ícones nos botões**: Só Texto, Misto (padrão) ou Só Ícones. Um só conjunto de traço cujo estilo segue o tema (Cyberpunk fino e com brilho, Kawaii grosso e redondo). Mantém o dedo num botão para ver o nome.
+* **Imagens dos cartões do Início**: cada tema tem o seu conjunto (Clean clássico, Cyberpunk tecnológico com brilho néon, Kawaii fofo numa bolha, Fantasia mágico com ✦). Só Texto mantém o emoji.
 * **Versão automática:** modo claro usa a versão clara; modos escuro e OLED usam a escura. Também podes forçar uma delas.
 * **Onde muda:** no cabeçalho da app, no separador do navegador e, no Android, no ecrã inicial. No iPhone e na PWA instalada o ícone do ecrã inicial é fixo.
 
@@ -159,7 +160,7 @@ docs/          tutorial, atualizações, idiomas, nomes, marca e imagens
 
 <p align="center"><sub>Feita para famílias que querem saber para onde vai o dinheiro, sem entregar os dados a ninguém.</sub></p>
 
-<p align="center"><sub>Licença: <a href="LICENSE">AGPL-3.0</a>. Livre para usar, estudar e partilhar; versões modificadas, incluindo as oferecidas em rede, têm de ficar abertas sob a mesma licença.</sub></p>
+<p align="center"><sub>Licença: <a href="LICENSE">AGPL-3.0</a>. Livre para usar, estudar e partilhar; versões modificadas, incluindo as oferecidas em rede, têm de ficar abertas sob a mesma licença. Imagens dos cartões do Início: <a href="docs/THIRD_PARTY.pt.md">Phosphor Icons (MIT)</a>.</sub></p>
 
 ## Apoiar o Projeto
 

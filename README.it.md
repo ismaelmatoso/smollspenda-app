@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.54.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.55.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="piattaforme" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -86,6 +86,7 @@ Cinque temi, ognuno con **la sua icona** in versione chiara e scura. Il tema **C
 
 * **Segue il tema** (facoltativo): quando cambi tema, cambia anche l’icona. Oppure scegli l’icona a parte (*mix and match*: per esempio il tema Fantasy con l’icona Cyberpunk).
 * **Icone sui pulsanti**: Solo Testo, Misto (predefinito) o Solo Icone. Un unico set a tratto il cui stile segue il tema (Cyberpunk sottile e luminoso, Kawaii spesso e arrotondato). Tieni premuto un pulsante per vederne il nome.
+* **Immagini delle schede della Home**: ogni tema ha il suo set (Clean classico, Cyberpunk tecnologico con bagliore neon, Kawaii dolce in una bolla, Fantasy magico con ✦). Solo Testo mantiene l’emoji.
 * **Versione automatica:** la modalità chiara usa la versione chiara; scura e OLED usano quella scura. Puoi anche forzare l’una o l’altra.
 * **Dove cambia:** nell’intestazione dell’app, nella scheda del browser e, su Android, nella schermata Home. Su iPhone e nella PWA installata l’icona della schermata Home è fissa.
 
@@ -159,7 +160,7 @@ docs/          tutorial, aggiornamenti, lingue, nomi, marchio e immagini
 
 <p align="center"><sub>Fatta per le famiglie che vogliono sapere dove vanno i soldi, senza consegnare i propri dati a nessuno.</sub></p>
 
-<p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license.</sub></p>
+<p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license. Home card pictures: <a href="docs/THIRD_PARTY.md">Phosphor Icons (MIT)</a>.</sub></p>
 
 ## Sostieni il Progetto
 

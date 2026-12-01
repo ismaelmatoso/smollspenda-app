@@ -315,7 +315,7 @@ When an action takes a while (syncing, restoring, reading a receipt or statement
 ## Appearance
 
 **Can buttons show only icons or only text?**
-Yes. In Settings › Appearance › Icons choose Text Only, Mixed or Icons Only. In Icons Only, actions with long or ambiguous names keep their text; hold any button to see what it does. Each theme has its own stroke: Cyberpunk thin with a glow, Kawaii thick and round, Fantasy and Clean balanced.
+Yes. In Settings › Appearance › Icons choose Text Only, Mixed or Icons Only. In Icons Only, actions with long or ambiguous names keep their text; hold any button to see what it does. Each theme has its own stroke: Cyberpunk thin with a glow, Kawaii thick and round, Fantasy and Clean balanced. The Home cards have their own pictures in each theme (Clean classic, Cyberpunk tech with neon, Kawaii cute in a bubble, Fantasy magical); in Text Only they keep the emoji.
 
 **How do I change the app icon? Can I mix themes and icons?**
 In Settings → Appearance, at the end of the theme list, you'll find “App Icon”. Turn on “Change the Icon with the Theme” so the icon follows the theme, or turn it off and pick any icon from the list (mix and match: for example the Cyberpunk theme with the Base icon). Each icon has a light and a dark version: under “Version”, Automatic uses the light one in light mode and the dark one in dark and OLED modes (or forces one of them). The preview shows the app and the home screen. On Android the home-screen icon really changes; on iPhone and in the web version it changes only inside the app and in the browser tab. It is a setting of this phone. _(the app has a diagram for this)_

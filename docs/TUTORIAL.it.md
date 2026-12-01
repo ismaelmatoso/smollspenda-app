@@ -315,7 +315,7 @@ Quando un'azione richiede tempo (sincronizzare, ripristinare, leggere uno scontr
 ## Aspetto
 
 **I pulsanti possono mostrare solo icone o solo testo?**
-Sì. In Impostazioni › Aspetto › Icone scegli Solo Testo, Misto o Solo Icone. In Solo Icone le azioni con nome lungo o ambiguo mantengono il testo; tieni premuto un pulsante per vedere cosa fa. Ogni tema ha il suo tratto: Cyberpunk sottile e luminoso, Kawaii spesso e arrotondato, Fantasy e Clean equilibrati.
+Sì. In Impostazioni › Aspetto › Icone scegli Solo Testo, Misto o Solo Icone. In Solo Icone le azioni con nome lungo o ambiguo mantengono il testo; tieni premuto un pulsante per vedere cosa fa. Ogni tema ha il suo tratto: Cyberpunk sottile e luminoso, Kawaii spesso e arrotondato, Fantasy e Clean equilibrati. Le schede della Home hanno immagini proprie in ogni tema (Clean classico, Cyberpunk tecnologico con neon, Kawaii dolce in una bolla, Fantasy magico); in Solo Testo mantengono l’emoji.
 
 **Come cambio l’icona dell’app? Posso mescolare temi e icone?**
 In Impostazioni → Aspetto, in fondo all’elenco dei temi, trovi “Icona dell’App”. Attiva “Cambia l’Icona con il Tema” perché l’icona segua il tema, oppure disattivalo e scegli qualsiasi icona dall’elenco (mescola come vuoi: per esempio il tema Cyberpunk con l’icona Base). Ogni icona ha una versione chiara e una scura: sotto “Versione”, Automatica usa quella chiara in modalità chiara e quella scura nelle modalità scura e OLED (oppure ne forza una). L’anteprima mostra l’app e la schermata Home. Su Android l’icona della schermata Home cambia davvero; su iPhone e nella versione web cambia solo dentro l’app e nella scheda del browser. È un’impostazione di questo telefono. _(nell’app c’è uno schema)_

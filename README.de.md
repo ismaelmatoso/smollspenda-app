@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.54.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.55.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="Plattformen" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -86,6 +86,7 @@ Fünf Designs, jedes mit **eigenem Symbol** in heller und dunkler Version. Das D
 
 * **Folgt dem Design** (optional): Wechselst du das Design, ändert sich auch das Symbol. Oder du wählst ein Symbol separat (*Mix and Match*: zum Beispiel das Design Fantasie mit dem Cyberpunk-Symbol).
 * **Symbole auf Schaltflächen**: Nur Text, Gemischt (Standard) oder Nur Symbole. Ein einziger Linien-Satz, dessen Strich dem Design folgt (Cyberpunk dünn mit Leuchten, Kawaii dick und rund). Halte eine Taste gedrückt, um ihren Namen zu sehen.
+* **Bilder der Startseiten-Karten**: Jedes Design hat seinen eigenen Satz (Clean klassisch, Cyberpunk technisch mit Neonleuchten, Kawaii niedlich in einer Blase, Fantasy magisch mit ✦). Nur Text behält das Emoji.
 * **Automatische Version:** Der helle Modus nutzt die helle Version; dunkler und OLED-Modus nutzen die dunkle. Du kannst auch eine erzwingen.
 * **Wo es sich ändert:** in der Kopfzeile der App, im Browser-Tab und unter Android auf dem Startbildschirm. Auf dem iPhone und in der installierten PWA ist das Symbol des Startbildschirms fest.
 
@@ -159,7 +160,7 @@ docs/          Anleitung, Updates, Sprachen, Namen, Marke und Bilder
 
 <p align="center"><sub>Für Familien, die wissen wollen, wohin das Geld fließt, ohne ihre Daten jemandem zu überlassen.</sub></p>
 
-<p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license.</sub></p>
+<p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license. Home card pictures: <a href="docs/THIRD_PARTY.md">Phosphor Icons (MIT)</a>.</sub></p>
 
 ## Das Projekt Unterstützen
 

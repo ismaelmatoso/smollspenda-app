@@ -312,7 +312,7 @@ Quando uma ação demora (sincronizar, restaurar, ler um talão ou extrato), o e
 ## Aparência
 
 **Posso ter só ícones ou só texto nos botões?**
-Sim. Em Definições › Aparência › Ícones escolhe Só Texto, Misto ou Só Ícones. Em Só Ícones, ações com nome comprido ou ambíguo continuam com texto; mantém o dedo em qualquer botão para ver o que faz. Cada tema tem o seu traço: Cyberpunk fino e com brilho, Kawaii grosso e redondo, Fantasia e Clean equilibrados.
+Sim. Em Definições › Aparência › Ícones escolhe Só Texto, Misto ou Só Ícones. Em Só Ícones, ações com nome comprido ou ambíguo continuam com texto; mantém o dedo em qualquer botão para ver o que faz. Cada tema tem o seu traço: Cyberpunk fino e com brilho, Kawaii grosso e redondo, Fantasia e Clean equilibrados. Os cartões do Início têm imagens próprias em cada tema (Clean clássico, Cyberpunk tecnológico com néon, Kawaii fofo numa bolha, Fantasia mágico); em Só Texto mantêm o emoji.
 
 **Como mudo o ícone da app? Posso combinar temas e ícones?**
 Em Configurações → Aparência, no fim da lista de temas, está “Ícone da App”. Liga “Mudar o Ícone com o Tema” para o ícone acompanhar o tema, ou desliga e escolhe um ícone qualquer na lista (mix and match: por exemplo o tema Cyberpunk com o ícone Base). Cada ícone tem versão clara e escura: em “Versão”, a Automática usa a clara no modo claro e a escura nos modos escuro e OLED (ou força uma delas). A pré-visualização mostra a app e o ecrã inicial. No Android o ícone do ecrã inicial muda mesmo; no iPhone e na versão web muda só dentro da app e no separador do navegador. É uma opção deste telemóvel. _(na app há um esquema)_

@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <b>Español</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.54.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.55.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -86,6 +86,7 @@ Cinco temas, cada uno con **su icono** en versión clara y oscura. El tema **Cle
 
 * **Sigue al tema** (opcional): al cambiar de tema, el icono cambia también. O eliges un icono aparte (*mix and match*: por ejemplo, el tema Fantasía con el icono Cyberpunk).
 * **Iconos en los botones**: Solo Texto, Mixto (por defecto) o Solo Iconos. Un único juego de trazo cuyo estilo sigue el tema (Cyberpunk fino y con brillo, Kawaii grueso y redondo). Mantén pulsado un botón para ver su nombre.
+* **Imágenes de las tarjetas de Inicio**: cada tema tiene su conjunto (Clean clásico, Cyberpunk tecnológico con brillo neón, Kawaii tierno en una burbuja, Fantasía mágico con ✦). Solo Texto mantiene el emoji.
 * **Versión automática:** el modo claro usa la versión clara; los modos oscuro y OLED usan la oscura. También puedes forzar una de ellas.
 * **Dónde cambia:** en la cabecera de la app, en la pestaña del navegador y, en Android, en la pantalla de inicio. En iPhone y en la PWA instalada el icono de la pantalla de inicio es fijo.
 
@@ -159,7 +160,7 @@ docs/          tutorial, actualizaciones, idiomas, nombres, marca e imágenes
 
 <p align="center"><sub>Hecha para familias que quieren saber adónde va el dinero, sin entregar sus datos a nadie.</sub></p>
 
-<p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license.</sub></p>
+<p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license. Home card pictures: <a href="docs/THIRD_PARTY.md">Phosphor Icons (MIT)</a>.</sub></p>
 
 ## Apoya el Proyecto
 
