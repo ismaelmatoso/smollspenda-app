@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.53.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.54.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plateformes" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -85,6 +85,7 @@ Cinq thèmes, chacun avec **son icône** en version claire et sombre. Le thème 
 | Fantaisie | <img src="docs/assets/brand/icon-fantasy.svg" width="56"> | <img src="docs/assets/brand/icon-fantasy-dark.svg" width="56"> |
 
 * **Suit le thème** (facultatif) : quand tu changes de thème, l’icône change aussi. Ou tu choisis une icône à part (*mix and match* : par exemple, le thème Fantaisie avec l’icône Cyberpunk).
+* **Icônes des boutons** : Texte Seul, Mixte (par défaut) ou Icônes Seules. Un seul jeu au trait dont le style suit le thème (Cyberpunk fin et lumineux, Kawaii épais et arrondi). Maintiens un bouton pour voir son nom.
 * **Version automatique :** le mode clair utilise la version claire ; les modes sombre et OLED utilisent la sombre. Tu peux aussi en forcer une.
 * **Où cela change :** dans l’en-tête de l’appli, dans l’onglet du navigateur et, sur Android, sur l’écran d’accueil. Sur iPhone et dans la PWA installée, l’icône de l’écran d’accueil est fixe.
 

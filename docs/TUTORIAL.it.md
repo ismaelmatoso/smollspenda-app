@@ -307,7 +307,15 @@ In Impostazioni → Dati → Note di Compatibilità vedi la tabella. Di regola s
 **Esiste una configurazione guidata al primo avvio?**
 Sì. Su una nuova installazione l’app apre un breve assistente: lingua e valuta, esempi o partire vuoti, il tuo nome e le altre persone della famiglia, dove restano i dati (solo sul telefono, sincronizzati o 100 % offline), un primo passo e un tutorial di base. Puoi saltarlo e rivederlo quando vuoi in Aiuto → Assistente di configurazione. Se l’app si chiude a metà, l’assistente si riapre finché non lo termini o lo salti.
 
+## Schermo Occupato e Suggerimenti
+
+**Perché lo schermo si oscura e a cosa serve l'icona in alto?**
+Quando un'azione richiede tempo (sincronizzare, ripristinare, leggere uno scontrino o un estratto), lo schermo si oscura con un indicatore per bloccare tocchi accidentali; torna normale da solo alla fine, o dopo 45 s con un avviso. Un secondo tocco sullo stesso pulsante entro mezzo secondo viene ignorato. Tieni premuto un pulsante per vedere il nome della funzione. L'icona in alto compare solo quando c'è qualcosa da sapere: ↻ in corso, ⏸ destinazione in attesa, ! errore; toccala per aprire le impostazioni di sincronizzazione.
+
 ## Aspetto
+
+**I pulsanti possono mostrare solo icone o solo testo?**
+Sì. In Impostazioni › Aspetto › Icone scegli Solo Testo, Misto o Solo Icone. In Solo Icone le azioni con nome lungo o ambiguo mantengono il testo; tieni premuto un pulsante per vedere cosa fa. Ogni tema ha il suo tratto: Cyberpunk sottile e luminoso, Kawaii spesso e arrotondato, Fantasy e Clean equilibrati.
 
 **Come cambio l’icona dell’app? Posso mescolare temi e icone?**
 In Impostazioni → Aspetto, in fondo all’elenco dei temi, trovi “Icona dell’App”. Attiva “Cambia l’Icona con il Tema” perché l’icona segua il tema, oppure disattivalo e scegli qualsiasi icona dall’elenco (mescola come vuoi: per esempio il tema Cyberpunk con l’icona Base). Ogni icona ha una versione chiara e una scura: sotto “Versione”, Automatica usa quella chiara in modalità chiara e quella scura nelle modalità scura e OLED (oppure ne forza una). L’anteprima mostra l’app e la schermata Home. Su Android l’icona della schermata Home cambia davvero; su iPhone e nella versione web cambia solo dentro l’app e nella scheda del browser. È un’impostazione di questo telefono. _(nell’app c’è uno schema)_

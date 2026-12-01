@@ -307,7 +307,15 @@ Bij Instellingen → Gegevens → Compatibiliteitsnotities zie je de tabel. In d
 **Is er een installatiewizard bij de eerste keer?**
 Ja. Bij een nieuwe installatie opent de app een korte wizard: taal en valuta, voorbeelden of leeg beginnen, je naam en de andere personen in je huishouden, waar je gegevens staan (alleen op de telefoon, gesynchroniseerd of 100 % offline), een eerste stap en een korte handleiding. Je kunt hem overslaan en op elk moment opnieuw bekijken via Help → Installatiewizard. Sluit de app halverwege, dan opent de wizard opnieuw totdat je klaar bent of hem overslaat.
 
+## Bezet Scherm en Tips
+
+**Waarom wordt het scherm donker en wat doet het pictogram bovenaan?**
+Duurt een actie even (synchroniseren, herstellen, een bon of afschrift lezen), dan wordt het scherm donker met een spinner zodat per ongeluk tikken wordt geblokkeerd; het gaat vanzelf terug als het klaar is, of na 45 s met een waarschuwing. Een tweede tik op dezelfde knop binnen een halve seconde wordt genegeerd. Houd een knop ingedrukt om de naam van de functie te zien. Het pictogram bovenaan verschijnt alleen als er iets te weten valt: ↻ bezig, ⏸ bestemming wacht, ! mislukt; tik erop om de synchronisatie-instellingen te openen.
+
 ## Uiterlijk
+
+**Kunnen knoppen alleen pictogrammen of alleen tekst tonen?**
+Ja. Kies in Instellingen › Uiterlijk › Pictogrammen voor Alleen Tekst, Gemengd of Alleen Pictogrammen. Bij Alleen Pictogrammen houden acties met een lange of dubbelzinnige naam hun tekst; houd een knop ingedrukt om te zien wat hij doet. Elk thema heeft zijn eigen lijn: Cyberpunk dun met gloed, Kawaii dik en rond, Fantasy en Clean in balans.
 
 **Hoe wijzig ik het app-pictogram? Kan ik thema’s en pictogrammen mengen?**
 Bij Instellingen → Uiterlijk vind je aan het eind van de themalijst “App-pictogram”. Zet “Pictogram met het Thema Laten Wijzigen” aan zodat het pictogram het thema volgt, of zet het uit en kies een willekeurig pictogram uit de lijst (meng zoals je wilt: bijvoorbeeld het thema Cyberpunk met het pictogram Base). Elk pictogram heeft een lichte en een donkere versie: onder “Versie” gebruikt Automatisch de lichte in de lichte modus en de donkere in de donkere en OLED-modus (of forceert er een). Het voorbeeld toont de app en het startscherm. Op Android verandert het pictogram op het startscherm echt; op iPhone en in de webversie verandert het alleen in de app en op het browsertabblad. Het is een instelling van deze telefoon. _(in de app staat hier een schema voor)_

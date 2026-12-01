@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <b>Русский</b> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.53.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.54.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="платформы" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="офлайн" src="https://img.shields.io/badge/100%20%25-%D0%BE%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-0f766e?style=flat-square">
@@ -85,6 +85,7 @@
 | Фэнтези | <img src="docs/assets/brand/icon-fantasy.svg" width="56"> | <img src="docs/assets/brand/icon-fantasy-dark.svg" width="56"> |
 
 * **Следует за темой** (необязательно): когда вы меняете тему, меняется и иконка. Или выберите иконку отдельно (*mix and match*: например, тема «Фэнтези» с иконкой Cyberpunk).
+* **Значки на кнопках**: Только Текст, Смешанно (по умолчанию) или Только Значки. Один линейный набор, штрих которого зависит от темы (Cyberpunk тонкий со свечением, Kawaii толстый и округлый). Удерживайте кнопку, чтобы увидеть её название.
 * **Автоматическая версия:** светлый режим использует светлую версию; тёмный и OLED — тёмную. Можно также принудительно выбрать любую.
 * **Где меняется:** в заголовке приложения, на вкладке браузера и, на Android, на главном экране. На iPhone и в установленном PWA иконка главного экрана фиксирована.
 

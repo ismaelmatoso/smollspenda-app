@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <b>Nederlands</b></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.53.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.54.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -85,6 +85,7 @@ Vijf thema’s, elk met **een eigen icoon** in lichte en donkere versie. Het the
 | Fantasy | <img src="docs/assets/brand/icon-fantasy.svg" width="56"> | <img src="docs/assets/brand/icon-fantasy-dark.svg" width="56"> |
 
 * **Volgt het thema** (optioneel): als je van thema wisselt, wisselt het icoon mee. Of kies het icoon apart (*mix and match*: bijvoorbeeld het thema Fantasy met het Cyberpunk-icoon).
+* **Pictogrammen op knoppen**: Alleen Tekst, Gemengd (standaard) of Alleen Pictogrammen. Eén lijnset waarvan de stijl het thema volgt (Cyberpunk dun met gloed, Kawaii dik en rond). Houd een knop ingedrukt om de naam te zien.
 * **Automatische versie:** de lichte modus gebruikt de lichte versie; donker en OLED gebruiken de donkere. Je kunt ook de een of de ander afdwingen.
 * **Waar het verandert:** in de kop van de app, op het browsertabblad en, op Android, op het startscherm. Op iPhone en in de geïnstalleerde PWA staat het startschermicoon vast.
 

@@ -307,7 +307,15 @@ Unter Einstellungen → Daten → Hinweise zur Kompatibilität siehst du die Tab
 **Gibt es einen Einrichtungsassistenten für den ersten Start?**
 Ja. Bei einer Neuinstallation öffnet die App einen kurzen Assistenten: Sprache und Währung, Beispiele oder leer starten, dein Name und die anderen Personen im Haushalt, wo die Daten liegen (nur auf dem Handy, synchronisiert oder 100 % offline), ein erster Schritt und eine kurze Einführung. Du kannst ihn überspringen und jederzeit unter Hilfe → Einrichtungsassistent erneut ansehen. Schließt sich die App mittendrin, öffnet sich der Assistent erneut, bis du ihn beendest oder überspringst.
 
+## Beschäftigt und Hinweise
+
+**Warum wird der Bildschirm dunkel und was macht das Symbol oben?**
+Dauert eine Aktion länger (Synchronisieren, Wiederherstellen, Beleg oder Kontoauszug lesen), wird der Bildschirm abgedunkelt und zeigt einen Spinner, damit versehentliche Taps blockiert werden; danach geht es von selbst weiter, spätestens nach 45 s mit einer Warnung. Ein zweiter Tap auf dieselbe Taste innerhalb einer halben Sekunde wird ignoriert. Halte eine Taste gedrückt, um ihren Namen zu sehen. Das Symbol oben erscheint nur, wenn es etwas zu wissen gibt: ↻ arbeitet, ⏸ Ziel wartet, ! Fehler; tippe darauf, um die Sync-Einstellungen zu öffnen.
+
 ## Darstellung
+
+**Können Schaltflächen nur Symbole oder nur Text zeigen?**
+Ja. Unter Einstellungen › Darstellung › Symbole wählst du Nur Text, Gemischt oder Nur Symbole. Bei Nur Symbole behalten Aktionen mit langen oder mehrdeutigen Namen ihren Text; halte eine Taste gedrückt, um zu sehen, was sie tut. Jedes Design hat seinen Strich: Cyberpunk dünn mit Leuchten, Kawaii dick und rund, Fantasy und Clean ausgewogen.
 
 **Wie ändere ich das App-Symbol? Kann ich Designs und Symbole mischen?**
 Unter Einstellungen → Darstellung findest du am Ende der Designliste „App-Symbol“. Aktiviere „Symbol mit dem Design Wechseln“, damit das Symbol dem Design folgt, oder deaktiviere es und wähle ein beliebiges Symbol aus der Liste (Mix and Match: zum Beispiel das Cyberpunk-Design mit dem Basis-Symbol). Jedes Symbol gibt es hell und dunkel: Unter „Version“ nutzt Automatisch das helle im hellen Modus und das dunkle im dunklen und im OLED-Modus (oder erzwingt eines davon). Die Vorschau zeigt die App und den Startbildschirm. Unter Android ändert sich das Symbol auf dem Startbildschirm wirklich; auf dem iPhone und in der Web-Version nur in der App und im Browser-Tab. Das ist eine Einstellung dieses Handys. _(in der App gibt es dazu ein Schema)_

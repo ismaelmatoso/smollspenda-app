@@ -304,7 +304,15 @@ En Ajustes → Datos → Notas de Compatibilidad ves la tabla. Por regla general
 **¿Existe un asistente de primera configuración?**
 Sí. En una instalación nueva la app abre un asistente breve: idioma y moneda, ejemplos o empezar vacío, tu nombre y las demás personas del hogar, dónde se guardan los datos (solo en el teléfono, sincronizados o 100 % sin conexión), un primer paso y un tutorial básico. Puedes saltarlo y revisarlo cuando quieras en Ayuda → Asistente de Configuración. Si la app se cierra a mitad, el asistente vuelve a abrirse hasta que lo termines u omitas.
 
+## Pantalla Ocupada y Pistas
+
+**¿Por qué se oscurece la pantalla y qué hace el icono de arriba?**
+Cuando una acción tarda (sincronizar, restaurar, leer un ticket o extracto), la pantalla se oscurece y muestra un indicador para bloquear toques por error; vuelve sola al terminar, o a los 45 s con un aviso. Un segundo toque en el mismo botón en menos de medio segundo se ignora. Mantén pulsado un botón para ver el nombre de su función. El icono de arriba solo aparece cuando hay algo que saber: ↻ trabajando, ⏸ destino en espera, ! fallo; púlsalo para abrir los ajustes de sincronización.
+
 ## Apariencia
+
+**¿Pueden los botones mostrar solo iconos o solo texto?**
+Sí. En Ajustes › Apariencia › Iconos elige Solo Texto, Mixto o Solo Iconos. En Solo Iconos, las acciones con nombre largo o ambiguo mantienen el texto; mantén pulsado cualquier botón para ver qué hace. Cada tema tiene su trazo: Cyberpunk fino y con brillo, Kawaii grueso y redondo, Fantasía y Clean equilibrados.
 
 **¿Cómo cambio el icono de la app? ¿Puedo combinar temas e iconos?**
 En Ajustes → Apariencia, al final de la lista de temas, está “Icono de la App”. Activa “Cambiar el Icono con el Tema” para que el icono siga al tema, o desactívalo y elige cualquier icono de la lista (mix and match: por ejemplo el tema Cyberpunk con el icono Base). Cada icono tiene versión clara y oscura: en “Versión”, Automática usa la clara en modo claro y la oscura en los modos oscuro y OLED (o fuerza una de ellas). La vista previa muestra la app y la pantalla de inicio. En Android el icono de la pantalla de inicio cambia de verdad; en iPhone y en la versión web cambia solo dentro de la app y en la pestaña del navegador. Es un ajuste de este teléfono. _(en la app hay un esquema)_

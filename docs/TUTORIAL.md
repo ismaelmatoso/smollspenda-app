@@ -307,7 +307,15 @@ In Settings → Data → Compatibility Notes you'll see the table. As a rule you
 **Is there a first-time setup wizard?**
 Yes. On a new install the app opens a short wizard: language and currency, examples or start empty, your name and the other people in your household, where your data is kept (only on the phone, synced or 100 % offline), a first step and a basic tutorial. You can skip it and review it any time in Help → Setup Wizard. If the app closes midway, the wizard opens again until you finish or skip it.
 
+## Busy Screen and Hints
+
+**Why does the screen dim, and what does the icon at the top do?**
+When an action takes a while (syncing, restoring, reading a receipt or statement), the screen dims and shows a spinner so accidental taps are blocked; it returns to normal by itself when done, or after 45 s with a warning. A second tap on the same button within half a second is ignored. Hold a button to see the name of its function. The icon at the top only appears when there is something to know: ↻ working, ⏸ destination waiting, ! failed; tap it to open the sync settings.
+
 ## Appearance
+
+**Can buttons show only icons or only text?**
+Yes. In Settings › Appearance › Icons choose Text Only, Mixed or Icons Only. In Icons Only, actions with long or ambiguous names keep their text; hold any button to see what it does. Each theme has its own stroke: Cyberpunk thin with a glow, Kawaii thick and round, Fantasy and Clean balanced.
 
 **How do I change the app icon? Can I mix themes and icons?**
 In Settings → Appearance, at the end of the theme list, you'll find “App Icon”. Turn on “Change the Icon with the Theme” so the icon follows the theme, or turn it off and pick any icon from the list (mix and match: for example the Cyberpunk theme with the Base icon). Each icon has a light and a dark version: under “Version”, Automatic uses the light one in light mode and the dark one in dark and OLED modes (or forces one of them). The preview shows the app and the home screen. On Android the home-screen icon really changes; on iPhone and in the web version it changes only inside the app and in the browser tab. It is a setting of this phone. _(the app has a diagram for this)_

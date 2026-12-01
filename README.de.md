@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.53.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.54.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="Plattformen" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -85,6 +85,7 @@ Fünf Designs, jedes mit **eigenem Symbol** in heller und dunkler Version. Das D
 | Fantasie | <img src="docs/assets/brand/icon-fantasy.svg" width="56"> | <img src="docs/assets/brand/icon-fantasy-dark.svg" width="56"> |
 
 * **Folgt dem Design** (optional): Wechselst du das Design, ändert sich auch das Symbol. Oder du wählst ein Symbol separat (*Mix and Match*: zum Beispiel das Design Fantasie mit dem Cyberpunk-Symbol).
+* **Symbole auf Schaltflächen**: Nur Text, Gemischt (Standard) oder Nur Symbole. Ein einziger Linien-Satz, dessen Strich dem Design folgt (Cyberpunk dünn mit Leuchten, Kawaii dick und rund). Halte eine Taste gedrückt, um ihren Namen zu sehen.
 * **Automatische Version:** Der helle Modus nutzt die helle Version; dunkler und OLED-Modus nutzen die dunkle. Du kannst auch eine erzwingen.
 * **Wo es sich ändert:** in der Kopfzeile der App, im Browser-Tab und unter Android auf dem Startbildschirm. Auf dem iPhone und in der installierten PWA ist das Symbol des Startbildschirms fest.
 

@@ -304,7 +304,15 @@ Em Configurações → Dados → Notas de Compatibilidade vês a tabela. Em regr
 **Existe um assistente de primeira configuração?**
 Sim. Numa instalação nova a app abre um assistente curto: língua e moeda, exemplos ou começar vazio, o teu nome e as outras pessoas da casa, onde ficam os dados (só no telemóvel, sincronizado ou 100 % offline), um primeiro passo e um tutorial básico. Podes saltar e revê-lo quando quiseres em Ajuda → Assistente de Configuração. Se a app fechar a meio, o assistente volta a abrir até o terminares ou saltares.
 
+## Ecrã Ocupado e Dicas
+
+**Porque é que o ecrã escurece e o que faz o ícone no topo?**
+Quando uma ação demora (sincronizar, restaurar, ler um talão ou extrato), o ecrã escurece e mostra um indicador para bloquear toques por engano; volta ao normal sozinho no fim, ou ao fim de 45 s com um aviso. Um segundo toque no mesmo botão em menos de meio segundo é ignorado. Se mantiveres o dedo num botão, aparece o nome da função. O ícone no topo só aparece quando há algo a saber: ↻ a trabalhar, ⏸ destino em espera, ! falha; toca para abrir as definições de sincronização.
+
 ## Aparência
+
+**Posso ter só ícones ou só texto nos botões?**
+Sim. Em Definições › Aparência › Ícones escolhe Só Texto, Misto ou Só Ícones. Em Só Ícones, ações com nome comprido ou ambíguo continuam com texto; mantém o dedo em qualquer botão para ver o que faz. Cada tema tem o seu traço: Cyberpunk fino e com brilho, Kawaii grosso e redondo, Fantasia e Clean equilibrados.
 
 **Como mudo o ícone da app? Posso combinar temas e ícones?**
 Em Configurações → Aparência, no fim da lista de temas, está “Ícone da App”. Liga “Mudar o Ícone com o Tema” para o ícone acompanhar o tema, ou desliga e escolhe um ícone qualquer na lista (mix and match: por exemplo o tema Cyberpunk com o ícone Base). Cada ícone tem versão clara e escura: em “Versão”, a Automática usa a clara no modo claro e a escura nos modos escuro e OLED (ou força uma delas). A pré-visualização mostra a app e o ecrã inicial. No Android o ícone do ecrã inicial muda mesmo; no iPhone e na versão web muda só dentro da app e no separador do navegador. É uma opção deste telemóvel. _(na app há um esquema)_

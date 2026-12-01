@@ -8,7 +8,7 @@
 <p align="center"><b>English</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.53.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.54.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -85,6 +85,7 @@ Five themes, each with **its own icon** in light and dark versions. The **Clean*
 | Fantasy | <img src="docs/assets/brand/icon-fantasy.svg" width="56"> | <img src="docs/assets/brand/icon-fantasy-dark.svg" width="56"> |
 
 * **Follows the theme** (optional): when you change theme, the icon changes too. Or pick an icon separately (*mix and match*: for example, the Fantasy theme with the Cyberpunk icon).
+* **Button icons**: Text Only, Mixed (default) or Icons Only. One line-drawn set whose stroke follows the theme (Cyberpunk thin with a glow, Kawaii thick and round). Hold any button to see its name.
 * **Automatic version:** light mode uses the light version; dark and OLED modes use the dark one. You can also force either.
 * **Where it changes:** in the app header, in the browser tab and, on Android, on the home screen. On iPhone and the installed PWA the home-screen icon is fixed.
 

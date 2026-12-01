@@ -304,7 +304,15 @@ Dans Réglages → Données → Notes de Compatibilité, vous voyez le tableau. 
 **Existe-t-il un assistant de première configuration ?**
 Oui. Sur une nouvelle installation, l’app ouvre un court assistant : langue et devise, exemples ou départ à vide, votre nom et les autres personnes du foyer, où sont conservées vos données (seulement sur le téléphone, synchronisées ou 100 % hors ligne), une première étape et un tutoriel de base. Vous pouvez l’ignorer et le revoir à tout moment dans Aide → Assistant de configuration. Si l’app se ferme en cours de route, l’assistant se rouvre jusqu’à ce que vous le terminiez ou l’ignoriez.
 
+## Écran Occupé et Astuces
+
+**Pourquoi l'écran s'assombrit-il et à quoi sert l'icône en haut ?**
+Quand une action prend du temps (synchroniser, restaurer, lire un ticket ou un relevé), l'écran s'assombrit avec un indicateur pour bloquer les appuis par erreur ; il revient seul à la fin, ou après 45 s avec un avertissement. Un second appui sur le même bouton en moins d'une demi-seconde est ignoré. Maintiens un bouton pour voir le nom de sa fonction. L'icône en haut n'apparaît que s'il y a quelque chose à savoir : ↻ en cours, ⏸ destination en attente, ! échec ; touche-la pour ouvrir les réglages de synchronisation.
+
 ## Apparence
+
+**Les boutons peuvent-ils n'afficher que des icônes ou que du texte ?**
+Oui. Dans Réglages › Apparence › Icônes, choisis Texte Seul, Mixte ou Icônes Seules. En Icônes Seules, les actions au nom long ou ambigu gardent leur texte ; maintiens un bouton pour voir ce qu'il fait. Chaque thème a son trait : Cyberpunk fin et lumineux, Kawaii épais et arrondi, Fantasy et Clean équilibrés.
 
 **Comment changer l'icône de l'appli ? Puis-je associer thèmes et icônes ?**
 Dans Réglages → Apparence, à la fin de la liste des thèmes, se trouve « Icône de l'Appli ». Activez « Changer l'Icône avec le Thème » pour que l'icône suive le thème, ou désactivez-le et choisissez n'importe quelle icône dans la liste (mix and match : par exemple le thème Cyberpunk avec l'icône Base). Chaque icône existe en version claire et sombre : sous « Version », Automatique utilise la claire en mode clair et la sombre en modes sombre et OLED (ou impose l'une des deux). L'aperçu montre l'appli et l'écran d'accueil. Sur Android, l'icône de l'écran d'accueil change réellement ; sur iPhone et dans la version web, elle ne change que dans l'appli et dans l'onglet du navigateur. C'est un réglage propre à ce téléphone. _(un schéma est disponible dans l’appli)_
