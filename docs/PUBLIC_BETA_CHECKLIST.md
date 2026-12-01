@@ -2,7 +2,7 @@
 
 Generated from `docs/roadmap.json` by `node tools/roadmap.cjs` — edit the JSON, not this file. ✅ done · ⬜ open · 👤 owner · 🛠 development · 🤝 both · ✋ an authorisation for development to act.
 
-## Before the public repository (beta testers) — 13/15
+## Before the public repository (beta testers) — 14/16
 
 ### ✅ P01 · 👤 GitHub: keep your email private (stops it from coming back)
 
@@ -42,7 +42,9 @@ _Done: 2026-11-30_
 
 1. `smollspenda-app` → **Settings → Code security** → turn on **Secret scanning** and **Push protection** (free for public repositories).
 
-### ⬜ P06 · 👤 Suggestions relay (your email stays out of the app) (A: before the phase ends)
+### ✅ P06 · 👤 Suggestions relay (your email stays out of the app)
+
+_Done: 2026-12-01_
 
 1. script.google.com → open the suggestions project → Code.gs: delete everything and paste the current `relay/Code.gs` → Save (disk icon).
 2. Project Settings (gear) → Script properties → Add script property: name `TO` (capital letters), value your private email → Save script properties.
@@ -112,6 +114,12 @@ _Done: 2026-11-30_
 1. In each Codespace (or clone) first refresh it: `git fetch origin --tags --force && git reset --hard origin/main` (history was rewritten, an old clone keeps showing the old addresses). Then `git log --format='%an %ae' | sort -u` in both repositories: only `ismaelmatoso ismaelmatoso@users.noreply.github.com`.
 2. The latest release is green, marked pre-release, with the APK and its checksum.
 3. Your public GitHub profile shows no email.
+
+### ⬜ D07 · 🤝 Nextcloud sync on the phone fails with "Failed to fetch" although the connection test passed (v0.52.0 now names the server; find the real cause) (A: before the phase ends)
+
+1. Open Settings, Sync and Devices: read the message on the Nextcloud row (it now says which server did not answer)
+2. Check whether the address only works on the home Wi-Fi, whether it is https with a valid certificate, and whether the app is the APK (not the browser version)
+3. Send the diagnostic report (Destinations and Recent events) if it still fails
 
 ## Before v1.0 — 0/14
 

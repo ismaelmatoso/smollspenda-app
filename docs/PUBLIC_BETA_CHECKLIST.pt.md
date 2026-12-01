@@ -2,7 +2,7 @@
 
 Gerado a partir de `docs/roadmap.json` por `node tools/roadmap.cjs` — edita o JSON, não este ficheiro. ✅ feito · ⬜ por fazer · 👤 dono · 🛠 desenvolvimento · 🤝 ambos · ✋ uma autorização para o desenvolvimento agir.
 
-## Antes do repositório público (beta testers) — 13/15
+## Antes do repositório público (beta testers) — 14/16
 
 ### ✅ P01 · 👤 GitHub: e-mail privado (impede que volte a aparecer)
 
@@ -42,7 +42,9 @@ _Feito: 2026-11-30_
 
 1. `smollspenda-app` → **Settings → Code security** → liga **Secret scanning** e **Push protection** (grátis em repositórios públicos).
 
-### ⬜ P06 · 👤 Relay de sugestões (o teu e-mail fica fora da app) (A: antes de a fase acabar)
+### ✅ P06 · 👤 Relay de sugestões (o teu e-mail fica fora da app)
+
+_Feito: 2026-12-01_
 
 1. script.google.com → abre o projeto das sugestões → Code.gs: apaga tudo e cola o `relay/Code.gs` atual → Guardar (ícone do disco).
 2. Definições do projeto (roda) → Propriedades do script → Adicionar propriedade: nome `TO` (maiúsculas), valor o teu e-mail privado → Guardar propriedades do script.
@@ -112,6 +114,12 @@ _Feito: 2026-11-30_
 1. Em cada Codespace (ou clone) atualiza primeiro: `git fetch origin --tags --force && git reset --hard origin/main` (o histórico foi reescrito; um clone antigo continua a mostrar os endereços antigos). Depois `git log --format='%an %ae' | sort -u` nos dois repositórios: só `ismaelmatoso ismaelmatoso@users.noreply.github.com`.
 2. A última release está verde, marcada como pré-lançamento, com o APK e a soma de verificação.
 3. O teu perfil público do GitHub não mostra e-mail.
+
+### ⬜ D07 · 🤝 A sincronização com o Nextcloud no telemóvel falha com "Failed to fetch" apesar de o teste de ligação ter passado (a v0.52.0 já indica o servidor; descobrir a causa real) (A: antes de a fase acabar)
+
+1. Abrir Definições, Sincronização e Aparelhos: ler a mensagem na linha do Nextcloud (agora diz que servidor não respondeu)
+2. Ver se o endereço só funciona na Wi-Fi de casa, se é https com certificado válido e se a app é o APK (não a versão no navegador)
+3. Enviar o relatório de diagnóstico (Destinations e Recent events) se continuar a falhar
 
 ## Antes da v1.0 — 0/14
 
