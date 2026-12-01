@@ -307,7 +307,7 @@ Sim. Numa instalação nova a app abre um assistente curto: língua e moeda, exe
 ## Ecrã Ocupado e Dicas
 
 **Porque é que o ecrã escurece e o que faz o ícone no topo?**
-Quando uma ação demora (sincronizar, restaurar, ler um talão ou extrato), o ecrã escurece e mostra um indicador para bloquear toques por engano; volta ao normal sozinho no fim, ou ao fim de 45 s com um aviso. Um segundo toque no mesmo botão em menos de meio segundo é ignorado. Se mantiveres o dedo num botão, aparece o nome da função. O ícone no topo só aparece quando há algo a saber: ↻ a trabalhar, ⏸ destino em espera, ! falha; toca para abrir as definições de sincronização. Quando há versão nova, o alerta no Início tem o botão Atualizar Já; enquanto a atualização descarrega, o ecrã escurece e diz “A atualizar…” até abrir o instalador do Android.
+Quando uma ação demora (sincronizar, restaurar, ler um talão ou extrato), o ecrã escurece e mostra um indicador para bloquear toques por engano; volta ao normal sozinho no fim, ou ao fim de 45 s com um aviso. Um segundo toque no mesmo botão em menos de meio segundo é ignorado. Se mantiveres o dedo num botão, aparece o nome da função. O ícone no topo só aparece quando há algo a saber: ↻ a trabalhar, ⏸ destino em espera, ! falha; toca para abrir as definições de sincronização. Quando há versão nova, o alerta no Início tem o botão Atualizar Já; enquanto a atualização descarrega, o ecrã escurece e diz “A atualizar…” até abrir o instalador do Android. Toca no ícone para ver que destino falhou e porquê; abre depois os destinos de sincronização em Configurações.
 
 ## Aparência
 
