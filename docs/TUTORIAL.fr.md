@@ -217,6 +217,9 @@ Oui, avec le même rôle et sans conflit : chacun de vos appareils intègre ce q
 **Comment activer l’IA (tickets, coach d’épargne, recettes) ?**
 Réglages → Fonctions Intelligentes → Ajouter un Compte. Choisissez le service (Google Gemini est gratuit et le plus simple), touchez Ouvrir la Page des Clés, créez-y une clé, revenez et touchez Coller, puis Tester et Enregistrer. L’app n’enregistre le compte que si le service répond, et dit quoi corriger sinon. Nom, modèle et adresse sont préremplis (Options Avancées est réservé aux experts).
 
+**Comment masquer les montants sur l’Accueil, par exemple pour montrer l’app à quelqu’un ?**
+Touche l’œil en haut de l’Accueil : les cartes se ferment, il ne reste que des points (rouge pour urgent, jaune pour avertissements) et les montants des tuiles deviennent des points. Pour les réafficher, touche l’œil ; si l’app a un verrou (PIN ou biométrie) elle le demande d’abord, sinon elle s’ouvre aussitôt. Les cartes démarrent repliées : touche un titre pour l’ouvrir. Dans Réglages, Sécurité, un Mode Démo masque aussi les montants dans le reste de l’app tant que l’œil est fermé. Cela reste sur ce téléphone seulement.
+
 **Que deviennent les clés quand quelqu'un est retiré ?**
 Quand un membre est retiré, l'administrateur renouvelle les clés du foyer (une nouvelle « époque ») : seuls les membres actifs reçoivent la nouvelle clé. La personne retirée lit encore ce qu'elle avait déjà, mais rien de nouveau. Un téléphone resté des semaines sans synchroniser rattrape toutes les époques d'un coup à son retour.
 

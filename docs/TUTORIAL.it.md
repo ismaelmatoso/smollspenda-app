@@ -220,6 +220,9 @@ Sì, con lo stesso ruolo e senza conflitti: ogni tuo dispositivo unisce ciò che
 **Come attivo l’IA (scontrini, coach del risparmio, ricette)?**
 Impostazioni → Funzioni Intelligenti → Aggiungi Conto. Scegli il servizio (Google Gemini è gratuito e il più facile), tocca Apri la Pagina delle Chiavi, crea lì una chiave, torna e tocca Incolla, poi Prova e Salva. L’app salva l’account solo se il servizio risponde, e dice cosa correggere altrimenti. Nome, modello e indirizzo sono già compilati (Opzioni Avanzate è solo per esperti).
 
+**Come nascondo i numeri nella Home, ad esempio per mostrare l’app a qualcuno?**
+Tocca l’occhio in alto nella Home: le schede si chiudono, restano solo i punti (rosso per urgente, giallo per avvisi) e gli importi dei riquadri diventano punti. Per mostrarli di nuovo tocca l’occhio; se l’app ha un blocco (PIN o biometria) lo chiede prima, altrimenti si apre subito. Le schede partono già chiuse: tocca un titolo per aprirlo. In Impostazioni, Sicurezza una Modalità Demo nasconde gli importi anche nel resto dell’app finché l’occhio è chiuso. Resta solo su questo telefono.
+
 **Cosa succede alle chiavi quando qualcuno viene rimosso?**
 Quando un membro viene rimosso, l’amministratore ruota le chiavi della casa (una nuova “epoca”): solo i membri attivi ricevono la nuova chiave. La persona rimossa può ancora leggere ciò che aveva già, ma nulla di nuovo. Un telefono rimasto offline per settimane recupera tutte le epoche in una volta al ritorno.
 

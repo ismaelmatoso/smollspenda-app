@@ -217,6 +217,9 @@ Sim, com o mesmo papel e sem conflitos: cada dispositivo teu junta o que os outr
 **Como ligo a IA (talões, treinador de poupança, receitas)?**
 Configurações → Funções Inteligentes → Adicionar Conta. Escolhe o serviço (o Google Gemini é grátis e o mais fácil), toca em Abrir a Página das Chaves, cria lá uma chave, volta e toca em Colar, depois em Testar e Guardar. A app só guarda a conta se o serviço responder, e diz o que corrigir se não responder. Nome, modelo e endereço vêm preenchidos (as Opções Avançadas são só para quem sabe).
 
+**Como escondo os valores no Início, por exemplo para mostrar a app a alguém?**
+Toca no olho no topo do Início: os cartões fecham, ficam só os pontos (vermelho para urgente, amarelo para avisos) e os valores dos mosaicos passam a pontos. Para voltar a mostrar toca no olho; se a app tem bloqueio (PIN ou biometria) pede-o primeiro, e se não tem abre logo. Os cartões já começam recolhidos: toca num título para o abrir. Em Definições, Segurança há um Modo Demo que também oculta os valores no resto da app enquanto o olho estiver fechado. Isto fica só neste telemóvel.
+
 **O que acontece às chaves quando alguém é removido?**
 Ao remover um membro, o administrador roda as chaves da casa (uma «época» nova): só os membros ativos recebem a chave nova. Quem foi removido continua a ler o que já tinha, mas não lê nada novo. Se a pessoa estiver sem sincronizar há semanas, apanha todas as épocas de uma vez quando voltar.
 

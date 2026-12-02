@@ -220,6 +220,9 @@ Ja, met dezelfde rol en zonder conflicten: elk apparaat van jou voegt vóór het
 **Hoe zet ik de AI aan (bonnen, spaarcoach, recepten)?**
 Instellingen → Slimme Functies → Rekening Toevoegen. Kies de dienst (Google Gemini is gratis en het makkelijkst), tik op Sleutelpagina Openen, maak daar een sleutel, kom terug en tik op Plakken, dan Testen en Opslaan. De app slaat het account alleen op als de dienst antwoordt en zegt anders wat je moet aanpassen. Naam, model en adres zijn ingevuld (Geavanceerde Opties is alleen voor experts).
 
+**Hoe verberg ik de cijfers op Start, bijvoorbeeld om de app aan iemand te laten zien?**
+Tik op het oog bovenaan Start: de kaarten klappen dicht, alleen stippen blijven (rood voor urgent, geel voor waarschuwingen) en de bedragen op de tegels worden stippen. Tik op het oog om ze weer te tonen; heeft de app een vergrendeling (pincode of biometrie) dan vraagt hij daar eerst om, anders opent hij meteen. De kaarten beginnen ingeklapt: tik op een titel om te openen. In Instellingen, Beveiliging verbergt een Demomodus bij gesloten oog ook bedragen in de rest van de app. Dit blijft alleen op deze telefoon.
+
 **Wat gebeurt er met de sleutels als iemand wordt verwijderd?**
 Wanneer een lid wordt verwijderd, roteert de beheerder de sleutels van het huishouden (een nieuw “tijdperk”): alleen actieve leden ontvangen de nieuwe sleutel. De verwijderde persoon kan nog lezen wat die al had, maar niets nieuws. Een telefoon die weken offline was, haalt bij terugkomst alle tijdperken in één keer in.
 

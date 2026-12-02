@@ -220,6 +220,9 @@ Yes, with the same role and no conflicts: every device of yours joins what the o
 **How do I turn on the AI (for receipts, savings coach, recipes)?**
 Settings → Smart Features → Add Account. Pick the service (Google Gemini is free and the easiest), tap Open the Key Page, create a key there, come back and tap Paste, then Test and Save. The app only saves the account if the service answers, and says what to fix if it doesn’t. Name, model and address are filled in for you (Advanced Options is only for experts).
 
+**How do I hide the numbers on Home, for instance to show the app to someone?**
+Tap the eye at the top of Home: the cards close up, only dots stay (red for urgent, yellow for warnings) and the amounts on the tiles turn into dots. To show them again tap the eye; if the app has a lock (PIN or biometrics) it asks for it first, and if not it just opens. The cards themselves start collapsed: tap a title to open it. Settings, Security has a Demo Mode that also hides amounts in the rest of the app while the eye is closed. This is kept on this phone only.
+
 **What happens to the keys when someone is removed?**
 When a member is removed, the administrator rotates the household keys (a new "epoch"): only active members receive the new key. The removed person can still read what they already had but nothing new. A phone that has been offline for weeks catches up on all epochs at once when it returns.
 
