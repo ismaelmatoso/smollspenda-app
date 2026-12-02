@@ -337,3 +337,23 @@ In Settings → Appearance → Country. By default it follows the language (Engl
 
 **How do I change the currency (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 In Appearance → Currency (or in the setup wizard). It only changes the symbol and formatting; values are not converted. The choice belongs to this phone.
+
+## Project Status
+
+**🐞 Nextcloud Sync Fails on the Phone**
+The connection test passes, but syncing with some Nextcloud servers fails. We are investigating; meanwhile tap the sync icon at the top to see the destination and the reason, or use another destination.
+
+**🐞 Two Key Rotations at the Same Time**
+If two administrators rotate the family key at exactly the same time, the member list can differ between phones. It is rare; rotate one at a time and check the member list afterwards.
+
+**🐞 Invitations Are Approved Only on Their Origin Phone**
+If that phone is off or lost, another administrator cannot approve the request yet. Create a new invitation from another administrator's phone.
+
+**🛠 Family Reminders for Members with Only Lists**
+Planned: members who only use Lists will see the family reminders on their Home, even without the agenda.
+
+**🛠 Beta Update Channel (Optional)**
+Planned, after version 1: receive test versions only if you want to.
+
+**🛠 Translations Reviewed by Native Speakers**
+Planned: native speakers will review all 9 languages before version 1. If you find a translation mistake, tell us.

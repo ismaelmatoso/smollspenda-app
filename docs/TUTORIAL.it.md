@@ -337,3 +337,23 @@ In Impostazioni → Aspetto → Paese. Per impostazione predefinita segue la lin
 
 **Come cambio la valuta (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 In Aspetto → Valuta (o nella procedura guidata). Cambia solo il simbolo e la formattazione; i valori non vengono convertiti. La scelta appartiene a questo telefono.
+
+## Stato del Progetto
+
+**🐞 Sincronizzazione con Nextcloud Non Riuscita**
+Il test di connessione riesce, ma la sincronizzazione con alcuni server Nextcloud fallisce. Stiamo indagando; nel frattempo tocca l’icona di sincronizzazione in alto per vedere destinazione e motivo, oppure usa un’altra destinazione.
+
+**🐞 Due Rotazioni di Chiave Contemporanee**
+Se due amministratori ruotano la chiave della famiglia esattamente nello stesso momento, l’elenco dei membri può differire tra i telefoni. È raro; ruota una alla volta e controlla poi l’elenco dei membri.
+
+**🐞 Approvare Inviti Solo dal Telefono di Origine**
+Se quel telefono è spento o perso, un altro amministratore non può ancora approvare la richiesta. Crea un nuovo invito dal telefono di un altro amministratore.
+
+**🛠 Promemoria della Famiglia per le Liste**
+Previsto: chi usa solo le Liste vedrà i promemoria della famiglia nella Home, anche senza l’agenda.
+
+**🛠 Canale di Aggiornamenti Beta (Facoltativo)**
+Previsto, dopo la versione 1: ricevere le versioni di prova solo se vuoi.
+
+**🛠 Revisione delle Traduzioni da Madrelingua**
+Previsto: dei madrelingua riveranno le 9 lingue prima della versione 1. Se trovi un errore di traduzione, dillo a noi.

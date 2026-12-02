@@ -335,6 +335,26 @@ Dans Réglages → Apparence → Pays. Par défaut, il suit la langue (anglais �
 **Comment changer la devise (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲) ?**
 Dans Apparence → Devise (ou dans l’assistant initial). Cela ne change que le symbole et le format ; les valeurs ne sont pas converties. Le choix est propre à ce téléphone.
 
+## État du Projet
+
+**🐞 Échec de la Synchronisation avec Nextcloud**
+Le test de connexion réussit, mais la synchronisation avec certains serveurs Nextcloud échoue. Nous enquêtons ; en attendant, touche l’icône de synchronisation en haut pour voir la destination et la raison, ou utilise une autre destination.
+
+**🐞 Deux Rotations de Clé en Même Temps**
+Si deux administrateurs font tourner la clé de la famille exactement en même temps, la liste des membres peut différer entre téléphones. C’est rare ; fais une rotation à la fois et vérifie ensuite la liste des membres.
+
+**🐞 Approuver les Invitations Seulement sur le Téléphone d’Origine**
+Si ce téléphone est éteint ou perdu, un autre administrateur ne peut pas encore approuver la demande. Crée une nouvelle invitation depuis le téléphone d’un autre administrateur.
+
+**🛠 Rappels de la Famille pour les Utilisateurs de Listes**
+Prévu : ceux qui n’utilisent que les Listes verront les rappels de la famille sur leur Accueil, même sans l’agenda.
+
+**🛠 Canal de Mises à Jour Bêta (Facultatif)**
+Prévu, après la version 1 : recevoir les versions de test seulement si tu le souhaites.
+
+**🛠 Relecture des Traductions par des Locuteurs Natifs**
+Prévu : des locuteurs natifs reliront les 9 langues avant la version 1. Si tu trouves une erreur de traduction, dis-le-nous.
+
 ## Mouv.
 
 **Comment trouver vite une catégorie ?**

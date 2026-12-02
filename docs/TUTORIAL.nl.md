@@ -337,3 +337,23 @@ Via Instellingen → Uiterlijk → Land. Standaard volgt het de taal (Engels →
 
 **Hoe wijzig ik de valuta (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 Via Uiterlijk → Valuta (of in de installatiewizard). Alleen het symbool en de opmaak veranderen; waarden worden niet omgerekend. De keuze hoort bij deze telefoon.
+
+## Projectstatus
+
+**🐞 Synchronisatie met Nextcloud Mislukt**
+De verbindingstest slaagt, maar synchroniseren met sommige Nextcloud-servers mislukt. We onderzoeken het; tik ondertussen bovenaan op het synchronisatiepictogram om bestemming en reden te zien, of gebruik een andere bestemming.
+
+**🐞 Twee Sleutelrotaties Tegelijk**
+Als twee beheerders de gezinssleutel precies tegelijk roteren, kan de ledenlijst tussen telefoons verschillen. Dat is zeldzaam; roteer na elkaar en controleer daarna de ledenlijst.
+
+**🐞 Uitnodigingen Alleen Goedkeuren op de Oorspronkelijke Telefoon**
+Is die telefoon uit of kwijt, dan kan een andere beheerder het verzoek nog niet goedkeuren. Maak een nieuwe uitnodiging vanaf de telefoon van een andere beheerder.
+
+**🛠 Gezinsherinneringen voor Leden met Alleen Lijsten**
+Gepland: leden die alleen Lijsten gebruiken zien de gezinsherinneringen op hun startscherm, ook zonder agenda.
+
+**🛠 Bètakanaal voor Updates (Optioneel)**
+Gepland, na versie 1: testversies alleen ontvangen als je dat wilt.
+
+**🛠 Vertalingen Door Moedertaalsprekers Nagekeken**
+Gepland: moedertaalsprekers controleren alle 9 talen vóór versie 1. Vind je een vertaalfout, laat het ons weten.

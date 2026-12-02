@@ -337,3 +337,23 @@ Unter Einstellungen → Darstellung → Land. Standardmäßig folgt es der Sprac
 
 **Wie ändere ich die Währung (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 Unter Darstellung → Währung (oder im Einrichtungsassistenten). Es ändert nur Symbol und Format; Werte werden nicht umgerechnet. Die Wahl gilt für dieses Handy.
+
+## Projektstatus
+
+**🐞 Synchronisierung mit Nextcloud Schlägt Fehl**
+Der Verbindungstest klappt, aber die Synchronisierung mit manchen Nextcloud-Servern schlägt fehl. Wir untersuchen das; tippe bis dahin oben auf das Sync-Symbol, um Ziel und Grund zu sehen, oder nutze ein anderes Ziel.
+
+**🐞 Zwei Schlüsselrotationen Gleichzeitig**
+Wenn zwei Administratoren den Familienschlüssel genau gleichzeitig rotieren, kann die Mitgliederliste zwischen Handys abweichen. Das ist selten; rotiere nacheinander und prüfe danach die Mitgliederliste.
+
+**🐞 Einladungen Nur auf dem Ursprungshandy Genehmigen**
+Ist dieses Handy aus oder verloren, kann ein anderer Administrator die Anfrage noch nicht genehmigen. Erstelle eine neue Einladung vom Handy eines anderen Administrators.
+
+**🛠 Familienerinnerungen für Nur-Listen-Mitglieder**
+Geplant: Mitglieder, die nur Listen nutzen, sehen die Familienerinnerungen auf ihrer Startseite, auch ohne Agenda.
+
+**🛠 Beta-Update-Kanal (Optional)**
+Geplant, nach Version 1: Testversionen nur erhalten, wenn du möchtest.
+
+**🛠 Übersetzungen von Muttersprachlern Geprüft**
+Geplant: Muttersprachler prüfen alle 9 Sprachen vor Version 1. Findest du einen Übersetzungsfehler, sag es uns.

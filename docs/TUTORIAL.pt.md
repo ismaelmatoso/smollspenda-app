@@ -335,6 +335,26 @@ Em Definições → Aparência → País. Por defeito segue o idioma (inglês �
 **Como mudo a moeda (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 Em Aparência → Moeda (ou no assistente inicial). Muda só o símbolo e a formatação; os valores não são convertidos. A escolha é deste telemóvel.
 
+## Estado do Projeto
+
+**🐞 Falha de Sincronização com Nextcloud**
+O teste de ligação passa, mas a sincronização com alguns servidores Nextcloud falha. Estamos a investigar; entretanto, toca no ícone de sincronização no topo para ver o destino e o motivo, ou usa outro destino.
+
+**🐞 Duas Rotações de Chave em Simultâneo**
+Se dois administradores rodarem a chave da família exatamente ao mesmo tempo, a lista de membros pode ficar diferente entre telemóveis. É raro; faz uma rotação de cada vez e confirma a lista de membros depois.
+
+**🐞 Aprovar Convites Só no Telemóvel de Origem**
+Se esse telemóvel estiver desligado ou perdido, outro administrador ainda não consegue aprovar o pedido. Cria um novo convite a partir de outro telemóvel de administrador.
+
+**🛠 Lembretes da Família para Quem Só Tem Listas**
+Planeado: quem só usa as Listas passará a ver no Início os lembretes da família, mesmo sem a agenda.
+
+**🛠 Canal de Atualizações Beta (Opcional)**
+Planeado, depois da versão 1: receber versões de teste apenas se quiseres.
+
+**🛠 Revisão das Traduções por Falantes Nativos**
+Planeado: falantes nativos vão rever as 9 línguas antes da versão 1. Se encontrares um erro de tradução, diz-nos.
+
 ## Mov.
 
 **Como encontro uma rubrica depressa?**

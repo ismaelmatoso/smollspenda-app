@@ -335,6 +335,26 @@ En Ajustes → Apariencia → País. Por defecto sigue el idioma (inglés → Es
 **¿Cómo cambio la moneda (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 En Apariencia → Moneda (o en el asistente inicial). Solo cambia el símbolo y el formato; los valores no se convierten. La elección es de este móvil.
 
+## Estado del Proyecto
+
+**🐞 Falla la Sincronización con Nextcloud**
+La prueba de conexión pasa, pero la sincronización con algunos servidores Nextcloud falla. Lo estamos investigando; mientras tanto, toca el icono de sincronización arriba para ver el destino y el motivo, o usa otro destino.
+
+**🐞 Dos Rotaciones de Clave a la Vez**
+Si dos administradores rotan la clave de la familia exactamente a la vez, la lista de miembros puede diferir entre móviles. Es raro; rota de uno en uno y revisa la lista de miembros después.
+
+**🐞 Aprobar Invitaciones Solo en el Móvil de Origen**
+Si ese móvil está apagado o perdido, otro administrador aún no puede aprobar la solicitud. Crea una nueva invitación desde el móvil de otro administrador.
+
+**🛠 Recordatorios de la Familia para Quien Solo Tiene Listas**
+Planeado: quien solo usa las Listas verá en Inicio los recordatorios de la familia, aunque no tenga la agenda.
+
+**🛠 Canal de Actualizaciones Beta (Opcional)**
+Planeado, después de la versión 1: recibir versiones de prueba solo si quieres.
+
+**🛠 Revisión de las Traducciones por Hablantes Nativos**
+Planeado: hablantes nativos revisarán los 9 idiomas antes de la versión 1. Si encuentras un error de traducción, avísanos.
+
 ## Mov.
 
 **¿Cómo encuentro una categoría rápido?**
