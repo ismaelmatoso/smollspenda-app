@@ -217,6 +217,9 @@ Unter Einstellungen → Synchronisierung → „Handy Verloren“. War es deins 
 **Kann ich die App mit demselben Konto auf zwei Handys oder einem Tablet nutzen?**
 Ja, mit derselben Rolle und ohne Konflikte: Jedes deiner Geräte übernimmt vor dem Senden, was die anderen geschrieben haben. Auf dem bisherigen Gerät: Einstellungen → 📱 Dieses Telefon und Wiederherstellung → Tresor an Meine E-Mail Senden. Auf dem neuen: Einstellungen → 📱 Dieses Telefon und Wiederherstellung → Mit dem Tresor Wiederherstellen, Tresordatei wählen und Wiederherstellungsschlüssel eingeben. Nutze dafür nicht „Dieses Handy Ersetzt Mein Verlorenes Handy“: Das schaltet das alte Handy ab.
 
+**Wie schalte ich die KI ein (Belege, Spar-Coach, Rezepte)?**
+Einstellungen → Intelligente Funktionen → Konto Hinzufügen. Dienst wählen (Google Gemini ist kostenlos und am einfachsten), Schlüsselseite Öffnen tippen, dort einen Schlüssel erstellen, zurückkommen, Einfügen und dann Testen und Speichern tippen. Die App speichert das Konto nur, wenn der Dienst antwortet, und sagt sonst, was zu korrigieren ist. Name, Modell und Adresse sind vorausgefüllt (Erweiterte Optionen nur für Profis).
+
 **Was passiert mit den Schlüsseln, wenn jemand entfernt wird?**
 Beim Entfernen eines Mitglieds erneuert der Administrator die Haushaltsschlüssel (eine neue „Epoche"): Nur aktive Mitglieder erhalten den neuen Schlüssel. Die entfernte Person liest weiter, was sie schon hatte, aber nichts Neues. Ein Handy, das wochenlang nicht synchronisiert hat, holt bei der Rückkehr alle Epochen auf einmal nach.
 

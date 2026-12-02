@@ -217,6 +217,9 @@ Via Instellingen → Synchronisatie → “Ik Ben Een Telefoon Kwijt”. Was het
 **Kan ik de app met hetzelfde account op twee telefoons of een tablet gebruiken?**
 Ja, met dezelfde rol en zonder conflicten: elk apparaat van jou voegt vóór het verzenden samen wat de andere schreven. Op het apparaat dat je al gebruikt: Instellingen → 📱 Deze Telefoon en Herstel → Kluis naar Mijn E-mail Sturen. Op het nieuwe: Instellingen → 📱 Deze Telefoon en Herstel → Herstellen met de Kluis, kies het kluisbestand en typ je herstelsleutel. Gebruik hiervoor niet „Deze Telefoon Vervangt Mijn Verloren Telefoon”: die schakelt de oude telefoon uit.
 
+**Hoe zet ik de AI aan (bonnen, spaarcoach, recepten)?**
+Instellingen → Slimme Functies → Rekening Toevoegen. Kies de dienst (Google Gemini is gratis en het makkelijkst), tik op Sleutelpagina Openen, maak daar een sleutel, kom terug en tik op Plakken, dan Testen en Opslaan. De app slaat het account alleen op als de dienst antwoordt en zegt anders wat je moet aanpassen. Naam, model en adres zijn ingevuld (Geavanceerde Opties is alleen voor experts).
+
 **Wat gebeurt er met de sleutels als iemand wordt verwijderd?**
 Wanneer een lid wordt verwijderd, roteert de beheerder de sleutels van het huishouden (een nieuw “tijdperk”): alleen actieve leden ontvangen de nieuwe sleutel. De verwijderde persoon kan nog lezen wat die al had, maar niets nieuws. Een telefoon die weken offline was, haalt bij terugkomst alle tijdperken in één keer in.
 

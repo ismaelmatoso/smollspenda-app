@@ -217,6 +217,9 @@ In Impostazioni → Sincronizzazione → “Ho Perso un Telefono”. Se era il t
 **Posso usare l’app su due telefoni o su un tablet con lo stesso account?**
 Sì, con lo stesso ruolo e senza conflitti: ogni tuo dispositivo unisce ciò che hanno scritto gli altri prima di inviare. Su quello che usi già: Impostazioni → 📱 Questo Telefono e Recupero → Invia la Cassaforte alla Mia Email. Sul nuovo: Impostazioni → 📱 Questo Telefono e Recupero → Recupera con la Cassaforte, scegli il file e scrivi la tua chiave di recupero. Non usare “Questo Telefono Sostituisce il Mio Telefono Perso” per questo: disattiva il telefono vecchio.
 
+**Come attivo l’IA (scontrini, coach del risparmio, ricette)?**
+Impostazioni → Funzioni Intelligenti → Aggiungi Conto. Scegli il servizio (Google Gemini è gratuito e il più facile), tocca Apri la Pagina delle Chiavi, crea lì una chiave, torna e tocca Incolla, poi Prova e Salva. L’app salva l’account solo se il servizio risponde, e dice cosa correggere altrimenti. Nome, modello e indirizzo sono già compilati (Opzioni Avanzate è solo per esperti).
+
 **Cosa succede alle chiavi quando qualcuno viene rimosso?**
 Quando un membro viene rimosso, l’amministratore ruota le chiavi della casa (una nuova “epoca”): solo i membri attivi ricevono la nuova chiave. La persona rimossa può ancora leggere ciò che aveva già, ma nulla di nuovo. Un telefono rimasto offline per settimane recupera tutte le epoche in una volta al ritorno.
 

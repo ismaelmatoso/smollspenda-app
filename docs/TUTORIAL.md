@@ -217,6 +217,9 @@ In Settings → Sync → "Lost a Phone". If it was yours (and you are an adminis
 **Can I use the app on two phones or a tablet with the same account?**
 Yes, with the same role and no conflicts: every device of yours joins what the others wrote before sending. On the device you already use: Settings → 📱 This Phone and Recovery → Send the Vault to My Email. On the new one: Settings → 📱 This Phone and Recovery → Recover With the Vault, choose the vault file and type your recovery key. Don't use “This Phone Replaces My Lost Phone” for this: that one switches the old phone off.
 
+**How do I turn on the AI (for receipts, savings coach, recipes)?**
+Settings → Smart Features → Add Account. Pick the service (Google Gemini is free and the easiest), tap Open the Key Page, create a key there, come back and tap Paste, then Test and Save. The app only saves the account if the service answers, and says what to fix if it doesn’t. Name, model and address are filled in for you (Advanced Options is only for experts).
+
 **What happens to the keys when someone is removed?**
 When a member is removed, the administrator rotates the household keys (a new "epoch"): only active members receive the new key. The removed person can still read what they already had but nothing new. A phone that has been offline for weeks catches up on all epochs at once when it returns.
 

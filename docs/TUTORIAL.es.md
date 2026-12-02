@@ -214,6 +214,9 @@ En Ajustes → Sincronización → «Perdí un Móvil». Si era el tuyo (y eres 
 **¿Puedo usar la app en dos teléfonos o en una tableta con la misma cuenta?**
 Sí, con el mismo papel y sin conflictos: cada dispositivo tuyo une lo que escribieron los otros antes de enviar. En el que ya usas: Ajustes → 📱 Este Teléfono y Recuperación → Enviar la Caja Fuerte a mi Correo. En el nuevo: Ajustes → 📱 Este Teléfono y Recuperación → Recuperar con la Caja Fuerte, elige el archivo y escribe tu clave de recuperación. No uses “Este Teléfono Sustituye a Mi Teléfono Perdido” para esto: ese apaga el teléfono antiguo.
 
+**¿Cómo activo la IA (tickets, entrenador de ahorro, recetas)?**
+Ajustes → Funciones Inteligentes → Añadir Cuenta. Elige el servicio (Google Gemini es gratis y el más fácil), toca Abrir la Página de Claves, crea allí una clave, vuelve y toca Pegar, luego Probar y Guardar. La app solo guarda la cuenta si el servicio responde, y dice qué corregir si no. Nombre, modelo y dirección vienen rellenados (Opciones Avanzadas es solo para expertos).
+
 **¿Qué pasa con las claves cuando se elimina a alguien?**
 Al eliminar a un miembro, el administrador rota las claves del hogar (una «época» nueva): solo los miembros activos reciben la clave nueva. Quien fue eliminado sigue leyendo lo que ya tenía, pero nada nuevo. Un móvil sin sincronizar durante semanas recupera todas las épocas de golpe al volver.
 

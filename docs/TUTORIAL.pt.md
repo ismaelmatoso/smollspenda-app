@@ -214,6 +214,9 @@ Em Configurações → Sincronização → «Perdi um Telemóvel». Se o perdido
 **Posso usar a app em dois telemóveis ou num tablet com a mesma conta?**
 Sim, com o mesmo papel e sem conflitos: cada dispositivo teu junta o que os outros escreveram antes de enviar. No que já usas: Configurações → 📱 Este Telemóvel e Recuperação → Enviar o Cofre para o Meu Email. No novo: Configurações → 📱 Este Telemóvel e Recuperação → Recuperar com o Cofre, escolhe o ficheiro do cofre e escreve a tua chave de recuperação. Não uses “Este Telemóvel Substitui o Meu Telemóvel Perdido” para isto: esse desliga o telemóvel antigo.
 
+**Como ligo a IA (talões, treinador de poupança, receitas)?**
+Configurações → Funções Inteligentes → Adicionar Conta. Escolhe o serviço (o Google Gemini é grátis e o mais fácil), toca em Abrir a Página das Chaves, cria lá uma chave, volta e toca em Colar, depois em Testar e Guardar. A app só guarda a conta se o serviço responder, e diz o que corrigir se não responder. Nome, modelo e endereço vêm preenchidos (as Opções Avançadas são só para quem sabe).
+
 **O que acontece às chaves quando alguém é removido?**
 Ao remover um membro, o administrador roda as chaves da casa (uma «época» nova): só os membros ativos recebem a chave nova. Quem foi removido continua a ler o que já tinha, mas não lê nada novo. Se a pessoa estiver sem sincronizar há semanas, apanha todas as épocas de uma vez quando voltar.
 

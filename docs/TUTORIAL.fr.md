@@ -214,6 +214,9 @@ Dans Réglages → Synchronisation → « J'ai Perdu un Téléphone ». Si c'ét
 **Puis-je utiliser l’app sur deux téléphones ou une tablette avec le même compte ?**
 Oui, avec le même rôle et sans conflit : chacun de vos appareils intègre ce que les autres ont écrit avant d’envoyer. Sur celui que vous utilisez déjà : Réglages → 📱 Ce Téléphone et Récupération → Envoyer le Coffre à Mon E-mail. Sur le nouveau : Réglages → 📱 Ce Téléphone et Récupération → Récupérer avec le Coffre, choisissez le fichier et tapez votre clé de récupération. N’utilisez pas « Ce Téléphone Remplace Mon Téléphone Perdu » pour cela : il désactive l’ancien téléphone.
 
+**Comment activer l’IA (tickets, coach d’épargne, recettes) ?**
+Réglages → Fonctions Intelligentes → Ajouter un Compte. Choisissez le service (Google Gemini est gratuit et le plus simple), touchez Ouvrir la Page des Clés, créez-y une clé, revenez et touchez Coller, puis Tester et Enregistrer. L’app n’enregistre le compte que si le service répond, et dit quoi corriger sinon. Nom, modèle et adresse sont préremplis (Options Avancées est réservé aux experts).
+
 **Que deviennent les clés quand quelqu'un est retiré ?**
 Quand un membre est retiré, l'administrateur renouvelle les clés du foyer (une nouvelle « époque ») : seuls les membres actifs reçoivent la nouvelle clé. La personne retirée lit encore ce qu'elle avait déjà, mais rien de nouveau. Un téléphone resté des semaines sans synchroniser rattrape toutes les époques d'un coup à son retour.
 
