@@ -214,6 +214,9 @@ In Settings → Sync → "Lost a Phone". If it was yours (and you are an adminis
 **How does someone join the household, and why is it safe?**
 1) An administrator (or a manager, for lower roles) generates an invitation in Settings → Sync: a code and a password, to send through two different channels. It is valid for 48 hours and for one person, and it does not contain the household key. 2) On the new phone, paste both: the app shows a request and a safety code. 3) The administrator pastes the request, asks the person to read the safety code by phone call or in person, confirms it matches and chooses the role, or «Replace the Phone of …» if it replaces a lost phone. 4) The administrator sends back the welcome code: only that phone can open it. Someone who intercepts the code and the password gets nothing readable and cannot join without the administrator confirming the safety code. The welcome code also gives access to the household folder: the invitation itself never does.
 
+**Can I use the app on two phones or a tablet with the same account?**
+Yes, with the same role and no conflicts: every device of yours joins what the others wrote before sending. On the device you already use: Settings → 📱 This Phone and Recovery → Send the Vault to My Email. On the new one: Settings → 📱 This Phone and Recovery → Recover With the Vault, choose the vault file and type your recovery key. Don't use “This Phone Replaces My Lost Phone” for this: that one switches the old phone off.
+
 **What happens to the keys when someone is removed?**
 When a member is removed, the administrator rotates the household keys (a new "epoch"): only active members receive the new key. The removed person can still read what they already had but nothing new. A phone that has been offline for weeks catches up on all epochs at once when it returns.
 

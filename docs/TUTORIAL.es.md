@@ -211,6 +211,9 @@ En Ajustes → Sincronización → «Perdí un Móvil». Si era el tuyo (y eres 
 **¿Cómo entra alguien en la casa y por qué es seguro?**
 1) Un administrador (o un gestor, para roles inferiores) genera una invitación en Ajustes → Sincronización: un código y una contraseña, para enviar por dos canales distintos. Es válida 48 horas y para una sola persona, y no contiene la clave de la casa. 2) En el teléfono nuevo, pega ambos: la app muestra una solicitud y un código de seguridad. 3) El administrador pega la solicitud, pide a la persona que lea el código de seguridad por llamada o en persona, confirma que coincide y elige el rol, o «Sustituir el Teléfono de …» si sustituye a un teléfono perdido. 4) El administrador devuelve el código de bienvenida: solo ese teléfono puede abrirlo. Quien intercepte el código y la contraseña no obtiene nada legible ni puede entrar sin que el administrador confirme el código de seguridad. El código de bienvenida también da acceso a la carpeta de la casa: la invitación, por sí sola, nunca lo da.
 
+**¿Puedo usar la app en dos teléfonos o en una tableta con la misma cuenta?**
+Sí, con el mismo papel y sin conflictos: cada dispositivo tuyo une lo que escribieron los otros antes de enviar. En el que ya usas: Ajustes → 📱 Este Teléfono y Recuperación → Enviar la Caja Fuerte a mi Correo. En el nuevo: Ajustes → 📱 Este Teléfono y Recuperación → Recuperar con la Caja Fuerte, elige el archivo y escribe tu clave de recuperación. No uses “Este Teléfono Sustituye a Mi Teléfono Perdido” para esto: ese apaga el teléfono antiguo.
+
 **¿Qué pasa con las claves cuando se elimina a alguien?**
 Al eliminar a un miembro, el administrador rota las claves del hogar (una «época» nueva): solo los miembros activos reciben la clave nueva. Quien fue eliminado sigue leyendo lo que ya tenía, pero nada nuevo. Un móvil sin sincronizar durante semanas recupera todas las épocas de golpe al volver.
 

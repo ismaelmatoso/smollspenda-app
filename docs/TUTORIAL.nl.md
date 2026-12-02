@@ -214,6 +214,9 @@ Via Instellingen → Synchronisatie → “Ik Ben Een Telefoon Kwijt”. Was het
 **Hoe komt iemand bij het huishouden, en waarom is dat veilig?**
 1) Een beheerder (of een manager, voor lagere rollen) maakt een uitnodiging in Instellingen → Synchronisatie: een code en een wachtwoord, te sturen via twee verschillende kanalen. Ze is 48 uur geldig, voor één persoon, en bevat de sleutel van het huishouden niet. 2) Plak op de nieuwe telefoon beide: de app toont een verzoek en een veiligheidscode. 3) De beheerder plakt het verzoek, laat de persoon de veiligheidscode telefonisch of persoonlijk voorlezen, bevestigt dat die klopt en kiest de rol, of «Telefoon van … Vervangen» als die een verloren telefoon vervangt. 4) De beheerder stuurt de welkomstcode terug: alleen die telefoon kan hem openen. Wie code en wachtwoord onderschept, krijgt niets leesbaars en kan niet binnenkomen zonder dat de beheerder de veiligheidscode bevestigt. De welkomstcode geeft ook toegang tot de map van het huishouden: de uitnodiging zelf nooit.
 
+**Kan ik de app met hetzelfde account op twee telefoons of een tablet gebruiken?**
+Ja, met dezelfde rol en zonder conflicten: elk apparaat van jou voegt vóór het verzenden samen wat de andere schreven. Op het apparaat dat je al gebruikt: Instellingen → 📱 Deze Telefoon en Herstel → Kluis naar Mijn E-mail Sturen. Op het nieuwe: Instellingen → 📱 Deze Telefoon en Herstel → Herstellen met de Kluis, kies het kluisbestand en typ je herstelsleutel. Gebruik hiervoor niet „Deze Telefoon Vervangt Mijn Verloren Telefoon”: die schakelt de oude telefoon uit.
+
 **Wat gebeurt er met de sleutels als iemand wordt verwijderd?**
 Wanneer een lid wordt verwijderd, roteert de beheerder de sleutels van het huishouden (een nieuw “tijdperk”): alleen actieve leden ontvangen de nieuwe sleutel. De verwijderde persoon kan nog lezen wat die al had, maar niets nieuws. Een telefoon die weken offline was, haalt bij terugkomst alle tijdperken in één keer in.
 

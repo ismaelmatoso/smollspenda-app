@@ -214,6 +214,9 @@ In Impostazioni → Sincronizzazione → “Ho Perso un Telefono”. Se era il t
 **Come entra qualcuno nella casa, e perché è sicuro?**
 1) Un amministratore (o un gestore, per i ruoli inferiori) genera un invito in Impostazioni → Sincronizzazione: un codice e una password, da inviare con due canali diversi. Vale 48 ore e per una sola persona, e non contiene la chiave della casa. 2) Sul telefono nuovo incolla entrambi: l'app mostra una richiesta e un codice di sicurezza. 3) L'amministratore incolla la richiesta, chiede alla persona di leggere il codice di sicurezza con una chiamata o di persona, conferma che corrisponde e sceglie il ruolo, oppure «Sostituire il Telefono di …» se sostituisce un telefono perso. 4) L'amministratore rimanda il codice di benvenuto: solo quel telefono può aprirlo. Chi intercetta il codice e la password non ottiene nulla di leggibile e non può entrare senza che l'amministratore confermi il codice di sicurezza. Il codice di benvenuto dà anche accesso alla cartella della casa: l'invito da solo non lo dà mai.
 
+**Posso usare l’app su due telefoni o su un tablet con lo stesso account?**
+Sì, con lo stesso ruolo e senza conflitti: ogni tuo dispositivo unisce ciò che hanno scritto gli altri prima di inviare. Su quello che usi già: Impostazioni → 📱 Questo Telefono e Recupero → Invia la Cassaforte alla Mia Email. Sul nuovo: Impostazioni → 📱 Questo Telefono e Recupero → Recupera con la Cassaforte, scegli il file e scrivi la tua chiave di recupero. Non usare “Questo Telefono Sostituisce il Mio Telefono Perso” per questo: disattiva il telefono vecchio.
+
 **Cosa succede alle chiavi quando qualcuno viene rimosso?**
 Quando un membro viene rimosso, l’amministratore ruota le chiavi della casa (una nuova “epoca”): solo i membri attivi ricevono la nuova chiave. La persona rimossa può ancora leggere ciò che aveva già, ma nulla di nuovo. Un telefono rimasto offline per settimane recupera tutte le epoche in una volta al ritorno.
 

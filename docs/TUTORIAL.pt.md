@@ -211,6 +211,9 @@ Em Configurações → Sincronização → «Perdi um Telemóvel». Se o perdido
 **Como é que alguém entra na casa, e porque é seguro?**
 1) Um administrador (ou um gestor, para papéis abaixo) gera um convite em Configurações → Sincronização: um código e uma palavra-passe, para enviar por dois canais diferentes. É válido 48 horas e para uma só pessoa, e não contém a chave da casa. 2) No telemóvel novo, cola os dois: a app mostra um pedido e um código de segurança. 3) O administrador cola o pedido, pede à pessoa que leia o código de segurança por chamada ou em pessoa, confirma que coincide e escolhe o papel, ou «Substituir o Telemóvel de …» se substitui um telemóvel perdido. 4) O administrador envia de volta o código de boas-vindas: só aquele telemóvel o consegue abrir. Quem intercetar o código e a palavra-passe não obtém nada legível nem consegue entrar sem o administrador confirmar o código de segurança. O código de boas-vindas também dá acesso à pasta da casa: o convite, por si só, nunca dá.
 
+**Posso usar a app em dois telemóveis ou num tablet com a mesma conta?**
+Sim, com o mesmo papel e sem conflitos: cada dispositivo teu junta o que os outros escreveram antes de enviar. No que já usas: Configurações → 📱 Este Telemóvel e Recuperação → Enviar o Cofre para o Meu Email. No novo: Configurações → 📱 Este Telemóvel e Recuperação → Recuperar com o Cofre, escolhe o ficheiro do cofre e escreve a tua chave de recuperação. Não uses “Este Telemóvel Substitui o Meu Telemóvel Perdido” para isto: esse desliga o telemóvel antigo.
+
 **O que acontece às chaves quando alguém é removido?**
 Ao remover um membro, o administrador roda as chaves da casa (uma «época» nova): só os membros ativos recebem a chave nova. Quem foi removido continua a ler o que já tinha, mas não lê nada novo. Se a pessoa estiver sem sincronizar há semanas, apanha todas as épocas de uma vez quando voltar.
 

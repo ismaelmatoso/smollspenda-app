@@ -89,6 +89,7 @@ The `.github/workflows/ios.yml` workflow generates an **unsigned** `smollspenda.
 - **Level keys** (`native/keyring.js`): random, delivered to each member by ECDH P-256 + HKDF with their identity key; they rotate by themselves when someone is demoted or removed.
 - **History** of the last 7–90 days with author; each person only sees what their level allows. Older operations are **compacted** (same result, smaller log).
 - **Mutual recovery:** each phone keeps an encrypted copy of everything (every member's files, vaults, keys). With any member's "family recovery pack" and your recovery key, you recover everything, offline. The vault is re-exported and published automatically.
+- **Several devices per member** (two phones, a tablet): restored with the vault they share one identity and one log (`<house>-<user>.ops`). Before writing it, each device joins what the others wrote, by operation id, at the start of the cycle and again inside the conditional write (so a write in between is never overwritten); if part of it cannot be read yet (missing level keys) or the file is unreadable, that device does not rewrite it. Test: `tests/t_devices.mjs`.
 - **Unique identifiers** per member (time × 1000 + position in the chain): two people never create the same number.
 - **Duplicates between members** detected (same amount, ±1 day, similar name) with a "delete one / they are different" choice; simultaneous edits with a choice.
 - **Protection of admin actions:** authenticator, PIN, or both, with backup codes.
