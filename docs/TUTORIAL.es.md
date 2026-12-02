@@ -70,6 +70,9 @@ Compras (las que alimentan avisos y despensa), Futuro (ideas para después), Che
 **¿Cómo se calcula el diezmo?**
 Sobre los ingresos marcados como «cuenta para el diezmo». Los reembolsos, intereses y ajustes no cuentan.
 
+**Recibí un regalo en dinero directo a una hucha. ¿Y el diezmo?**
+La hucha solo se queda con lo que sobra tras el diezmo. Si el ingreso cuenta para el diezmo (regalo, propina, venta), la parte del diezmo, por ejemplo el 10 %, se queda en el flujo de la cuenta hasta que la entregues, y la hucha recibe el resto. El formulario muestra el reparto en cuanto eliges la hucha. Las ofrendas del subsidio de los hijos se retienen igual. Si el ingreso no cuenta para el diezmo, o el diezmo está oculto, la hucha se queda con todo. El total nunca cambia, solo dónde está.
+
 **¿Cómo configuro el diezmo?**
 En Ajustes, en la tarjeta «Diezmo»: elige el porcentaje (10, 11, 15, 20 % u otro valor), el redondeo (ninguno, al 0,10 más cercano, al 0,50 siguiente o al 1 € siguiente) y el día habitual de la entrega. Puedes entregar el diezmo en partes, en días distintos: lo que falta sigue pendiente. «Ocultar Diezmo» quita todas las referencias en la app tras un aviso; puedes volver a mostrarlo cuando quieras sin perder datos.
 

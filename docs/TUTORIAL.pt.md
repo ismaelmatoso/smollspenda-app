@@ -70,6 +70,9 @@ Compras (as que contam para avisos e dispensa), Futuro (ideias para mais tarde),
 **Como se calcula o dízimo?**
 Sobre as receitas marcadas como “conta para o dízimo”. Reembolsos, juros e acertos não contam.
 
+**Recebi uma oferta em dinheiro direto para um mealheiro. E o dízimo?**
+O mealheiro só fica com o que sobra depois do dízimo. Se a receita conta para o dízimo (oferta, gorjeta, venda), a parte do dízimo, por exemplo 10%, fica no fluxo da conta até a entregares, e o mealheiro recebe o resto. O formulário mostra a divisão assim que escolhes o mealheiro. As ofertas do abono dos filhos são retidas da mesma forma. Se a receita não conta para o dízimo, ou o dízimo está oculto, o mealheiro fica com tudo. O total nunca muda, só o sítio onde está.
+
 **Como configuro o dízimo?**
 Em Definições, no cartão “Dízimo”: escolhe a percentagem (10, 11, 15, 20 % ou outro valor), o arredondamento (nenhum, à décima mais próxima, de 0,50 em 0,50 ou de 1 € em 1 € por excesso) e o domingo/dia habitual da entrega. Podes entregar o dízimo em partes, em dias diferentes: o que falta continua em dívida. “Esconder Dízimo” remove todas as referências na app, depois de um aviso; podes voltar a mostrá-lo sempre que quiseres sem perder dados.
 

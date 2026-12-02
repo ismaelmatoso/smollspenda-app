@@ -73,6 +73,9 @@ Einkauf (speist Hinweise und Vorrat), Später (Ideen), Checkliste (Aufgaben oder
 **Wie wird der Zehnt berechnet?**
 Auf Einnahmen, die als „zählt für den Zehnten“ markiert sind. Erstattungen, Zinsen und Anpassungen zählen nicht.
 
+**Ich habe ein Geldgeschenk direkt in ein Sparschwein bekommen. Und der Zehnte?**
+Das Sparschwein behält nur, was nach dem Zehnten übrig bleibt. Zählt die Einnahme zum Zehnten (Geschenk, Trinkgeld, Verkauf), bleibt der Zehntenanteil, etwa 10 %, im Kontofluss, bis du ihn abgibst, und das Sparschwein bekommt den Rest. Das Formular zeigt die Aufteilung, sobald du das Sparschwein wählst. Opfer aus dem Kindergeld werden genauso zurückgehalten. Zählt die Einnahme nicht zum Zehnten oder ist der Zehnte ausgeblendet, bekommt das Sparschwein alles. Die Summe ändert sich nie, nur wo sie liegt.
+
 **Wie richte ich den Zehnten ein?**
 In den Einstellungen auf der Karte „Zehnter“: Prozentsatz wählen (10, 11, 15, 20 % oder eigener Wert), Rundung (keine, nächste 0,10, aufwärts auf 0,50 oder auf 1 €) und den üblichen Abgabetag. Der Zehnte kann in Teilen an verschiedenen Tagen abgegeben werden; der Rest bleibt offen. „Zehnten Ausblenden“ entfernt nach einer Warnung alle Verweise in der App; du kannst ihn jederzeit ohne Datenverlust wieder einblenden.
 

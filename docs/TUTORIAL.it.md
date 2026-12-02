@@ -73,6 +73,9 @@ Spesa (alimenta avvisi e dispensa), Futuro (idee per dopo), Checklist (attività
 **Come si calcola la decima?**
 Sulle entrate segnate come “conta per la decima”. Rimborsi, interessi e correzioni non contano.
 
+**Ho ricevuto un regalo in denaro direttamente in un salvadanaio. E la decima?**
+Il salvadanaio tiene solo ciò che resta dopo la decima. Se l’entrata conta per la decima (regalo, mancia, vendita), la quota di decima, ad esempio il 10 %, resta nel flusso del conto finché non la consegni, e il salvadanaio riceve il resto. Il modulo mostra la divisione appena scegli il salvadanaio. Le offerte dell’assegno per i figli sono trattenute allo stesso modo. Se l’entrata non conta per la decima, o la decima è nascosta, il salvadanaio tiene tutto. Il totale non cambia mai, solo dove si trova.
+
 **Come imposto la decima?**
 In Impostazioni, nella scheda «Decima»: scegli la percentuale (10, 11, 15, 20 % o un valore tuo), l’arrotondamento (nessuno, allo 0,10 più vicino, per eccesso a 0,50 o a 1 €) e il giorno abituale della consegna. Puoi consegnare la decima a rate, in giorni diversi: il resto resta dovuto. «Nascondi Decima» toglie ogni riferimento nell’app dopo un avviso; puoi mostrarla di nuovo quando vuoi senza perdere dati.
 

@@ -73,6 +73,9 @@ Shopping (the ones that feed alerts and the pantry), Future (ideas for later), C
 **How is the tithe calculated?**
 On income marked as “counts toward the tithe”. Refunds, interest and adjustments do not count.
 
+**I received a gift of money straight into a piggy bank. What about the tithe?**
+The piggy bank only keeps what is left after the tithe. If the income counts toward the tithe (a gift, a tip, a sale), the tithe share, for example 10%, stays in the account flow until you deliver it, and the piggy bank gets the rest. The form shows the split as soon as you choose the piggy bank. Child-benefit offerings are held back the same way. If the income does not count toward the tithe, or the tithe is hidden, the piggy bank gets it all. The total never changes, only where it sits.
+
 **How do I set up the tithe?**
 In Settings, on the “Tithe” card: choose the percentage (10, 11, 15, 20 % or your own value), the rounding (none, nearest 0.10, up to the next 0.50 or up to the next €1) and the usual day of the week for the offering. You can give the tithe in parts on different days: what is left stays owed. “Hide Tithe” removes every reference in the app after a warning; you can show it again any time without losing data.
 

@@ -70,6 +70,9 @@ Courses (celles qui alimentent alertes et garde-manger), Futur (idées pour plus
 **Comment la dîme est-elle calculée ?**
 Sur les revenus marqués « compte pour la dîme ». Les remboursements, intérêts et ajustements ne comptent pas.
 
+**J’ai reçu un don en argent directement dans une tirelire. Et la dîme ?**
+La tirelire ne garde que ce qui reste après la dîme. Si le revenu compte pour la dîme (don, pourboire, vente), la part de dîme, par exemple 10 %, reste dans le flux du compte jusqu’à ce que tu la remettes, et la tirelire reçoit le reste. Le formulaire montre la répartition dès que tu choisis la tirelire. Les offrandes des allocations des enfants sont retenues de la même façon. Si le revenu ne compte pas pour la dîme, ou si la dîme est masquée, la tirelire garde tout. Le total ne change jamais, seulement l’endroit où il se trouve.
+
 **Comment configurer la dîme ?**
 Dans Réglages, sur la carte « Dîme » : choisis le pourcentage (10, 11, 15, 20 % ou une valeur libre), l’arrondi (aucun, au 0,10 le plus proche, au 0,50 supérieur ou au 1 € supérieur) et le jour habituel de la remise. Tu peux remettre la dîme en plusieurs fois, à des jours différents : le reste demeure dû. « Masquer la Dîme » retire toute référence dans l’appli après un avertissement ; tu peux la réafficher à tout moment sans perdre de données.
 

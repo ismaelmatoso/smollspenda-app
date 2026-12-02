@@ -73,6 +73,9 @@ Boodschappen (voeden meldingen en voorraad), Later (ideeën), Checklist (taken o
 **Hoe wordt de tiende berekend?**
 Over inkomsten gemarkeerd als “telt mee voor de tiende”. Terugbetalingen, rente en aanpassingen tellen niet mee.
 
+**Ik kreeg een geldgeschenk rechtstreeks in een spaarpotje. En de tiende?**
+Het spaarpotje houdt alleen wat na de tiende overblijft. Telt de inkomst mee voor de tiende (geschenk, fooi, verkoop), dan blijft het deel voor de tiende, bijvoorbeeld 10 %, in de rekeningstroom tot je het afgeeft en krijgt het spaarpotje de rest. Het formulier toont de verdeling zodra je het spaarpotje kiest. Giften uit het kindgeld worden op dezelfde manier ingehouden. Telt de inkomst niet mee, of is de tiende verborgen, dan krijgt het spaarpotje alles. Het totaal verandert nooit, alleen waar het staat.
+
 **Hoe stel ik de tiende in?**
 In Instellingen, op de kaart “Tiende”: kies het percentage (10, 11, 15, 20 % of een eigen waarde), de afronding (geen, dichtstbijzijnde 0,10, naar boven op 0,50 of op € 1) en de gebruikelijke dag van overhandiging. Je kunt de tiende in delen op verschillende dagen geven; wat overblijft blijft verschuldigd. “Tiende Verbergen” haalt na een waarschuwing alle verwijzingen uit de app; je kunt hem altijd weer tonen zonder gegevens te verliezen.
 
