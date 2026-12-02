@@ -8,7 +8,7 @@
 <p align="center"><b>English</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.64.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.64.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -45,6 +45,9 @@ Every family owns its data: it stays on the phone, encrypted, and only goes wher
 <td align="center"><img src="docs/screens/en/01-assistente.png" width="230"><br><sub><b>Setup wizard</b><br>and a quick tutorial</sub></td>
 <td align="center"><img src="docs/screens/en/09-inicio-escuro.png" width="230"><br><sub><b>Dark theme</b><br>automatic</sub></td>
 </tr>
+<tr>
+<td align="center"><img src="docs/screens/en/12-importar.png" width="230"><br><sub><b>Import receipts</b><br>read with your Claude subscription</sub></td>
+</tr>
 </table>
 
 <p align="center"><img src="docs/screens/en/10-icones-por-tema.png" width="760"><br><sub><b>Themes and icons</b>: light, dark and OLED modes, and mix and match between themes and icons.</sub></p>
@@ -57,7 +60,7 @@ Every family owns its data: it stays on the phone, encrypted, and only goes wher
 | | |
 |---|---|
 | 🛒 **Lists and pantry** | Shared lists, expiry dates, minimums, prices and essential items. |
-| 💶 **Spending and income** | Categories, cards, statements, receipts (photo, PDF or text), debts, plans and agenda. Family reminders (appointments, shopping days, sales) can show on the Home alerts days before. |
+| 💶 **Spending and income** | Categories, cards, statements, receipts (photo, PDF or text), debts, plans and agenda. Family reminders (appointments, shopping days, sales) can show on the Home alerts days before. Receipts can also be read with your own Claude subscription in the Receipt Reader (claude.ai) and imported already split by category. |
 | 💡 **Savings that explain themselves** | Built-in rules, no AI: unusual increases, subscriptions, prices worth comparing, cheaper protein, goals. AI is optional and only sees what you allow. |
 | 👨‍👩‍👧 **Family with roles** | Everyone sees what is theirs and what belongs to those below them (pyramid); juniors only see lists. Invitations last 48 h, for one person, confirmed with a safety code read aloud; a lost phone is replaced and cut off. |
 | 🔐 **Real privacy** | End-to-end encryption, signed member chain, recovery without a server. |

@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <b>Nederlands</b></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.64.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.64.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -45,6 +45,9 @@ Elk gezin is eigenaar van zijn gegevens: ze blijven versleuteld op de telefoon e
 <td align="center"><img src="docs/screens/nl/01-assistente.png" width="230"><br><sub><b>Installatiewizard</b><br>en een korte tutorial</sub></td>
 <td align="center"><img src="docs/screens/nl/09-inicio-escuro.png" width="230"><br><sub><b>Donker thema</b><br>automatisch</sub></td>
 </tr>
+<tr>
+<td align="center"><img src="docs/screens/nl/12-importar.png" width="230"><br><sub><b>Bonnetjes importeren</b><br>gelezen met je Claude-abonnement</sub></td>
+</tr>
 </table>
 
 <p align="center"><img src="docs/screens/nl/10-icones-por-tema.png" width="760"><br><sub><b>Thema’s en iconen</b>: lichte, donkere en OLED-modus, en vrij combineren van thema’s en iconen.</sub></p>
@@ -57,7 +60,7 @@ Elk gezin is eigenaar van zijn gegevens: ze blijven versleuteld op de telefoon e
 | | |
 |---|---|
 | 🛒 **Lijsten en voorraadkast** | Gedeelde lijsten, houdbaarheidsdata, minimumvoorraad, prijzen en basisartikelen. |
-| 💶 **Uitgaven en inkomsten** | Rubrieken, kaarten, afschriften, bonnen (foto, pdf of tekst), schulden, plannen en agenda. Gezinsherinneringen (afspraken, boodschappendagen, aanbiedingen) kunnen dagen vooraf bij de meldingen op Start verschijnen. |
+| 💶 **Uitgaven en inkomsten** | Rubrieken, kaarten, afschriften, bonnen (foto, pdf of tekst), schulden, plannen en agenda. Gezinsherinneringen (afspraken, boodschappendagen, aanbiedingen) kunnen dagen vooraf bij de meldingen op Start verschijnen. Bonnetjes kun je ook met je Claude-abonnement in de Bonnetjeslezer laten lezen (claude.ai) en al per categorie verdeeld importeren. |
 | 💡 **Besparingen die zichzelf uitleggen** | Ingebouwde regels, zonder AI: ongewone stijgingen, abonnementen, prijzen om te vergelijken, goedkopere eiwitten, doelen. AI is optioneel en ziet alleen wat jij toestaat. |
 | 👨‍👩‍👧 **Gezin met rollen** | Iedereen ziet wat van hem is en wat van de lagere niveaus is (piramide); juniors zien alleen lijsten. Uitnodigingen gelden 48 uur voor één persoon en worden bevestigd met een hardop voorgelezen veiligheidscode; een verloren telefoon wordt vervangen en afgesloten. |
 | 🔐 **Echte privacy** | End-to-end-versleuteling, ondertekende ledenketen, herstel zonder server. |

@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <b>Русский</b> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.64.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.64.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="платформы" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="офлайн" src="https://img.shields.io/badge/100%20%25-%D0%BE%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-0f766e?style=flat-square">
@@ -45,6 +45,9 @@
 <td align="center"><img src="docs/screens/ru/01-assistente.png" width="230"><br><sub><b>Мастер настройки</b><br>и краткое руководство</sub></td>
 <td align="center"><img src="docs/screens/ru/09-inicio-escuro.png" width="230"><br><sub><b>Тёмная тема</b><br>автоматически</sub></td>
 </tr>
+<tr>
+<td align="center"><img src="docs/screens/ru/12-importar.png" width="230"><br><sub><b>Импорт чеков</b><br>прочитано по твоей подписке Claude</sub></td>
+</tr>
 </table>
 
 <p align="center"><img src="docs/screens/ru/10-icones-por-tema.png" width="760"><br><sub><b>Темы и иконки</b>: светлый, тёмный и OLED-режимы и свободное сочетание тем и иконок.</sub></p>
@@ -57,7 +60,7 @@
 | | |
 |---|---|
 | 🛒 **Списки и кладовая** | Общие списки, сроки годности, минимальные запасы, цены и необходимые товары. |
-| 💶 **Расходы и доходы** | Рубрики, карты, выписки, чеки (фото, PDF или текст), долги, планы и календарь. Семейные напоминания (визиты, дни покупок, акции) могут появляться в оповещениях на Главной за несколько дней. |
+| 💶 **Расходы и доходы** | Рубрики, карты, выписки, чеки (фото, PDF или текст), долги, планы и календарь. Семейные напоминания (визиты, дни покупок, акции) могут появляться в оповещениях на Главной за несколько дней. Чеки также можно прочитать по своей подписке Claude в Считывателе Чеков (claude.ai) и импортировать уже разделёнными по категориям. |
 | 💡 **Сбережения, которые сами себя объясняют** | Встроенные правила без ИИ: необычный рост расходов, подписки, цены, которые стоит сравнить, более дешёвый белок, цели. ИИ — по желанию, и он видит только то, что вы разрешите. |
 | 👨‍👩‍👧 **Семья с ролями** | Каждый видит своё и то, что принадлежит нижним уровням (пирамида); младшие видят только списки. Приглашения действуют 48 ч для одного человека и подтверждаются кодом безопасности, прочитанным вслух; потерянный телефон заменяется и отключается. |
 | 🔐 **Настоящая приватность** | Сквозное шифрование, подписанная цепочка участников, восстановление без сервера. |
