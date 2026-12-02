@@ -297,7 +297,7 @@ Más meses de movimientos (con 12, compara con el mismo período del año pasado
 Descarga el archivo nuevo (.apk) en otro sitio, pásalo al teléfono y elígelo en Modo sin Conexión → Actualizar la App Manualmente. La app compara versiones, te dice si puedes instalar encima o debes hacer copia y restauración, y abre el instalador de Android. Tus datos se conservan.
 
 **¿Puedo instalar una actualización encima o tengo que hacer copia y restaurar?**
-En Ajustes → Datos → Notas de Compatibilidad ves la tabla. Por regla general se instala encima; solo cuando tu versión es muy antigua, o al saltar varias versiones principales, es mejor copia y restauración. En cualquier caso, la app convierte sola los datos antiguos a la nueva arquitectura y antes guarda una copia de seguridad.
+En Ajustes → Actualizaciones de la App → Actualizar la App Manualmente, la app te dice si el archivo sirve. Por regla se instala encima; solo cuando tu versión es muy antigua, o al saltar varias versiones principales, es mejor copiar y restaurar. En cualquier caso, la app convierte sola los datos antiguos a la nueva arquitectura y guarda antes una copia de seguridad.
 
 ## Primeros Pasos
 

@@ -300,7 +300,7 @@ Mehr Monate an Umsätzen (mit 12 vergleicht sie mit demselben Zeitraum im Vorjah
 Lade die neue Datei (.apk) anderswo herunter, kopiere sie aufs Handy und wähle sie unter Offline-Modus → App Manuell Aktualisieren. Die App vergleicht die Versionen, sagt dir, ob du darüber installieren kannst oder ein Backup mit Wiederherstellung machen solltest, und öffnet den Android-Installer. Deine Daten bleiben.
 
 **Kann ich ein Update einfach darüber installieren, oder muss ich ein Backup anlegen und wiederherstellen?**
-Unter Einstellungen → Daten → Hinweise zur Kompatibilität siehst du die Tabelle. In der Regel installiert man darüber; nur wenn deine Version sehr alt ist oder du mehrere Hauptversionen überspringst, ist Backup und Wiederherstellung besser. In jedem Fall wandelt die App alte Daten selbst in die neue Architektur um und legt vorher eine Sicherungskopie an.
+Unter Einstellungen → App-Updates → App Manuell Aktualisieren sagt dir die App, ob die Datei passt. In der Regel installierst du darüber; nur bei sehr alter Version oder beim Überspringen mehrerer Hauptversionen ist Sichern und Wiederherstellen besser. In jedem Fall wandelt die App alte Daten selbst in die neue Architektur um und legt vorher eine Sicherungskopie an.
 
 ## Erste Schritte
 

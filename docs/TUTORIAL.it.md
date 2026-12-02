@@ -300,7 +300,7 @@ Più mesi di attività (con 12, confronta con lo stesso periodo dell’anno scor
 Scarica il nuovo file (.apk) altrove, copialo sul telefono e sceglilo in Modalità Offline → Aggiorna l’App Manualmente. L’app confronta le versioni, ti dice se puoi installare sopra o se conviene fare backup e ripristino, e apre l’installer di Android. I tuoi dati restano.
 
 **Posso installare un aggiornamento sopra quello attuale, o devo fare backup e ripristino?**
-In Impostazioni → Dati → Note di Compatibilità vedi la tabella. Di regola si installa sopra; solo quando la tua versione è molto vecchia, o quando salti diverse versioni principali, è meglio fare backup e ripristino. In ogni caso, l’app converte da sola i vecchi dati alla nuova architettura e prima salva una copia di backup.
+In Impostazioni → Aggiornamenti dell’App → Aggiorna l’App Manualmente, l’app ti dice se il file va bene. Di regola si installa sopra; solo se la tua versione è molto vecchia, o saltando più versioni principali, è meglio salvare e ripristinare. In ogni caso l’app converte da sola i vecchi dati alla nuova architettura e prima crea una copia di sicurezza.
 
 ## Per Iniziare
 

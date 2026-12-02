@@ -300,7 +300,7 @@ More months of activity (with 12, it compares with the same period last year), s
 Download the new file (.apk) elsewhere, copy it to the phone and choose it in Offline Mode → Update the App Manually. The app compares versions, tells you whether you can install over it or should back up and restore, and opens the Android installer. Your data stays.
 
 **Can I install an update over the current one, or do I have to back up and restore?**
-In Settings → Data → Compatibility Notes you'll see the table. As a rule you install over it; only when your version is very old, or when jumping several major versions, is backup and restore better. In any case, the app converts old data to the new architecture by itself and saves a backup copy first.
+In Settings → App Updates → Update the App Manually, the app tells you whether the file fits. As a rule you install over it; only when your version is very old, or when jumping several major versions, is backup and restore better. In any case, the app converts old data to the new architecture by itself and saves a backup copy first.
 
 ## Getting Started
 

@@ -300,7 +300,7 @@ Meer maanden activiteit (met 12 wordt vergeleken met dezelfde periode van vorig 
 Download het nieuwe bestand (.apk) elders, kopieer het naar de telefoon en kies het bij Offlinemodus → App Handmatig Bijwerken. De app vergelijkt de versies, vertelt je of je eroverheen kunt installeren of beter een back-up en herstel kunt doen, en opent het Android-installatieprogramma. Je gegevens blijven.
 
 **Kan ik een update over de huidige installeren, of moet ik een back-up maken en herstellen?**
-Bij Instellingen → Gegevens → Compatibiliteitsnotities zie je de tabel. In de regel installeer je eroverheen; alleen als je versie heel oud is, of als je meerdere hoofdversies overslaat, is back-up en herstel beter. In elk geval converteert de app oude gegevens zelf naar de nieuwe architectuur en slaat ze eerst een back-upkopie op.
+Bij Instellingen → App-updates → App Handmatig Bijwerken zegt de app of het bestand past. Doorgaans installeer je eroverheen; alleen bij een zeer oude versie, of als je meerdere hoofdversies overslaat, is back-up en herstel beter. In elk geval zet de app oude gegevens zelf om naar de nieuwe architectuur en maakt eerst een back-up.
 
 ## Aan de Slag
 

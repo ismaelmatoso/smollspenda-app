@@ -297,7 +297,7 @@ Mais meses de movimentos (com 12, compara com o mesmo período do ano passado), 
 Descarrega o ficheiro novo (.apk) noutro sítio, passa-o para o telemóvel e escolhe-o em Modo Offline → Atualizar a App Manualmente. A app compara versões, diz-te se podes sobrepor ou se deves fazer backup e restauro, e abre o instalador do Android. Os teus dados ficam.
 
 **Posso sobrepor uma atualização ou tenho de fazer backup e restauro?**
-Em Configurações → Dados → Notas de Compatibilidade vês a tabela. Em regra sobrepõe-se; só quando a tua versão é muito antiga, ou ao saltar várias versões principais, é melhor backup e restauro. Em qualquer caso, a app converte sozinha os dados antigos para a arquitetura nova e guarda antes uma cópia de segurança.
+Em Configurações → Atualizações da App → Atualizar a App Manualmente, a app diz-te se o ficheiro serve. Em regra instala-se por cima; só quando a tua versão é muito antiga, ou ao saltar várias versões principais, é melhor copiar e restaurar. Em qualquer caso, a app converte sozinha os dados antigos para a nova arquitetura e guarda antes uma cópia de segurança.
 
 ## Começar
 

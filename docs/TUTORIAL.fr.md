@@ -297,7 +297,7 @@ Plus de mois de mouvements (avec 12, elle compare avec la même période de l’
 Téléchargez le nouveau fichier (.apk) ailleurs, copiez-le sur le téléphone et choisissez-le dans Mode Hors Ligne → Mettre à Jour l'Appli Manuellement. L'appli compare les versions, vous dit si vous pouvez installer par-dessus ou devez sauvegarder et restaurer, et ouvre l'installateur Android. Vos données restent.
 
 **Puis-je installer une mise à jour par-dessus, ou dois-je sauvegarder et restaurer ?**
-Dans Réglages → Données → Notes de Compatibilité, vous voyez le tableau. En règle générale on installe par-dessus ; seulement quand votre version est très ancienne, ou en sautant plusieurs versions majeures, sauvegarde et restauration sont préférables. Dans tous les cas, l'appli convertit seule les anciennes données vers la nouvelle architecture et enregistre d'abord une copie de sécurité.
+Dans Réglages → Mises à Jour de l’App → Mettre à Jour l’App Manuellement, l’app vous dit si le fichier convient. En règle générale on installe par-dessus ; seulement si votre version est très ancienne, ou en sautant plusieurs versions majeures, mieux vaut sauvegarder et restaurer. Dans tous les cas, l’app convertit seule les anciennes données vers la nouvelle architecture et fait d’abord une copie de sauvegarde.
 
 ## Premiers Pas
 
