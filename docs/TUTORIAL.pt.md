@@ -223,6 +223,9 @@ Configurações → Funções Inteligentes → Adicionar Conta. Escolhe o servi�
 **Tenho várias contas de IA. Qual responde, e se falhar?**
 Em Configurações, Funções Inteligentes, a ordem de As Tuas Contas de IA é a prioridade (▲▼ para mudar). Em Quem Faz Cada Tarefa podes pôr uma conta em primeiro numa ferramenta, por exemplo o Gemini nas receitas; as outras seguem a ordem global. Se uma conta falhar (limite, rede, chave, resposta ilegível) responde a seguinte sozinha, e o resultado diz quem respondeu. Cada resultado da IA tem Pedir a Outro Modelo: depois de confirmares, o modelo seguinte substitui as sugestões atuais; se nenhum responder, ficam as atuais.
 
+**Como leio talões com a minha subscrição Claude?**
+Movimentos → Novo Movimento → Importar. Toca em Nova Chave e Guardar Ficheiro de Contexto. No Leitor de Talões (um artefacto no claude.ai, código na pasta tools do projeto) escreve a chave, carrega o ficheiro de contexto, envia os talões, revê-os e exporta. De volta à app, toca em Escolher Ficheiro e importa: os movimentos aparecem já divididos por rubricas. A chave serve uma vez e é esquecida depois da importação; o leitor esquece tudo depois de exportar.
+
 **Como escondo os valores no Início, por exemplo para mostrar a app a alguém?**
 Toca no olho no topo do Início: os cartões fecham, ficam só os pontos (vermelho para urgente, amarelo para avisos) e os valores dos mosaicos passam a pontos. Para voltar a mostrar toca no olho; se a app tem bloqueio (PIN ou biometria) pede-o primeiro, e se não tem abre logo. Os cartões já começam recolhidos: toca num título para o abrir. Em Configurações, Segurança e Acesso há um Modo Demo que também oculta os valores no resto da app enquanto o olho estiver fechado. Isto fica só neste telemóvel.
 

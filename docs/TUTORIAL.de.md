@@ -226,6 +226,9 @@ Einstellungen → Intelligente Funktionen → Konto Hinzufügen. Dienst wählen 
 **Ich habe mehrere KI-Konten. Welches antwortet, und wenn es scheitert?**
 In Einstellungen, Intelligente Funktionen ist die Reihenfolge von Deine KI-Konten die Priorität (▲▼ zum Ändern). Unter Wer Welche Aufgabe Übernimmt kannst du für ein Werkzeug ein Konto zuerst setzen, etwa Gemini für Rezepte; die anderen folgen der globalen Reihenfolge. Scheitert ein Konto (Limit, Netz, Schlüssel, unlesbare Antwort), antwortet das nächste von selbst, und das Ergebnis zeigt, wer geantwortet hat. Jedes KI-Ergebnis hat Anderes Modell Fragen: Nach deiner Bestätigung ersetzt das nächste Modell die aktuellen Vorschläge; antwortet keines, bleiben sie.
 
+**Wie lese ich Belege mit meinem Claude-Abo?**
+Buchungen → Neue Buchung → Importieren. Tippe auf Neuer Schlüssel und Kontextdatei Speichern. Gib im Beleg-Leser (ein Artefakt in claude.ai, Quelle im tools-Ordner des Projekts) den Schlüssel ein, lade die Kontextdatei, sende deine Belege, prüfe sie und exportiere. Zurück in der App tippst du auf Datei Wählen und importierst: Die Buchungen erscheinen nach Kategorien aufgeteilt. Der Schlüssel gilt einmal und wird nach dem Import vergessen; der Leser vergisst nach dem Export alles.
+
 **Wie verberge ich die Zahlen auf der Startseite, etwa um jemandem die App zu zeigen?**
 Tippe oben auf der Startseite auf das Auge: Die Karten klappen zu, es bleiben nur Punkte (rot für dringend, gelb für Warnungen), und die Beträge auf den Kacheln werden zu Punkten. Zum Wiederanzeigen tippe das Auge an; hat die App eine Sperre (PIN oder Biometrie), fragt sie zuerst danach, sonst öffnet sie sofort. Die Karten sind von Anfang an eingeklappt: Tippe auf einen Titel, um ihn zu öffnen. In Einstellungen, Sicherheit und Zugriff verbirgt ein Demo-Modus bei geschlossenem Auge auch Beträge im Rest der App. Das bleibt nur auf diesem Telefon.
 

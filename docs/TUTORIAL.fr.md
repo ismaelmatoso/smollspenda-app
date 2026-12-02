@@ -223,6 +223,9 @@ Réglages → Fonctions Intelligentes → Ajouter un Compte. Choisissez le servi
 **J’ai plusieurs comptes d’IA. Lequel répond, et s’il échoue ?**
 Dans Réglages, Fonctions Intelligentes, l’ordre de Vos Comptes IA est la priorité (▲▼ pour le changer). Sous Qui Fait Chaque Tâche, tu peux mettre un compte en premier pour un outil, par exemple Gemini pour les recettes ; les autres suivent l’ordre global. Si un compte échoue (limite, réseau, clé, réponse illisible), le suivant répond tout seul, et le résultat indique qui a répondu. Chaque résultat de l’IA a Demander à un Autre Modèle : après confirmation, le modèle suivant remplace les suggestions actuelles ; si aucun ne répond, elles restent.
 
+**Comment lire des tickets avec mon abonnement Claude ?**
+Mouvements → Nouveau Mouvement → Importer. Touche Nouvelle Clé et Enregistrer le Fichier de Contexte. Dans le Lecteur de Tickets (un artefact dans claude.ai, source dans le dossier tools du projet) saisis la clé, charge le fichier de contexte, envoie tes tickets, relis-les et exporte. De retour dans l'app, touche Choisir un Fichier et importe : les mouvements apparaissent répartis par catégorie. La clé ne sert qu'une fois et est oubliée après l'import ; le lecteur oublie tout après l'export.
+
 **Comment masquer les montants sur l’Accueil, par exemple pour montrer l’app à quelqu’un ?**
 Touche l’œil en haut de l’Accueil : les cartes se ferment, il ne reste que des points (rouge pour urgent, jaune pour avertissements) et les montants des tuiles deviennent des points. Pour les réafficher, touche l’œil ; si l’app a un verrou (PIN ou biométrie) elle le demande d’abord, sinon elle s’ouvre aussitôt. Les cartes démarrent repliées : touche un titre pour l’ouvrir. Dans Réglages, Sécurité et Accès, un Mode Démo masque aussi les montants dans le reste de l’app tant que l’œil est fermé. Cela reste sur ce téléphone seulement.
 

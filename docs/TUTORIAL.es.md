@@ -223,6 +223,9 @@ Ajustes → Funciones Inteligentes → Añadir Cuenta. Elige el servicio (Google
 **Tengo varias cuentas de IA. ¿Cuál responde y qué pasa si falla?**
 En Ajustes, Funciones Inteligentes, el orden de Tus Cuentas de IA es la prioridad (▲▼ para cambiarlo). En Quién Hace Cada Tarea puedes poner una cuenta primero en una herramienta, por ejemplo Gemini en las recetas; las demás siguen el orden global. Si una cuenta falla (límite, red, clave, respuesta ilegible) responde la siguiente sola, y el resultado dice quién respondió. Cada resultado de la IA tiene Pedir a Otro Modelo: tras confirmar, el siguiente modelo sustituye las sugerencias actuales; si ninguno responde, se quedan las actuales.
 
+**¿Cómo leo tickets con mi suscripción de Claude?**
+Movimientos → Nuevo Movimiento → Importar. Toca Nueva Clave y Guardar Archivo de Contexto. En el Lector de Tickets (un artefacto en claude.ai, código en la carpeta tools del proyecto) escribe la clave, carga el archivo de contexto, envía tus tickets, revísalos y exporta. De vuelta en la app, toca Elegir Archivo e importa: los movimientos aparecen divididos por categorías. La clave sirve una vez y se olvida tras la importación; el lector olvida todo al exportar.
+
 **¿Cómo oculto los importes en Inicio, por ejemplo para enseñar la app a alguien?**
 Toca el ojo en la parte superior de Inicio: las tarjetas se cierran, solo quedan los puntos (rojo para urgente, amarillo para avisos) y los importes de los mosaicos pasan a puntos. Para volver a mostrarlos toca el ojo; si la app tiene bloqueo (PIN o biometría) lo pide antes, y si no abre al instante. Las tarjetas ya empiezan plegadas: toca un título para abrirlo. En Ajustes, Seguridad y Acceso hay un Modo Demo que también oculta los importes en el resto de la app mientras el ojo esté cerrado. Esto se guarda solo en este teléfono.
 

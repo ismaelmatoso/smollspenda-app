@@ -226,6 +226,9 @@ Impostazioni → Funzioni Intelligenti → Aggiungi Conto. Scegli il servizio (G
 **Ho più account di IA. Quale risponde, e se fallisce?**
 In Impostazioni, Funzioni Intelligenti, l’ordine di I Tuoi Account IA è la priorità (▲▼ per cambiarlo). In Chi Fa Ogni Attività puoi mettere un account per primo in uno strumento, ad esempio Gemini per le ricette; gli altri seguono l’ordine globale. Se un account fallisce (limite, rete, chiave, risposta illeggibile) risponde da solo il successivo, e il risultato dice chi ha risposto. Ogni risultato dell’IA ha Chiedi a un Altro Modello: dopo la conferma, il modello successivo sostituisce i suggerimenti attuali; se nessuno risponde, restano quelli attuali.
 
+**Come leggo gli scontrini con il mio abbonamento Claude?**
+Movimenti → Nuovo Movimento → Importa. Tocca Nuova Chiave e Salva File di Contesto. Nel Lettore di Scontrini (un artefatto in claude.ai, sorgente nella cartella tools del progetto) scrivi la chiave, carica il file di contesto, invia gli scontrini, controllali ed esporta. Tornato nell'app, tocca Scegli File e importa: i movimenti appaiono divisi per categoria. La chiave vale una volta e viene dimenticata dopo l'importazione; il lettore dimentica tutto dopo l'esportazione.
+
 **Come nascondo i numeri nella Home, ad esempio per mostrare l’app a qualcuno?**
 Tocca l’occhio in alto nella Home: le schede si chiudono, restano solo i punti (rosso per urgente, giallo per avvisi) e gli importi dei riquadri diventano punti. Per mostrarli di nuovo tocca l’occhio; se l’app ha un blocco (PIN o biometria) lo chiede prima, altrimenti si apre subito. Le schede partono già chiuse: tocca un titolo per aprirlo. In Impostazioni, Sicurezza e Accesso una Modalità Demo nasconde gli importi anche nel resto dell’app finché l’occhio è chiuso. Resta solo su questo telefono.
 

@@ -226,6 +226,9 @@ Settings → Smart Features → Add Account. Pick the service (Google Gemini is 
 **I have several AI accounts. Which one answers, and what if it fails?**
 In Settings, Smart Features, the order of Your AI Accounts is the priority (▲▼ to change it). Under Who Does Each Task you can put one account first for one tool, for example Gemini for recipes; the others follow the global order. If an account fails (limit, network, key, unreadable answer) the next one answers by itself, and the result says who answered. Each AI result has Ask Another Model: after you confirm, the next model in line replaces the current suggestions; if none answers, the current ones stay.
 
+**How do I read receipts with my Claude subscription?**
+Movements → New Entry → Import. Tap New Key and Save Context File. In the Receipt Reader (an artifact in claude.ai, source in the project's tools folder) type the key, load the context file, send your receipts, review them and export. Back in the app, tap Choose File and import: the entries appear split by category. The key works once and is forgotten after the import; the reader forgets everything after exporting.
+
 **How do I hide the numbers on Home, for instance to show the app to someone?**
 Tap the eye at the top of Home: the cards close up, only dots stay (red for urgent, yellow for warnings) and the amounts on the tiles turn into dots. To show them again tap the eye; if the app has a lock (PIN or biometrics) it asks for it first, and if not it just opens. The cards themselves start collapsed: tap a title to open it. Settings, Security and Access has a Demo Mode that also hides amounts in the rest of the app while the eye is closed. This is kept on this phone only.
 

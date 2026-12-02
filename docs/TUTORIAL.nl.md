@@ -226,6 +226,9 @@ Instellingen → Slimme Functies → Rekening Toevoegen. Kies de dienst (Google 
 **Ik heb meerdere AI-accounts. Welke antwoordt, en als die faalt?**
 In Instellingen, Slimme Functies is de volgorde van Je AI-accounts de prioriteit (▲▼ om te wijzigen). Onder Wie Doet Welke Taak kun je voor één hulpmiddel een account eerst zetten, bijvoorbeeld Gemini voor recepten; de rest volgt de algemene volgorde. Faalt een account (limiet, netwerk, sleutel, onleesbaar antwoord), dan antwoordt de volgende vanzelf, en het resultaat zegt wie antwoordde. Elk AI-resultaat heeft Ander Model Vragen: na bevestiging vervangt het volgende model de huidige suggesties; antwoordt er geen, dan blijven ze.
 
+**Hoe lees ik bonnetjes met mijn Claude-abonnement?**
+Boekingen → Nieuwe Boeking → Importeren. Tik op Nieuwe Sleutel en Contextbestand Opslaan. Typ in de Bonnetjeslezer (een artefact in claude.ai, bron in de map tools van het project) de sleutel, laad het contextbestand, stuur je bonnetjes, controleer ze en exporteer. Terug in de app tik je op Bestand Kiezen en importeer je: de boekingen verschijnen verdeeld per categorie. De sleutel werkt één keer en wordt na het importeren vergeten; de lezer vergeet alles na het exporteren.
+
 **Hoe verberg ik de cijfers op Start, bijvoorbeeld om de app aan iemand te laten zien?**
 Tik op het oog bovenaan Start: de kaarten klappen dicht, alleen stippen blijven (rood voor urgent, geel voor waarschuwingen) en de bedragen op de tegels worden stippen. Tik op het oog om ze weer te tonen; heeft de app een vergrendeling (pincode of biometrie) dan vraagt hij daar eerst om, anders opent hij meteen. De kaarten beginnen ingeklapt: tik op een titel om te openen. In Instellingen, Beveiliging en Toegang verbergt een Demomodus bij gesloten oog ook bedragen in de rest van de app. Dit blijft alleen op deze telefoon.
 
