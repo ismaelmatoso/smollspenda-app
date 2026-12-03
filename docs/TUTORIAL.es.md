@@ -223,6 +223,12 @@ Ajustes → Funciones Inteligentes → Añadir Cuenta. Elige el servicio (Google
 **Tengo varias cuentas de IA. ¿Cuál responde y qué pasa si falla?**
 En Ajustes, Funciones Inteligentes, el orden de Tus Cuentas de IA es la prioridad (▲▼ para cambiarlo). En Quién Hace Cada Tarea puedes poner una cuenta primero en una herramienta, por ejemplo Gemini en las recetas; las demás siguen el orden global. Si una cuenta falla (límite, red, clave, respuesta ilegible) responde la siguiente sola, y el resultado dice quién respondió. Cada resultado de la IA tiene Pedir a Otro Modelo: tras confirmar, el siguiente modelo sustituye las sugerencias actuales; si ninguno responde, se quedan las actuales.
 
+**¿Mi suscripción de Claude (Pro o Max) sirve para la IA de la app?**
+Directamente no: la suscripción cubre solo claude.ai, y una clave de API para otra app se factura aparte, por uso. Gratis, usa una clave de Google Gemini (Ajustes → Funciones Inteligentes → Añadir Cuenta). Para usar tu suscripción de Claude, lee los tickets en el Lector de Tickets (claude.ai) e impórtalos: Movimientos → Nuevo Movimiento → Importar.
+
+**La IA dio un error o Pegar no funciona. ¿Qué hago?**
+Sobrecargado (503): la app ya reintenta una vez; espera un minuto e inténtalo de nuevo. Límite gratis alcanzado: espera unos minutos o añade otra cuenta. Clave rechazada: cópiala otra vez, sin espacios. Modelo desconocido: en Opciones Avanzadas vacía el campo Modelo. Si Pegar está bloqueado, mantén pulsado el campo de la clave y elige Pegar; no hace falta ningún permiso.
+
 **¿Cómo leo tickets con mi suscripción de Claude?**
 Movimientos → Nuevo Movimiento → Importar. Toca Nueva Clave y Guardar Archivo de Contexto. En el Lector de Tickets (un artefacto en claude.ai, código en la carpeta tools del proyecto) escribe la clave, carga el archivo de contexto, envía tus tickets, revísalos y exporta. De vuelta en la app, toca Elegir Archivo e importa: los movimientos aparecen divididos por categorías. La clave sirve una vez y se olvida tras la importación; el lector olvida todo al exportar.
 

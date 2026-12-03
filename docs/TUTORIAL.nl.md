@@ -226,6 +226,12 @@ Instellingen → Slimme Functies → Rekening Toevoegen. Kies de dienst (Google 
 **Ik heb meerdere AI-accounts. Welke antwoordt, en als die faalt?**
 In Instellingen, Slimme Functies is de volgorde van Je AI-accounts de prioriteit (▲▼ om te wijzigen). Onder Wie Doet Welke Taak kun je voor één hulpmiddel een account eerst zetten, bijvoorbeeld Gemini voor recepten; de rest volgt de algemene volgorde. Faalt een account (limiet, netwerk, sleutel, onleesbaar antwoord), dan antwoordt de volgende vanzelf, en het resultaat zegt wie antwoordde. Elk AI-resultaat heeft Ander Model Vragen: na bevestiging vervangt het volgende model de huidige suggesties; antwoordt er geen, dan blijven ze.
 
+**Werkt mijn Claude-abonnement (Pro of Max) voor de AI van de app?**
+Niet direct: het abonnement geldt alleen voor claude.ai, een API-sleutel voor een andere app wordt apart per gebruik gefactureerd. Gratis gebruik je een Google Gemini-sleutel (Instellingen → Slimme Functies → Account Toevoegen). Om je Claude-abonnement te gebruiken, lees je bonnetjes in de Bonnetjeslezer (claude.ai) en importeer je ze: Boekingen → Nieuwe Boeking → Importeren.
+
+**De AI geeft een fout of Plakken werkt niet. Wat nu?**
+Overbelast (503): de app probeert het al één keer opnieuw; wacht een minuut en probeer opnieuw. Gratis limiet bereikt: wacht een paar minuten of voeg een ander account toe. Sleutel geweigerd: kopieer hem opnieuw, zonder spaties. Onbekend model: maak in Geavanceerde Opties het veld Model leeg. Als Plakken geblokkeerd is, houd het sleutelveld ingedrukt en kies Plakken; er is geen toestemming nodig.
+
 **Hoe lees ik bonnetjes met mijn Claude-abonnement?**
 Boekingen → Nieuwe Boeking → Importeren. Tik op Nieuwe Sleutel en Contextbestand Opslaan. Typ in de Bonnetjeslezer (een artefact in claude.ai, bron in de map tools van het project) de sleutel, laad het contextbestand, stuur je bonnetjes, controleer ze en exporteer. Terug in de app tik je op Bestand Kiezen en importeer je: de boekingen verschijnen verdeeld per categorie. De sleutel werkt één keer en wordt na het importeren vergeten; de lezer vergeet alles na het exporteren.
 

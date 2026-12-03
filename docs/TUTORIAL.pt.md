@@ -223,6 +223,12 @@ Configurações → Funções Inteligentes → Adicionar Conta. Escolhe o servi�
 **Tenho várias contas de IA. Qual responde, e se falhar?**
 Em Configurações, Funções Inteligentes, a ordem de As Tuas Contas de IA é a prioridade (▲▼ para mudar). Em Quem Faz Cada Tarefa podes pôr uma conta em primeiro numa ferramenta, por exemplo o Gemini nas receitas; as outras seguem a ordem global. Se uma conta falhar (limite, rede, chave, resposta ilegível) responde a seguinte sozinha, e o resultado diz quem respondeu. Cada resultado da IA tem Pedir a Outro Modelo: depois de confirmares, o modelo seguinte substitui as sugestões atuais; se nenhum responder, ficam as atuais.
 
+**A minha subscrição Claude (Pro ou Max) serve para a IA da app?**
+Diretamente não: a subscrição cobre só o claude.ai, e uma chave de API para outra app é faturada à parte, por utilização. De graça, usa uma chave do Google Gemini (Configurações → Funções Inteligentes → Adicionar Conta). Para usar a tua subscrição Claude, lê os talões no Leitor de Talões (claude.ai) e importa-os: Movimentos → Novo Movimento → Importar.
+
+**A IA deu erro ou o Colar não funciona. O que faço?**
+Sobrecarregado (503): a app já tenta uma segunda vez; espera um minuto e tenta de novo. Limite grátis atingido: espera uns minutos ou junta outra conta. Chave recusada: copia-a outra vez, sem espaços. Modelo desconhecido: em Opções Avançadas esvazia o campo Modelo. Se o Colar estiver bloqueado, mantém premido o campo da chave e escolhe Colar; não é preciso nenhuma permissão.
+
 **Como leio talões com a minha subscrição Claude?**
 Movimentos → Novo Movimento → Importar. Toca em Nova Chave e Guardar Ficheiro de Contexto. No Leitor de Talões (um artefacto no claude.ai, código na pasta tools do projeto) escreve a chave, carrega o ficheiro de contexto, envia os talões, revê-os e exporta. De volta à app, toca em Escolher Ficheiro e importa: os movimentos aparecem já divididos por rubricas. A chave serve uma vez e é esquecida depois da importação; o leitor esquece tudo depois de exportar.
 

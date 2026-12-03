@@ -226,6 +226,12 @@ Settings → Smart Features → Add Account. Pick the service (Google Gemini is 
 **I have several AI accounts. Which one answers, and what if it fails?**
 In Settings, Smart Features, the order of Your AI Accounts is the priority (▲▼ to change it). Under Who Does Each Task you can put one account first for one tool, for example Gemini for recipes; the others follow the global order. If an account fails (limit, network, key, unreadable answer) the next one answers by itself, and the result says who answered. Each AI result has Ask Another Model: after you confirm, the next model in line replaces the current suggestions; if none answers, the current ones stay.
 
+**Does my Claude subscription (Pro or Max) work for the app's AI?**
+Not directly: the subscription covers claude.ai only, while an API key from another app is billed separately, per use. For free, use a Google Gemini key (Settings → Smart Features → Add Account). To use your Claude subscription, read receipts in the Receipt Reader (claude.ai) and import them: Movements → New Entry → Import.
+
+**The AI gave an error or Paste doesn't work. What do I do?**
+Overloaded (503): the app already retries once; wait a minute and try again. Free limit reached: wait a few minutes or add another account. Key refused: copy it again, without spaces. Unknown model: in Advanced Options clear the Model field. If Paste is blocked, press and hold the key field and choose Paste; no permission is needed.
+
 **How do I read receipts with my Claude subscription?**
 Movements → New Entry → Import. Tap New Key and Save Context File. In the Receipt Reader (an artifact in claude.ai, source in the project's tools folder) type the key, load the context file, send your receipts, review them and export. Back in the app, tap Choose File and import: the entries appear split by category. The key works once and is forgotten after the import; the reader forgets everything after exporting.
 

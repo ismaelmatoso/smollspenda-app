@@ -223,6 +223,12 @@ Réglages → Fonctions Intelligentes → Ajouter un Compte. Choisissez le servi
 **J’ai plusieurs comptes d’IA. Lequel répond, et s’il échoue ?**
 Dans Réglages, Fonctions Intelligentes, l’ordre de Vos Comptes IA est la priorité (▲▼ pour le changer). Sous Qui Fait Chaque Tâche, tu peux mettre un compte en premier pour un outil, par exemple Gemini pour les recettes ; les autres suivent l’ordre global. Si un compte échoue (limite, réseau, clé, réponse illisible), le suivant répond tout seul, et le résultat indique qui a répondu. Chaque résultat de l’IA a Demander à un Autre Modèle : après confirmation, le modèle suivant remplace les suggestions actuelles ; si aucun ne répond, elles restent.
 
+**Mon abonnement Claude (Pro ou Max) fonctionne-t-il pour l'IA de l'app ?**
+Pas directement : l'abonnement couvre seulement claude.ai, et une clé d'API pour une autre app est facturée à part, à l'usage. Gratuitement, utilise une clé Google Gemini (Réglages → Fonctions Intelligentes → Ajouter un Compte). Pour utiliser ton abonnement Claude, lis les tickets dans le Lecteur de Tickets (claude.ai) et importe-les : Mouvements → Nouveau Mouvement → Importer.
+
+**L'IA a donné une erreur ou Coller ne marche pas. Que faire ?**
+Surchargé (503) : l'app réessaie déjà une fois ; attends une minute et réessaie. Limite gratuite atteinte : attends quelques minutes ou ajoute un autre compte. Clé refusée : copie-la à nouveau, sans espaces. Modèle inconnu : dans Options Avancées, vide le champ Modèle. Si Coller est bloqué, appuie longuement sur le champ de la clé et choisis Coller ; aucune permission n'est nécessaire.
+
 **Comment lire des tickets avec mon abonnement Claude ?**
 Mouvements → Nouveau Mouvement → Importer. Touche Nouvelle Clé et Enregistrer le Fichier de Contexte. Dans le Lecteur de Tickets (un artefact dans claude.ai, source dans le dossier tools du projet) saisis la clé, charge le fichier de contexte, envoie tes tickets, relis-les et exporte. De retour dans l'app, touche Choisir un Fichier et importe : les mouvements apparaissent répartis par catégorie. La clé ne sert qu'une fois et est oubliée après l'import ; le lecteur oublie tout après l'export.
 

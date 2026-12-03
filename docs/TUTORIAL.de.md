@@ -226,6 +226,12 @@ Einstellungen → Intelligente Funktionen → Konto Hinzufügen. Dienst wählen 
 **Ich habe mehrere KI-Konten. Welches antwortet, und wenn es scheitert?**
 In Einstellungen, Intelligente Funktionen ist die Reihenfolge von Deine KI-Konten die Priorität (▲▼ zum Ändern). Unter Wer Welche Aufgabe Übernimmt kannst du für ein Werkzeug ein Konto zuerst setzen, etwa Gemini für Rezepte; die anderen folgen der globalen Reihenfolge. Scheitert ein Konto (Limit, Netz, Schlüssel, unlesbare Antwort), antwortet das nächste von selbst, und das Ergebnis zeigt, wer geantwortet hat. Jedes KI-Ergebnis hat Anderes Modell Fragen: Nach deiner Bestätigung ersetzt das nächste Modell die aktuellen Vorschläge; antwortet keines, bleiben sie.
 
+**Funktioniert mein Claude-Abo (Pro oder Max) für die KI der App?**
+Nicht direkt: Das Abo gilt nur für claude.ai, ein API-Schlüssel für eine andere App wird separat nach Nutzung abgerechnet. Kostenlos nutzt du einen Google-Gemini-Schlüssel (Einstellungen → Smarte Funktionen → Konto Hinzufügen). Um dein Claude-Abo zu nutzen, lies Belege im Beleg-Leser (claude.ai) und importiere sie: Buchungen → Neue Buchung → Importieren.
+
+**Die KI meldet einen Fehler oder Einfügen geht nicht. Was tun?**
+Überlastet (503): Die App versucht es schon einmal erneut; warte eine Minute und versuche es noch einmal. Gratis-Limit erreicht: warte einige Minuten oder füge ein weiteres Konto hinzu. Schlüssel abgelehnt: kopiere ihn erneut, ohne Leerzeichen. Unbekanntes Modell: leere in Erweiterten Optionen das Feld Modell. Wenn Einfügen blockiert ist, halte das Schlüsselfeld gedrückt und wähle Einfügen; es ist keine Berechtigung nötig.
+
 **Wie lese ich Belege mit meinem Claude-Abo?**
 Buchungen → Neue Buchung → Importieren. Tippe auf Neuer Schlüssel und Kontextdatei Speichern. Gib im Beleg-Leser (ein Artefakt in claude.ai, Quelle im tools-Ordner des Projekts) den Schlüssel ein, lade die Kontextdatei, sende deine Belege, prüfe sie und exportiere. Zurück in der App tippst du auf Datei Wählen und importierst: Die Buchungen erscheinen nach Kategorien aufgeteilt. Der Schlüssel gilt einmal und wird nach dem Import vergessen; der Leser vergisst nach dem Export alles.
 
