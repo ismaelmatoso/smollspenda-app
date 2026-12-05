@@ -236,7 +236,7 @@ Overloaded (503): the app already retries once; wait a minute and try again. Fre
 Movements → New Entry → Import. Tap New Key and Save Context File. In the Receipt Reader (an artifact in claude.ai, source in the project's tools folder) type the key, load the context file, send your receipts, review them and export. Back in the app, tap Choose File and import: the entries appear split by category. The key works once and is forgotten after the import; the reader forgets everything after exporting.
 
 **How do I hide the numbers on Home, for instance to show the app to someone?**
-Tap the eye at the top of Home: the cards close up, only dots stay (red for urgent, yellow for warnings) and the amounts on the tiles turn into dots. To show them again tap the eye; if the app has a lock (PIN or biometrics) it asks for it first, and if not it just opens. The cards themselves start collapsed: tap a title to open it. Settings, Security and Access has a Demo Mode that also hides amounts in the rest of the app while the eye is closed. This is kept on this phone only.
+Tap the eye at the top of Home: the cards close up, only dots stay (red for urgent, yellow for warnings) and the amounts on the tiles turn into dots. To show them again tap the eye; if the app has a lock (PIN or biometrics) it asks for it first, and if not it just opens. The cards themselves start collapsed: tap a title to open it. Settings, Security and Access has a Discreet Mode that also hides amounts in the rest of the app while the eye is closed. This is kept on this phone only.
 
 **What happens to the keys when someone is removed?**
 When a member is removed, the administrator rotates the household keys (a new "epoch"): only active members receive the new key. The removed person can still read what they already had but nothing new. A phone that has been offline for weeks catches up on all epochs at once when it returns.
@@ -338,7 +338,10 @@ After the setup wizard, Home shows three steps: log an entry, create the shoppin
 An optional mode that keeps Home and the bottom bar to Entries, Lists, Pantry and Finances, plus alerts, Settings and Help. Accounts and Cards, Tithes, Contracts, Plans and the extra cards on Home are only tucked away, not deleted: data keeps syncing, forms work, and an alert or a link still opens them. Choose it in the setup wizard or in Settings. Show Everything on Home turns it off.
 
 **Can I use SmollSpenda in a browser?**
-Yes. The online version is at ismaelmatoso.github.io/smollspenda-app. On iPhone, iPad or a computer, open it and choose Add to Home Screen (or Install) to use it like an app. After the first visit it also opens without internet. Your data stays in that browser on that device, so keep a backup (Settings, Data) and avoid clearing the site's data. Some phone-only features, like fingerprint lock, exist only in the Android app.
+Yes. The online version is at ismaelmatoso.github.io/smollspenda-app and complements the phone app: use it to try things out, to send data from a computer to the household server or to show the app to someone. On the first visit you choose the language (the browser's comes preselected) and one of three ways in: First Time (a short tour), Demo Mode (an invented family to practise with) or I Already Use SmollSpenda. Change the language at any time with the 🌐 button. Data stays only in that browser, so keep a backup (Settings, Data). What needs the Android app does not appear online: fingerprint lock, alerts with the app closed, updates, Offline Mode and Google Drive, OneDrive and Dropbox; sync works with WebDAV or S3 servers that allow the site (CORS).
+
+**Can I try the app without my own data?**
+Yes, in the online version: Demo Mode. It opens a separate household with an invented family, months of entries, contracts, a savings plan and meal and diet plans. Use it to practise or to show the app to someone. It does not sync, does not use AI and your own household is untouched. Reset Demo makes new data; Leave Demo Mode takes you back to your household. It is also in Settings, Online Version.
 
 ## Words Used in the App
 

@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <b>Português</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.67.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.68.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -49,6 +49,10 @@ Cada família é dona dos seus dados: ficam no telemóvel, cifrados, e só vão 
 <td align="center"><img src="docs/screens/12-importar.png" width="230"><br><sub><b>Importar talões</b><br>lidos com a tua subscrição Claude</sub></td>
 <td align="center"><img src="docs/screens/13-primeiros-passos.png" width="230"><br><sub><b>Primeiros Passos</b><br>depois do assistente, três passos pequenos</sub></td>
 <td align="center"><img src="docs/screens/14-modo-simples.png" width="230"><br><sub><b>Modo Simples</b><br>só o que usas todos os dias</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screens/15-versao-online.png" width="230"><br><sub><b>Versão Online</b><br>idioma primeiro, três entradas</sub></td>
+<td align="center"><img src="docs/screens/16-modo-demo.png" width="230"><br><sub><b>Modo Demo</b><br>uma família inventada para treinar</sub></td>
 </tr>
 </table>
 
@@ -143,7 +147,7 @@ Os dados têm versão; sempre que a arquitetura muda, a app traz o passo que con
 ## Instalar
 
 1. **Android**: descarrega o `smollspenda-<version>.apk` da página de [Releases](../../releases) e abre-o (o Android pede para autorizar apps desconhecidas). As atualizações seguintes fazem-se dentro da app. Até à v1.0 cada versão é marcada como pré-lançamento (beta).
-2. **iPhone/iPad ou computador**: abre a versão web (PWA) e usa *Adicionar ao ecrã principal*. → [ismaelmatoso.github.io/smollspenda-app](https://ismaelmatoso.github.io/smollspenda-app/)
+2. **iPhone/iPad ou computador**: abre a versão web (PWA) e usa *Adicionar ao ecrã principal*. → [ismaelmatoso.github.io/smollspenda-app](https://ismaelmatoso.github.io/smollspenda-app/) Na primeira visita podes também experimentar o **Modo Demo**, com uma família inventada e meses de dados.
 3. Abre a app: o **assistente de início** pergunta a língua e a moeda, o teu nome, onde ficam os dados e mostra um tutorial de um minuto. Depois, o Início mostra os **Primeiros Passos** para te guiar. Aí escolhes o modo **Simples** ou **Completo**; o Modo Simples deixa o Início só com as áreas do dia a dia.
 
 Guias: [tutorial completo](docs/TUTORIAL.pt.md) · [atualizar](docs/UPGRADING.pt.md) · [guia técnico e histórico](docs/DEVELOPMENT.pt.md) · [idiomas](docs/I18N.pt.md) · [nomes e logótipos](docs/NAMES.pt.md) · [marca](docs/assets/brand/) · [checklist até à v1](docs/PUBLIC_BETA_CHECKLIST.pt.md) · [trabalhar com eficiência](docs/WORKFLOW.pt.md).

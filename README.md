@@ -8,7 +8,7 @@
 <p align="center"><b>English</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.67.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.68.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -49,6 +49,10 @@ Every family owns its data: it stays on the phone, encrypted, and only goes wher
 <td align="center"><img src="docs/screens/en/12-importar.png" width="230"><br><sub><b>Import receipts</b><br>read with your Claude subscription</sub></td>
 <td align="center"><img src="docs/screens/en/13-primeiros-passos.png" width="230"><br><sub><b>First Steps</b><br>after the wizard, three small steps</sub></td>
 <td align="center"><img src="docs/screens/en/14-modo-simples.png" width="230"><br><sub><b>Simple Mode</b><br>only what you use every day</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screens/en/15-versao-online.png" width="230"><br><sub><b>Online Version</b><br>language first, three ways in</sub></td>
+<td align="center"><img src="docs/screens/en/16-modo-demo.png" width="230"><br><sub><b>Demo Mode</b><br>an invented family to practise with</sub></td>
 </tr>
 </table>
 
@@ -143,7 +147,7 @@ Data is versioned; whenever the architecture changes, the app ships the step tha
 ## Install
 
 1. **Android**: download `smollspenda-<version>.apk` from the [Releases](../../releases) page and open it (Android asks you to allow unknown apps). Later updates are done inside the app. Until v1.0 every release is marked as a pre-release (beta).
-2. **iPhone/iPad or computer**: open the web version (PWA) and use *Add to Home Screen*. → [ismaelmatoso.github.io/smollspenda-app](https://ismaelmatoso.github.io/smollspenda-app/)
+2. **iPhone/iPad or computer**: open the web version (PWA) and use *Add to Home Screen*. → [ismaelmatoso.github.io/smollspenda-app](https://ismaelmatoso.github.io/smollspenda-app/) On the first visit you can also try **Demo Mode**, with an invented family and months of data.
 3. Open the app: the **setup wizard** asks for your language and currency, your name, where the data lives, and shows a one-minute tutorial. Then Home shows **First Steps** to guide you. Choose **Simple** or **Complete** mode there; Simple Mode keeps Home to the everyday areas.
 
 Guides: [full tutorial](docs/TUTORIAL.md) · [updating](docs/UPGRADING.md) · [technical guide and history](docs/DEVELOPMENT.md) · [languages](docs/I18N.md) · [names and logos](docs/NAMES.md) · [brand](docs/assets/brand/) · [checklist to v1](docs/PUBLIC_BETA_CHECKLIST.md) · [working efficiently](docs/WORKFLOW.md).
