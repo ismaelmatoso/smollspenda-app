@@ -331,6 +331,9 @@ In Settings → App Updates → Update the App Manually, the app tells you wheth
 **Is there a first-time setup wizard?**
 Yes. On a new install the app opens a short wizard: language and currency, examples or start empty, your name and the other people in your household, where your data is kept (only on the phone, synced or 100 % offline), a first step and a basic tutorial. You can skip it and review it any time in Help → Setup Wizard. If the app closes midway, the wizard opens again until you finish or skip it.
 
+**What is the First Steps card on Home?**
+After the setup wizard, Home shows three steps: log an entry, create the shopping list and add a contract or bill. Each opens the right screen, ticks itself when done and the card disappears when all three are done. Hide removes it earlier.
+
 ## Busy Screen and Hints
 
 **Why does the screen dim, and what does the icon at the top do?**

@@ -331,6 +331,9 @@ Unter Einstellungen → App-Updates → App Manuell Aktualisieren sagt dir die A
 **Gibt es einen Einrichtungsassistenten für den ersten Start?**
 Ja. Bei einer Neuinstallation öffnet die App einen kurzen Assistenten: Sprache und Währung, Beispiele oder leer starten, dein Name und die anderen Personen im Haushalt, wo die Daten liegen (nur auf dem Handy, synchronisiert oder 100 % offline), ein erster Schritt und eine kurze Einführung. Du kannst ihn überspringen und jederzeit unter Hilfe → Einrichtungsassistent erneut ansehen. Schließt sich die App mittendrin, öffnet sich der Assistent erneut, bis du ihn beendest oder überspringst.
 
+**Was ist die Karte Erste Schritte auf Start?**
+Nach dem Einrichtungsassistenten zeigt Start drei Schritte: eine Buchung erfassen, die Einkaufsliste anlegen und einen Vertrag oder eine Rechnung hinzufügen. Jeder öffnet den passenden Bildschirm, hakt sich selbst ab, und die Karte verschwindet, wenn alle drei erledigt sind. Ausblenden entfernt sie früher.
+
 ## Beschäftigt und Hinweise
 
 **Warum wird der Bildschirm dunkel und was macht das Symbol oben?**

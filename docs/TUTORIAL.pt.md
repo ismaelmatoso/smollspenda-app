@@ -328,6 +328,9 @@ Em Configurações → Atualizações da App → Atualizar a App Manualmente, a 
 **Existe um assistente de primeira configuração?**
 Sim. Numa instalação nova a app abre um assistente curto: língua e moeda, exemplos ou começar vazio, o teu nome e as outras pessoas da casa, onde ficam os dados (só no telemóvel, sincronizado ou 100 % offline), um primeiro passo e um tutorial básico. Podes saltar e revê-lo quando quiseres em Ajuda → Assistente de Configuração. Se a app fechar a meio, o assistente volta a abrir até o terminares ou saltares.
 
+**O que é o cartão Primeiros Passos no Início?**
+Depois do assistente de configuração, o Início mostra três passos: lançar um movimento, criar a lista de compras e juntar um contrato ou conta. Cada um abre o ecrã certo, fica marcado quando feito e o cartão desaparece quando os três estiverem concluídos. Ocultar remove-o mais cedo.
+
 ## Ecrã Ocupado e Dicas
 
 **Porque é que o ecrã escurece e o que faz o ícone no topo?**

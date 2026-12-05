@@ -328,6 +328,9 @@ Dans Réglages → Mises à Jour de l’App → Mettre à Jour l’App Manuellem
 **Existe-t-il un assistant de première configuration ?**
 Oui. Sur une nouvelle installation, l’app ouvre un court assistant : langue et devise, exemples ou départ à vide, votre nom et les autres personnes du foyer, où sont conservées vos données (seulement sur le téléphone, synchronisées ou 100 % hors ligne), une première étape et un tutoriel de base. Vous pouvez l’ignorer et le revoir à tout moment dans Aide → Assistant de configuration. Si l’app se ferme en cours de route, l’assistant se rouvre jusqu’à ce que vous le terminiez ou l’ignoriez.
 
+**Qu'est-ce que la carte Premiers Pas sur Accueil ?**
+Après l'assistant de configuration, Accueil affiche trois étapes : saisir une opération, créer la liste de courses et ajouter un contrat ou une facture. Chacune ouvre le bon écran, se coche une fois faite et la carte disparaît quand les trois sont faites. Masquer la retire plus tôt.
+
 ## Écran Occupé et Astuces
 
 **Pourquoi l'écran s'assombrit-il et à quoi sert l'icône en haut ?**

@@ -39,6 +39,27 @@ Definition of done for a feature: works in the 9 languages (title case for label
 3. `npm run test:ui` once at the end of a batch (about 5 minutes); coverage (`node tools/coverage_all.cjs`) before a release.
 4. Security-sensitive changes (keys, members, sync): a second, independent review with proof-of-concept scripts before shipping.
 
+## Big batches: checkpoints
+
+A request with many parts is split into blocks so that running out of tokens never loses work.
+
+1. Work on a branch `wip/<name>` (workflows only react to `main` and tags, so nothing is built or released from it).
+2. Keep `docs/WIP.md` on that branch: objective, blocks done, blocks pending, next step, how to resume (template below).
+3. After each block: tests green, commit, push the branch, tick the block in `docs/WIP.md`. No version bump, no APK.
+4. A new session starts by reading `docs/WIP.md` (`git fetch && git checkout wip/<name>`) and continues at the next step.
+5. At the end: merge into `main`, delete `docs/WIP.md` and the branch, raise `VERSION` once, run the full tests, push once. One request, one version.
+
+```
+# WIP: <name>
+Objective: <what the owner asked for, in one line>
+- [x] 1. <block> (commit abc123)
+- [ ] 2. <block>
+Next step: <exactly what to do first>
+Resume: git fetch && git checkout wip/<name>; node tools/roadmap.cjs --brief
+```
+
+`docs/WIP.md` never exists on `main`.
+
 ## Shipping
 
 1. Raise `VERSION` (every push; minor for features, patch for fixes), build, commit.

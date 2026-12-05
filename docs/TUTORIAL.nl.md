@@ -331,6 +331,9 @@ Bij Instellingen → App-updates → App Handmatig Bijwerken zegt de app of het 
 **Is er een installatiewizard bij de eerste keer?**
 Ja. Bij een nieuwe installatie opent de app een korte wizard: taal en valuta, voorbeelden of leeg beginnen, je naam en de andere personen in je huishouden, waar je gegevens staan (alleen op de telefoon, gesynchroniseerd of 100 % offline), een eerste stap en een korte handleiding. Je kunt hem overslaan en op elk moment opnieuw bekijken via Help → Installatiewizard. Sluit de app halverwege, dan opent de wizard opnieuw totdat je klaar bent of hem overslaat.
 
+**Wat is de kaart Eerste Stappen op Start?**
+Na de installatiewizard toont Start drie stappen: een boeking vastleggen, de boodschappenlijst maken en een contract of rekening toevoegen. Elke stap opent het juiste scherm, vinkt zichzelf af en de kaart verdwijnt als alle drie klaar zijn. Verbergen haalt de kaart eerder weg.
+
 ## Bezet Scherm en Tips
 
 **Waarom wordt het scherm donker en wat doet het pictogram bovenaan?**

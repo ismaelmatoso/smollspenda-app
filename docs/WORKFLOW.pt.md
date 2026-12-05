@@ -39,6 +39,27 @@ Uma funcionalidade só está pronta quando: funciona nos 9 idiomas (maiúsculas 
 3. `npm run test:ui` uma vez no fim de cada lote (cerca de 5 minutos); cobertura (`node tools/coverage_all.cjs`) antes de uma versão.
 4. Mudanças sensíveis (chaves, membros, sincronização): uma segunda revisão independente com scripts de prova antes de publicar.
 
+## Lotes grandes: pontos de controlo
+
+Um pedido com muitas partes é dividido em blocos, para que ficar sem tokens nunca perca trabalho.
+
+1. Trabalhar num ramo `wip/<nome>` (os workflows só reagem a `main` e a tags, por isso nada é compilado nem publicado a partir dele).
+2. Manter `docs/WIP.md` nesse ramo: objetivo, blocos feitos, blocos pendentes, próximo passo, como retomar (modelo abaixo).
+3. Depois de cada bloco: testes verdes, commit, enviar o ramo, marcar o bloco em `docs/WIP.md`. Sem subir versão, sem APK.
+4. Uma sessão nova começa por ler `docs/WIP.md` (`git fetch && git checkout wip/<nome>`) e continua no próximo passo.
+5. No fim: integrar no `main`, apagar `docs/WIP.md` e o ramo, subir o `VERSION` uma vez, correr os testes completos, enviar uma só vez. Um pedido, uma versão.
+
+```
+# WIP: <nome>
+Objetivo: <o que o dono pediu, numa linha>
+- [x] 1. <bloco> (commit abc123)
+- [ ] 2. <bloco>
+Próximo passo: <exatamente o que fazer primeiro>
+Retomar: git fetch && git checkout wip/<nome>; node tools/roadmap.cjs --brief
+```
+
+`docs/WIP.md` nunca existe no `main`.
+
 ## Publicar
 
 1. Subir o `VERSION` (em cada envio; minor para funcionalidades, patch para correções), compilar, commit.

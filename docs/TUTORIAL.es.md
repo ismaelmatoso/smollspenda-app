@@ -328,6 +328,9 @@ En Ajustes → Actualizaciones de la App → Actualizar la App Manualmente, la a
 **¿Existe un asistente de primera configuración?**
 Sí. En una instalación nueva la app abre un asistente breve: idioma y moneda, ejemplos o empezar vacío, tu nombre y las demás personas del hogar, dónde se guardan los datos (solo en el teléfono, sincronizados o 100 % sin conexión), un primer paso y un tutorial básico. Puedes saltarlo y revisarlo cuando quieras en Ayuda → Asistente de Configuración. Si la app se cierra a mitad, el asistente vuelve a abrirse hasta que lo termines u omitas.
 
+**¿Qué es la tarjeta Primeros Pasos en Inicio?**
+Tras el asistente de configuración, Inicio muestra tres pasos: registrar un movimiento, crear la lista de compras y añadir un contrato o factura. Cada uno abre la pantalla correcta, se marca al terminar y la tarjeta desaparece cuando están los tres. Ocultar la quita antes.
+
 ## Pantalla Ocupada y Pistas
 
 **¿Por qué se oscurece la pantalla y qué hace el icono de arriba?**

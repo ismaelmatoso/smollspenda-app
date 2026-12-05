@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>Українська</b> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F-v0.64.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F-v0.65.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="платформи" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="офлайн" src="https://img.shields.io/badge/100%20%25-%D0%BE%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-0f766e?style=flat-square">
@@ -47,6 +47,7 @@
 </tr>
 <tr>
 <td align="center"><img src="docs/screens/uk/12-importar.png" width="230"><br><sub><b>Імпорт чеків</b><br>прочитані з твоєю підпискою Claude</sub></td>
+<td align="center"><img src="docs/screens/uk/13-primeiros-passos.png" width="230"><br><sub><b>Перші Кроки</b><br>після майстра — три маленькі кроки</sub></td>
 </tr>
 </table>
 
@@ -142,7 +143,7 @@ flowchart LR
 
 1. **Android**: завантажте `smollspenda-<version>.apk` зі сторінки [Releases](../../releases) і відкрийте його (Android попросить дозволити невідомі застосунки). Подальші оновлення виконуються всередині застосунку. До v1.0 кожна версія позначається як попередній випуск (бета).
 2. **iPhone/iPad або комп’ютер**: відкрийте веб-версію (PWA) і скористайтеся *Додати на головний екран*.
-3. Відкрийте застосунок: **майстер налаштування** запитає мову й валюту, ваше ім’я, де зберігаються дані, і покаже хвилинний посібник.
+3. Відкрийте застосунок: **майстер налаштування** запитає мову й валюту, ваше ім’я, де зберігаються дані, і покаже хвилинний посібник. Потім Головна показує **Перші Кроки**, щоб вести вас.
 
 Посібники: [повний посібник](docs/TUTORIAL.uk.md) · [оновлення](docs/UPGRADING.md) · [технічний посібник та історія](docs/DEVELOPMENT.md) · [мови](docs/I18N.md) · [назви та логотипи](docs/NAMES.md) · [бренд](docs/assets/brand/) · [чеклист до v1](docs/PUBLIC_BETA_CHECKLIST.md) · [ефективна робота](docs/WORKFLOW.md).
 

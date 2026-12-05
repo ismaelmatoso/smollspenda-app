@@ -331,6 +331,9 @@ In Impostazioni → Aggiornamenti dell’App → Aggiorna l’App Manualmente, l
 **Esiste una configurazione guidata al primo avvio?**
 Sì. Su una nuova installazione l’app apre un breve assistente: lingua e valuta, esempi o partire vuoti, il tuo nome e le altre persone della famiglia, dove restano i dati (solo sul telefono, sincronizzati o 100 % offline), un primo passo e un tutorial di base. Puoi saltarlo e rivederlo quando vuoi in Aiuto → Assistente di configurazione. Se l’app si chiude a metà, l’assistente si riapre finché non lo termini o lo salti.
 
+**Che cos'è la scheda Primi Passi in Home?**
+Dopo la procedura guidata, Home mostra tre passi: registrare un movimento, creare la lista della spesa e aggiungere un contratto o una bolletta. Ognuno apre la schermata giusta, si spunta da solo e la scheda scompare quando sono fatti tutti e tre. Nascondi la toglie prima.
+
 ## Schermo Occupato e Suggerimenti
 
 **Perché lo schermo si oscura e a cosa serve l'icona in alto?**

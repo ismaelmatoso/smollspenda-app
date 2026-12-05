@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <b>Русский</b> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.64.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.65.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="платформы" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="офлайн" src="https://img.shields.io/badge/100%20%25-%D0%BE%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-0f766e?style=flat-square">
@@ -47,6 +47,7 @@
 </tr>
 <tr>
 <td align="center"><img src="docs/screens/ru/12-importar.png" width="230"><br><sub><b>Импорт чеков</b><br>прочитано по твоей подписке Claude</sub></td>
+<td align="center"><img src="docs/screens/ru/13-primeiros-passos.png" width="230"><br><sub><b>Первые Шаги</b><br>после мастера — три маленьких шага</sub></td>
 </tr>
 </table>
 
@@ -142,7 +143,7 @@ flowchart LR
 
 1. **Android**: скачайте `smollspenda-<version>.apk` со страницы [Releases](../../releases) и откройте его (Android попросит разрешить неизвестные приложения). Дальнейшие обновления выполняются внутри приложения. До v1.0 каждая версия помечается как предварительный выпуск (бета).
 2. **iPhone/iPad или компьютер**: откройте веб-версию (PWA) и воспользуйтесь *Добавить на главный экран*.
-3. Откройте приложение: **мастер настройки** спросит язык и валюту, ваше имя, где хранятся данные, и покажет минутное руководство.
+3. Откройте приложение: **мастер настройки** спросит язык и валюту, ваше имя, где хранятся данные, и покажет минутное руководство. Затем Главная показывает **Первые Шаги**, чтобы вести вас.
 
 Руководства: [полное руководство](docs/TUTORIAL.ru.md) · [обновления](docs/UPGRADING.md) · [техническое руководство и история](docs/DEVELOPMENT.md) · [языки](docs/I18N.md) · [названия и логотипы](docs/NAMES.md) · [бренд](docs/assets/brand/) · [чек-лист до v1](docs/PUBLIC_BETA_CHECKLIST.md) · [эффективная работа](docs/WORKFLOW.md).
 

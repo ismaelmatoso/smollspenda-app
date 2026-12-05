@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.64.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.65.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plateformes" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -47,6 +47,7 @@ Chaque famille est propriétaire de ses données : elles restent sur le téléph
 </tr>
 <tr>
 <td align="center"><img src="docs/screens/fr/12-importar.png" width="230"><br><sub><b>Importer des tickets</b><br>lus avec ton abonnement Claude</sub></td>
+<td align="center"><img src="docs/screens/fr/13-primeiros-passos.png" width="230"><br><sub><b>Premiers Pas</b><br>après l’assistant, trois petits pas</sub></td>
 </tr>
 </table>
 
@@ -142,7 +143,7 @@ Les données sont versionnées ; chaque fois que l’architecture change, l’ap
 
 1. **Android** : télécharge `smollspenda-<version>.apk` depuis la page des [Releases](../../releases) et ouvre-le (Android demande d’autoriser les applis inconnues). Les mises à jour suivantes se font dans l’appli. Jusqu’à la v1.0, chaque version est marquée comme préversion (bêta).
 2. **iPhone/iPad ou ordinateur** : ouvre la version web (PWA) et utilise *Sur l’écran d’accueil*.
-3. Ouvre l’appli : l’**assistant de démarrage** te demande la langue et la monnaie, ton nom, où se trouvent les données et montre un tutoriel d’une minute.
+3. Ouvre l’appli : l’**assistant de démarrage** te demande la langue et la monnaie, ton nom, où se trouvent les données et montre un tutoriel d’une minute. Ensuite, Accueil affiche les **Premiers Pas** pour vous guider.
 
 Guides : [tutoriel complet](docs/TUTORIAL.fr.md) · [mises à jour](docs/UPGRADING.md) · [guide technique et historique](docs/DEVELOPMENT.md) · [langues](docs/I18N.md) · [noms et logos](docs/NAMES.md) · [marque](docs/assets/brand/) · [checklist jusqu’à la v1](docs/PUBLIC_BETA_CHECKLIST.md) · [travailler efficacement](docs/WORKFLOW.md).
 
