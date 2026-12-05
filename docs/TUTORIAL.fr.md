@@ -329,7 +329,21 @@ Dans Réglages → Mises à Jour de l’App → Mettre à Jour l’App Manuellem
 Oui. Sur une nouvelle installation, l’app ouvre un court assistant : langue et devise, exemples ou départ à vide, votre nom et les autres personnes du foyer, où sont conservées vos données (seulement sur le téléphone, synchronisées ou 100 % hors ligne), une première étape et un tutoriel de base. Vous pouvez l’ignorer et le revoir à tout moment dans Aide → Assistant de configuration. Si l’app se ferme en cours de route, l’assistant se rouvre jusqu’à ce que vous le terminiez ou l’ignoriez.
 
 **Qu'est-ce que la carte Premiers Pas sur Accueil ?**
-Après l'assistant de configuration, Accueil affiche trois étapes : saisir une opération, créer la liste de courses et ajouter un contrat ou une facture. Chacune ouvre le bon écran, se coche une fois faite et la carte disparaît quand les trois sont faites. Masquer la retire plus tôt.
+Après l'assistant de configuration, Accueil affiche trois étapes : saisir une opération, créer la liste de courses et ajouter un contrat ou une facture. Chacune ouvre le bon écran, se coche une fois faite et la carte disparaît quand les trois sont faites. Masquer la retire plus tôt. En Mode Simple, l'étape du contrat est omise.
+
+**Qu'est-ce que le Mode Simple ?**
+Un mode optionnel qui limite Accueil à Opérations, Listes, Garde-manger et Finances, plus alertes, Réglages et Aide. Comptes et Cartes, Dîmes, Contrats, Plans et les cartes supplémentaires d'Accueil sont masqués, pas supprimés : les données se synchronisent toujours et les formulaires fonctionnent. Il se choisit dans l'assistant ou dans Réglages. Tout Afficher sur Accueil le désactive.
+
+## Mots Utilisés dans l'Appli
+
+**Qu'est-ce qu'une tirelire ?**
+Une enveloppe à l'intérieur d'un compte pour mettre de l'argent de côté pour un objectif, comme les vacances ou les impôts. L'argent reste sur le compte ; la tirelire le marque seulement comme réservé, donc il ne compte jamais comme revenu ni dépense.
+
+**Qu'est-ce que la ligne de flottaison ?**
+Le niveau d'où part votre argent : ce que contenaient les comptes avant la première opération. L'estimation de ce qui reste est la ligne de flottaison plus le flux depuis (revenus moins dépenses). Les tirelires et la ligne de flottaison restent hors des revenus et dépenses.
+
+**Que signifie Récurrentes à Saisir ?**
+Opérations qui se répètent chaque mois, comme le loyer, les abonnements ou le virement mensuel d'un plan. Chaque mois elles attendent là pour que vous ajustiez le jour et le montant, puis les saisissiez comme opérations réelles.
 
 ## Écran Occupé et Astuces
 

@@ -332,7 +332,21 @@ In Impostazioni → Aggiornamenti dell’App → Aggiorna l’App Manualmente, l
 Sì. Su una nuova installazione l’app apre un breve assistente: lingua e valuta, esempi o partire vuoti, il tuo nome e le altre persone della famiglia, dove restano i dati (solo sul telefono, sincronizzati o 100 % offline), un primo passo e un tutorial di base. Puoi saltarlo e rivederlo quando vuoi in Aiuto → Assistente di configurazione. Se l’app si chiude a metà, l’assistente si riapre finché non lo termini o lo salti.
 
 **Che cos'è la scheda Primi Passi in Home?**
-Dopo la procedura guidata, Home mostra tre passi: registrare un movimento, creare la lista della spesa e aggiungere un contratto o una bolletta. Ognuno apre la schermata giusta, si spunta da solo e la scheda scompare quando sono fatti tutti e tre. Nascondi la toglie prima.
+Dopo la procedura guidata, Home mostra tre passi: registrare un movimento, creare la lista della spesa e aggiungere un contratto o una bolletta. Ognuno apre la schermata giusta, si spunta da solo e la scheda scompare quando sono fatti tutti e tre. Nascondi la toglie prima. In Modalità Semplice il passo del contratto viene omesso.
+
+**Che cos'è la Modalità Semplice?**
+Una modalità facoltativa che lascia Home con Movimenti, Liste, Dispensa e Finanze, più avvisi, Impostazioni e Aiuto. Conti e Carte, Decime, Contratti, Piani e le schede extra di Home sono nascosti, non cancellati: i dati continuano a sincronizzarsi e i moduli funzionano. Si sceglie nella procedura guidata o in Impostazioni. Mostra Tutto in Home la disattiva.
+
+## Parole Usate nell'App
+
+**Che cos'è un salvadanaio?**
+Una busta dentro un conto per mettere da parte denaro per un obiettivo, come le vacanze o le tasse. Il denaro resta nel conto; il salvadanaio lo segna solo come accantonato, quindi non conta mai come entrata o spesa.
+
+**Cos'è la linea di galleggiamento?**
+Il livello da cui parte il tuo denaro: ciò che i conti contenevano prima del primo movimento. La stima di ciò che resta è la linea di galleggiamento più il flusso da allora (entrate meno spese). Salvadanai e linea di galleggiamento restano fuori da entrate e spese.
+
+**Cosa significa Ricorrenti da Registrare?**
+Movimenti che si ripetono ogni mese, come l'affitto, gli abbonamenti o il bonifico mensile di un piano. Ogni mese restano lì in attesa che tu regoli giorno e importo e poi li registri come movimenti reali.
 
 ## Schermo Occupato e Suggerimenti
 

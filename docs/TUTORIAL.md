@@ -332,7 +332,21 @@ In Settings → App Updates → Update the App Manually, the app tells you wheth
 Yes. On a new install the app opens a short wizard: language and currency, examples or start empty, your name and the other people in your household, where your data is kept (only on the phone, synced or 100 % offline), a first step and a basic tutorial. You can skip it and review it any time in Help → Setup Wizard. If the app closes midway, the wizard opens again until you finish or skip it.
 
 **What is the First Steps card on Home?**
-After the setup wizard, Home shows three steps: log an entry, create the shopping list and add a contract or bill. Each opens the right screen, ticks itself when done and the card disappears when all three are done. Hide removes it earlier.
+After the setup wizard, Home shows three steps: log an entry, create the shopping list and add a contract or bill. Each opens the right screen, ticks itself when done and the card disappears when all three are done. Hide removes it earlier. In Simple Mode the contract step is left out.
+
+**What is Simple Mode?**
+An optional mode that keeps Home to Entries, Lists, Pantry and Finances, plus alerts, Settings and Help. Accounts and Cards, Tithes, Contracts, Plans and the extra cards on Home are hidden, not deleted: data keeps syncing and forms still work. Choose it in the setup wizard or in Settings. Show Everything on Home turns it off.
+
+## Words Used in the App
+
+**What is a piggy bank?**
+An envelope inside an account to set money aside for a goal, such as holidays or taxes. The money stays in the account; the piggy bank only marks it as set aside, so it never counts as income or spending.
+
+**What is the waterline?**
+The level your money starts from: what the accounts held before your first entry. The estimate of what is left is the waterline plus the flow since then (income minus spending). Piggy banks and the waterline stay out of income and spending.
+
+**What does Recurring to Post mean?**
+Entries that repeat every month, such as rent, subscriptions or a plan's monthly transfer. Each month they wait there so you can adjust the day and amount and then post them as real entries.
 
 ## Busy Screen and Hints
 

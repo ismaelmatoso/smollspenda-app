@@ -332,7 +332,21 @@ Unter Einstellungen → App-Updates → App Manuell Aktualisieren sagt dir die A
 Ja. Bei einer Neuinstallation öffnet die App einen kurzen Assistenten: Sprache und Währung, Beispiele oder leer starten, dein Name und die anderen Personen im Haushalt, wo die Daten liegen (nur auf dem Handy, synchronisiert oder 100 % offline), ein erster Schritt und eine kurze Einführung. Du kannst ihn überspringen und jederzeit unter Hilfe → Einrichtungsassistent erneut ansehen. Schließt sich die App mittendrin, öffnet sich der Assistent erneut, bis du ihn beendest oder überspringst.
 
 **Was ist die Karte Erste Schritte auf Start?**
-Nach dem Einrichtungsassistenten zeigt Start drei Schritte: eine Buchung erfassen, die Einkaufsliste anlegen und einen Vertrag oder eine Rechnung hinzufügen. Jeder öffnet den passenden Bildschirm, hakt sich selbst ab, und die Karte verschwindet, wenn alle drei erledigt sind. Ausblenden entfernt sie früher.
+Nach dem Einrichtungsassistenten zeigt Start drei Schritte: eine Buchung erfassen, die Einkaufsliste anlegen und einen Vertrag oder eine Rechnung hinzufügen. Jeder öffnet den passenden Bildschirm, hakt sich selbst ab, und die Karte verschwindet, wenn alle drei erledigt sind. Ausblenden entfernt sie früher. Im Einfachen Modus entfällt der Vertragsschritt.
+
+**Was ist der Einfache Modus?**
+Ein optionaler Modus, der Start auf Buchungen, Listen, Vorrat und Finanzen beschränkt, dazu Hinweise, Einstellungen und Hilfe. Konten und Karten, Zehnten, Verträge, Pläne und die Zusatzkarten auf Start sind ausgeblendet, nicht gelöscht: Daten werden weiter synchronisiert und Formulare funktionieren. Die Wahl erfolgt im Einrichtungsassistenten oder in den Einstellungen. Alles Anzeigen auf Start schaltet ihn aus.
+
+## Begriffe in der App
+
+**Was ist ein Sparschwein?**
+Ein Umschlag innerhalb eines Kontos, um Geld für ein Ziel zurückzulegen, etwa Urlaub oder Steuern. Das Geld bleibt auf dem Konto; das Sparschwein markiert es nur als zurückgelegt und zählt daher nie als Einnahme oder Ausgabe.
+
+**Was ist die Wasserlinie?**
+Das Niveau, von dem dein Geld ausgeht: was die Konten vor der ersten Buchung enthielten. Die Schätzung des Rests ist die Wasserlinie plus der Fluss seitdem (Einnahmen minus Ausgaben). Sparschweine und die Wasserlinie zählen nicht zu Einnahmen und Ausgaben.
+
+**Was bedeutet Wiederkehrende zum Buchen?**
+Buchungen, die sich jeden Monat wiederholen, etwa Miete, Abos oder die monatliche Überweisung eines Plans. Jeden Monat warten sie dort, damit du Tag und Betrag anpasst und sie dann als echte Buchungen erfasst.
 
 ## Beschäftigt und Hinweise
 

@@ -332,7 +332,21 @@ Bij Instellingen → App-updates → App Handmatig Bijwerken zegt de app of het 
 Ja. Bij een nieuwe installatie opent de app een korte wizard: taal en valuta, voorbeelden of leeg beginnen, je naam en de andere personen in je huishouden, waar je gegevens staan (alleen op de telefoon, gesynchroniseerd of 100 % offline), een eerste stap en een korte handleiding. Je kunt hem overslaan en op elk moment opnieuw bekijken via Help → Installatiewizard. Sluit de app halverwege, dan opent de wizard opnieuw totdat je klaar bent of hem overslaat.
 
 **Wat is de kaart Eerste Stappen op Start?**
-Na de installatiewizard toont Start drie stappen: een boeking vastleggen, de boodschappenlijst maken en een contract of rekening toevoegen. Elke stap opent het juiste scherm, vinkt zichzelf af en de kaart verdwijnt als alle drie klaar zijn. Verbergen haalt de kaart eerder weg.
+Na de installatiewizard toont Start drie stappen: een boeking vastleggen, de boodschappenlijst maken en een contract of rekening toevoegen. Elke stap opent het juiste scherm, vinkt zichzelf af en de kaart verdwijnt als alle drie klaar zijn. Verbergen haalt de kaart eerder weg. In de Eenvoudige Modus vervalt de contractstap.
+
+**Wat is de Eenvoudige Modus?**
+Een optionele modus die Start beperkt tot Boekingen, Lijsten, Voorraad en Financiën, plus meldingen, Instellingen en Help. Rekeningen en Kaarten, Tienden, Contracten, Plannen en de extra kaarten op Start zijn verborgen, niet gewist: gegevens blijven synchroniseren en formulieren werken. Kies hem in de installatiewizard of in Instellingen. Alles Tonen op Start zet hem uit.
+
+## Woorden in de App
+
+**Wat is een spaarpotje?**
+Een envelop binnen een rekening om geld opzij te zetten voor een doel, zoals vakantie of belasting. Het geld blijft op de rekening; het spaarpotje markeert het alleen als apart gezet en telt dus nooit als inkomen of uitgave.
+
+**Wat is de waterlijn?**
+Het niveau waar je geld van uitgaat: wat de rekeningen bevatten vóór de eerste boeking. De schatting van wat er over is, is de waterlijn plus de stroom sindsdien (inkomsten min uitgaven). Spaarpotjes en de waterlijn tellen niet mee als inkomsten of uitgaven.
+
+**Wat betekent Terugkerend om te Boeken?**
+Boekingen die zich elke maand herhalen, zoals huur, abonnementen of de maandelijkse overboeking van een plan. Elke maand wachten ze daar zodat je dag en bedrag kunt aanpassen en ze dan als echte boekingen boekt.
 
 ## Bezet Scherm en Tips
 

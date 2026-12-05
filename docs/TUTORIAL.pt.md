@@ -329,7 +329,21 @@ Em Configurações → Atualizações da App → Atualizar a App Manualmente, a 
 Sim. Numa instalação nova a app abre um assistente curto: língua e moeda, exemplos ou começar vazio, o teu nome e as outras pessoas da casa, onde ficam os dados (só no telemóvel, sincronizado ou 100 % offline), um primeiro passo e um tutorial básico. Podes saltar e revê-lo quando quiseres em Ajuda → Assistente de Configuração. Se a app fechar a meio, o assistente volta a abrir até o terminares ou saltares.
 
 **O que é o cartão Primeiros Passos no Início?**
-Depois do assistente de configuração, o Início mostra três passos: lançar um movimento, criar a lista de compras e juntar um contrato ou conta. Cada um abre o ecrã certo, fica marcado quando feito e o cartão desaparece quando os três estiverem concluídos. Ocultar remove-o mais cedo.
+Depois do assistente de configuração, o Início mostra três passos: lançar um movimento, criar a lista de compras e juntar um contrato ou conta. Cada um abre o ecrã certo, fica marcado quando feito e o cartão desaparece quando os três estiverem concluídos. Ocultar remove-o mais cedo. No Modo Simples, o passo do contrato fica de fora.
+
+**O que é o Modo Simples?**
+Um modo opcional que deixa o Início só com Entradas e Saídas, Listas, Dispensa e Finanças, mais os alertas, as Definições e a Ajuda. Contas e Cartões, Dízimos, Contratos, Planeamentos e os cartões extra do Início ficam escondidos, não apagados: os dados continuam a sincronizar e os formulários funcionam. Escolhe-se no assistente ou nas Definições. Mostrar Tudo no Início desliga-o.
+
+## Palavras Usadas na App
+
+**O que é um mealheiro?**
+Um envelope dentro de uma conta para pôr dinheiro de parte para um objetivo, como férias ou impostos. O dinheiro fica na conta; o mealheiro só o marca como reservado, por isso nunca conta como receita nem despesa.
+
+**O que é a linha d'água?**
+O nível de onde o teu dinheiro parte: o que as contas tinham antes do primeiro movimento. A estimativa do que sobra é a linha d'água mais o fluxo desde então (receitas menos despesas). Os mealheiros e a linha d'água ficam fora das receitas e despesas.
+
+**O que quer dizer Recorrentes por Lançar?**
+Movimentos que se repetem todos os meses, como a renda, subscrições ou a transferência mensal de um plano. Todos os meses ficam à espera para ajustares o dia e o valor e depois os lançares como movimentos reais.
 
 ## Ecrã Ocupado e Dicas
 

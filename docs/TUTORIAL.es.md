@@ -329,7 +329,21 @@ En Ajustes → Actualizaciones de la App → Actualizar la App Manualmente, la a
 Sí. En una instalación nueva la app abre un asistente breve: idioma y moneda, ejemplos o empezar vacío, tu nombre y las demás personas del hogar, dónde se guardan los datos (solo en el teléfono, sincronizados o 100 % sin conexión), un primer paso y un tutorial básico. Puedes saltarlo y revisarlo cuando quieras en Ayuda → Asistente de Configuración. Si la app se cierra a mitad, el asistente vuelve a abrirse hasta que lo termines u omitas.
 
 **¿Qué es la tarjeta Primeros Pasos en Inicio?**
-Tras el asistente de configuración, Inicio muestra tres pasos: registrar un movimiento, crear la lista de compras y añadir un contrato o factura. Cada uno abre la pantalla correcta, se marca al terminar y la tarjeta desaparece cuando están los tres. Ocultar la quita antes.
+Tras el asistente de configuración, Inicio muestra tres pasos: registrar un movimiento, crear la lista de compras y añadir un contrato o factura. Cada uno abre la pantalla correcta, se marca al terminar y la tarjeta desaparece cuando están los tres. Ocultar la quita antes. En el Modo Simple se omite el paso del contrato.
+
+**¿Qué es el Modo Simple?**
+Un modo opcional que deja Inicio solo con Movimientos, Listas, Despensa y Finanzas, más alertas, Ajustes y Ayuda. Cuentas y Tarjetas, Diezmos, Contratos, Planes y las tarjetas extra de Inicio quedan ocultos, no borrados: los datos siguen sincronizando y los formularios funcionan. Se elige en el asistente o en Ajustes. Mostrar Todo en Inicio lo desactiva.
+
+## Palabras Usadas en la App
+
+**¿Qué es una hucha?**
+Un sobre dentro de una cuenta para reservar dinero para un objetivo, como vacaciones o impuestos. El dinero sigue en la cuenta; la hucha solo lo marca como reservado, así que nunca cuenta como ingreso ni gasto.
+
+**¿Qué es la línea de flotación?**
+El nivel desde el que parte tu dinero: lo que tenían las cuentas antes del primer movimiento. La estimación de lo que queda es la línea de flotación más el flujo desde entonces (ingresos menos gastos). Las huchas y la línea de flotación quedan fuera de ingresos y gastos.
+
+**¿Qué significa Recurrentes por Registrar?**
+Movimientos que se repiten cada mes, como el alquiler, suscripciones o la transferencia mensual de un plan. Cada mes esperan ahí para que ajustes el día y el importe y luego los registres como movimientos reales.
 
 ## Pantalla Ocupada y Pistas
 
