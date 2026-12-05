@@ -238,6 +238,9 @@ Buchungen → Neue Buchung → Importieren. Tippe auf Neuer Schlüssel und Konte
 **Wie füllt der Belegleser den Vorrat?**
 Jede Zeile mit Essen, Getränken, Hygiene oder Putzmitteln ist als Vorrat markiert, mit Stückzahl und Menge oder Gewicht. Im Leser kannst du das Kästchen Vorrat an- oder abhaken und die Zahlen korrigieren. Nach Gewicht verkaufte Artikel, die eigentlich Stücke sind (Burger, Doraden, Würstchen), zählen in Stück und behalten das ungefähre Gewicht je Stück. Beim Import kommen die Artikel zusammen mit dem Eintrag in den Vorrat. Rechnungen für Wasser, Strom, Gas oder Internet zeigen nur die Summe, ohne Vorrat.
 
+**Wie vermeidet der Belegleser Duplikate?**
+Es gibt zwei Prüfungen. In der App wird beim Import jeder Beleg mit deinen Buchungen verglichen (gleicher Betrag, bis zu 3 Tage Abstand, ähnlicher Name): Du kannst die Vorhandene Buchung Ergänzen (deine Schnellbuchung bleibt die Basis und erhält die Aufteilung nach Kategorien und die Vorratsartikel), Trotzdem Hinzufügen oder Überspringen. Im Leser wird der Beleg gleich beim Lesen verglichen, wenn du den Kontext mit Letzten Buchungen speicherst. Der normale Kontext enthält keine Buchungen, für mehr Vertraulichkeit. Und bei Handeingaben warnt die App, wenn es schon eine gleiche Buchung gibt.
+
 **Wie verberge ich die Zahlen auf der Startseite, etwa um jemandem die App zu zeigen?**
 Tippe oben auf der Startseite auf das Auge: Die Karten klappen zu, es bleiben nur Punkte (rot für dringend, gelb für Warnungen), und die Beträge auf den Kacheln werden zu Punkten. Zum Wiederanzeigen tippe das Auge an; hat die App eine Sperre (PIN oder Biometrie), fragt sie zuerst danach, sonst öffnet sie sofort. Die Karten sind von Anfang an eingeklappt: Tippe auf einen Titel, um ihn zu öffnen. In Einstellungen, Sicherheit und Zugriff verbirgt ein Diskreter Modus bei geschlossenem Auge auch Beträge im Rest der App. Das bleibt nur auf diesem Telefon.
 

@@ -235,6 +235,9 @@ Movimientos → Nuevo Movimiento → Importar. Toca Nueva Clave y Guardar Archiv
 **¿Cómo llena el Lector de Tickets la Despensa?**
 Cada línea de comida, bebida, higiene o limpieza viene marcada como Despensa, con unidades y cantidad o peso. En el lector puedes marcar o desmarcar la casilla Despensa y corregir los números. Los artículos vendidos al peso que en realidad son piezas (hamburguesas, doradas, salchichas) cuentan en unidades y guardan el peso aproximado de cada una. Al importar, los artículos entran en la Despensa junto con el movimiento. Las facturas de agua, luz, gas o internet muestran solo el total, sin Despensa.
 
+**¿Cómo evita duplicados el Lector de Tickets?**
+Hay dos avisos. En la app, al importar, cada ticket se compara con tus movimientos (mismo importe, hasta 3 días de diferencia, nombre parecido): puedes Completar el Movimiento Existente (tu apunte rápido queda como base y recibe el desglose por rúbricas y los artículos de la Despensa), Añadir de Todos Modos o Ignorar. En el lector, si guardas el Contexto con Últimos Movimientos, el ticket se compara al leerlo. El contexto normal no lleva movimientos, para quien prefiere más privacidad. Y al anotar algo a mano, la app avisa si ya hay uno igual.
+
 **¿Cómo oculto los importes en Inicio, por ejemplo para enseñar la app a alguien?**
 Toca el ojo en la parte superior de Inicio: las tarjetas se cierran, solo quedan los puntos (rojo para urgente, amarillo para avisos) y los importes de los mosaicos pasan a puntos. Para volver a mostrarlos toca el ojo; si la app tiene bloqueo (PIN o biometría) lo pide antes, y si no abre al instante. Las tarjetas ya empiezan plegadas: toca un título para abrirlo. En Ajustes, Seguridad y Acceso hay un Modo Discreto que también oculta los importes en el resto de la app mientras el ojo esté cerrado. Esto se guarda solo en este teléfono.
 

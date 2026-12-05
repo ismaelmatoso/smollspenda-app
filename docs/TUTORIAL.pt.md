@@ -235,6 +235,9 @@ Movimentos → Novo Movimento → Importar. Toca em Nova Chave e Guardar Ficheir
 **Como o Leitor de Talões preenche a Dispensa?**
 Cada linha de comida, bebida, higiene ou limpeza vem marcada como Dispensa, com unidades e quantidade ou peso. No leitor podes marcar ou desmarcar a caixa Dispensa e corrigir os números. Artigos vendidos ao peso mas que são peças (hambúrgueres, douradas, salsichas) contam em unidades e guardam o peso aproximado de cada uma. Ao importar, os artigos entram na Dispensa juntamente com o movimento. Contas de água, luz, gás ou internet mostram só o total, sem Dispensa.
 
+**Como o Leitor de Talões evita duplicados?**
+Há dois avisos. Na app, ao importar, cada talão é comparado com os teus movimentos (mesmo valor, até 3 dias de diferença, nome parecido): podes Completar o Movimento Existente (o teu lançamento rápido fica como base e recebe a divisão por rubricas e os artigos da Dispensa), Adicionar Na Mesma ou Ignorar. No leitor, se guardares o Contexto com Últimos Movimentos, o talão é comparado logo ao ser lido. O contexto normal não leva movimentos, para quem prefere mais sigilo. E ao lançar um movimento à mão, a app avisa se já existir um igual.
+
 **Como escondo os valores no Início, por exemplo para mostrar a app a alguém?**
 Toca no olho no topo do Início: os cartões fecham, ficam só os pontos (vermelho para urgente, amarelo para avisos) e os valores dos mosaicos passam a pontos. Para voltar a mostrar toca no olho; se a app tem bloqueio (PIN ou biometria) pede-o primeiro, e se não tem abre logo. Os cartões já começam recolhidos: toca num título para o abrir. Em Configurações, Segurança e Acesso há um Modo Discreto que também oculta os valores no resto da app enquanto o olho estiver fechado. Isto fica só neste telemóvel.
 

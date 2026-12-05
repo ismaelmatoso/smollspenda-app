@@ -238,6 +238,9 @@ Boekingen → Nieuwe Boeking → Importeren. Tik op Nieuwe Sleutel en Contextbes
 **Hoe vult de Bonnenlezer de Voorraad?**
 Elke regel met eten, drinken, hygiëne of schoonmaak is als Voorraad gemarkeerd, met aantal en hoeveelheid of gewicht. In de lezer vink je het vakje Voorraad aan of uit en corrigeer je de cijfers. Artikelen die op gewicht worden verkocht maar stuks zijn (burgers, dorade, worstjes) tellen in stuks en bewaren het geschatte gewicht per stuk. Bij het importeren komen de artikelen samen met de boeking in de Voorraad. Rekeningen voor water, stroom, gas of internet tonen alleen het totaal, zonder Voorraad.
 
+**Hoe voorkomt de Bonnenlezer dubbele boekingen?**
+Er zijn twee controles. In de app wordt elke bon bij het importeren vergeleken met je boekingen (zelfde bedrag, tot 3 dagen verschil, gelijkaardige naam): je kunt de Bestaande Boeking Aanvullen (je snelle boeking blijft de basis en krijgt de verdeling per categorie en de voorraadartikelen), Toch Toevoegen of Overslaan. In de lezer wordt de bon meteen vergeleken als je de Context met Recente Boekingen opslaat. De gewone context bevat geen boekingen, voor meer privacy. En bij handmatig invoeren waarschuwt de app als er al een gelijke boeking is.
+
 **Hoe verberg ik de cijfers op Start, bijvoorbeeld om de app aan iemand te laten zien?**
 Tik op het oog bovenaan Start: de kaarten klappen dicht, alleen stippen blijven (rood voor urgent, geel voor waarschuwingen) en de bedragen op de tegels worden stippen. Tik op het oog om ze weer te tonen; heeft de app een vergrendeling (pincode of biometrie) dan vraagt hij daar eerst om, anders opent hij meteen. De kaarten beginnen ingeklapt: tik op een titel om te openen. In Instellingen, Beveiliging en Toegang verbergt een Discrete Modus bij gesloten oog ook bedragen in de rest van de app. Dit blijft alleen op deze telefoon.
 

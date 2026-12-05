@@ -238,6 +238,9 @@ Movements → New Entry → Import. Tap New Key and Save Context File. In the Re
 **How does the Receipt Reader fill the Pantry?**
 Each line of food, drink, hygiene or cleaning comes marked as Pantry, with units and quantity or weight. In the reader you can tick or untick the Pantry box and fix the numbers. Items sold by weight that are really pieces (burgers, sea bream, sausages) count in units and keep each piece's approximate weight. On import the items go into the Pantry together with the entry. Water, electricity, gas or internet bills show only the total, with no Pantry.
 
+**How does the Receipt Reader avoid duplicates?**
+There are two checks. In the app, on import, each receipt is compared with your entries (same amount, up to 3 days apart, similar name): you can Complete the Existing Entry (your quick entry stays as the base and receives the split by category and the Pantry items), Add Anyway or Skip. In the reader, if you save the Context with Recent Entries, the receipt is compared as soon as it is read. The normal context carries no entries, for those who prefer more privacy. And when you enter something by hand, the app warns if an identical entry already exists.
+
 **How do I hide the numbers on Home, for instance to show the app to someone?**
 Tap the eye at the top of Home: the cards close up, only dots stay (red for urgent, yellow for warnings) and the amounts on the tiles turn into dots. To show them again tap the eye; if the app has a lock (PIN or biometrics) it asks for it first, and if not it just opens. The cards themselves start collapsed: tap a title to open it. Settings, Security and Access has a Discreet Mode that also hides amounts in the rest of the app while the eye is closed. This is kept on this phone only.
 

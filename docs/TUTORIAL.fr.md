@@ -235,6 +235,9 @@ Mouvements → Nouveau Mouvement → Importer. Touche Nouvelle Clé et Enregistr
 **Comment le Lecteur de Tickets remplit-il le Garde-manger ?**
 Chaque ligne de nourriture, boisson, hygiène ou ménage est marquée Garde-manger, avec unités et quantité ou poids. Dans le lecteur tu peux cocher ou décocher la case Garde-manger et corriger les chiffres. Les articles vendus au poids mais qui sont des pièces (burgers, daurades, saucisses) comptent en unités et gardent le poids approximatif de chacune. À l'import, les articles entrent dans le Garde-manger avec l'écriture. Les factures d'eau, d'électricité, de gaz ou d'internet n'affichent que le total, sans Garde-manger.
 
+**Comment le Lecteur de Tickets évite-t-il les doublons ?**
+Il y a deux contrôles. Dans l'app, à l'import, chaque ticket est comparé à tes mouvements (même montant, jusqu'à 3 jours d'écart, nom proche) : tu peux Compléter l'Écriture Existante (ta saisie rapide reste la base et reçoit la répartition par catégorie et les articles du Garde-manger), Ajouter Quand Même ou Ignorer. Dans le lecteur, si tu enregistres le Contexte avec les Derniers Mouvements, le ticket est comparé dès la lecture. Le contexte normal ne contient aucun mouvement, pour plus de confidentialité. Et en saisissant à la main, l'app prévient si une écriture identique existe.
+
 **Comment masquer les montants sur l’Accueil, par exemple pour montrer l’app à quelqu’un ?**
 Touche l’œil en haut de l’Accueil : les cartes se ferment, il ne reste que des points (rouge pour urgent, jaune pour avertissements) et les montants des tuiles deviennent des points. Pour les réafficher, touche l’œil ; si l’app a un verrou (PIN ou biométrie) elle le demande d’abord, sinon elle s’ouvre aussitôt. Les cartes démarrent repliées : touche un titre pour l’ouvrir. Dans Réglages, Sécurité et Accès, un Mode Discret masque aussi les montants dans le reste de l’app tant que l’œil est fermé. Cela reste sur ce téléphone seulement.
 
