@@ -235,6 +235,9 @@ Overloaded (503): the app already retries once; wait a minute and try again. Fre
 **How do I read receipts with my Claude subscription?**
 Movements → New Entry → Import. Tap New Key and Save Context File. In the Receipt Reader (an artifact in claude.ai, source in the project's tools folder) type the key, load the context file, send your receipts, review them and export. Back in the app, tap Choose File and import: the entries appear split by category. The key works once and is forgotten after the import; the reader forgets everything after exporting.
 
+**How does the Receipt Reader fill the Pantry?**
+Each line of food, drink, hygiene or cleaning comes marked as Pantry, with units and quantity or weight. In the reader you can tick or untick the Pantry box and fix the numbers. Items sold by weight that are really pieces (burgers, sea bream, sausages) count in units and keep each piece's approximate weight. On import the items go into the Pantry together with the entry. Water, electricity, gas or internet bills show only the total, with no Pantry.
+
 **How do I hide the numbers on Home, for instance to show the app to someone?**
 Tap the eye at the top of Home: the cards close up, only dots stay (red for urgent, yellow for warnings) and the amounts on the tiles turn into dots. To show them again tap the eye; if the app has a lock (PIN or biometrics) it asks for it first, and if not it just opens. The cards themselves start collapsed: tap a title to open it. Settings, Security and Access has a Discreet Mode that also hides amounts in the rest of the app while the eye is closed. This is kept on this phone only.
 

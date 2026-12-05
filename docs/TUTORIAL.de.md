@@ -235,6 +235,9 @@ Nicht direkt: Das Abo gilt nur für claude.ai, ein API-Schlüssel für eine ande
 **Wie lese ich Belege mit meinem Claude-Abo?**
 Buchungen → Neue Buchung → Importieren. Tippe auf Neuer Schlüssel und Kontextdatei Speichern. Gib im Beleg-Leser (ein Artefakt in claude.ai, Quelle im tools-Ordner des Projekts) den Schlüssel ein, lade die Kontextdatei, sende deine Belege, prüfe sie und exportiere. Zurück in der App tippst du auf Datei Wählen und importierst: Die Buchungen erscheinen nach Kategorien aufgeteilt. Der Schlüssel gilt einmal und wird nach dem Import vergessen; der Leser vergisst nach dem Export alles.
 
+**Wie füllt der Belegleser den Vorrat?**
+Jede Zeile mit Essen, Getränken, Hygiene oder Putzmitteln ist als Vorrat markiert, mit Stückzahl und Menge oder Gewicht. Im Leser kannst du das Kästchen Vorrat an- oder abhaken und die Zahlen korrigieren. Nach Gewicht verkaufte Artikel, die eigentlich Stücke sind (Burger, Doraden, Würstchen), zählen in Stück und behalten das ungefähre Gewicht je Stück. Beim Import kommen die Artikel zusammen mit dem Eintrag in den Vorrat. Rechnungen für Wasser, Strom, Gas oder Internet zeigen nur die Summe, ohne Vorrat.
+
 **Wie verberge ich die Zahlen auf der Startseite, etwa um jemandem die App zu zeigen?**
 Tippe oben auf der Startseite auf das Auge: Die Karten klappen zu, es bleiben nur Punkte (rot für dringend, gelb für Warnungen), und die Beträge auf den Kacheln werden zu Punkten. Zum Wiederanzeigen tippe das Auge an; hat die App eine Sperre (PIN oder Biometrie), fragt sie zuerst danach, sonst öffnet sie sofort. Die Karten sind von Anfang an eingeklappt: Tippe auf einen Titel, um ihn zu öffnen. In Einstellungen, Sicherheit und Zugriff verbirgt ein Diskreter Modus bei geschlossenem Auge auch Beträge im Rest der App. Das bleibt nur auf diesem Telefon.
 

@@ -232,6 +232,9 @@ Sobrecarregado (503): a app já tenta uma segunda vez; espera um minuto e tenta 
 **Como leio talões com a minha subscrição Claude?**
 Movimentos → Novo Movimento → Importar. Toca em Nova Chave e Guardar Ficheiro de Contexto. No Leitor de Talões (um artefacto no claude.ai, código na pasta tools do projeto) escreve a chave, carrega o ficheiro de contexto, envia os talões, revê-os e exporta. De volta à app, toca em Escolher Ficheiro e importa: os movimentos aparecem já divididos por rubricas. A chave serve uma vez e é esquecida depois da importação; o leitor esquece tudo depois de exportar.
 
+**Como o Leitor de Talões preenche a Dispensa?**
+Cada linha de comida, bebida, higiene ou limpeza vem marcada como Dispensa, com unidades e quantidade ou peso. No leitor podes marcar ou desmarcar a caixa Dispensa e corrigir os números. Artigos vendidos ao peso mas que são peças (hambúrgueres, douradas, salsichas) contam em unidades e guardam o peso aproximado de cada uma. Ao importar, os artigos entram na Dispensa juntamente com o movimento. Contas de água, luz, gás ou internet mostram só o total, sem Dispensa.
+
 **Como escondo os valores no Início, por exemplo para mostrar a app a alguém?**
 Toca no olho no topo do Início: os cartões fecham, ficam só os pontos (vermelho para urgente, amarelo para avisos) e os valores dos mosaicos passam a pontos. Para voltar a mostrar toca no olho; se a app tem bloqueio (PIN ou biometria) pede-o primeiro, e se não tem abre logo. Os cartões já começam recolhidos: toca num título para o abrir. Em Configurações, Segurança e Acesso há um Modo Discreto que também oculta os valores no resto da app enquanto o olho estiver fechado. Isto fica só neste telemóvel.
 

@@ -235,6 +235,9 @@ Sovraccarico (503): l'app riprova già una volta; aspetta un minuto e riprova. L
 **Come leggo gli scontrini con il mio abbonamento Claude?**
 Movimenti → Nuovo Movimento → Importa. Tocca Nuova Chiave e Salva File di Contesto. Nel Lettore di Scontrini (un artefatto in claude.ai, sorgente nella cartella tools del progetto) scrivi la chiave, carica il file di contesto, invia gli scontrini, controllali ed esporta. Tornato nell'app, tocca Scegli File e importa: i movimenti appaiono divisi per categoria. La chiave vale una volta e viene dimenticata dopo l'importazione; il lettore dimentica tutto dopo l'esportazione.
 
+**Come il Lettore di Scontrini riempie la Dispensa?**
+Ogni riga di cibo, bevande, igiene o pulizia è segnata come Dispensa, con unità e quantità o peso. Nel lettore puoi spuntare o togliere la casella Dispensa e correggere i numeri. Gli articoli venduti a peso ma che sono pezzi (hamburger, orate, salsicce) contano in unità e conservano il peso approssimativo di ciascuno. All'importazione gli articoli entrano in Dispensa insieme al movimento. Le bollette di acqua, luce, gas o internet mostrano solo il totale, senza Dispensa.
+
 **Come nascondo i numeri nella Home, ad esempio per mostrare l’app a qualcuno?**
 Tocca l’occhio in alto nella Home: le schede si chiudono, restano solo i punti (rosso per urgente, giallo per avvisi) e gli importi dei riquadri diventano punti. Per mostrarli di nuovo tocca l’occhio; se l’app ha un blocco (PIN o biometria) lo chiede prima, altrimenti si apre subito. Le schede partono già chiuse: tocca un titolo per aprirlo. In Impostazioni, Sicurezza e Accesso una Modalità Discreta nasconde gli importi anche nel resto dell’app finché l’occhio è chiuso. Resta solo su questo telefono.
 

@@ -232,6 +232,9 @@ Surchargé (503) : l'app réessaie déjà une fois ; attends une minute et rées
 **Comment lire des tickets avec mon abonnement Claude ?**
 Mouvements → Nouveau Mouvement → Importer. Touche Nouvelle Clé et Enregistrer le Fichier de Contexte. Dans le Lecteur de Tickets (un artefact dans claude.ai, source dans le dossier tools du projet) saisis la clé, charge le fichier de contexte, envoie tes tickets, relis-les et exporte. De retour dans l'app, touche Choisir un Fichier et importe : les mouvements apparaissent répartis par catégorie. La clé ne sert qu'une fois et est oubliée après l'import ; le lecteur oublie tout après l'export.
 
+**Comment le Lecteur de Tickets remplit-il le Garde-manger ?**
+Chaque ligne de nourriture, boisson, hygiène ou ménage est marquée Garde-manger, avec unités et quantité ou poids. Dans le lecteur tu peux cocher ou décocher la case Garde-manger et corriger les chiffres. Les articles vendus au poids mais qui sont des pièces (burgers, daurades, saucisses) comptent en unités et gardent le poids approximatif de chacune. À l'import, les articles entrent dans le Garde-manger avec l'écriture. Les factures d'eau, d'électricité, de gaz ou d'internet n'affichent que le total, sans Garde-manger.
+
 **Comment masquer les montants sur l’Accueil, par exemple pour montrer l’app à quelqu’un ?**
 Touche l’œil en haut de l’Accueil : les cartes se ferment, il ne reste que des points (rouge pour urgent, jaune pour avertissements) et les montants des tuiles deviennent des points. Pour les réafficher, touche l’œil ; si l’app a un verrou (PIN ou biométrie) elle le demande d’abord, sinon elle s’ouvre aussitôt. Les cartes démarrent repliées : touche un titre pour l’ouvrir. Dans Réglages, Sécurité et Accès, un Mode Discret masque aussi les montants dans le reste de l’app tant que l’œil est fermé. Cela reste sur ce téléphone seulement.
 
