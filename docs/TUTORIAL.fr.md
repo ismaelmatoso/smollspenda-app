@@ -332,7 +332,10 @@ Oui. Sur une nouvelle installation, l’app ouvre un court assistant : langue et
 Après l'assistant de configuration, Accueil affiche trois étapes : saisir une opération, créer la liste de courses et ajouter un contrat ou une facture. Chacune ouvre le bon écran, se coche une fois faite et la carte disparaît quand les trois sont faites. Masquer la retire plus tôt. En Mode Simple, l'étape du contrat est omise.
 
 **Qu'est-ce que le Mode Simple ?**
-Un mode optionnel qui limite Accueil à Opérations, Listes, Garde-manger et Finances, plus alertes, Réglages et Aide. Comptes et Cartes, Dîmes, Contrats, Plans et les cartes supplémentaires d'Accueil sont masqués, pas supprimés : les données se synchronisent toujours et les formulaires fonctionnent. Il se choisit dans l'assistant ou dans Réglages. Tout Afficher sur Accueil le désactive.
+Un mode optionnel qui limite Accueil et la barre du bas à Opérations, Listes, Garde-manger et Finances, plus alertes, Réglages et Aide. Comptes et Cartes, Dîmes, Contrats, Plans et les cartes supplémentaires d'Accueil sont simplement rangés, pas supprimés : les données se synchronisent, les formulaires fonctionnent, et une alerte ou un lien les ouvre encore. Il se choisit dans l'assistant ou dans Réglages. Tout Afficher sur Accueil le désactive.
+
+**Puis-je utiliser SmollSpenda dans un navigateur ?**
+Oui. La version en ligne est sur ismaelmatoso.github.io/smollspenda-app. Sur iPhone, iPad ou ordinateur, ouvrez-la et choisissez Ajouter à l'écran d'accueil (ou Installer) pour l'utiliser comme une appli. Après la première visite, elle s'ouvre aussi sans internet. Vos données restent dans ce navigateur sur cet appareil : faites une sauvegarde (Réglages, Données) et évitez d'effacer les données du site. Certaines fonctions propres au téléphone, comme le verrouillage par empreinte, n'existent que dans l'appli Android.
 
 ## Mots Utilisés dans l'Appli
 

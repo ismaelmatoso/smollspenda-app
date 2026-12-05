@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <b>Nederlands</b></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.66.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.67.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -143,7 +143,7 @@ Gegevens hebben een versie; telkens als de architectuur verandert, levert de app
 ## Installeren
 
 1. **Android**: download `smollspenda-<version>.apk` van de pagina [Releases](../../releases) en open hem (Android vraagt je onbekende apps toe te staan). Latere updates gaan vanuit de app. Tot v1.0 wordt elke versie gemarkeerd als pre-release (bèta).
-2. **iPhone/iPad of computer**: open de webversie (PWA) en gebruik *Zet op beginscherm*.
+2. **iPhone/iPad of computer**: open de webversie (PWA) en gebruik *Zet op beginscherm*. → [ismaelmatoso.github.io/smollspenda-app](https://ismaelmatoso.github.io/smollspenda-app/)
 3. Open de app: de **installatiewizard** vraagt je taal en valuta, je naam, waar de gegevens staan en toont een tutorial van een minuut. Daarna toont Start de **Eerste Stappen** als wegwijzer. Daar kies je de **Eenvoudige** of **Complete** modus; de Eenvoudige Modus beperkt Start tot de dagelijkse gebieden.
 
 Gidsen: [volledige tutorial](docs/TUTORIAL.nl.md) · [bijwerken](docs/UPGRADING.md) · [technische gids en geschiedenis](docs/DEVELOPMENT.md) · [talen](docs/I18N.md) · [namen en logo’s](docs/NAMES.md) · [merk](docs/assets/brand/) · [checklist tot v1](docs/PUBLIC_BETA_CHECKLIST.md) · [efficiënt werken](docs/WORKFLOW.md).

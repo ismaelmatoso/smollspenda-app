@@ -335,7 +335,10 @@ Sì. Su una nuova installazione l’app apre un breve assistente: lingua e valut
 Dopo la procedura guidata, Home mostra tre passi: registrare un movimento, creare la lista della spesa e aggiungere un contratto o una bolletta. Ognuno apre la schermata giusta, si spunta da solo e la scheda scompare quando sono fatti tutti e tre. Nascondi la toglie prima. In Modalità Semplice il passo del contratto viene omesso.
 
 **Che cos'è la Modalità Semplice?**
-Una modalità facoltativa che lascia Home con Movimenti, Liste, Dispensa e Finanze, più avvisi, Impostazioni e Aiuto. Conti e Carte, Decime, Contratti, Piani e le schede extra di Home sono nascosti, non cancellati: i dati continuano a sincronizzarsi e i moduli funzionano. Si sceglie nella procedura guidata o in Impostazioni. Mostra Tutto in Home la disattiva.
+Una modalità facoltativa che lascia Home e la barra in basso con Movimenti, Liste, Dispensa e Finanze, più avvisi, Impostazioni e Aiuto. Conti e Carte, Decime, Contratti, Piani e le schede extra di Home sono solo messi da parte, non cancellati: i dati continuano a sincronizzarsi, i moduli funzionano e un avviso o un collegamento li apre ancora. Si sceglie nella procedura guidata o in Impostazioni. Mostra Tutto in Home la disattiva.
+
+**Posso usare SmollSpenda nel browser?**
+Sì. La versione online è su ismaelmatoso.github.io/smollspenda-app. Su iPhone, iPad o computer aprila e scegli Aggiungi alla schermata Home (o Installa) per usarla come un'app. Dopo la prima visita si apre anche senza internet. I tuoi dati restano in quel browser su quel dispositivo, quindi fai un backup (Impostazioni, Dati) ed evita di cancellare i dati del sito. Alcune funzioni solo del telefono, come il blocco con impronta, esistono solo nell'app Android.
 
 ## Parole Usate nell'App
 

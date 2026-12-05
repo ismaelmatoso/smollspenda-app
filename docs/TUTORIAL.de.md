@@ -335,7 +335,10 @@ Ja. Bei einer Neuinstallation öffnet die App einen kurzen Assistenten: Sprache 
 Nach dem Einrichtungsassistenten zeigt Start drei Schritte: eine Buchung erfassen, die Einkaufsliste anlegen und einen Vertrag oder eine Rechnung hinzufügen. Jeder öffnet den passenden Bildschirm, hakt sich selbst ab, und die Karte verschwindet, wenn alle drei erledigt sind. Ausblenden entfernt sie früher. Im Einfachen Modus entfällt der Vertragsschritt.
 
 **Was ist der Einfache Modus?**
-Ein optionaler Modus, der Start auf Buchungen, Listen, Vorrat und Finanzen beschränkt, dazu Hinweise, Einstellungen und Hilfe. Konten und Karten, Zehnten, Verträge, Pläne und die Zusatzkarten auf Start sind ausgeblendet, nicht gelöscht: Daten werden weiter synchronisiert und Formulare funktionieren. Die Wahl erfolgt im Einrichtungsassistenten oder in den Einstellungen. Alles Anzeigen auf Start schaltet ihn aus.
+Ein optionaler Modus, der Start und die untere Leiste auf Buchungen, Listen, Vorrat und Finanzen beschränkt, dazu Hinweise, Einstellungen und Hilfe. Konten und Karten, Zehnten, Verträge, Pläne und die Zusatzkarten auf Start sind nur weggeräumt, nicht gelöscht: Daten werden weiter synchronisiert, Formulare funktionieren, und ein Hinweis oder Link öffnet sie weiterhin. Die Wahl erfolgt im Einrichtungsassistenten oder in den Einstellungen. Alles Anzeigen auf Start schaltet ihn aus.
+
+**Kann ich SmollSpenda im Browser nutzen?**
+Ja. Die Online-Version ist unter ismaelmatoso.github.io/smollspenda-app. Auf iPhone, iPad oder Computer öffnen und Zum Home-Bildschirm hinzufügen (oder Installieren) wählen, um sie wie eine App zu nutzen. Nach dem ersten Besuch öffnet sie sich auch ohne Internet. Deine Daten bleiben in diesem Browser auf diesem Gerät; lege daher eine Sicherung an (Einstellungen, Daten) und lösche die Websitedaten nicht. Einige reine Telefonfunktionen, etwa die Fingerabdrucksperre, gibt es nur in der Android-App.
 
 ## Begriffe in der App
 

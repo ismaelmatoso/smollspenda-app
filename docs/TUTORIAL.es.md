@@ -332,7 +332,10 @@ Sí. En una instalación nueva la app abre un asistente breve: idioma y moneda, 
 Tras el asistente de configuración, Inicio muestra tres pasos: registrar un movimiento, crear la lista de compras y añadir un contrato o factura. Cada uno abre la pantalla correcta, se marca al terminar y la tarjeta desaparece cuando están los tres. Ocultar la quita antes. En el Modo Simple se omite el paso del contrato.
 
 **¿Qué es el Modo Simple?**
-Un modo opcional que deja Inicio solo con Movimientos, Listas, Despensa y Finanzas, más alertas, Ajustes y Ayuda. Cuentas y Tarjetas, Diezmos, Contratos, Planes y las tarjetas extra de Inicio quedan ocultos, no borrados: los datos siguen sincronizando y los formularios funcionan. Se elige en el asistente o en Ajustes. Mostrar Todo en Inicio lo desactiva.
+Un modo opcional que deja Inicio y la barra inferior solo con Movimientos, Listas, Despensa y Finanzas, más alertas, Ajustes y Ayuda. Cuentas y Tarjetas, Diezmos, Contratos, Planes y las tarjetas extra de Inicio solo se guardan aparte, no se borran: los datos siguen sincronizando, los formularios funcionan y una alerta o un enlace aún los abre. Se elige en el asistente o en Ajustes. Mostrar Todo en Inicio lo desactiva.
+
+**¿Puedo usar SmollSpenda en el navegador?**
+Sí. La versión en línea está en ismaelmatoso.github.io/smollspenda-app. En iPhone, iPad o un ordenador, ábrela y elige Añadir a la pantalla de inicio (o Instalar) para usarla como una app. Tras la primera visita también abre sin internet. Tus datos se quedan en ese navegador y en ese dispositivo, así que guarda una copia de seguridad (Ajustes, Datos) y evita borrar los datos del sitio. Algunas funciones solo del teléfono, como el bloqueo por huella, existen solo en la app de Android.
 
 ## Palabras Usadas en la App
 

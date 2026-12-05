@@ -335,7 +335,10 @@ Yes. On a new install the app opens a short wizard: language and currency, examp
 After the setup wizard, Home shows three steps: log an entry, create the shopping list and add a contract or bill. Each opens the right screen, ticks itself when done and the card disappears when all three are done. Hide removes it earlier. In Simple Mode the contract step is left out.
 
 **What is Simple Mode?**
-An optional mode that keeps Home to Entries, Lists, Pantry and Finances, plus alerts, Settings and Help. Accounts and Cards, Tithes, Contracts, Plans and the extra cards on Home are hidden, not deleted: data keeps syncing and forms still work. Choose it in the setup wizard or in Settings. Show Everything on Home turns it off.
+An optional mode that keeps Home and the bottom bar to Entries, Lists, Pantry and Finances, plus alerts, Settings and Help. Accounts and Cards, Tithes, Contracts, Plans and the extra cards on Home are only tucked away, not deleted: data keeps syncing, forms work, and an alert or a link still opens them. Choose it in the setup wizard or in Settings. Show Everything on Home turns it off.
+
+**Can I use SmollSpenda in a browser?**
+Yes. The online version is at ismaelmatoso.github.io/smollspenda-app. On iPhone, iPad or a computer, open it and choose Add to Home Screen (or Install) to use it like an app. After the first visit it also opens without internet. Your data stays in that browser on that device, so keep a backup (Settings, Data) and avoid clearing the site's data. Some phone-only features, like fingerprint lock, exist only in the Android app.
 
 ## Words Used in the App
 

@@ -335,7 +335,10 @@ Ja. Bij een nieuwe installatie opent de app een korte wizard: taal en valuta, vo
 Na de installatiewizard toont Start drie stappen: een boeking vastleggen, de boodschappenlijst maken en een contract of rekening toevoegen. Elke stap opent het juiste scherm, vinkt zichzelf af en de kaart verdwijnt als alle drie klaar zijn. Verbergen haalt de kaart eerder weg. In de Eenvoudige Modus vervalt de contractstap.
 
 **Wat is de Eenvoudige Modus?**
-Een optionele modus die Start beperkt tot Boekingen, Lijsten, Voorraad en Financiën, plus meldingen, Instellingen en Help. Rekeningen en Kaarten, Tienden, Contracten, Plannen en de extra kaarten op Start zijn verborgen, niet gewist: gegevens blijven synchroniseren en formulieren werken. Kies hem in de installatiewizard of in Instellingen. Alles Tonen op Start zet hem uit.
+Een optionele modus die Start en de onderste balk beperkt tot Boekingen, Lijsten, Voorraad en Financiën, plus meldingen, Instellingen en Help. Rekeningen en Kaarten, Tienden, Contracten, Plannen en de extra kaarten op Start zijn alleen opgeborgen, niet gewist: gegevens blijven synchroniseren, formulieren werken en een melding of link opent ze nog steeds. Kies hem in de installatiewizard of in Instellingen. Alles Tonen op Start zet hem uit.
+
+**Kan ik SmollSpenda in een browser gebruiken?**
+Ja. De onlineversie staat op ismaelmatoso.github.io/smollspenda-app. Open hem op iPhone, iPad of computer en kies Zet op beginscherm (of Installeer) om hem als app te gebruiken. Na het eerste bezoek opent hij ook zonder internet. Je gegevens blijven in die browser op dat apparaat, dus maak een back-up (Instellingen, Gegevens) en wis de sitegegevens niet. Sommige functies alleen voor telefoons, zoals vingerafdrukvergrendeling, bestaan alleen in de Android-app.
 
 ## Woorden in de App
 

@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.66.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.67.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="Plattformen" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -143,7 +143,7 @@ Die Daten sind versioniert; immer wenn sich die Architektur ändert, bringt die 
 ## Installieren
 
 1. **Android**: Lade `smollspenda-<version>.apk` von der [Releases](../../releases)-Seite herunter und öffne sie (Android bittet darum, unbekannte Apps zuzulassen). Spätere Updates erfolgen in der App. Bis zur v1.0 ist jede Version als Vorabversion (Beta) markiert.
-2. **iPhone/iPad oder Computer**: Öffne die Webversion (PWA) und nutze *Zum Home-Bildschirm*.
+2. **iPhone/iPad oder Computer**: Öffne die Webversion (PWA) und nutze *Zum Home-Bildschirm*. → [ismaelmatoso.github.io/smollspenda-app](https://ismaelmatoso.github.io/smollspenda-app/)
 3. Öffne die App: Der **Einrichtungsassistent** fragt nach Sprache und Währung, deinem Namen und dem Speicherort der Daten und zeigt eine einminütige Anleitung. Danach zeigt Start die **Ersten Schritte** als Wegweiser. Dort wählst du den **Einfachen** oder **Kompletten** Modus; der Einfache Modus beschränkt Start auf die Alltagsbereiche.
 
 Anleitungen: [vollständige Anleitung](docs/TUTORIAL.de.md) · [Aktualisieren](docs/UPGRADING.md) · [technischer Leitfaden und Verlauf](docs/DEVELOPMENT.md) · [Sprachen](docs/I18N.md) · [Namen und Logos](docs/NAMES.md) · [Marke](docs/assets/brand/) · [Checkliste bis v1](docs/PUBLIC_BETA_CHECKLIST.md) · [effizient arbeiten](docs/WORKFLOW.md).
