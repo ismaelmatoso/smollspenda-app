@@ -127,6 +127,9 @@ Onde está o numerário. Não é para somar à conta: já faz parte do saldo; en
 **Como registo um levantamento no multibanco?**
 Em Novo Lançamento escolhe Transferência e, como destino, 💵 Dinheiro. «Levantei do banco» serve para o multibanco. Não é despesa: o dinheiro só passa do banco para a carteira, por isso os orçamentos e os totais do mês não mudam. Ao importar o extrato, linhas como «Lev Pingo Doce» são propostas como levantamento. Desde a última contagem, a app estima o dinheiro que tens: contagem + levantamentos − o que pagaste em dinheiro (escolhe Dinheiro como forma de pagamento no lançamento). Essa estimativa entra no saldo real. Dinheiro recebido em mão e gasto em dinheiro: lança a receita e depois um levantamento do mesmo valor. Conta o dinheiro de novo quando quiseres recomeçar a estimativa.
 
+**Como giro os mealheiros (mudar o nome, arquivar, apagar)?**
+→ Contas & Cartões › Banco e Dinheiro — cada mealheiro tem um ⋯: aí mudas o nome, onde está o dinheiro (banco, envelope em casa, carteira, outro) e se o valor é aproximado, acertas o valor contado, arquivas ou reativas e crias um plano. Um mealheiro arquivado deixa de aparecer ao lançar transferências, mas o histórico fica. Não há «apagar» porque os lançamentos antigos apontam para ele; arquivar dá o mesmo resultado sem estragar nada. O «Savings USA» vem da folha de Excel e já está arquivado.
+
 **Como registo um giftcard com validade?**
 Em Contas → Giftcards e Validade → “Novo Giftcard”: loja, valor, data limite e quem ofereceu. O saldo entra no cartão dessa loja e a validade aparece na Agenda e nos avisos.
 

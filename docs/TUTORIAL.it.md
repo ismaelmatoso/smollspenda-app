@@ -130,6 +130,9 @@ Dov’è il denaro contante. Non va sommato al conto: fa già parte del saldo; e
 **Come registro un prelievo al bancomat?**
 In Nuova voce scegli Trasferimento e come destinazione 💵 Contanti. «Prelevato dalla banca» serve per il bancomat. Non è una spesa: il denaro passa solo dalla banca al portafoglio, quindi i budget e i totali del mese non cambiano. All'importazione dell'estratto, righe come «Lev Pingo Doce» sono proposte come prelievo. Dall'ultimo conteggio, l'app stima i contanti che hai: conteggio + prelievi − quanto hai pagato in contanti (scegli Contanti come pagamento nella voce). Questa stima entra nel saldo reale. Contanti ricevuti a mano e spesi in contanti: registra l'entrata e poi un prelievo dello stesso importo. Conta di nuovo i contanti quando vuoi ripartire.
 
+**Come gestisco i salvadanai (rinominare, archiviare, eliminare)?**
+→ Conti e Carte › Banca e Contanti — ogni salvadanaio ha un ⋯: lì lo rinomini, indichi dove sono i soldi (banca, busta a casa, portafoglio, altro) e se l'importo è approssimativo, imposti l'importo contato, archivi o riattivi e crei un piano. Un salvadanaio archiviato non compare più quando registri trasferimenti, ma la cronologia resta. Non c'è «elimina» perché le voci vecchie puntano a lui; archiviare dà lo stesso risultato senza rompere nulla. «Savings USA» viene dal foglio Excel ed è già archiviato.
+
 **Come registro un buono regalo con scadenza?**
 In Conti → Buoni Regalo e Scadenza → “Nuovo Buono Regalo”: negozio, importo, scadenza e chi l’ha regalato. Il saldo va nella carta di quel negozio e la scadenza compare nell’Agenda e negli avvisi.
 

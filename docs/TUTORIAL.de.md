@@ -130,6 +130,9 @@ Wo das Bargeld liegt. Es soll nicht zum Konto addiert werden: Es ist bereits Tei
 **Wie erfasse ich eine Abhebung am Geldautomaten?**
 Wähle in Neuer Eintrag Überweisung und als Ziel 💵 Bargeld. „Von der Bank abgehoben“ ist für den Geldautomaten. Es ist keine Ausgabe: Das Geld wechselt nur von der Bank ins Portemonnaie, Budgets und Monatssummen ändern sich nicht. Beim Import des Kontoauszugs werden Zeilen wie „Lev Pingo Doce“ als Abhebung vorgeschlagen. Seit der letzten Zählung schätzt die App dein Bargeld: Zählung + Abhebungen − bar Bezahltes (wähle im Eintrag Bargeld als Zahlungsart). Diese Schätzung fließt in den realen Kontostand ein. Bar erhaltenes und bar ausgegebenes Geld: Erfasse die Einnahme und danach eine Abhebung über denselben Betrag. Zähle das Bargeld neu, wenn du die Schätzung neu starten willst.
 
+**Wie verwalte ich Spardosen (umbenennen, archivieren, löschen)?**
+→ Konten & Karten › Bank und Bargeld — hat jede Spardose ein ⋯: Dort benennst du sie um, sagst, wo das Geld ist (Bank, Umschlag zu Hause, Geldbeutel, anderes) und ob der Betrag ungefähr ist, gibst den gezählten Betrag ein, archivierst oder reaktivierst sie und legst einen Plan an. Eine archivierte Spardose erscheint beim Erfassen von Überweisungen nicht mehr, der Verlauf bleibt. Ein „Löschen“ gibt es nicht, weil alte Einträge auf sie verweisen; Archivieren hat dasselbe Ergebnis, ohne etwas zu zerstören. „Savings USA“ stammt aus der Excel-Tabelle und ist bereits archiviert.
+
 **Wie erfasse ich eine Geschenkkarte mit Ablauf?**
 In Konten → Geschenkkarten und Ablauf → „Neue Geschenkkarte“: Geschäft, Betrag, Frist und wer sie geschenkt hat. Das Guthaben geht auf die Karte dieses Geschäfts und der Ablauf erscheint im Kalender und in den Hinweisen.
 

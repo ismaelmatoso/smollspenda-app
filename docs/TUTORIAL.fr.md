@@ -127,6 +127,9 @@ Où se trouvent les espèces. Elles ne sont pas à ajouter au compte : elles fon
 **Comment saisir un retrait au distributeur ?**
 Dans Nouvelle écriture, choisissez Virement et 💵 Espèces comme destination. « Retiré de la banque » sert pour le distributeur. Ce n'est pas une dépense : l'argent passe seulement de la banque au portefeuille, donc les budgets et les totaux du mois ne changent pas. À l'import du relevé, des lignes comme « Lev Pingo Doce » sont proposées comme retrait. Depuis le dernier comptage, l'appli estime vos espèces : comptage + retraits − ce que vous avez payé en espèces (choisissez Espèces comme moyen de paiement dans la saisie). Cette estimation entre dans le solde réel. Espèces reçues en main et dépensées en espèces : saisissez le revenu, puis un retrait du même montant. Recomptez les espèces quand vous voulez repartir de zéro.
 
+**Comment gérer les tirelires (renommer, archiver, supprimer) ?**
+→ Comptes & Cartes › Banque et Espèces — chaque tirelire a un ⋯ : vous y renommez, indiquez où est l'argent (banque, enveloppe à la maison, portefeuille, autre) et si le montant est approximatif, réglez le montant compté, archivez ou réactivez et créez un plan. Une tirelire archivée n'apparaît plus lors des virements, mais l'historique reste. Il n'y a pas de « supprimer » car les anciennes écritures y renvoient ; archiver donne le même résultat sans rien casser. « Savings USA » vient de la feuille Excel et est déjà archivée.
+
 **Comment enregistrer une carte cadeau avec une validité ?**
 Dans Comptes → Cartes cadeaux et validité → « Nouvelle carte cadeau » : magasin, montant, date limite et qui l’a offerte. Le solde entre dans la carte de ce magasin et la validité apparaît dans l’Agenda et dans les alertes.
 

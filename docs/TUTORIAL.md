@@ -130,6 +130,9 @@ Where the cash is. It is not to be added to the account: it is already part of t
 **How do I log a cash withdrawal?**
 In New Entry choose Transfer and pick 💵 Cash as the destination. “Withdrew From Bank” is for the ATM. It is not an expense: the money only moves from the bank to your wallet, so budgets and the month's totals do not change. When you import the statement, lines like “Lev Pingo Doce” are offered as a cash withdrawal. Since the last count, the app estimates the cash you have: count + withdrawals − what you paid in cash (choose Cash as the payment in the entry). That estimate goes into the real balance. Cash you receive by hand and spend as cash: log the income, then a withdrawal for the same amount. Count the cash again whenever you want to restart the estimate.
 
+**How do I manage piggy banks (rename, archive, delete)?**
+→ Accounts & Cards › Bank and Cash — each piggy bank has a ⋯: there you rename it, say where the money is (bank, envelope at home, wallet, other) and whether the amount is approximate, set the counted amount, archive or reactivate it and create a plan. An archived piggy bank no longer shows when you log transfers, but its history stays. There is no “delete” because old entries point to it; archiving gives the same result without breaking anything. “Savings USA” comes from the Excel sheet and is already archived.
+
 **How do I log a gift card with an expiry?**
 In Accounts → Gift Cards and Expiry → “New Gift Card”: store, amount, deadline and who gave it. The balance goes into that store’s card and the expiry shows in the Agenda and in the alerts.
 

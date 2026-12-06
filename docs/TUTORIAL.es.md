@@ -127,6 +127,9 @@ Dónde está el efectivo. No es para sumarlo a la cuenta: ya forma parte del sal
 **¿Cómo registro una retirada en el cajero?**
 En Nuevo registro elige Transferencia y como destino 💵 Efectivo. «Retiré del banco» sirve para el cajero. No es un gasto: el dinero solo pasa del banco a la cartera, así que los presupuestos y los totales del mes no cambian. Al importar el extracto, líneas como «Lev Pingo Doce» se proponen como retirada. Desde el último recuento, la app estima el efectivo que tienes: recuento + retiradas − lo pagado en efectivo (elige Efectivo como forma de pago en el apunte). Esa estimación entra en el saldo real. Efectivo recibido en mano y gastado en efectivo: registra el ingreso y después una retirada por el mismo importe. Cuenta el efectivo de nuevo cuando quieras reiniciar la estimación.
 
+**¿Cómo gestiono las huchas (cambiar el nombre, archivar, borrar)?**
+→ Cuentas y Tarjetas › Banco y Efectivo — cada hucha tiene un ⋯: ahí cambias el nombre, dónde está el dinero (banco, sobre en casa, cartera, otro) y si el importe es aproximado, ajustas el importe contado, archivas o reactivas y creas un plan. Una hucha archivada deja de aparecer al registrar transferencias, pero el historial se mantiene. No hay «borrar» porque los apuntes antiguos apuntan a ella; archivar da el mismo resultado sin romper nada. «Savings USA» viene de la hoja de Excel y ya está archivada.
+
 **¿Cómo registro una tarjeta regalo con caducidad?**
 En Cuentas → Tarjetas regalo y caducidad → «Nueva tarjeta regalo»: tienda, importe, fecha límite y quién la regaló. El saldo entra en la tarjeta de esa tienda y la caducidad aparece en la Agenda y en los avisos.
 

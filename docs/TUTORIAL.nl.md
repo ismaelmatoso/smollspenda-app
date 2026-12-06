@@ -130,6 +130,9 @@ Waar het contante geld ligt. Het hoeft niet bij de rekening opgeteld te worden: 
 **Hoe boek ik een geldopname bij de pinautomaat?**
 Kies in Nieuwe boeking Overboeking en als bestemming 💵 Contant. 'Van bank opgenomen' is voor de pinautomaat. Het is geen uitgave: het geld gaat alleen van de bank naar je portemonnee, dus budgetten en maandtotalen veranderen niet. Bij het importeren van het afschrift worden regels als 'Lev Pingo Doce' voorgesteld als geldopname. Sinds de laatste telling schat de app je contante geld: telling + opnames − contant betaald (kies in de boeking Contant als betaalwijze). Die schatting gaat mee in het echte saldo. Contant ontvangen en contant uitgegeven geld: boek de inkomsten en daarna een opname van hetzelfde bedrag. Tel het geld opnieuw wanneer je de schatting wilt herstarten.
 
+**Hoe beheer ik spaarpotjes (hernoemen, archiveren, verwijderen)?**
+→ Rekeningen en Kaarten › Bank en Contant — heeft elk spaarpotje een ⋯: daar hernoem je het, geef je aan waar het geld is (bank, envelop thuis, portemonnee, anders) en of het bedrag bij benadering is, stel je het getelde bedrag in, archiveer of heractiveer je het en maak je een plan. Een gearchiveerd spaarpotje verschijnt niet meer bij overboekingen, maar de geschiedenis blijft. Verwijderen kan niet omdat oude boekingen ernaar verwijzen; archiveren geeft hetzelfde resultaat zonder iets te breken. 'Savings USA' komt uit het Excel-blad en is al gearchiveerd.
+
 **Hoe registreer ik een cadeaubon met vervaldatum?**
 In Rekeningen → Cadeaubonnen en Vervaldatum → “Nieuwe Cadeaubon”: winkel, bedrag, einddatum en wie hem gaf. Het saldo komt op de kaart van die winkel en de vervaldatum verschijnt in de Agenda en in de meldingen.
 
