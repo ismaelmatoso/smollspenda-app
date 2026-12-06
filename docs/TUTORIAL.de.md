@@ -46,6 +46,9 @@ Beim Kredit (Planung → Kredite) und bei Karten und Kreditplattformen (Konten �
 **Was ist das Guthaben einer Kundenkarte?**
 Das ist, was du durch Einkäufe ansammelst. Es kann unbefristet sein oder ein Ablaufdatum haben; die App warnt dich vor dem Verfall.
 
+**So Werden Käufe mit Kartenguthaben Erfasst**
+ _(in der App gibt es dazu ein Schema)_
+
 ## Vorrat
 
 **Wie funktionieren die Mindestbestände?**
@@ -55,6 +58,9 @@ Jedes Produkt hat einen Mindestbestand. Fällt er darunter, erscheint er in den 
 
 **Wie teile ich eine Liste?**
 Unter Einstellungen → Teilen. Du kannst nur Lesezugriff geben oder auch Abhaken und Hinzufügen erlauben, mit Code und Frist.
+
+**Was passiert beim Abhaken eines Listeneintrags?**
+Abhaken markiert als gekauft. Der Bestand kommt in den Vorrat, wenn du den Beleg buchst (Belegartikel haken die Liste von selbst ab); ohne Beleg nutze „→ Vorrat“.
 
 **Was bedeutet der Stern ★ bei Listenartikeln?**
 Markiert einen Artikel als unverzichtbar. Solange er nicht gekauft ist, erscheint er in den Hinweisen, in Rot, für alle mit Zugriff auf die Listen.
@@ -72,6 +78,12 @@ Einkauf (speist Hinweise und Vorrat), Später (Ideen), Checkliste (Aufgaben oder
 
 **Wie wird der Zehnt berechnet?**
 Auf Einnahmen, die als „zählt für den Zehnten“ markiert sind. Erstattungen, Zinsen und Anpassungen zählen nicht.
+
+**Was ist eine Einzelspende?**
+Die kleinen Spenden der übrigen Sonntage (≈2 €). Sie mindern den Zehnten nicht und sind keine Rundung.
+
+**Was zählt zum Zehnten und was nicht?**
+ _(in der App gibt es dazu ein Schema)_
 
 **Ich habe ein Geldgeschenk direkt in ein Sparschwein bekommen. Und der Zehnte?**
 Das Sparschwein behält nur, was nach dem Zehnten übrig bleibt. Zählt die Einnahme zum Zehnten (Geschenk, Trinkgeld, Verkauf), bleibt der Zehntenanteil, etwa 10 %, im Kontofluss, bis du ihn abgibst, und das Sparschwein bekommt den Rest. Das Formular zeigt die Aufteilung, sobald du das Sparschwein wählst. Opfer aus dem Kindergeld werden genauso zurückgehalten. Zählt die Einnahme nicht zum Zehnten oder ist der Zehnte ausgeblendet, bekommt das Sparschwein alles. Die Summe ändert sich nie, nur wo sie liegt.
@@ -103,6 +115,42 @@ Die App scheitert nie stillschweigend: Sie warnt dich unten am Bildschirm und pr
 
 **Wie übertrage ich meine Daten auf ein anderes Handy oder in die installierte App?**
 Unter Einstellungen → Backups und Wiederherstellung speichert „Backup exportieren (JSON)“ alles (mit dem Excel-Verlauf). Auf dem anderen Gerät „Backup Wiederherstellen“ mit dieser Datei: In der installierten App liegt sie unter Dokumente/SmollSpenda und du kannst sie teilen. Schalte danach die Synchronisierung ein und lade die Familie ein.
+
+## Konten und Karten
+
+**Was zeigt Konten & Karten?**
+Wo dein Geld ist: Banksaldo, Sparschweine, Bargeld zu Hause und Schulden. Karten, die Wert speichern: Kundenkartenguthaben, Geschenkkarten und Kreditkarten.
+
+**Was ist Geld außerhalb der Bank und „Ungefähr“?**
+Es fließt nicht in den Bankvergleich ein, daher entstehen durch die künftige Bankanbindung keine Differenzen. „Ungefähr“ = es muss nicht auf den Cent gezählt werden; es wird beim Öffnen des Umschlags abgeglichen (Schaltfläche Zählen).
+
+**Wie funktioniert Bargeld zu Hause?**
+Wo das Bargeld liegt. Es soll nicht zum Konto addiert werden: Es ist bereits Teil des Kontostands; es geht in den realen Kontostand ein.
+
+**Wie erfasse ich eine Geschenkkarte mit Ablauf?**
+In Konten → Geschenkkarten und Ablauf → „Neue Geschenkkarte“: Geschäft, Betrag, Frist und wer sie geschenkt hat. Das Guthaben geht auf die Karte dieses Geschäfts und der Ablauf erscheint im Kalender und in den Hinweisen.
+
+## Hinweise und Prüfung
+
+**Wofür ist Monat für Monat Prüfen?**
+Solange ein Monat nicht geprüft ist, nutzen die Rubriken die Excel-Summen. Sobald du ihn als geprüft markierst, stammen sie nur noch aus den Zeilen: Das ersetzt, es addiert nicht, also wird nichts doppelt gezählt.
+
+**Was macht der ⚠-Zähler in der oberen Ecke?**
+Er zeigt, wie viele Hinweise du hast. Ein Tipp öffnet Prüfung und Hinweise: verfallende Guthaben, Vorrat unter dem Minimum, Prüfanfragen und noch nicht gekaufte unverzichtbare Artikel. Jeden Hinweis kannst du eine Weile ausblenden.
+
+**Wie bitte ich jemanden, einen Eintrag zu prüfen?**
+Öffne im Eintrag „Mehr“ und wähle „Prüfung Anfragen“, dann schreibe, was du nicht weißt (zum Beispiel „Ich kenne die Rubrik nicht“). Wer Zugriff auf die Finanzen hat, sieht die Anfrage in den Hinweisen und unter Prüfung, öffnet sie, korrigiert und markiert „Erledigt“.
+
+## Käufe und Schulden
+
+**Wofür sind Verträge & Fristen?**
+Verfolgt Betrag, Bindung und Verlängerung. Warnt, wenn der Preis steigt oder die Frist näher rückt. Du kannst sie auch beim Erfassen einer Ausgabe anlegen (Mehr → Garantie). Große Ausgaben, die ab und zu anfallen (Weihnachten, Urlaub, Versicherungen): wie viel du monatlich zurücklegen solltest, damit das Budget nicht überrascht wird. Erstellt mit einem Klick einen Sparplan.
+
+**Ich habe etwas für jemand anderen gekauft. Wie wird das erfasst?**
+Aktiviere im Eintrag „Gemeinsamer Kauf oder für jemand anderen gemacht“, schreibe, wer es ist, und tippe auf „Summe der 1. Person“. Von deinem Konto geht der volle Betrag ab, aber in den Rubriken bleibt nur dein Anteil (null, wenn alles ihm/ihr gehört). Die Schuld erscheint unter „Uns Geschuldet“.
+
+**Und wenn man mir nur einen Teil zahlt, oder zu viel?**
+Teilzahlung: Der Rest bleibt offen, bis du ihn erhältst oder auf „Rest Übernehmen“ tippst, wodurch er zu deinen Kosten in der Rubrik des Kaufs wird. Zu viel: Es erscheint „Guthaben“, es wird vom nächsten Kauf dieser Person abgezogen, oder du tippst auf „Zurückzahlen“.
 
 ## Verkehr
 
@@ -277,27 +325,6 @@ Bank + Bargeld (Euro, und Dollar, wenn du den Kurs angibst) + das, was diesen Mo
 **Wo sind Backups und Wiederherstellung?**
 Unter Einstellungen → Backups und Wiederherstellung: Backups, automatische Kopien, Export und Wiederherstellungspaket, alles an einem Ort. Daten löschen löscht bereits exportierte Backups nicht.
 
-## Konten und Karten
-
-**Wie erfasse ich eine Geschenkkarte mit Ablauf?**
-In Konten → Geschenkkarten und Ablauf → „Neue Geschenkkarte“: Geschäft, Betrag, Frist und wer sie geschenkt hat. Das Guthaben geht auf die Karte dieses Geschäfts und der Ablauf erscheint im Kalender und in den Hinweisen.
-
-## Hinweise und Prüfung
-
-**Was macht der ⚠-Zähler in der oberen Ecke?**
-Er zeigt, wie viele Hinweise du hast. Ein Tipp öffnet Prüfung und Hinweise: verfallende Guthaben, Vorrat unter dem Minimum, Prüfanfragen und noch nicht gekaufte unverzichtbare Artikel. Jeden Hinweis kannst du eine Weile ausblenden.
-
-**Wie bitte ich jemanden, einen Eintrag zu prüfen?**
-Öffne im Eintrag „Mehr“ und wähle „Prüfung Anfragen“, dann schreibe, was du nicht weißt (zum Beispiel „Ich kenne die Rubrik nicht“). Wer Zugriff auf die Finanzen hat, sieht die Anfrage in den Hinweisen und unter Prüfung, öffnet sie, korrigiert und markiert „Erledigt“.
-
-## Käufe und Schulden
-
-**Ich habe etwas für jemand anderen gekauft. Wie wird das erfasst?**
-Aktiviere im Eintrag „Gemeinsamer Kauf oder für jemand anderen gemacht“, schreibe, wer es ist, und tippe auf „Summe der 1. Person“. Von deinem Konto geht der volle Betrag ab, aber in den Rubriken bleibt nur dein Anteil (null, wenn alles ihm/ihr gehört). Die Schuld erscheint unter „Uns Geschuldet“.
-
-**Und wenn man mir nur einen Teil zahlt, oder zu viel?**
-Teilzahlung: Der Rest bleibt offen, bis du ihn erhältst oder auf „Rest Übernehmen“ tippst, wodurch er zu deinen Kosten in der Rubrik des Kaufs wird. Zu viel: Es erscheint „Guthaben“, es wird vom nächsten Kauf dieser Person abgezogen, oder du tippst auf „Zurückzahlen“.
-
 ## Sparen
 
 **Ich habe schon Erspartes. Wie verknüpfe ich es mit einem Plan mit Ziel?**
@@ -368,10 +395,10 @@ Dauert eine Aktion länger (Synchronisieren, Wiederherstellen, Beleg oder Kontoa
 ## Darstellung
 
 **Können Schaltflächen nur Symbole oder nur Text zeigen?**
-Ja. Unter Einstellungen › Darstellung › Symbole wählst du Nur Text, Gemischt oder Nur Symbole. Bei Nur Symbole behalten Aktionen mit langen oder mehrdeutigen Namen ihren Text; halte eine Taste gedrückt, um zu sehen, was sie tut. Jedes Design hat seinen Strich: Cyberpunk dünn mit Leuchten, Kawaii dick und rund, Fantasy und Clean ausgewogen. Die Karten auf der Startseite haben in jedem Design eigene Bilder (Clean klassisch, Cyberpunk technisch mit Neon, Kawaii niedlich in einer Blase, Fantasy magisch); bei Nur Text behalten sie das Emoji.
+Gemischt zeigt Symbol und Text. Nur Symbole blendet den Text aus, wo das Symbol genügt (Taste gedrückt halten, um den Namen zu sehen). Nur Text entfernt auch die Emojis vor den Beschriftungen. Der Symbolstil folgt dem Design. Ja. Unter Einstellungen › Darstellung › Symbole wählst du Nur Text, Gemischt oder Nur Symbole. Bei Nur Symbole behalten Aktionen mit langen oder mehrdeutigen Namen ihren Text; halte eine Taste gedrückt, um zu sehen, was sie tut. Jedes Design hat seinen Strich: Cyberpunk dünn mit Leuchten, Kawaii dick und rund, Fantasy und Clean ausgewogen. Die Karten auf der Startseite haben in jedem Design eigene Bilder (Clean klassisch, Cyberpunk technisch mit Neon, Kawaii niedlich in einer Blase, Fantasy magisch); bei Nur Text behalten sie das Emoji.
 
 **Wie ändere ich das App-Symbol? Kann ich Designs und Symbole mischen?**
-Unter Einstellungen → Darstellung findest du am Ende der Designliste „App-Symbol“. Aktiviere „Symbol mit dem Design Wechseln“, damit das Symbol dem Design folgt, oder deaktiviere es und wähle ein beliebiges Symbol aus der Liste (Mix and Match: zum Beispiel das Cyberpunk-Design mit dem Basis-Symbol). Jedes Symbol gibt es hell und dunkel: Unter „Version“ nutzt Automatisch das helle im hellen Modus und das dunkle im dunklen und im OLED-Modus (oder erzwingt eines davon). Die Vorschau zeigt die App und den Startbildschirm. Unter Android ändert sich das Symbol auf dem Startbildschirm wirklich; auf dem iPhone und in der Web-Version nur in der App und im Browser-Tab. Das ist eine Einstellung dieses Handys. _(in der App gibt es dazu ein Schema)_
+Unter Einstellungen → Darstellung findest du am Ende der Designliste „App-Symbol“. Aktiviere „Symbol mit dem Design Wechseln“, damit das Symbol dem Design folgt, oder deaktiviere es und wähle ein beliebiges Symbol aus der Liste (Mix and Match: zum Beispiel das Cyberpunk-Design mit dem Basis-Symbol). Jedes Symbol gibt es hell und dunkel: Unter „Version“ nutzt Automatisch das helle im hellen Modus und das dunkle im dunklen und im OLED-Modus (oder erzwingt eines davon). Die Vorschau zeigt die App und den Startbildschirm. Unter Android ändert sich das Symbol auf dem Startbildschirm wirklich; auf dem iPhone und in der Web-Version nur in der App und im Browser-Tab. Das ist eine Einstellung dieses Handys. Jedes Symbol gibt es in einer hellen und einer dunklen Version: Bei „Automatisch“ nutzt der helle Modus die helle, der dunkle und der OLED-Modus die dunkle. Du kannst jedes Design mit jedem Symbol kombinieren. Unter Android ändert sich auch das Symbol auf dem Startbildschirm (das kann ein paar Sekunden dauern); auf dem iPhone und in der Web-Version nur in der App und im Browser-Tab. _(in der App gibt es dazu ein Schema)_
 
 **Kann ich Belege in einer anderen Sprache lesen?**
 Ja. Das lokale Lesen erkennt Belege auf Portugiesisch, Englisch, Spanisch, Französisch, Deutsch, Italienisch, Niederländisch, Ukrainisch und Russisch, egal in welcher Sprache die App läuft. Bei einer anderen Sprache (Chinesisch, Hindi, Arabisch, Polnisch, Türkisch…) erkennt die App sie am Text, warnt dich und lässt dich die Sprache bestätigen; mit eingeschalteter KI liest sie den Beleg in jeder Sprache. Ein Foto ohne KI wird nicht als Text gelesen: nur PDF oder eingefügter Text.
@@ -390,6 +417,9 @@ Unter Einstellungen → Darstellung → Land. Standardmäßig folgt es der Sprac
 
 **Wie ändere ich die Währung (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 Unter Darstellung → Währung (oder im Einrichtungsassistenten). Es ändert nur Symbol und Format; Werte werden nicht umgerechnet. Die Wahl gilt für dieses Handy.
+
+**Ist das Aussehen für alle im Haushalt gleich?**
+Das Erscheinungsbild gilt pro Gerät: Jede Person im Haushalt wählt ihr eigenes. Gilt für den gesamten Bildschirm. Wird nur auf diesem Gerät gespeichert. Farben mit Bedeutung bleiben in jedem Design gleich: grün für Einnahmen, rot für Ausgaben, blau und gelb für Sparschweine.
 
 ## Projektstatus
 

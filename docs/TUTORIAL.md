@@ -46,6 +46,9 @@ On the credit (Planning → Loans) and on cards and credit platforms (Accounts �
 **What is a store card balance?**
 It is what you accumulate from purchases. It can be perpetual or have an expiry; the app warns you before it expires.
 
+**How Purchases With Card Balance Work**
+ _(the app has a diagram for this)_
+
 ## Pantry
 
 **How do minimums work?**
@@ -55,6 +58,9 @@ Each product has a minimum stock. When it drops below, it shows up in alerts and
 
 **How do I share a list?**
 In Settings → Sharing. You can give read-only access or also allow ticking and adding, with a code and a deadline.
+
+**What happens when I tick off a list item?**
+Crossing off marks as bought. Stock enters the pantry when you post the receipt (receipt items cross off the list by themselves); without a receipt, use “→ pantry”.
 
 **What is the star ★ on list items?**
 Marks an item as a must-have. As long as it isn't bought, it shows up in the alerts, in red, for whoever has access to the lists.
@@ -72,6 +78,12 @@ Shopping (the ones that feed alerts and the pantry), Future (ideas for later), C
 
 **How is the tithe calculated?**
 On income marked as “counts toward the tithe”. Refunds, interest and adjustments do not count.
+
+**What is a One-off Offering?**
+The small gifts of the other Sundays (≈2 €). They don’t reduce the tithe and aren’t rounding.
+
+**What counts toward the tithe and what does not?**
+ _(the app has a diagram for this)_
 
 **I received a gift of money straight into a piggy bank. What about the tithe?**
 The piggy bank only keeps what is left after the tithe. If the income counts toward the tithe (a gift, a tip, a sale), the tithe share, for example 10%, stays in the account flow until you deliver it, and the piggy bank gets the rest. The form shows the split as soon as you choose the piggy bank. Child-benefit offerings are held back the same way. If the income does not count toward the tithe, or the tithe is hidden, the piggy bank gets it all. The total never changes, only where it sits.
@@ -103,6 +115,42 @@ The app never fails silently: it warns you at the bottom of the screen and logs 
 
 **How do I move my data to another phone or to the installed app?**
 In Settings → Backups and Recovery, “Export Backup (JSON)” saves everything (with the Excel history). On the other device, “Restore Backup” with that file: in the installed app it ends up in Documents/SmollSpenda and you can share it. Then turn on sync and invite the family.
+
+## Accounts and Cards
+
+**What does Accounts & Cards show?**
+Where your money is: the bank balance, piggy banks, cash at home and debts. Cards that hold value: store card balances, gift cards and credit cards.
+
+**What is money outside the bank and “Approximate”?**
+It isn’t part of the comparison with the bank, so the future bank connection won’t create differences. “Approximate” = no need to count to the cent; it’s settled when the envelope is opened (Count button).
+
+**How does cash at home work?**
+Where the cash is. It is not to be added to the account: it is already part of the balance; it goes into the real balance.
+
+**How do I log a gift card with an expiry?**
+In Accounts → Gift Cards and Expiry → “New Gift Card”: store, amount, deadline and who gave it. The balance goes into that store’s card and the expiry shows in the Agenda and in the alerts.
+
+## Alerts and Review
+
+**What is Review Month by Month for?**
+While a month isn’t reviewed, the categories use the Excel totals. Once you mark it reviewed, they come only from the lines: it replaces, it doesn’t add, so nothing gets duplicated.
+
+**What does the ⚠ counter in the top corner do?**
+It shows how many alerts you have. Tap it to open Review and Alerts: expiring balances, pantry below minimum, review requests and must-buy items not yet bought. Each alert can be hidden for a while.
+
+**How do I ask someone to review an entry?**
+In the entry, open “More” and choose “Request Review”, then write what you're unsure about (for example “I don't know the category”). Whoever has access to finances sees the request in the alerts and in Review, opens it, fixes it and marks “Resolved”.
+
+## Purchases and Debts
+
+**What is Contracts & Deadlines for?**
+Tracks the amount, loyalty period and renewal. Alerts you when the price goes up or the deadline approaches. You can also create them when logging an expense (More → Warranty). Big expenses that come around now and then (Christmas, holidays, insurance): how much to set aside each month so the budget isn’t caught off guard. Creates a savings plan with one click.
+
+**I bought something for someone else. How is it recorded?**
+In the entry, turn on “Joint purchase or made for someone else”, write who it is and press “First Person's Total”. The full amount leaves your account, but only your share goes to the categories (zero, if it is all theirs). The debt shows up in “Owed to Us”.
+
+**What if they pay me only part, or too much?**
+Part: the rest stays open until you receive it or press “Take Over the Rest”, which turns it into your cost under the purchase's category. Too much: it shows “in credit” and is deducted from that person's next purchase, or you press “Refund”.
 
 ## Transport
 
@@ -277,27 +325,6 @@ Bank + physical cash (euros, and dollars if you give the rate) + what is due thi
 **Where are the backups and recovery?**
 In Settings → Backups and Recovery: backups, automatic copies, export and recovery pack, all in one place. Deleting data does not delete backups already exported.
 
-## Accounts and Cards
-
-**How do I log a gift card with an expiry?**
-In Accounts → Gift Cards and Expiry → “New Gift Card”: store, amount, deadline and who gave it. The balance goes into that store’s card and the expiry shows in the Agenda and in the alerts.
-
-## Alerts and Review
-
-**What does the ⚠ counter in the top corner do?**
-It shows how many alerts you have. Tap it to open Review and Alerts: expiring balances, pantry below minimum, review requests and must-buy items not yet bought. Each alert can be hidden for a while.
-
-**How do I ask someone to review an entry?**
-In the entry, open “More” and choose “Request Review”, then write what you're unsure about (for example “I don't know the category”). Whoever has access to finances sees the request in the alerts and in Review, opens it, fixes it and marks “Resolved”.
-
-## Purchases and Debts
-
-**I bought something for someone else. How is it recorded?**
-In the entry, turn on “Joint purchase or made for someone else”, write who it is and press “First Person's Total”. The full amount leaves your account, but only your share goes to the categories (zero, if it is all theirs). The debt shows up in “Owed to Us”.
-
-**What if they pay me only part, or too much?**
-Part: the rest stays open until you receive it or press “Take Over the Rest”, which turns it into your cost under the purchase's category. Too much: it shows “in credit” and is deducted from that person's next purchase, or you press “Refund”.
-
 ## Savings
 
 **I already have savings. How do I link them to a plan with a target?**
@@ -368,10 +395,10 @@ When an action takes a while (syncing, restoring, reading a receipt or statement
 ## Appearance
 
 **Can buttons show only icons or only text?**
-Yes. In Settings › Appearance › Icons choose Text Only, Mixed or Icons Only. In Icons Only, actions with long or ambiguous names keep their text; hold any button to see what it does. Each theme has its own stroke: Cyberpunk thin with a glow, Kawaii thick and round, Fantasy and Clean balanced. The Home cards have their own pictures in each theme (Clean classic, Cyberpunk tech with neon, Kawaii cute in a bubble, Fantasy magical); in Text Only they keep the emoji.
+Mixed shows icon and text. Icons Only hides the text where the icon is enough (hold a button to see its name). Text Only also drops the emoji in front of labels. The icon style follows the theme. Yes. In Settings › Appearance › Icons choose Text Only, Mixed or Icons Only. In Icons Only, actions with long or ambiguous names keep their text; hold any button to see what it does. Each theme has its own stroke: Cyberpunk thin with a glow, Kawaii thick and round, Fantasy and Clean balanced. The Home cards have their own pictures in each theme (Clean classic, Cyberpunk tech with neon, Kawaii cute in a bubble, Fantasy magical); in Text Only they keep the emoji.
 
 **How do I change the app icon? Can I mix themes and icons?**
-In Settings → Appearance, at the end of the theme list, you'll find “App Icon”. Turn on “Change the Icon with the Theme” so the icon follows the theme, or turn it off and pick any icon from the list (mix and match: for example the Cyberpunk theme with the Base icon). Each icon has a light and a dark version: under “Version”, Automatic uses the light one in light mode and the dark one in dark and OLED modes (or forces one of them). The preview shows the app and the home screen. On Android the home-screen icon really changes; on iPhone and in the web version it changes only inside the app and in the browser tab. It is a setting of this phone. _(the app has a diagram for this)_
+In Settings → Appearance, at the end of the theme list, you'll find “App Icon”. Turn on “Change the Icon with the Theme” so the icon follows the theme, or turn it off and pick any icon from the list (mix and match: for example the Cyberpunk theme with the Base icon). Each icon has a light and a dark version: under “Version”, Automatic uses the light one in light mode and the dark one in dark and OLED modes (or forces one of them). The preview shows the app and the home screen. On Android the home-screen icon really changes; on iPhone and in the web version it changes only inside the app and in the browser tab. It is a setting of this phone. Each icon has a light and a dark version: on Automatic, light mode uses the light one and dark and OLED modes use the dark one. You can combine any theme with any icon. On Android the home-screen icon changes too (it may take a few seconds); on iPhone and in the web version it changes only inside the app and in the browser tab. _(the app has a diagram for this)_
 
 **Can I read receipts in another language?**
 Yes. The built-in reader recognises receipts in Portuguese, English, Spanish, French, German, Italian, Dutch, Ukrainian and Russian, whatever language the app is in. For another language (Chinese, Hindi, Arabic, Polish, Turkish…) the app detects it from the text, warns you and lets you confirm the language; with AI on, it reads the receipt in any language. A photo without AI is not read as text: only PDFs or pasted text.
@@ -390,6 +417,9 @@ In Settings → Appearance → Country. By default it follows the language (Engl
 
 **How do I change the currency (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 In Appearance → Currency (or in the setup wizard). It only changes the symbol and formatting; values are not converted. The choice belongs to this phone.
+
+**Is the appearance the same for everyone at home?**
+Appearance is per device: each person in the household picks their own. Applies to the whole screen. Saved only on this device. Colors with meaning stay the same in every theme: green for income, red for spending, blue and yellow for piggy banks.
 
 ## Project Status
 

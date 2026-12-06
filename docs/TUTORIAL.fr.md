@@ -43,6 +43,9 @@ Sur le crédit (Planification → Crédits) et sur les cartes et plateformes de 
 **Qu’est-ce que le solde d’une carte de magasin ?**
 C’est ce que vous accumulez avec vos achats. Il peut être permanent ou avoir une validité ; l’app vous prévient avant l’expiration.
 
+**Comment Fonctionnent les Achats avec Solde de Carte**
+ _(un schéma est disponible dans l’appli)_
+
 ## Garde-manger
 
 **Comment fonctionnent les minimums ?**
@@ -52,6 +55,9 @@ Chaque produit a un stock minimum. Quand il passe en dessous, il apparaît dans 
 
 **Comment partager une liste ?**
 Dans Réglages → Partage. Vous pouvez donner un accès en lecture seule ou aussi permettre de cocher et d’ajouter, avec un code et une échéance.
+
+**Que se passe-t-il quand je coche un article ?**
+Barrer marque comme acheté. Le stock entre dans le garde-manger quand tu saisis le ticket (les articles du ticket barrent la liste seuls) ; sans ticket, utilise « → Garde-manger ».
 
 **À quoi sert l'étoile ★ sur les articles de la liste ?**
 Marque un article comme indispensable. Tant qu'il n'est pas acheté, il apparaît dans les alertes, en rouge, pour ceux qui ont accès aux listes.
@@ -69,6 +75,12 @@ Courses (celles qui alimentent alertes et garde-manger), Futur (idées pour plus
 
 **Comment la dîme est-elle calculée ?**
 Sur les revenus marqués « compte pour la dîme ». Les remboursements, intérêts et ajustements ne comptent pas.
+
+**Qu’est-ce qu’une Offrande Ponctuelle ?**
+Les petits dons des autres dimanches (≈2 €). Ils ne réduisent pas la dîme et ne sont pas de l’arrondi.
+
+**Qu’est-ce qui compte pour la dîme et qu’est-ce qui ne compte pas ?**
+ _(un schéma est disponible dans l’appli)_
 
 **J’ai reçu un don en argent directement dans une tirelire. Et la dîme ?**
 La tirelire ne garde que ce qui reste après la dîme. Si le revenu compte pour la dîme (don, pourboire, vente), la part de dîme, par exemple 10 %, reste dans le flux du compte jusqu’à ce que tu la remettes, et la tirelire reçoit le reste. Le formulaire montre la répartition dès que tu choisis la tirelire. Les offrandes des allocations des enfants sont retenues de la même façon. Si le revenu ne compte pas pour la dîme, ou si la dîme est masquée, la tirelire garde tout. Le total ne change jamais, seulement l’endroit où il se trouve.
@@ -100,6 +112,42 @@ L’app n’échoue jamais en silence : elle vous prévient en bas de l’écran
 
 **Comment transférer mes données vers un autre téléphone ou vers l’app installée ?**
 Dans Réglages → Sauvegardes et Récupération, « Exporter la sauvegarde (JSON) » enregistre tout (avec l’historique Excel). Sur l’autre appareil, « Restaurer la Sauvegarde » avec ce fichier : dans l’app installée, il se trouve dans Documents/SmollSpenda et vous pouvez le partager. Activez ensuite la synchronisation et invitez la famille.
+
+## Comptes et Cartes
+
+**Que montre Comptes & Cartes ?**
+Où est votre argent : le solde bancaire, les tirelires, les espèces à la maison et les dettes. Les cartes qui gardent de la valeur : soldes de cartes de magasin, cartes cadeaux et cartes de crédit.
+
+**Qu’est-ce que l’argent hors banque et « Approximatif » ?**
+Cela n’entre pas dans la comparaison avec la banque, donc la future connexion bancaire ne crée pas d’écarts. « Approximatif » = pas besoin de compter au centime près ; on ajuste quand l’enveloppe est ouverte (bouton Compter).
+
+**Comment fonctionnent les espèces à la maison ?**
+Où se trouvent les espèces. Elles ne sont pas à ajouter au compte : elles font déjà partie du solde ; elles entrent dans le solde réel.
+
+**Comment enregistrer une carte cadeau avec une validité ?**
+Dans Comptes → Cartes cadeaux et validité → « Nouvelle carte cadeau » : magasin, montant, date limite et qui l’a offerte. Le solde entre dans la carte de ce magasin et la validité apparaît dans l’Agenda et dans les alertes.
+
+## Alertes et Révision
+
+**À quoi sert Réviser Mois par Mois ?**
+Tant qu’un mois n’est pas révisé, les rubriques utilisent les totaux d’Excel. Quand tu le marques comme révisé, elles viennent uniquement des lignes : cela remplace, n’ajoute pas, donc rien n’est dupliqué.
+
+**À quoi sert le compteur ⚠ dans le coin supérieur ?**
+Il indique combien d'alertes vous avez. Un appui ouvre Révision et Alertes : soldes sur le point d'expirer, garde-manger sous le minimum, demandes de révision et articles indispensables pas encore achetés. Chaque alerte peut être masquée un moment.
+
+**Comment demander à quelqu'un de revoir une écriture ?**
+Dans l'écriture, ouvrez « Plus » et choisissez « Demander une Révision », puis écrivez ce que vous ignorez (par exemple « je ne connais pas la rubrique »). Celui qui a accès aux finances voit la demande dans les alertes et dans Révision, l'ouvre, la corrige et marque « Résolu ».
+
+## Achats et Dettes
+
+**À quoi sert Contrats & Échéances ?**
+Suit le montant, la durée d’engagement et le renouvellement. Vous prévient quand le prix monte ou que l’échéance approche. Vous pouvez aussi les créer en saisissant une dépense (Plus → Garantie). Grosses dépenses qui arrivent de temps en temps (Noël, vacances, assurances) : combien mettre de côté chaque mois pour ne pas être pris au dépourvu. Crée un plan d’épargne en un clic.
+
+**J'ai acheté quelque chose pour quelqu'un d'autre. Comment est-ce enregistré ?**
+Dans l'écriture, activez « Achat commun ou fait pour quelqu'un d'autre », écrivez qui c'est et appuyez sur « Total de la 1re Personne ». Le montant total sort de votre compte, mais dans les rubriques il ne reste que votre part (zéro si tout est pour l'autre). La dette apparaît dans « On Nous Doit ».
+
+**Et s'ils ne me paient qu'une partie, ou trop ?**
+Une partie : le reste reste ouvert jusqu'à ce que vous le receviez ou appuyiez sur « Prendre le Reste en Charge », qui le transforme en coût pour vous dans la rubrique de l'achat. Trop : « en sa faveur » apparaît, déduit du prochain achat de cette personne, ou vous appuyez sur « Rembourser ».
 
 ## Transports
 
@@ -274,27 +322,6 @@ Banque + argent liquide (euros, et dollars si vous indiquez le taux) + ce qui es
 **Où sont les sauvegardes et la récupération ?**
 Dans Réglages → Sauvegardes et Récupération : sauvegardes, copies automatiques, export et pack de récupération, tout au même endroit. Supprimer des données ne supprime pas les sauvegardes déjà exportées.
 
-## Comptes et Cartes
-
-**Comment enregistrer une carte cadeau avec une validité ?**
-Dans Comptes → Cartes cadeaux et validité → « Nouvelle carte cadeau » : magasin, montant, date limite et qui l’a offerte. Le solde entre dans la carte de ce magasin et la validité apparaît dans l’Agenda et dans les alertes.
-
-## Alertes et Révision
-
-**À quoi sert le compteur ⚠ dans le coin supérieur ?**
-Il indique combien d'alertes vous avez. Un appui ouvre Révision et Alertes : soldes sur le point d'expirer, garde-manger sous le minimum, demandes de révision et articles indispensables pas encore achetés. Chaque alerte peut être masquée un moment.
-
-**Comment demander à quelqu'un de revoir une écriture ?**
-Dans l'écriture, ouvrez « Plus » et choisissez « Demander une Révision », puis écrivez ce que vous ignorez (par exemple « je ne connais pas la rubrique »). Celui qui a accès aux finances voit la demande dans les alertes et dans Révision, l'ouvre, la corrige et marque « Résolu ».
-
-## Achats et Dettes
-
-**J'ai acheté quelque chose pour quelqu'un d'autre. Comment est-ce enregistré ?**
-Dans l'écriture, activez « Achat commun ou fait pour quelqu'un d'autre », écrivez qui c'est et appuyez sur « Total de la 1re Personne ». Le montant total sort de votre compte, mais dans les rubriques il ne reste que votre part (zéro si tout est pour l'autre). La dette apparaît dans « On Nous Doit ».
-
-**Et s'ils ne me paient qu'une partie, ou trop ?**
-Une partie : le reste reste ouvert jusqu'à ce que vous le receviez ou appuyiez sur « Prendre le Reste en Charge », qui le transforme en coût pour vous dans la rubrique de l'achat. Trop : « en sa faveur » apparaît, déduit du prochain achat de cette personne, ou vous appuyez sur « Rembourser ».
-
 ## Épargne
 
 **J'ai déjà une épargne. Comment la lier à un plan avec un objectif ?**
@@ -365,10 +392,10 @@ Quand une action prend du temps (synchroniser, restaurer, lire un ticket ou un r
 ## Apparence
 
 **Les boutons peuvent-ils n'afficher que des icônes ou que du texte ?**
-Oui. Dans Réglages › Apparence › Icônes, choisis Texte Seul, Mixte ou Icônes Seules. En Icônes Seules, les actions au nom long ou ambigu gardent leur texte ; maintiens un bouton pour voir ce qu'il fait. Chaque thème a son trait : Cyberpunk fin et lumineux, Kawaii épais et arrondi, Fantasy et Clean équilibrés. Les cartes de l’Accueil ont leurs propres images dans chaque thème (Clean classique, Cyberpunk technologique avec néon, Kawaii mignon dans une bulle, Fantasy magique) ; en Texte Seul elles gardent l’émoji.
+Mixte affiche icône et texte. Icônes Seules masque le texte quand l'icône suffit (maintiens un bouton pour voir son nom). Texte Seul retire aussi les émojis devant les libellés. Le style des icônes suit le thème. Oui. Dans Réglages › Apparence › Icônes, choisis Texte Seul, Mixte ou Icônes Seules. En Icônes Seules, les actions au nom long ou ambigu gardent leur texte ; maintiens un bouton pour voir ce qu'il fait. Chaque thème a son trait : Cyberpunk fin et lumineux, Kawaii épais et arrondi, Fantasy et Clean équilibrés. Les cartes de l’Accueil ont leurs propres images dans chaque thème (Clean classique, Cyberpunk technologique avec néon, Kawaii mignon dans une bulle, Fantasy magique) ; en Texte Seul elles gardent l’émoji.
 
 **Comment changer l'icône de l'appli ? Puis-je associer thèmes et icônes ?**
-Dans Réglages → Apparence, à la fin de la liste des thèmes, se trouve « Icône de l'Appli ». Activez « Changer l'Icône avec le Thème » pour que l'icône suive le thème, ou désactivez-le et choisissez n'importe quelle icône dans la liste (mix and match : par exemple le thème Cyberpunk avec l'icône Base). Chaque icône existe en version claire et sombre : sous « Version », Automatique utilise la claire en mode clair et la sombre en modes sombre et OLED (ou impose l'une des deux). L'aperçu montre l'appli et l'écran d'accueil. Sur Android, l'icône de l'écran d'accueil change réellement ; sur iPhone et dans la version web, elle ne change que dans l'appli et dans l'onglet du navigateur. C'est un réglage propre à ce téléphone. _(un schéma est disponible dans l’appli)_
+Dans Réglages → Apparence, à la fin de la liste des thèmes, se trouve « Icône de l'Appli ». Activez « Changer l'Icône avec le Thème » pour que l'icône suive le thème, ou désactivez-le et choisissez n'importe quelle icône dans la liste (mix and match : par exemple le thème Cyberpunk avec l'icône Base). Chaque icône existe en version claire et sombre : sous « Version », Automatique utilise la claire en mode clair et la sombre en modes sombre et OLED (ou impose l'une des deux). L'aperçu montre l'appli et l'écran d'accueil. Sur Android, l'icône de l'écran d'accueil change réellement ; sur iPhone et dans la version web, elle ne change que dans l'appli et dans l'onglet du navigateur. C'est un réglage propre à ce téléphone. Chaque icône existe en version claire et sombre : en Automatique, le mode clair utilise la claire et les modes sombre et OLED la sombre. Vous pouvez associer n'importe quel thème à n'importe quelle icône. Sur Android, l'icône de l'écran d'accueil change aussi (cela peut prendre quelques secondes) ; sur iPhone et dans la version web, elle ne change que dans l'appli et dans l'onglet du navigateur. _(un schéma est disponible dans l’appli)_
 
 **Puis-je lire des tickets dans une autre langue ?**
 Oui. La lecture locale reconnaît les tickets en portugais, anglais, espagnol, français, allemand, italien, néerlandais, ukrainien et russe, quelle que soit la langue de l’app. Pour une autre langue (chinois, hindi, arabe, polonais, turc…) l’app la détecte d’après le texte, vous prévient et vous laisse confirmer la langue ; avec l’IA activée, elle lit le ticket dans n’importe quelle langue. Une photo sans IA n’est pas lue comme texte : seulement un PDF ou du texte collé.
@@ -387,6 +414,9 @@ Dans Réglages → Apparence → Pays. Par défaut, il suit la langue (anglais �
 
 **Comment changer la devise (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲) ?**
 Dans Apparence → Devise (ou dans l’assistant initial). Cela ne change que le symbole et le format ; les valeurs ne sont pas converties. Le choix est propre à ce téléphone.
+
+**L’apparence est-elle la même pour toute la maison ?**
+L’apparence est propre à cet appareil : chaque personne du foyer choisit la sienne. S'applique à tout l'écran. Enregistré uniquement sur cet appareil. Les couleurs porteuses de sens restent les mêmes dans tous les thèmes : vert pour les entrées, rouge pour les dépenses, bleu et jaune pour les tirelires.
 
 ## État du Projet
 

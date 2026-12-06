@@ -43,6 +43,9 @@ En el crédito (Planificación → Créditos) y en las tarjetas y plataformas de
 **¿Qué es el saldo de una tarjeta de tienda?**
 Es lo que acumulas con las compras. Puede ser perpetuo o tener caducidad; la app avisa antes de que caduque.
 
+**Cómo Entran las Compras con Saldo de Tarjeta**
+ _(en la app hay un esquema)_
+
 ## Despensa
 
 **¿Cómo funcionan los mínimos?**
@@ -52,6 +55,9 @@ Cada producto tiene un stock mínimo. Cuando baja de él, aparece en las alertas
 
 **¿Cómo comparto una lista?**
 En Ajustes → Compartir. Puedes dar solo lectura o también marcar y añadir, con código y plazo.
+
+**¿Qué pasa al tachar un artículo de la lista?**
+Tachar marca como comprado. El stock entra en la despensa cuando registras el ticket (los artículos del ticket tachan la lista solos); sin ticket, usa «→ Despensa».
 
 **¿Qué es la estrella ★ en los artículos de la lista?**
 Marca un artículo como imprescindible. Mientras no esté comprado, aparece en los avisos, en rojo, para quien tiene acceso a las listas.
@@ -69,6 +75,12 @@ Compras (las que alimentan avisos y despensa), Futuro (ideas para después), Che
 
 **¿Cómo se calcula el diezmo?**
 Sobre los ingresos marcados como «cuenta para el diezmo». Los reembolsos, intereses y ajustes no cuentan.
+
+**¿Qué es una Ofrenda Suelta?**
+Las pequeñas ofrendas de los otros domingos (≈2 €). No descuentan del diezmo ni son redondeo.
+
+**¿Qué cuenta para el diezmo y qué no?**
+ _(en la app hay un esquema)_
 
 **Recibí un regalo en dinero directo a una hucha. ¿Y el diezmo?**
 La hucha solo se queda con lo que sobra tras el diezmo. Si el ingreso cuenta para el diezmo (regalo, propina, venta), la parte del diezmo, por ejemplo el 10 %, se queda en el flujo de la cuenta hasta que la entregues, y la hucha recibe el resto. El formulario muestra el reparto en cuanto eliges la hucha. Las ofrendas del subsidio de los hijos se retienen igual. Si el ingreso no cuenta para el diezmo, o el diezmo está oculto, la hucha se queda con todo. El total nunca cambia, solo dónde está.
@@ -100,6 +112,42 @@ La app nunca falla en silencio: avisa en la parte inferior de la pantalla y regi
 
 **¿Cómo paso mis datos a otro móvil o a la app instalada?**
 En Ajustes → Copias y Recuperación, «Exportar copia (JSON)» guarda todo (con el historial de Excel). En el otro dispositivo, «Restaurar Copia» con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después activa la sincronización e invita a la familia.
+
+## Cuentas y Tarjetas
+
+**¿Qué muestra Cuentas y Tarjetas?**
+Dónde está tu dinero: el saldo del banco, las huchas, el efectivo en casa y las deudas. Tarjetas que guardan valor: saldos de tarjetas de tienda, tarjetas regalo y tarjetas de crédito.
+
+**¿Qué es el dinero fuera del banco y «Aproximado»?**
+No entra en la comparación con el banco, así que la futura conexión con el banco no crea diferencias. «Aproximado» = no hace falta contar al céntimo; se ajusta cuando se abra el sobre (botón Contar).
+
+**¿Cómo funciona el efectivo en casa?**
+Dónde está el efectivo. No es para sumarlo a la cuenta: ya forma parte del saldo; entra en el saldo real.
+
+**¿Cómo registro una tarjeta regalo con caducidad?**
+En Cuentas → Tarjetas regalo y caducidad → «Nueva tarjeta regalo»: tienda, importe, fecha límite y quién la regaló. El saldo entra en la tarjeta de esa tienda y la caducidad aparece en la Agenda y en los avisos.
+
+## Avisos y Revisión
+
+**¿Para qué sirve Revisar Mes a Mes?**
+Mientras un mes no está revisado, las rúbricas usan los totales de Excel. Al marcarlo como revisado, pasan a venir solo de las líneas: sustituye, no suma, así que nada se duplica.
+
+**¿Qué hace el contador ⚠ de la esquina superior?**
+Muestra cuántos avisos tienes. Al tocarlo se abre Revisión y Avisos: saldos por caducar, despensa por debajo del mínimo, solicitudes de revisión y artículos imprescindibles sin comprar. Cada aviso se puede ocultar durante un tiempo.
+
+**¿Cómo le pido a alguien que revise un registro?**
+En el registro, abre “Más” y elige “Pedir Revisión”, escribe lo que no sabes (por ejemplo “no sé la categoría”). Quien tiene acceso a las finanzas ve la solicitud en los avisos y en Revisión, la abre, la corrige y marca “Resuelto”.
+
+## Compras y Deudas
+
+**¿Para qué sirve Contratos y Plazos?**
+Sigue el importe, la permanencia y la renovación. Avisa cuando el precio sube o se acerca el plazo. También puedes crearlas al registrar un gasto (Más → Garantía). Gastos grandes que llegan de vez en cuando (Navidad, vacaciones, seguros): cuánto reservar al mes para que el presupuesto no se lleve sorpresas. Crea un plan de ahorro con un clic.
+
+**Compré algo para otra persona. ¿Cómo queda registrado?**
+En el registro, activa “Compra conjunta o hecha para otra persona”, escribe quién es y pulsa “Total de la 1.ª Persona”. De tu cuenta sale el importe completo, pero en las categorías queda solo tu parte (cero, si es todo suyo). La deuda aparece en “Nos Deben”.
+
+**¿Y si me pagan solo una parte, o de más?**
+Una parte: el resto queda abierto hasta que lo recibas o pulses “Asumir el Resto”, que lo pasa a coste tuyo en la categoría de la compra. De más: aparece “a favor”, se descuenta de la próxima compra de esa persona, o pulsas “Devolver”.
 
 ## Transporte
 
@@ -274,27 +322,6 @@ Banco + dinero físico (euros, y dólares si indicas el tipo) + lo que está por
 **¿Dónde están las copias y la recuperación?**
 En Ajustes → Copias y Recuperación: copias, copias automáticas, exportar y paquete de recuperación, todo en el mismo sitio. Borrar datos no borra copias ya exportadas.
 
-## Cuentas y Tarjetas
-
-**¿Cómo registro una tarjeta regalo con caducidad?**
-En Cuentas → Tarjetas regalo y caducidad → «Nueva tarjeta regalo»: tienda, importe, fecha límite y quién la regaló. El saldo entra en la tarjeta de esa tienda y la caducidad aparece en la Agenda y en los avisos.
-
-## Avisos y Revisión
-
-**¿Qué hace el contador ⚠ de la esquina superior?**
-Muestra cuántos avisos tienes. Al tocarlo se abre Revisión y Avisos: saldos por caducar, despensa por debajo del mínimo, solicitudes de revisión y artículos imprescindibles sin comprar. Cada aviso se puede ocultar durante un tiempo.
-
-**¿Cómo le pido a alguien que revise un registro?**
-En el registro, abre “Más” y elige “Pedir Revisión”, escribe lo que no sabes (por ejemplo “no sé la categoría”). Quien tiene acceso a las finanzas ve la solicitud en los avisos y en Revisión, la abre, la corrige y marca “Resuelto”.
-
-## Compras y Deudas
-
-**Compré algo para otra persona. ¿Cómo queda registrado?**
-En el registro, activa “Compra conjunta o hecha para otra persona”, escribe quién es y pulsa “Total de la 1.ª Persona”. De tu cuenta sale el importe completo, pero en las categorías queda solo tu parte (cero, si es todo suyo). La deuda aparece en “Nos Deben”.
-
-**¿Y si me pagan solo una parte, o de más?**
-Una parte: el resto queda abierto hasta que lo recibas o pulses “Asumir el Resto”, que lo pasa a coste tuyo en la categoría de la compra. De más: aparece “a favor”, se descuenta de la próxima compra de esa persona, o pulsas “Devolver”.
-
 ## Ahorro
 
 **Ya tengo un ahorro. ¿Cómo lo vinculo a un plan con objetivo?**
@@ -365,10 +392,10 @@ Cuando una acción tarda (sincronizar, restaurar, leer un ticket o extracto), la
 ## Apariencia
 
 **¿Pueden los botones mostrar solo iconos o solo texto?**
-Sí. En Ajustes › Apariencia › Iconos elige Solo Texto, Mixto o Solo Iconos. En Solo Iconos, las acciones con nombre largo o ambiguo mantienen el texto; mantén pulsado cualquier botón para ver qué hace. Cada tema tiene su trazo: Cyberpunk fino y con brillo, Kawaii grueso y redondo, Fantasía y Clean equilibrados. Las tarjetas de Inicio tienen imágenes propias en cada tema (Clean clásico, Cyberpunk tecnológico con neón, Kawaii tierno en una burbuja, Fantasía mágico); en Solo Texto mantienen el emoji.
+Mixto muestra icono y texto. Solo Iconos oculta el texto donde el icono basta (mantén pulsado un botón para ver su nombre). Solo Texto quita también los emojis delante de las palabras. El estilo de los iconos sigue el tema. Sí. En Ajustes › Apariencia › Iconos elige Solo Texto, Mixto o Solo Iconos. En Solo Iconos, las acciones con nombre largo o ambiguo mantienen el texto; mantén pulsado cualquier botón para ver qué hace. Cada tema tiene su trazo: Cyberpunk fino y con brillo, Kawaii grueso y redondo, Fantasía y Clean equilibrados. Las tarjetas de Inicio tienen imágenes propias en cada tema (Clean clásico, Cyberpunk tecnológico con neón, Kawaii tierno en una burbuja, Fantasía mágico); en Solo Texto mantienen el emoji.
 
 **¿Cómo cambio el icono de la app? ¿Puedo combinar temas e iconos?**
-En Ajustes → Apariencia, al final de la lista de temas, está “Icono de la App”. Activa “Cambiar el Icono con el Tema” para que el icono siga al tema, o desactívalo y elige cualquier icono de la lista (mix and match: por ejemplo el tema Cyberpunk con el icono Base). Cada icono tiene versión clara y oscura: en “Versión”, Automática usa la clara en modo claro y la oscura en los modos oscuro y OLED (o fuerza una de ellas). La vista previa muestra la app y la pantalla de inicio. En Android el icono de la pantalla de inicio cambia de verdad; en iPhone y en la versión web cambia solo dentro de la app y en la pestaña del navegador. Es un ajuste de este teléfono. _(en la app hay un esquema)_
+En Ajustes → Apariencia, al final de la lista de temas, está “Icono de la App”. Activa “Cambiar el Icono con el Tema” para que el icono siga al tema, o desactívalo y elige cualquier icono de la lista (mix and match: por ejemplo el tema Cyberpunk con el icono Base). Cada icono tiene versión clara y oscura: en “Versión”, Automática usa la clara en modo claro y la oscura en los modos oscuro y OLED (o fuerza una de ellas). La vista previa muestra la app y la pantalla de inicio. En Android el icono de la pantalla de inicio cambia de verdad; en iPhone y en la versión web cambia solo dentro de la app y en la pestaña del navegador. Es un ajuste de este teléfono. Cada icono tiene versión clara y oscura: en Automática, el modo claro usa la clara y los modos oscuro y OLED usan la oscura. Puedes combinar cualquier tema con cualquier icono. En Android el icono de la pantalla de inicio también cambia (puede tardar unos segundos); en iPhone y en la versión web cambia solo dentro de la app y en la pestaña del navegador. _(en la app hay un esquema)_
 
 **¿Puedo leer tickets en otro idioma?**
 Sí. La lectura local reconoce tickets en portugués, inglés, español, francés, alemán, italiano, neerlandés, ucraniano y ruso, sea cual sea el idioma de la app. En otro idioma (chino, hindi, árabe, polaco, turco…) la app lo detecta por el texto, avisa y te deja confirmar el idioma; con la IA activada, lee el ticket en cualquier idioma. Una foto sin IA no se lee como texto: solo PDF o texto pegado.
@@ -387,6 +414,9 @@ En Ajustes → Apariencia → País. Por defecto sigue el idioma (inglés → Es
 
 **¿Cómo cambio la moneda (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 En Apariencia → Moneda (o en el asistente inicial). Solo cambia el símbolo y el formato; los valores no se convierten. La elección es de este móvil.
+
+**¿La apariencia es igual para todos en casa?**
+La apariencia es de este dispositivo: cada persona del hogar elige la suya. Se aplica a toda la pantalla. Se guarda solo en este dispositivo. Los colores con significado se mantienen en todos los temas: verde ingresos, rojo gastos, azul y amarillo para huchas.
 
 ## Estado del Proyecto
 

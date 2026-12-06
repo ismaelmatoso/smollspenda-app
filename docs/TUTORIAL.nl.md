@@ -46,6 +46,9 @@ Bij het krediet (Plannen → Leningen) en bij kaarten en kredietplatforms (Reken
 **Wat is het saldo van een winkelkaart?**
 Het is wat je met aankopen opbouwt. Het kan eeuwig geldig zijn of een vervaldatum hebben; de app waarschuwt je voordat het vervalt.
 
+**Hoe Aankopen met Kaartsaldo Werken**
+ _(in de app staat hier een schema voor)_
+
 ## Voorraadkast
 
 **Hoe werken minimumvoorraden?**
@@ -55,6 +58,9 @@ Elk product heeft een minimumvoorraad. Zakt het eronder, dan verschijnt het in d
 
 **Hoe deel ik een lijst?**
 Via Instellingen → Delen. Je kunt alleen-lezentoegang geven of ook afvinken en toevoegen toestaan, met een code en een einddatum.
+
+**Wat gebeurt er als ik een artikel afvink?**
+Afstrepen markeert als gekocht. De voorraad komt in de voorraadkast wanneer je de bon boekt (bonartikelen worden vanzelf van de lijst afgestreept); zonder bon gebruik je “→ Voorraadkast”.
 
 **Wat is de ster ★ bij artikelen op lijsten?**
 Markeert een artikel als onmisbaar. Zolang het niet is gekocht, staat het in rood in de meldingen voor wie toegang heeft tot de lijsten.
@@ -72,6 +78,12 @@ Boodschappen (voeden meldingen en voorraad), Later (ideeën), Checklist (taken o
 
 **Hoe wordt de tiende berekend?**
 Over inkomsten gemarkeerd als “telt mee voor de tiende”. Terugbetalingen, rente en aanpassingen tellen niet mee.
+
+**Wat is een Losse Gift?**
+De kleine gaven van de andere zondagen (≈2 €). Ze verminderen de tiende niet en zijn geen afronding.
+
+**Wat telt mee voor de tiende en wat niet?**
+ _(in de app staat hier een schema voor)_
 
 **Ik kreeg een geldgeschenk rechtstreeks in een spaarpotje. En de tiende?**
 Het spaarpotje houdt alleen wat na de tiende overblijft. Telt de inkomst mee voor de tiende (geschenk, fooi, verkoop), dan blijft het deel voor de tiende, bijvoorbeeld 10 %, in de rekeningstroom tot je het afgeeft en krijgt het spaarpotje de rest. Het formulier toont de verdeling zodra je het spaarpotje kiest. Giften uit het kindgeld worden op dezelfde manier ingehouden. Telt de inkomst niet mee, of is de tiende verborgen, dan krijgt het spaarpotje alles. Het totaal verandert nooit, alleen waar het staat.
@@ -103,6 +115,42 @@ De app faalt nooit in stilte: ze waarschuwt je onderaan het scherm en legt de fo
 
 **Hoe verplaats ik mijn gegevens naar een andere telefoon of naar de geïnstalleerde app?**
 Via Instellingen → Back-ups en Herstel slaat “Back-up Exporteren (JSON)” alles op (met de Excel-geschiedenis). Op het andere apparaat gebruik je “Back-up Herstellen” met dat bestand: in de geïnstalleerde app komt het in Documenten/SmollSpenda en kun je het delen. Zet daarna de synchronisatie aan en nodig het gezin uit.
+
+## Rekeningen en Kaarten
+
+**Wat toont Rekeningen & Kaarten?**
+Waar je geld is: het banksaldo, spaarpotjes, contant geld thuis en schulden. Kaarten die waarde bewaren: winkelkaartsaldo's, cadeaukaarten en creditcards.
+
+**Wat is geld buiten de bank en “Bij benadering”?**
+Het maakt geen deel uit van de vergelijking met de bank, dus de toekomstige bankkoppeling maakt geen verschillen. “Bij benadering” = niet op de cent tellen; het wordt geregeld wanneer de envelop wordt geopend (knop Tellen).
+
+**Hoe werkt contant geld thuis?**
+Waar het contante geld ligt. Het hoeft niet bij de rekening opgeteld te worden: het maakt al deel uit van het saldo; het gaat in het werkelijke saldo.
+
+**Hoe registreer ik een cadeaubon met vervaldatum?**
+In Rekeningen → Cadeaubonnen en Vervaldatum → “Nieuwe Cadeaubon”: winkel, bedrag, einddatum en wie hem gaf. Het saldo komt op de kaart van die winkel en de vervaldatum verschijnt in de Agenda en in de meldingen.
+
+## Meldingen en Controle
+
+**Waarvoor dient Maand per Maand Controleren?**
+Zolang een maand niet gecontroleerd is, gebruiken de categorieën de Excel-totalen. Zodra je hem als gecontroleerd markeert, komen ze alleen uit de regels: het vervangt, het telt niet op, dus niets wordt dubbel geteld.
+
+**Waar dient de ⚠-teller in de bovenhoek voor?**
+Toont hoeveel meldingen je hebt. Tik erop om Controle en Meldingen te openen: aflopende saldi, voorraadkast onder het minimum, controleverzoeken en onmisbare artikelen die nog niet gekocht zijn. Elke melding kan een tijdje verborgen worden.
+
+**Hoe vraag ik iemand een boeking na te kijken?**
+Open bij de boeking “Meer” en kies “Controle Aanvragen”, en schrijf waar je niet zeker van bent (bijvoorbeeld “Ik weet de categorie niet”). Wie toegang heeft tot de financiën ziet het verzoek in de meldingen en bij Controle, opent het, corrigeert het en markeert “Opgelost”.
+
+## Aankopen en Schulden
+
+**Waarvoor dient Contracten & Termijnen?**
+Volgt het bedrag, de trouwheidsperiode en de verlenging. Waarschuwt je wanneer de prijs stijgt of de einddatum nadert. Je kunt ze ook aanmaken bij het vastleggen van een uitgave (Meer → Garantie). Grote uitgaven die af en toe komen (Kerstmis, vakanties, verzekeringen): hoeveel je elke maand opzij zet zodat het budget niet verrast wordt. Maakt met één klik een spaarplan.
+
+**Ik heb iets voor een ander gekocht. Hoe wordt het vastgelegd?**
+Zet in de boeking “Gezamenlijke aankoop of voor een ander gedaan” aan, schrijf wie het is en druk op “Totaal van de Eerste”. Het volledige bedrag gaat van je rekening, maar alleen jouw deel gaat naar de categorieën (nul als het helemaal van de ander is). De schuld verschijnt in “Aan Ons Verschuldigd”.
+
+**Wat als ze maar een deel betalen, of te veel?**
+Een deel: de rest blijft openstaan tot je het ontvangt of op “Rest Overnemen” drukt, waarmee het jouw kost wordt onder de categorie van de aankoop. Te veel: het toont “tegoed” en wordt van de volgende aankoop van die persoon afgetrokken, of je drukt op “Terugbetalen”.
 
 ## Vervoer
 
@@ -277,27 +325,6 @@ Bank + fysiek contant geld (euro’s, en dollars als je de koers opgeeft) + wat 
 **Waar staan de back-ups en het herstel?**
 Via Instellingen → Back-ups en Herstel: back-ups, automatische kopieën, export en herstelpakket, alles op één plek. Het verwijderen van gegevens verwijdert reeds geëxporteerde back-ups niet.
 
-## Rekeningen en Kaarten
-
-**Hoe registreer ik een cadeaubon met vervaldatum?**
-In Rekeningen → Cadeaubonnen en Vervaldatum → “Nieuwe Cadeaubon”: winkel, bedrag, einddatum en wie hem gaf. Het saldo komt op de kaart van die winkel en de vervaldatum verschijnt in de Agenda en in de meldingen.
-
-## Meldingen en Controle
-
-**Waar dient de ⚠-teller in de bovenhoek voor?**
-Toont hoeveel meldingen je hebt. Tik erop om Controle en Meldingen te openen: aflopende saldi, voorraadkast onder het minimum, controleverzoeken en onmisbare artikelen die nog niet gekocht zijn. Elke melding kan een tijdje verborgen worden.
-
-**Hoe vraag ik iemand een boeking na te kijken?**
-Open bij de boeking “Meer” en kies “Controle Aanvragen”, en schrijf waar je niet zeker van bent (bijvoorbeeld “Ik weet de categorie niet”). Wie toegang heeft tot de financiën ziet het verzoek in de meldingen en bij Controle, opent het, corrigeert het en markeert “Opgelost”.
-
-## Aankopen en Schulden
-
-**Ik heb iets voor een ander gekocht. Hoe wordt het vastgelegd?**
-Zet in de boeking “Gezamenlijke aankoop of voor een ander gedaan” aan, schrijf wie het is en druk op “Totaal van de Eerste”. Het volledige bedrag gaat van je rekening, maar alleen jouw deel gaat naar de categorieën (nul als het helemaal van de ander is). De schuld verschijnt in “Aan Ons Verschuldigd”.
-
-**Wat als ze maar een deel betalen, of te veel?**
-Een deel: de rest blijft openstaan tot je het ontvangt of op “Rest Overnemen” drukt, waarmee het jouw kost wordt onder de categorie van de aankoop. Te veel: het toont “tegoed” en wordt van de volgende aankoop van die persoon afgetrokken, of je drukt op “Terugbetalen”.
-
 ## Spaargeld
 
 **Ik heb al spaargeld. Hoe koppel ik het aan een plan met een doel?**
@@ -368,10 +395,10 @@ Duurt een actie even (synchroniseren, herstellen, een bon of afschrift lezen), d
 ## Uiterlijk
 
 **Kunnen knoppen alleen pictogrammen of alleen tekst tonen?**
-Ja. Kies in Instellingen › Uiterlijk › Pictogrammen voor Alleen Tekst, Gemengd of Alleen Pictogrammen. Bij Alleen Pictogrammen houden acties met een lange of dubbelzinnige naam hun tekst; houd een knop ingedrukt om te zien wat hij doet. Elk thema heeft zijn eigen lijn: Cyberpunk dun met gloed, Kawaii dik en rond, Fantasy en Clean in balans. De kaarten op het startscherm hebben in elk thema eigen afbeeldingen (Clean klassiek, Cyberpunk technisch met neon, Kawaii schattig in een bel, Fantasy magisch); bij Alleen Tekst houden ze de emoji.
+Gemengd toont pictogram en tekst. Alleen Pictogrammen verbergt de tekst waar het pictogram volstaat (houd een knop ingedrukt om de naam te zien). Alleen Tekst haalt ook de emoji voor de labels weg. De stijl volgt het thema. Ja. Kies in Instellingen › Uiterlijk › Pictogrammen voor Alleen Tekst, Gemengd of Alleen Pictogrammen. Bij Alleen Pictogrammen houden acties met een lange of dubbelzinnige naam hun tekst; houd een knop ingedrukt om te zien wat hij doet. Elk thema heeft zijn eigen lijn: Cyberpunk dun met gloed, Kawaii dik en rond, Fantasy en Clean in balans. De kaarten op het startscherm hebben in elk thema eigen afbeeldingen (Clean klassiek, Cyberpunk technisch met neon, Kawaii schattig in een bel, Fantasy magisch); bij Alleen Tekst houden ze de emoji.
 
 **Hoe wijzig ik het app-pictogram? Kan ik thema’s en pictogrammen mengen?**
-Bij Instellingen → Uiterlijk vind je aan het eind van de themalijst “App-pictogram”. Zet “Pictogram met het Thema Laten Wijzigen” aan zodat het pictogram het thema volgt, of zet het uit en kies een willekeurig pictogram uit de lijst (meng zoals je wilt: bijvoorbeeld het thema Cyberpunk met het pictogram Base). Elk pictogram heeft een lichte en een donkere versie: onder “Versie” gebruikt Automatisch de lichte in de lichte modus en de donkere in de donkere en OLED-modus (of forceert er een). Het voorbeeld toont de app en het startscherm. Op Android verandert het pictogram op het startscherm echt; op iPhone en in de webversie verandert het alleen in de app en op het browsertabblad. Het is een instelling van deze telefoon. _(in de app staat hier een schema voor)_
+Bij Instellingen → Uiterlijk vind je aan het eind van de themalijst “App-pictogram”. Zet “Pictogram met het Thema Laten Wijzigen” aan zodat het pictogram het thema volgt, of zet het uit en kies een willekeurig pictogram uit de lijst (meng zoals je wilt: bijvoorbeeld het thema Cyberpunk met het pictogram Base). Elk pictogram heeft een lichte en een donkere versie: onder “Versie” gebruikt Automatisch de lichte in de lichte modus en de donkere in de donkere en OLED-modus (of forceert er een). Het voorbeeld toont de app en het startscherm. Op Android verandert het pictogram op het startscherm echt; op iPhone en in de webversie verandert het alleen in de app en op het browsertabblad. Het is een instelling van deze telefoon. Elk pictogram heeft een lichte en een donkere versie: bij Automatisch gebruikt de lichte modus de lichte en gebruiken de donkere en OLED-modus de donkere. Je kunt elk thema met elk pictogram combineren. Op Android verandert ook het pictogram op het startscherm (het kan even duren); op iPhone en in de webversie verandert het alleen in de app en op het browsertabblad. _(in de app staat hier een schema voor)_
 
 **Kan ik bonnen in een andere taal lezen?**
 Ja. De ingebouwde lezer herkent bonnen in het Portugees, Engels, Spaans, Frans, Duits, Italiaans, Nederlands, Oekraïens en Russisch, ongeacht de taal van de app. Voor een andere taal (Chinees, Hindi, Arabisch, Pools, Turks…) herkent de app hem aan de tekst, waarschuwt je en laat je de taal bevestigen; met AI aan leest ze de bon in elke taal. Een foto zonder AI wordt niet als tekst gelezen: alleen pdf’s of geplakte tekst.
@@ -390,6 +417,9 @@ Via Instellingen → Uiterlijk → Land. Standaard volgt het de taal (Engels →
 
 **Hoe wijzig ik de valuta (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 Via Uiterlijk → Valuta (of in de installatiewizard). Alleen het symbool en de opmaak veranderen; waarden worden niet omgerekend. De keuze hoort bij deze telefoon.
+
+**Is het uiterlijk voor iedereen in huis hetzelfde?**
+Het uiterlijk is per apparaat: iedereen in het huishouden kiest zijn eigen. Geldt voor het hele scherm. Alleen op dit apparaat opgeslagen. Kleuren met een betekenis blijven in elk thema hetzelfde: groen voor inkomsten, rood voor uitgaven, blauw en geel voor spaarpotten.
 
 ## Projectstatus
 

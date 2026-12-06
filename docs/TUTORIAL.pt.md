@@ -43,6 +43,9 @@ No crédito (Planeamentos → Créditos) e nos cartões e plataformas de crédit
 **O que é o saldo de um cartão de loja?**
 É o que acumulas nas compras. Pode ser perene ou ter validade; a app avisa antes de caducar.
 
+**Como Entram as Compras com Saldo de Cartão**
+ _(na app há um esquema)_
+
 ## Dispensa
 
 **Como funcionam os mínimos?**
@@ -52,6 +55,9 @@ Cada produto tem um stock mínimo. Quando fica abaixo, aparece nos alertas e sug
 
 **Como partilho uma lista?**
 Em Configurações → Partilha. Podes dar só leitura ou também marcar e acrescentar, com código e prazo.
+
+**O que acontece ao riscar um artigo da lista?**
+Riscar marca como comprado. O stock entra na dispensa quando lançares o talão (os artigos do talão riscam a lista sozinhos); sem talão, usa “→ dispensa”.
 
 **O que é a estrela ★ nos itens da lista?**
 Marca um item como imprescindível. Enquanto não estiver comprado, aparece nos alertas, em vermelho, para quem tem acesso às listas.
@@ -69,6 +75,12 @@ Compras (as que contam para avisos e dispensa), Futuro (ideias para mais tarde),
 
 **Como se calcula o dízimo?**
 Sobre as receitas marcadas como “conta para o dízimo”. Reembolsos, juros e acertos não contam.
+
+**O que é uma Oferta Avulsa?**
+As pequenas ofertas dos outros domingos (≈2 €). Não abatem no dízimo nem são arredondamento.
+
+**O que entra no dízimo e o que não entra?**
+ _(na app há um esquema)_
 
 **Recebi uma oferta em dinheiro direto para um mealheiro. E o dízimo?**
 O mealheiro só fica com o que sobra depois do dízimo. Se a receita conta para o dízimo (oferta, gorjeta, venda), a parte do dízimo, por exemplo 10%, fica no fluxo da conta até a entregares, e o mealheiro recebe o resto. O formulário mostra a divisão assim que escolhes o mealheiro. As ofertas do abono dos filhos são retidas da mesma forma. Se a receita não conta para o dízimo, ou o dízimo está oculto, o mealheiro fica com tudo. O total nunca muda, só o sítio onde está.
@@ -100,6 +112,42 @@ A app nunca falha em silêncio: avisa no fundo do ecrã e regista o erro em Ajud
 
 **Como passo os meus dados para outro telemóvel ou para a app instalada?**
 Em Configurações → Cópias e Recuperação, “Exportar Backup (JSON)” guarda tudo (com o histórico do Excel). No outro aparelho, “Repor Backup” com esse ficheiro: na app instalada fica em Documentos/SmollSpenda e podes partilhá-lo. Depois liga a sincronização e convida a família.
+
+## Contas e Cartões
+
+**O que mostra Contas & Cartões?**
+Onde está o teu dinheiro: o saldo do banco, os mealheiros, o dinheiro em casa e as dívidas. Cartões que guardam valor: saldos de cartões de loja, cartões-presente e cartões de crédito.
+
+**O que é o dinheiro fora do banco e o «Aproximado»?**
+Não entra na comparação com o banco, por isso a futura ligação ao banco não cria diferenças. “Aproximado” = não é preciso contar ao cêntimo; acerta-se quando se abrir o envelope (botão Contar).
+
+**Como funciona o dinheiro físico em casa?**
+Onde está o numerário. Não é para somar à conta: já faz parte do saldo; entra no saldo real.
+
+**Como registo um giftcard com validade?**
+Em Contas → Giftcards e Validade → “Novo Giftcard”: loja, valor, data limite e quem ofereceu. O saldo entra no cartão dessa loja e a validade aparece na Agenda e nos avisos.
+
+## Alertas e Revisão
+
+**Para que serve Rever Mês a Mês?**
+Enquanto um mês não está revisto, as rubricas usam os totais do Excel. Ao marcá-lo como revisto, passam a vir só das linhas: substitui, não soma, por isso nada fica duplicado.
+
+**O que faz o contador ⚠ no canto superior?**
+Mostra quantos alertas tens. Ao tocar, abre Revisão e Alertas: saldos a expirar, dispensa abaixo do mínimo, pedidos de revisão e itens imprescindíveis por comprar. Cada alerta pode ser ocultado por algum tempo.
+
+**Como peço a alguém para rever um lançamento?**
+No lançamento, abre “Mais” e escolhe “Pedir Revisão”, escreve o que não sabes (por exemplo “não sei a rubrica”). Quem tem acesso às finanças vê o pedido nos alertas e em Revisão, abre-o, corrige e marca “Resolvido”.
+
+## Compras e Dívidas
+
+**Para que serve Contratos & Prazos?**
+Acompanha o valor, a fidelização e a renovação. Avisa quando o preço sobe ou o prazo se aproxima. Também podes criá-las ao registar um gasto (Mais → Garantia). Despesas grandes que chegam de vez em quando (Natal, férias, seguros): quanto reservar por mês para não apanhar o orçamento de surpresa. Cria um plano de poupança com um clique.
+
+**Comprei algo para outra pessoa. Como fica registado?**
+No lançamento, liga “Compra conjunta ou feita para outra pessoa”, escreve quem é e carrega em “Total da 1ª Pessoa”. Na tua conta sai o valor todo, mas nas rubricas fica só a tua parte (zero, se for tudo dela). A dívida aparece em “Devem-nos”.
+
+**E se me pagarem só uma parte, ou a mais?**
+Parte: o resto fica em aberto até receberes ou carregares em “Assumir o Resto”, que o passa para custo teu na rubrica da compra. A mais: aparece “a favor”, abate na próxima compra dessa pessoa, ou carregas em “Devolver”.
 
 ## Transportes
 
@@ -274,27 +322,6 @@ Banco + dinheiro físico (euros, e dólares se indicares a taxa) + o que está p
 **Onde estão os backups e a recuperação?**
 Em Configurações → Cópias e Recuperação: backups, cópias automáticas, exportar e pacote de recuperação, tudo no mesmo sítio. Apagar dados não apaga backups já exportados.
 
-## Contas e Cartões
-
-**Como registo um giftcard com validade?**
-Em Contas → Giftcards e Validade → “Novo Giftcard”: loja, valor, data limite e quem ofereceu. O saldo entra no cartão dessa loja e a validade aparece na Agenda e nos avisos.
-
-## Alertas e Revisão
-
-**O que faz o contador ⚠ no canto superior?**
-Mostra quantos alertas tens. Ao tocar, abre Revisão e Alertas: saldos a expirar, dispensa abaixo do mínimo, pedidos de revisão e itens imprescindíveis por comprar. Cada alerta pode ser ocultado por algum tempo.
-
-**Como peço a alguém para rever um lançamento?**
-No lançamento, abre “Mais” e escolhe “Pedir Revisão”, escreve o que não sabes (por exemplo “não sei a rubrica”). Quem tem acesso às finanças vê o pedido nos alertas e em Revisão, abre-o, corrige e marca “Resolvido”.
-
-## Compras e Dívidas
-
-**Comprei algo para outra pessoa. Como fica registado?**
-No lançamento, liga “Compra conjunta ou feita para outra pessoa”, escreve quem é e carrega em “Total da 1ª Pessoa”. Na tua conta sai o valor todo, mas nas rubricas fica só a tua parte (zero, se for tudo dela). A dívida aparece em “Devem-nos”.
-
-**E se me pagarem só uma parte, ou a mais?**
-Parte: o resto fica em aberto até receberes ou carregares em “Assumir o Resto”, que o passa para custo teu na rubrica da compra. A mais: aparece “a favor”, abate na próxima compra dessa pessoa, ou carregas em “Devolver”.
-
 ## Poupança
 
 **Já tenho uma poupança. Como a ligo a um plano com alvo?**
@@ -365,10 +392,10 @@ Quando uma ação demora (sincronizar, restaurar, ler um talão ou extrato), o e
 ## Aparência
 
 **Posso ter só ícones ou só texto nos botões?**
-Sim. Em Definições › Aparência › Ícones escolhe Só Texto, Misto ou Só Ícones. Em Só Ícones, ações com nome comprido ou ambíguo continuam com texto; mantém o dedo em qualquer botão para ver o que faz. Cada tema tem o seu traço: Cyberpunk fino e com brilho, Kawaii grosso e redondo, Fantasia e Clean equilibrados. Os cartões do Início têm imagens próprias em cada tema (Clean clássico, Cyberpunk tecnológico com néon, Kawaii fofo numa bolha, Fantasia mágico); em Só Texto mantêm o emoji.
+Misto junta ícone e texto. Só Ícones esconde o texto onde o ícone chega para perceber (mantém o dedo no botão para ver o nome). Só Texto tira também os emojis à frente das palavras. O estilo dos ícones segue o tema. Sim. Em Definições › Aparência › Ícones escolhe Só Texto, Misto ou Só Ícones. Em Só Ícones, ações com nome comprido ou ambíguo continuam com texto; mantém o dedo em qualquer botão para ver o que faz. Cada tema tem o seu traço: Cyberpunk fino e com brilho, Kawaii grosso e redondo, Fantasia e Clean equilibrados. Os cartões do Início têm imagens próprias em cada tema (Clean clássico, Cyberpunk tecnológico com néon, Kawaii fofo numa bolha, Fantasia mágico); em Só Texto mantêm o emoji.
 
 **Como mudo o ícone da app? Posso combinar temas e ícones?**
-Em Configurações → Aparência, no fim da lista de temas, está “Ícone da App”. Liga “Mudar o Ícone com o Tema” para o ícone acompanhar o tema, ou desliga e escolhe um ícone qualquer na lista (mix and match: por exemplo o tema Cyberpunk com o ícone Base). Cada ícone tem versão clara e escura: em “Versão”, a Automática usa a clara no modo claro e a escura nos modos escuro e OLED (ou força uma delas). A pré-visualização mostra a app e o ecrã inicial. No Android o ícone do ecrã inicial muda mesmo; no iPhone e na versão web muda só dentro da app e no separador do navegador. É uma opção deste telemóvel. _(na app há um esquema)_
+Em Configurações → Aparência, no fim da lista de temas, está “Ícone da App”. Liga “Mudar o Ícone com o Tema” para o ícone acompanhar o tema, ou desliga e escolhe um ícone qualquer na lista (mix and match: por exemplo o tema Cyberpunk com o ícone Base). Cada ícone tem versão clara e escura: em “Versão”, a Automática usa a clara no modo claro e a escura nos modos escuro e OLED (ou força uma delas). A pré-visualização mostra a app e o ecrã inicial. No Android o ícone do ecrã inicial muda mesmo; no iPhone e na versão web muda só dentro da app e no separador do navegador. É uma opção deste telemóvel. Cada ícone tem versão clara e escura: na Automática, o modo claro usa a clara e os modos escuro e OLED usam a escura. Podes combinar qualquer tema com qualquer ícone. No Android o ícone do ecrã inicial também muda (pode demorar uns segundos); no iPhone e na versão web muda só dentro da app e no separador do navegador. _(na app há um esquema)_
 
 **Posso ler talões noutro idioma?**
 Sim. A leitura local reconhece talões em português, inglês, espanhol, francês, alemão, italiano, neerlandês, ucraniano e russo, seja qual for o idioma da app. Noutro idioma (chinês, hindi, árabe, polaco, turco…) a app deteta-o pelo texto, avisa e deixa-te confirmar o idioma; com a IA ligada, ela lê o talão em qualquer idioma. Numa fotografia sem IA o texto não é lido: só PDF ou texto colado.
@@ -387,6 +414,9 @@ Em Definições → Aparência → País. Por defeito segue o idioma (inglês �
 
 **Como mudo a moeda (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 Em Aparência → Moeda (ou no assistente inicial). Muda só o símbolo e a formatação; os valores não são convertidos. A escolha é deste telemóvel.
+
+**A aparência é igual para todos na casa?**
+A aparência é deste dispositivo: cada pessoa da casa escolhe a sua. Aplica-se a todo o ecrã. Fica guardado só neste dispositivo. As cores com significado mantêm-se em todos os temas: verde entradas, vermelho gastos, azul para mealheiros, amarelo de mealheiros.
 
 ## Estado do Projeto
 

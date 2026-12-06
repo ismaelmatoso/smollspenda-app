@@ -46,6 +46,9 @@ Sul credito (Pianificazione → Prestiti) e su carte e piattaforme di credito (C
 **Cos’è il saldo di una carta del negozio?**
 È ciò che accumuli con gli acquisti. Può essere perpetuo o avere una scadenza; l’app ti avvisa prima che scada.
 
+**Come Funzionano gli Acquisti con Saldo della Carta**
+ _(nell’app c’è uno schema)_
+
 ## Dispensa
 
 **Come funzionano i minimi?**
@@ -55,6 +58,9 @@ Ogni prodotto ha una scorta minima. Quando scende sotto, compare negli avvisi e 
 
 **Come condivido una lista?**
 In Impostazioni → Condivisione. Puoi dare accesso in sola lettura o permettere anche di spuntare e aggiungere, con un codice e una scadenza.
+
+**Cosa succede quando spunto un articolo?**
+Spuntare segna come comprato. La scorta entra in dispensa quando registri lo scontrino (gli articoli dello scontrino si spuntano da soli dalla lista); senza scontrino, usa “→ Dispensa”.
 
 **Cos’è la stella ★ sugli articoli delle liste?**
 Segna un articolo come indispensabile. Finché non viene comprato, compare negli avvisi, in rosso, per chi ha accesso alle liste.
@@ -72,6 +78,12 @@ Spesa (alimenta avvisi e dispensa), Futuro (idee per dopo), Checklist (attività
 
 **Come si calcola la decima?**
 Sulle entrate segnate come “conta per la decima”. Rimborsi, interessi e correzioni non contano.
+
+**Cos’è un’Offerta Singola?**
+I piccoli regali delle altre domeniche (≈2 €). Non riducono la decima e non sono arrotondamenti.
+
+**Cosa conta per la decima e cosa no?**
+ _(nell’app c’è uno schema)_
 
 **Ho ricevuto un regalo in denaro direttamente in un salvadanaio. E la decima?**
 Il salvadanaio tiene solo ciò che resta dopo la decima. Se l’entrata conta per la decima (regalo, mancia, vendita), la quota di decima, ad esempio il 10 %, resta nel flusso del conto finché non la consegni, e il salvadanaio riceve il resto. Il modulo mostra la divisione appena scegli il salvadanaio. Le offerte dell’assegno per i figli sono trattenute allo stesso modo. Se l’entrata non conta per la decima, o la decima è nascosta, il salvadanaio tiene tutto. Il totale non cambia mai, solo dove si trova.
@@ -103,6 +115,42 @@ L’app non fallisce mai in silenzio: ti avvisa in fondo allo schermo e registra
 
 **Come sposto i miei dati su un altro telefono o sull’app installata?**
 In Impostazioni → Backup e Ripristino, “Esporta Backup (JSON)” salva tutto (con lo storico Excel). Sull’altro dispositivo, “Ripristina Backup” con quel file: nell’app installata finisce in Documenti/SmollSpenda e puoi condividerlo. Poi attiva la sincronizzazione e invita la famiglia.
+
+## Conti e Carte
+
+**Cosa mostra Conti e Carte?**
+Dove sono i tuoi soldi: il saldo bancario, i salvadanai, i contanti in casa e i debiti. Carte che conservano valore: saldi delle carte negozio, carte regalo e carte di credito.
+
+**Cos’è il denaro fuori dalla banca e “Approssimativo”?**
+Non fa parte del confronto con la banca, quindi il futuro collegamento bancario non creerà differenze. “Approssimativo” = non serve contare al centesimo; si regola quando la busta viene aperta (pulsante Conta).
+
+**Come funziona il contante in casa?**
+Dov’è il denaro contante. Non va sommato al conto: fa già parte del saldo; entra nel saldo reale.
+
+**Come registro un buono regalo con scadenza?**
+In Conti → Buoni Regalo e Scadenza → “Nuovo Buono Regalo”: negozio, importo, scadenza e chi l’ha regalato. Il saldo va nella carta di quel negozio e la scadenza compare nell’Agenda e negli avvisi.
+
+## Avvisi e Revisione
+
+**A cosa serve Rivedi Mese per Mese?**
+Finché un mese non è rivisto, le categorie usano i totali di Excel. Quando lo segni come rivisto, vengono solo dalle righe: sostituisce, non somma, quindi niente viene duplicato.
+
+**A cosa serve il contatore ⚠ nell’angolo in alto?**
+Mostra quanti avvisi hai. Toccalo per aprire Revisione e Avvisi: saldi in scadenza, dispensa sotto il minimo, richieste di revisione e articoli indispensabili non ancora comprati. Ogni avviso può essere nascosto per un po’.
+
+**Come chiedo a qualcuno di rivedere una voce?**
+Nella voce, apri “Altro” e scegli “Richiedi Revisione”, poi scrivi di cosa non sei sicuro (per esempio “Non so la categoria”). Chi ha accesso alle finanze vede la richiesta negli avvisi e in Revisione, la apre, la corregge e segna “Risolto”.
+
+## Acquisti e Debiti
+
+**A cosa serve Contratti e Scadenze?**
+Segue importo, periodo di fedeltà e rinnovo. Ti avvisa quando il prezzo sale o la scadenza si avvicina. Puoi crearle anche quando registri una spesa (Altro → Garanzia). Grandi spese che arrivano ogni tanto (Natale, vacanze, assicurazioni): quanto mettere da parte ogni mese perché il budget non sia colto di sorpresa. Crea un piano di risparmio con un clic.
+
+**Ho comprato qualcosa per qualcun altro. Come viene registrato?**
+Nella voce, attiva “Acquisto congiunto o fatto per qualcun altro”, scrivi chi è e premi “Totale del Primo”. L’importo intero esce dal tuo conto, ma solo la tua parte va nelle categorie (zero, se è tutto suo). Il debito compare in “Dovuto a Noi”.
+
+**E se pagano solo una parte, o troppo?**
+Parte: il resto resta aperto finché non lo ricevi o premi “Assumi il Resto”, che lo trasforma in un tuo costo nella categoria dell’acquisto. Troppo: compare “in credito” e viene detratto dal prossimo acquisto di quella persona, oppure premi “Rimborsa”.
 
 ## Trasporti
 
@@ -277,27 +325,6 @@ Banca + contanti fisici (euro, e dollari se indichi il cambio) + ciò che è in 
 **Dove sono i backup e il ripristino?**
 In Impostazioni → Backup e Ripristino: backup, copie automatiche, esportazione e pacchetto di recupero, tutto in un posto. Eliminare i dati non elimina i backup già esportati.
 
-## Conti e Carte
-
-**Come registro un buono regalo con scadenza?**
-In Conti → Buoni Regalo e Scadenza → “Nuovo Buono Regalo”: negozio, importo, scadenza e chi l’ha regalato. Il saldo va nella carta di quel negozio e la scadenza compare nell’Agenda e negli avvisi.
-
-## Avvisi e Revisione
-
-**A cosa serve il contatore ⚠ nell’angolo in alto?**
-Mostra quanti avvisi hai. Toccalo per aprire Revisione e Avvisi: saldi in scadenza, dispensa sotto il minimo, richieste di revisione e articoli indispensabili non ancora comprati. Ogni avviso può essere nascosto per un po’.
-
-**Come chiedo a qualcuno di rivedere una voce?**
-Nella voce, apri “Altro” e scegli “Richiedi Revisione”, poi scrivi di cosa non sei sicuro (per esempio “Non so la categoria”). Chi ha accesso alle finanze vede la richiesta negli avvisi e in Revisione, la apre, la corregge e segna “Risolto”.
-
-## Acquisti e Debiti
-
-**Ho comprato qualcosa per qualcun altro. Come viene registrato?**
-Nella voce, attiva “Acquisto congiunto o fatto per qualcun altro”, scrivi chi è e premi “Totale del Primo”. L’importo intero esce dal tuo conto, ma solo la tua parte va nelle categorie (zero, se è tutto suo). Il debito compare in “Dovuto a Noi”.
-
-**E se pagano solo una parte, o troppo?**
-Parte: il resto resta aperto finché non lo ricevi o premi “Assumi il Resto”, che lo trasforma in un tuo costo nella categoria dell’acquisto. Troppo: compare “in credito” e viene detratto dal prossimo acquisto di quella persona, oppure premi “Rimborsa”.
-
 ## Risparmi
 
 **Ho già dei risparmi. Come li collego a un piano con un obiettivo?**
@@ -368,10 +395,10 @@ Quando un'azione richiede tempo (sincronizzare, ripristinare, leggere uno scontr
 ## Aspetto
 
 **I pulsanti possono mostrare solo icone o solo testo?**
-Sì. In Impostazioni › Aspetto › Icone scegli Solo Testo, Misto o Solo Icone. In Solo Icone le azioni con nome lungo o ambiguo mantengono il testo; tieni premuto un pulsante per vedere cosa fa. Ogni tema ha il suo tratto: Cyberpunk sottile e luminoso, Kawaii spesso e arrotondato, Fantasy e Clean equilibrati. Le schede della Home hanno immagini proprie in ogni tema (Clean classico, Cyberpunk tecnologico con neon, Kawaii dolce in una bolla, Fantasy magico); in Solo Testo mantengono l’emoji.
+Misto mostra icona e testo. Solo Icone nasconde il testo dove l'icona basta (tieni premuto un pulsante per vederne il nome). Solo Testo toglie anche i emoji davanti alle etichette. Lo stile delle icone segue il tema. Sì. In Impostazioni › Aspetto › Icone scegli Solo Testo, Misto o Solo Icone. In Solo Icone le azioni con nome lungo o ambiguo mantengono il testo; tieni premuto un pulsante per vedere cosa fa. Ogni tema ha il suo tratto: Cyberpunk sottile e luminoso, Kawaii spesso e arrotondato, Fantasy e Clean equilibrati. Le schede della Home hanno immagini proprie in ogni tema (Clean classico, Cyberpunk tecnologico con neon, Kawaii dolce in una bolla, Fantasy magico); in Solo Testo mantengono l’emoji.
 
 **Come cambio l’icona dell’app? Posso mescolare temi e icone?**
-In Impostazioni → Aspetto, in fondo all’elenco dei temi, trovi “Icona dell’App”. Attiva “Cambia l’Icona con il Tema” perché l’icona segua il tema, oppure disattivalo e scegli qualsiasi icona dall’elenco (mescola come vuoi: per esempio il tema Cyberpunk con l’icona Base). Ogni icona ha una versione chiara e una scura: sotto “Versione”, Automatica usa quella chiara in modalità chiara e quella scura nelle modalità scura e OLED (oppure ne forza una). L’anteprima mostra l’app e la schermata Home. Su Android l’icona della schermata Home cambia davvero; su iPhone e nella versione web cambia solo dentro l’app e nella scheda del browser. È un’impostazione di questo telefono. _(nell’app c’è uno schema)_
+In Impostazioni → Aspetto, in fondo all’elenco dei temi, trovi “Icona dell’App”. Attiva “Cambia l’Icona con il Tema” perché l’icona segua il tema, oppure disattivalo e scegli qualsiasi icona dall’elenco (mescola come vuoi: per esempio il tema Cyberpunk con l’icona Base). Ogni icona ha una versione chiara e una scura: sotto “Versione”, Automatica usa quella chiara in modalità chiara e quella scura nelle modalità scura e OLED (oppure ne forza una). L’anteprima mostra l’app e la schermata Home. Su Android l’icona della schermata Home cambia davvero; su iPhone e nella versione web cambia solo dentro l’app e nella scheda del browser. È un’impostazione di questo telefono. Ogni icona ha una versione chiara e una scura: in Automatica, la modalità chiara usa quella chiara e le modalità scura e OLED usano quella scura. Puoi combinare qualsiasi tema con qualsiasi icona. Su Android cambia anche l’icona della schermata Home (può richiedere qualche secondo); su iPhone e nella versione web cambia solo dentro l’app e nella scheda del browser. _(nell’app c’è uno schema)_
 
 **Posso leggere scontrini in un’altra lingua?**
 Sì. Il lettore integrato riconosce scontrini in portoghese, inglese, spagnolo, francese, tedesco, italiano, olandese, ucraino e russo, qualunque sia la lingua dell’app. Per un’altra lingua (cinese, hindi, arabo, polacco, turco…) l’app la rileva dal testo, ti avvisa e ti lascia confermare la lingua; con l’IA attiva, legge lo scontrino in qualsiasi lingua. Una foto senza IA non viene letta come testo: solo PDF o testo incollato.
@@ -390,6 +417,9 @@ In Impostazioni → Aspetto → Paese. Per impostazione predefinita segue la lin
 
 **Come cambio la valuta (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 In Aspetto → Valuta (o nella procedura guidata). Cambia solo il simbolo e la formattazione; i valori non vengono convertiti. La scelta appartiene a questo telefono.
+
+**L’aspetto è uguale per tutti in casa?**
+L’aspetto è per dispositivo: ogni persona della casa sceglie il proprio. Vale per tutta la schermata. Salvato solo su questo dispositivo. I colori con significato restano uguali in ogni tema: verde per le entrate, rosso per le spese, blu e giallo per i salvadanai.
 
 ## Stato del Progetto
 
