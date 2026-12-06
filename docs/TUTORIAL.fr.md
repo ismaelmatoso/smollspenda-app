@@ -113,6 +113,11 @@ L’app n’échoue jamais en silence : elle vous prévient en bas de l’écran
 **Comment transférer mes données vers un autre téléphone ou vers l’app installée ?**
 Dans Réglages → Sauvegardes et Récupération, « Exporter la sauvegarde (JSON) » enregistre tout (avec l’historique Excel). Sur l’autre appareil, « Restaurer la Sauvegarde » avec ce fichier : dans l’app installée, il se trouve dans Documents/SmollSpenda et vous pouvez le partager. Activez ensuite la synchronisation et invitez la famille.
 
+## Entrées & Sorties
+
+**Pourquoi les écritures plus tardives du mois sont-elles repliées ?**
+Dans le mois en cours, les écritures datées après aujourd’hui (par exemple les récurrentes déjà saisies) sont derrière un bouton au-dessus de la liste : tu vois tout de suite aujourd’hui et les jours précédents sans faire défiler. Touche le bouton pour les ouvrir ou les fermer. Les totaux du mois les comptent toujours. La barre du mois et le bouton Nouveau restent toujours en haut. Chercher, filtrer par étiquette ou choisir À Réviser affiche tout.
+
 ## Comptes et Cartes
 
 **Que montre Comptes & Cartes ?**

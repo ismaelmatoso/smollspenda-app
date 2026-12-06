@@ -113,6 +113,11 @@ La app nunca falla en silencio: avisa en la parte inferior de la pantalla y regi
 **¿Cómo paso mis datos a otro móvil o a la app instalada?**
 En Ajustes → Copias y Recuperación, «Exportar copia (JSON)» guarda todo (con el historial de Excel). En el otro dispositivo, «Restaurar Copia» con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después activa la sincronización e invita a la familia.
 
+## Entradas y Salidas
+
+**¿Por qué están plegados los registros posteriores de este mes?**
+En el mes actual, los registros con fecha posterior a hoy (por ejemplo, los recurrentes ya registrados) quedan tras un botón sobre la lista, así ves de inmediato hoy y los días anteriores sin bajar. Toca el botón para abrirlos o cerrarlos. Los totales del mes siguen contándolos. La barra del mes y el botón Nuevo quedan siempre arriba. Buscar, filtrar por etiqueta o elegir Por Revisar muestra todo.
+
 ## Cuentas y Tarjetas
 
 **¿Qué muestra Cuentas y Tarjetas?**

@@ -116,6 +116,11 @@ Die App scheitert nie stillschweigend: Sie warnt dich unten am Bildschirm und pr
 **Wie übertrage ich meine Daten auf ein anderes Handy oder in die installierte App?**
 Unter Einstellungen → Backups und Wiederherstellung speichert „Backup exportieren (JSON)“ alles (mit dem Excel-Verlauf). Auf dem anderen Gerät „Backup Wiederherstellen“ mit dieser Datei: In der installierten App liegt sie unter Dokumente/SmollSpenda und du kannst sie teilen. Schalte danach die Synchronisierung ein und lade die Familie ein.
 
+## Ein- & Ausgänge
+
+**Warum sind spätere Einträge dieses Monats eingeklappt?**
+Im laufenden Monat liegen Einträge mit Datum nach heute (z. B. bereits gebuchte Daueraufträge) hinter einer Schaltfläche über der Liste, sodass du heute und frühere Tage ohne Scrollen siehst. Tippe darauf, um sie zu öffnen oder zu schließen. Die Monatssummen zählen sie weiter. Monatsleiste und Neu-Schaltfläche bleiben immer oben. Suchen, nach Etikett filtern oder Zu Prüfen wählen zeigt alles.
+
 ## Konten und Karten
 
 **Was zeigt Konten & Karten?**

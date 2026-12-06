@@ -116,6 +116,11 @@ L’app non fallisce mai in silenzio: ti avvisa in fondo allo schermo e registra
 **Come sposto i miei dati su un altro telefono o sull’app installata?**
 In Impostazioni → Backup e Ripristino, “Esporta Backup (JSON)” salva tutto (con lo storico Excel). Sull’altro dispositivo, “Ripristina Backup” con quel file: nell’app installata finisce in Documenti/SmollSpenda e puoi condividerlo. Poi attiva la sincronizzazione e invita la famiglia.
 
+## Entrate e Uscite
+
+**Perché le voci successive del mese sono ripiegate?**
+Nel mese corrente, le voci con data dopo oggi (ad esempio le ricorrenti già registrate) stanno dietro un pulsante sopra l’elenco, così vedi subito oggi e i giorni precedenti senza scorrere. Tocca il pulsante per aprirle o chiuderle. I totali del mese le contano comunque. La barra del mese e il pulsante Nuovo restano sempre in alto. Cercare, filtrare per etichetta o scegliere Da Rivedere mostra tutto.
+
 ## Conti e Carte
 
 **Cosa mostra Conti e Carte?**

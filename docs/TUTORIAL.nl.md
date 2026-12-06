@@ -116,6 +116,11 @@ De app faalt nooit in stilte: ze waarschuwt je onderaan het scherm en legt de fo
 **Hoe verplaats ik mijn gegevens naar een andere telefoon of naar de geïnstalleerde app?**
 Via Instellingen → Back-ups en Herstel slaat “Back-up Exporteren (JSON)” alles op (met de Excel-geschiedenis). Op het andere apparaat gebruik je “Back-up Herstellen” met dat bestand: in de geïnstalleerde app komt het in Documenten/SmollSpenda en kun je het delen. Zet daarna de synchronisatie aan en nodig het gezin uit.
 
+## In en Uit
+
+**Waarom zijn latere boekingen van deze maand ingeklapt?**
+In de huidige maand staan boekingen met een datum na vandaag (bijvoorbeeld al geboekte terugkerende) achter een knop boven de lijst, zodat je vandaag en eerdere dagen direct ziet zonder te scrollen. Tik op de knop om ze te openen of te sluiten. De maandtotalen tellen ze nog steeds mee. De maandbalk en de knop Nieuw blijven altijd bovenaan. Zoeken, filteren op label of Te Controleren kiezen toont alles.
+
 ## Rekeningen en Kaarten
 
 **Wat toont Rekeningen & Kaarten?**

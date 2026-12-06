@@ -113,6 +113,11 @@ A app nunca falha em silêncio: avisa no fundo do ecrã e regista o erro em Ajud
 **Como passo os meus dados para outro telemóvel ou para a app instalada?**
 Em Configurações → Cópias e Recuperação, “Exportar Backup (JSON)” guarda tudo (com o histórico do Excel). No outro aparelho, “Repor Backup” com esse ficheiro: na app instalada fica em Documentos/SmollSpenda e podes partilhá-lo. Depois liga a sincronização e convida a família.
 
+## Entradas & Saídas
+
+**Porque é que os lançamentos mais à frente estão escondidos?**
+No mês atual, os lançamentos com data depois de hoje (recorrentes já lançados, por exemplo) ficam num botão por cima da lista, para veres logo o de hoje e dos dias anteriores sem descer. Toca no botão para os abrir ou fechar. Os totais do mês continuam a contá-los. A barra do mês e o botão Novo ficam sempre no topo. Pesquisar, filtrar por etiqueta ou escolher Por Rever mostra tudo.
+
 ## Contas e Cartões
 
 **O que mostra Contas & Cartões?**

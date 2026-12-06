@@ -116,6 +116,11 @@ The app never fails silently: it warns you at the bottom of the screen and logs 
 **How do I move my data to another phone or to the installed app?**
 In Settings → Backups and Recovery, “Export Backup (JSON)” saves everything (with the Excel history). On the other device, “Restore Backup” with that file: in the installed app it ends up in Documents/SmollSpenda and you can share it. Then turn on sync and invite the family.
 
+## In & Out
+
+**Why are entries later this month folded away?**
+In the current month, entries dated after today (already posted recurring ones, for example) sit behind a button above the list, so today’s and earlier days show without scrolling. Tap the button to open or close them. The month’s totals still count them. The month bar and the New button always stay at the top. Searching, filtering by tag or choosing To Review shows everything.
+
 ## Accounts and Cards
 
 **What does Accounts & Cards show?**
