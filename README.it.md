@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.71.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.72.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="piattaforme" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -74,6 +74,7 @@ Ogni famiglia è proprietaria dei suoi dati: restano sul telefono, cifrati, e va
 | 🌍 **La tua lingua, la tua valuta** | Portoghese, inglese, spagnolo, francese, tedesco, italiano, ucraino, russo e olandese; 20 regioni (ricette, negozi, scontrini) e 14 valute (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). La lingua del sistema viene rilevata al primo avvio e puoi cambiare entrambe in qualsiasi momento nelle Impostazioni. |
 | 📱 **Telefono e tablet** | Su un tablet o uno schermo largo, l’app usa una colonna centrata con riquadri su più colonne. |
 | 🧭 **Schermate ordinate** | L’essenziale in vista a 360 px e in ogni lingua: un nuovo movimento sta in una schermata con Salva sempre a portata; le spiegazioni sono dietro il **?** di ogni sezione, che apre l’Aiuto a quella domanda. |
+| 🏧 **Prelievi di contanti** | I prelievi al bancomat si registrano come Trasferimento verso 💵 Contanti, non come spesa; l’app stima i contanti che hai e riconosce nell’estratto righe come «Lev …». |
 
 ## Lingue e valuta
 

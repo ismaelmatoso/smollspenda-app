@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <b>Русский</b> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.71.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.72.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="платформы" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="офлайн" src="https://img.shields.io/badge/100%20%25-%D0%BE%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-0f766e?style=flat-square">
@@ -74,6 +74,7 @@
 | 🌍 **Ваш язык, ваша валюта** | Португальский, английский, испанский, французский, немецкий, итальянский, украинский, русский и нидерландский; 20 регионов (рецепты, магазины, чеки) и 14 валют (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). Язык системы определяется при первом запуске, а изменить оба параметра можно в любой момент в настройках. |
 | 📱 **Телефон и планшет** | На планшете или широком экране приложение использует одну центрированную колонку с плитками в несколько столбцов. |
 | 🧭 **Аккуратные экраны** | Главное видно на 360 px и на любом языке: новая запись помещается на один экран, а «Сохранить» всегда под рукой; пояснения спрятаны за **?** каждого раздела, который открывает Справку на этом вопросе. |
+| 🏧 **Снятие наличных** | Снятие в банкомате записывается как Перевод на 💵 Наличные, а не как расход; приложение оценивает твои наличные и узнаёт в выписке строки вроде «Lev …». |
 
 ## Языки и валюта
 

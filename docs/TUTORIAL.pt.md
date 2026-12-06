@@ -124,6 +124,9 @@ Não entra na comparação com o banco, por isso a futura ligação ao banco nã
 **Como funciona o dinheiro físico em casa?**
 Onde está o numerário. Não é para somar à conta: já faz parte do saldo; entra no saldo real.
 
+**Como registo um levantamento no multibanco?**
+Em Novo Lançamento escolhe Transferência e, como destino, 💵 Dinheiro. «Levantei do banco» serve para o multibanco. Não é despesa: o dinheiro só passa do banco para a carteira, por isso os orçamentos e os totais do mês não mudam. Ao importar o extrato, linhas como «Lev Pingo Doce» são propostas como levantamento. Desde a última contagem, a app estima o dinheiro que tens: contagem + levantamentos − o que pagaste em dinheiro (escolhe Dinheiro como forma de pagamento no lançamento). Essa estimativa entra no saldo real. Dinheiro recebido em mão e gasto em dinheiro: lança a receita e depois um levantamento do mesmo valor. Conta o dinheiro de novo quando quiseres recomeçar a estimativa.
+
 **Como registo um giftcard com validade?**
 Em Contas → Giftcards e Validade → “Novo Giftcard”: loja, valor, data limite e quem ofereceu. O saldo entra no cartão dessa loja e a validade aparece na Agenda e nos avisos.
 
@@ -284,7 +287,7 @@ Movimentos → Novo Movimento → Importar. Toca em Nova Chave e Guardar Ficheir
 Cada linha de comida, bebida, higiene ou limpeza vem marcada como Dispensa, com unidades e quantidade ou peso. No leitor podes marcar ou desmarcar a caixa Dispensa e corrigir os números. Artigos vendidos ao peso mas que são peças (hambúrgueres, douradas, salsichas) contam em unidades e guardam o peso aproximado de cada uma. Ao importar, os artigos entram na Dispensa juntamente com o movimento. Contas de água, luz, gás ou internet mostram só o total, sem Dispensa.
 
 **Como o Leitor de Talões evita duplicados?**
-Há dois avisos. Na app, ao importar, cada talão é comparado com os teus movimentos (mesmo valor, até 3 dias de diferença, nome parecido): podes Completar o Movimento Existente (o teu lançamento rápido fica como base e recebe a divisão por rubricas e os artigos da Dispensa), Adicionar Na Mesma ou Ignorar. No leitor, se guardares o Contexto com Últimos Movimentos, o talão é comparado logo ao ser lido. O contexto normal não leva movimentos, para quem prefere mais sigilo. E ao lançar um movimento à mão, a app avisa se já existir um igual.
+Há dois avisos. Na app, ao importar, cada talão é comparado com os teus movimentos (mesmo valor, até 3 dias de diferença, nome parecido): podes Completar o Movimento Existente (o teu lançamento rápido fica como base e recebe a divisão por rubricas e os artigos da Dispensa), Adicionar Na Mesma ou Ignorar. No leitor, se guardares o Contexto com Últimos Movimentos, o talão é comparado logo ao ser lido. O contexto normal não leva movimentos, para quem prefere mais sigilo. E ao lançar um movimento à mão, a app avisa se já existir um igual. O contexto normal leva só rubricas, tema e língua. O contexto com movimentos leva também data, valor e nome das despesas dos últimos 60 dias (cifrado), para o leitor avisar se um talão já está nos Movimentos. Escolhe o nível de sigilo que preferires; a app avisa sempre na importação.
 
 **Como escondo os valores no Início, por exemplo para mostrar a app a alguém?**
 Toca no olho no topo do Início: os cartões fecham, ficam só os pontos (vermelho para urgente, amarelo para avisos) e os valores dos mosaicos passam a pontos. Para voltar a mostrar toca no olho; se a app tem bloqueio (PIN ou biometria) pede-o primeiro, e se não tem abre logo. Os cartões já começam recolhidos: toca num título para o abrir. Em Configurações, Segurança e Acesso há um Modo Discreto que também oculta os valores no resto da app enquanto o olho estiver fechado. Isto fica só neste telemóvel.

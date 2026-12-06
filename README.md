@@ -8,7 +8,7 @@
 <p align="center"><b>English</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.71.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.72.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -74,6 +74,7 @@ Every family owns its data: it stays on the phone, encrypted, and only goes wher
 | 🌍 **Your language, your currency** | Portuguese, English, Spanish, French, German, Italian, Ukrainian, Russian and Dutch; 20 regions (recipes, shops, receipts) and 14 currencies (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). The system language is detected on first run, and you can change both any time in Settings. |
 | 📱 **Phone and tablet** | On a tablet or a wide screen the app uses one centred column with tiles in several columns. |
 | 🧭 **Tidy screens** | The essentials in view at 360 px and in every language: a new entry fits on one screen with Save always in reach; explanations sit behind the **?** of each section, which opens Help at that question. |
+| 🏧 **Cash withdrawals** | ATM withdrawals are logged as a Transfer to 💵 Cash, not as an expense; the app estimates the cash you have and statement lines like “Lev …” are recognised. |
 
 ## Languages and currency
 
