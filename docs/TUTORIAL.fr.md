@@ -122,10 +122,13 @@ Où est votre argent : le solde bancaire, les tirelires, les espèces à la mais
 Cela n’entre pas dans la comparaison avec la banque, donc la future connexion bancaire ne crée pas d’écarts. « Approximatif » = pas besoin de compter au centime près ; on ajuste quand l’enveloppe est ouverte (bouton Compter).
 
 **Comment fonctionnent les espèces à la maison ?**
-Où se trouvent les espèces. Elles ne sont pas à ajouter au compte : elles font déjà partie du solde ; elles entrent dans le solde réel.
+Facultatif. Si tu veux que le solde réel inclue l’argent liquide que tu gardes, ajoute un lieu (portefeuille, enveloppe, coffre…) et compte-le. Le premier lieu (★) est celui par défaut : les retraits et les paiements en espèces y vont, sauf si tu en choisis un autre. Cet argent est déjà à toi : il ne s’ajoute pas au compte. Les lieux dans une autre devise comptent dans le total une fois le taux indiqué.
 
-**Comment saisir un retrait au distributeur ?**
-Dans Nouvelle écriture, choisissez Virement et 💵 Espèces comme destination. « Retiré de la banque » sert pour le distributeur. Ce n'est pas une dépense : l'argent passe seulement de la banque au portefeuille, donc les budgets et les totaux du mois ne changent pas. À l'import du relevé, des lignes comme « Lev Pingo Doce » sont proposées comme retrait. Depuis le dernier comptage, l'appli estime vos espèces : comptage + retraits − ce que vous avez payé en espèces (choisissez Espèces comme moyen de paiement dans la saisie). Cette estimation entre dans le solde réel. Espèces reçues en main et dépensées en espèces : saisissez le revenu, puis un retrait du même montant. Recomptez les espèces quand vous voulez repartir de zéro.
+**Comment saisir un retrait d’espèces ?**
+Seulement si tu suis ton argent liquide. Dans Nouvelle écriture, choisis Virement, puis Espèces (ou le lieu, si tu en as plusieurs) comme destination, puis « Retiré de la banque ». Ce n’est pas une dépense : l’argent passe seulement de la banque à tes espèces, donc les budgets et les totaux du mois ne changent pas. Avec deux lieux ou plus, « Déplacé vers un autre lieu » déplace l’argent entre eux. À l’import du relevé, les lignes de retrait sont proposées comme retraits. Depuis le dernier comptage, l’app estime chaque lieu : comptage + retraits − ce que tu as payé en espèces depuis ce lieu (dans Paiement, choisis Espèces ou le lieu). Si tu ne notes pas ce que tu paies en espèces, saisis simplement le retrait comme dépense.
+
+**Quels relevés bancaires puis-je importer ?**
+Ceux de toute banque qui exporte les opérations en CSV, XLS ou XLSX (sur le site ou l’app de la banque, cherche « exporter les opérations »). Dans Comptes & Cartes › Importer le Relevé Bancaire, l’app trouve par leur nom les colonnes date, libellé et montant (ou débit et crédit), en 9 langues, et devine si la date commence par le jour ou le mois. Les opérations déjà saisies se relient toutes seules ; elle ne pose de questions que sur ce qui est douteux ou nouveau. Les retraits et dépôts d’espèces sont reconnus. C’est facultatif : tu peux tout saisir à la main.
 
 **Comment gérer les tirelires (renommer, archiver, supprimer) ?**
 → Comptes & Cartes › Banque et Espèces — chaque tirelire a un ⋯ : vous y renommez, indiquez où est l'argent (banque, enveloppe à la maison, portefeuille, autre) et si le montant est approximatif, réglez le montant compté, archivez ou réactivez et créez un plan. Une tirelire archivée n'apparaît plus lors des virements, mais l'historique reste. Il n'y a pas de « supprimer » car les anciennes écritures y renvoient ; archiver donne le même résultat sans rien casser. « Savings USA » vient de la feuille Excel et est déjà archivée.
@@ -321,7 +324,7 @@ En bas de cette aide se trouve Diagnostic. Touchez Copier le Rapport et collez-l
 ## Solde Réel
 
 **Comment le solde réel est-il calculé ?**
-Banque + argent liquide (euros, et dollars si vous indiquez le taux) + ce qui est à recevoir ce mois-ci. L'emplacement des espèces ne sert qu'à savoir où se trouve l'argent. _(un schéma est disponible dans l’appli)_
+Banque + espèces (celles d’autres devises seulement une fois le taux indiqué) + ce qui reste à recevoir ce mois-ci. Les lieux des espèces sont facultatifs et servent seulement à compter où est l’argent. _(un schéma est disponible dans l’appli)_
 
 ## Sauvegardes et Récupération
 

@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.72.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.73.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plateformes" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -74,7 +74,8 @@ Chaque famille est propriétaire de ses données : elles restent sur le téléph
 | 🌍 **Ta langue, ta monnaie** | Portugais, anglais, espagnol, français, allemand, italien, ukrainien, russe et néerlandais ; 20 régions (recettes, magasins, tickets) et 14 devises (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). La langue du système est détectée au premier lancement et tu peux changer les deux à tout moment dans les Réglages. |
 | 📱 **Téléphone et tablette** | Sur une tablette ou un écran large, l’app utilise une colonne centrée avec des tuiles sur plusieurs colonnes. |
 | 🧭 **Écrans épurés** | L’essentiel visible en 360 px et dans toutes les langues : une nouvelle écriture tient sur un écran avec Enregistrer toujours à portée ; les explications sont derrière le **?** de chaque section, qui ouvre l’Aide à cette question. |
-| 🏧 **Retraits d’espèces** | Les retraits au distributeur se saisissent comme Virement vers 💵 Espèces, pas comme dépense ; l’appli estime vos espèces et reconnaît dans le relevé des lignes comme « Lev … ». |
+| 🏧 **Espèces, facultatif** | Seulement si vous le voulez : des lieux comme Portefeuille ou une enveloppe, chacun dans sa devise. Les retraits sont un Virement vers Espèces, pas une dépense ; l’appli estime chaque lieu et vous pouvez déplacer l’argent entre eux. Personne n’est obligé de dire comment il a payé. |
+| 🏦 **Relevés de n’importe quelle banque** | Importez le CSV ou l’Excel de votre banque : les colonnes date, libellé et montant (ou débit/crédit) sont trouvées par leur nom en 9 langues ; seules les lignes douteuses ou nouvelles sont posées. |
 
 ## Langues et monnaie
 

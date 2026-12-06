@@ -122,10 +122,13 @@ Dónde está tu dinero: el saldo del banco, las huchas, el efectivo en casa y la
 No entra en la comparación con el banco, así que la futura conexión con el banco no crea diferencias. «Aproximado» = no hace falta contar al céntimo; se ajusta cuando se abra el sobre (botón Contar).
 
 **¿Cómo funciona el efectivo en casa?**
-Dónde está el efectivo. No es para sumarlo a la cuenta: ya forma parte del saldo; entra en el saldo real.
+Opcional. Si quieres que el saldo real incluya el efectivo que guardas, añade un lugar (cartera, sobre, caja fuerte…) y cuéntalo. El primer lugar (★) es el predeterminado: las retiradas y los pagos en efectivo van allí salvo que elijas otro. Ese dinero ya es tuyo: no se suma a la cuenta. Los lugares en otra moneda cuentan en el total cuando indiques el cambio.
 
-**¿Cómo registro una retirada en el cajero?**
-En Nuevo registro elige Transferencia y como destino 💵 Efectivo. «Retiré del banco» sirve para el cajero. No es un gasto: el dinero solo pasa del banco a la cartera, así que los presupuestos y los totales del mes no cambian. Al importar el extracto, líneas como «Lev Pingo Doce» se proponen como retirada. Desde el último recuento, la app estima el efectivo que tienes: recuento + retiradas − lo pagado en efectivo (elige Efectivo como forma de pago en el apunte). Esa estimación entra en el saldo real. Efectivo recibido en mano y gastado en efectivo: registra el ingreso y después una retirada por el mismo importe. Cuenta el efectivo de nuevo cuando quieras reiniciar la estimación.
+**¿Cómo registro una retirada de efectivo?**
+Solo si controlas el efectivo. En Nuevo registro elige Transferencia, como destino Efectivo (o el lugar, si tienes varios) y luego «Retiré del banco». No es un gasto: el dinero solo pasa del banco a tu efectivo, así que los presupuestos y los totales del mes no cambian. Con dos o más lugares, «Pasé a otro lugar» mueve dinero entre ellos. Al importar el extracto, las líneas de retirada se proponen como retirada. Desde el último recuento, la app estima cada lugar: recuento + retiradas − lo que pagaste en efectivo desde él (en Cómo Pagué, elige Efectivo o el lugar). Si no registras lo que pagas en efectivo, registra la retirada como gasto y listo.
+
+**¿Qué extractos bancarios puedo importar?**
+Los de cualquier banco que exporte los movimientos en CSV, XLS o XLSX (en la web o la app del banco, busca «exportar movimientos»). En Cuentas y Tarjetas › Importar Extracto del Banco, la app busca por su nombre las columnas de fecha, concepto e importe (o cargo y abono), en 9 idiomas, y deduce si la fecha empieza por el día o por el mes. Los movimientos ya registrados se enlazan solos; solo pregunta lo dudoso o nuevo. Reconoce retiradas e ingresos de efectivo. Es opcional: puedes registrarlo todo a mano.
 
 **¿Cómo gestiono las huchas (cambiar el nombre, archivar, borrar)?**
 → Cuentas y Tarjetas › Banco y Efectivo — cada hucha tiene un ⋯: ahí cambias el nombre, dónde está el dinero (banco, sobre en casa, cartera, otro) y si el importe es aproximado, ajustas el importe contado, archivas o reactivas y creas un plan. Una hucha archivada deja de aparecer al registrar transferencias, pero el historial se mantiene. No hay «borrar» porque los apuntes antiguos apuntan a ella; archivar da el mismo resultado sin romper nada. «Savings USA» viene de la hoja de Excel y ya está archivada.
@@ -321,7 +324,7 @@ Al final de esta Ayuda está Diagnóstico. Toca Copiar Informe y pégalo en un m
 ## Saldo Real
 
 **¿Cómo se calcula el saldo real?**
-Banco + dinero físico (euros, y dólares si indicas el tipo) + lo que está por cobrar este mes. La ubicación del efectivo solo sirve para contar dónde está el dinero. _(en la app hay un esquema)_
+Banco + efectivo (el de otras monedas solo cuando indiques el cambio) + lo que falta cobrar este mes. Los lugares del efectivo son opcionales y solo sirven para contar dónde está. _(en la app hay un esquema)_
 
 ## Copias y Recuperación
 

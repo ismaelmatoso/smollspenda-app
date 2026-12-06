@@ -125,10 +125,13 @@ Where your money is: the bank balance, piggy banks, cash at home and debts. Card
 It isn’t part of the comparison with the bank, so the future bank connection won’t create differences. “Approximate” = no need to count to the cent; it’s settled when the envelope is opened (Count button).
 
 **How does cash at home work?**
-Where the cash is. It is not to be added to the account: it is already part of the balance; it goes into the real balance.
+Optional. If you want the real balance to include the cash you keep, add a place (wallet, envelope, safe…) and count it. The first place (★) is the default: withdrawals and cash payments go there unless you choose another. That cash is already yours: it is not added to the bank account. Places in another currency count in the total once you give the rate.
 
 **How do I log a cash withdrawal?**
-In New Entry choose Transfer and pick 💵 Cash as the destination. “Withdrew From Bank” is for the ATM. It is not an expense: the money only moves from the bank to your wallet, so budgets and the month's totals do not change. When you import the statement, lines like “Lev Pingo Doce” are offered as a cash withdrawal. Since the last count, the app estimates the cash you have: count + withdrawals − what you paid in cash (choose Cash as the payment in the entry). That estimate goes into the real balance. Cash you receive by hand and spend as cash: log the income, then a withdrawal for the same amount. Count the cash again whenever you want to restart the estimate.
+Only if you keep track of your cash. In New Entry choose Transfer, pick Cash (or the place, if you have several) as the destination, then “Withdrew From Bank”. It is not an expense: the money only moves from the bank to your cash, so budgets and the month’s totals do not change. With two or more places, “Moved to Another Place” moves money between them. When you import the statement, withdrawal lines are offered as withdrawals. Since the last count, the app estimates each place: count + withdrawals − what you paid in cash from it (in How I Paid, choose Cash or the place). If you don’t log what you pay in cash, just log the withdrawal as an expense.
+
+**Which bank statements can I import?**
+Those of any bank that exports transactions as CSV, XLS or XLSX (on the bank’s website or app, look for “export transactions”). In Accounts & Cards › Import Bank Statement, the app finds the date, description and amount (or debit and credit) columns by their names, in 9 languages, and works out whether dates start with the day or the month. Transactions you already logged are linked by themselves; it only asks about what is doubtful or new. Cash withdrawals and deposits are recognised. It is optional: you can log everything by hand.
 
 **How do I manage piggy banks (rename, archive, delete)?**
 → Accounts & Cards › Bank and Cash — each piggy bank has a ⋯: there you rename it, say where the money is (bank, envelope at home, wallet, other) and whether the amount is approximate, set the counted amount, archive or reactivate it and create a plan. An archived piggy bank no longer shows when you log transfers, but its history stays. There is no “delete” because old entries point to it; archiving gives the same result without breaking anything. “Savings USA” comes from the Excel sheet and is already archived.
@@ -324,7 +327,7 @@ At the bottom of this Help is Diagnostics. Tap Copy Report and paste it into a m
 ## Real Balance
 
 **How is the real balance calculated?**
-Bank + physical cash (euros, and dollars if you give the rate) + what is due this month. The cash location is only for counting where the money is. _(the app has a diagram for this)_
+Bank + physical cash (cash in other currencies only once you give the rate) + what is due this month. Cash places are optional and only count where the money is. _(the app has a diagram for this)_
 
 ## Backups and Recovery
 

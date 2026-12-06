@@ -125,10 +125,13 @@ Dove sono i tuoi soldi: il saldo bancario, i salvadanai, i contanti in casa e i 
 Non fa parte del confronto con la banca, quindi il futuro collegamento bancario non creerà differenze. “Approssimativo” = non serve contare al centesimo; si regola quando la busta viene aperta (pulsante Conta).
 
 **Come funziona il contante in casa?**
-Dov’è il denaro contante. Non va sommato al conto: fa già parte del saldo; entra nel saldo reale.
+Facoltativo. Se vuoi che il saldo reale includa i contanti che tieni, aggiungi un luogo (portafoglio, busta, cassaforte…) e contali. Il primo luogo (★) è quello predefinito: prelievi e pagamenti in contanti vanno lì, a meno che tu non ne scelga un altro. Quei soldi sono già tuoi: non si sommano al conto. I luoghi in un’altra valuta contano nel totale dopo aver indicato il cambio.
 
-**Come registro un prelievo al bancomat?**
-In Nuova voce scegli Trasferimento e come destinazione 💵 Contanti. «Prelevato dalla banca» serve per il bancomat. Non è una spesa: il denaro passa solo dalla banca al portafoglio, quindi i budget e i totali del mese non cambiano. All'importazione dell'estratto, righe come «Lev Pingo Doce» sono proposte come prelievo. Dall'ultimo conteggio, l'app stima i contanti che hai: conteggio + prelievi − quanto hai pagato in contanti (scegli Contanti come pagamento nella voce). Questa stima entra nel saldo reale. Contanti ricevuti a mano e spesi in contanti: registra l'entrata e poi un prelievo dello stesso importo. Conta di nuovo i contanti quando vuoi ripartire.
+**Come registro un prelievo di contanti?**
+Solo se tieni traccia dei contanti. In Nuova voce scegli Trasferimento, come destinazione Contanti (o il luogo, se ne hai più di uno) e poi «Prelevato dalla banca». Non è una spesa: il denaro passa solo dalla banca ai contanti, quindi i budget e i totali del mese non cambiano. Con due o più luoghi, «Spostato in un altro luogo» sposta denaro tra di essi. All’importazione dell’estratto conto, le righe di prelievo vengono proposte come prelievi. Dall’ultimo conteggio, l’app stima ogni luogo: conteggio + prelievi − ciò che hai pagato in contanti da lì (in Pagamento scegli Contanti o il luogo). Se non registri ciò che paghi in contanti, registra semplicemente il prelievo come spesa.
+
+**Quali estratti conto posso importare?**
+Quelli di qualsiasi banca che esporti i movimenti in CSV, XLS o XLSX (sul sito o nell’app della banca, cerca «esporta movimenti»). In Conti e Carte › Importa Estratto Conto, l’app trova per nome le colonne data, descrizione e importo (o addebiti e accrediti), in 9 lingue, e capisce se la data inizia dal giorno o dal mese. I movimenti già registrati si collegano da soli; chiede solo ciò che è dubbio o nuovo. Prelievi e versamenti di contanti vengono riconosciuti. È facoltativo: puoi registrare tutto a mano.
 
 **Come gestisco i salvadanai (rinominare, archiviare, eliminare)?**
 → Conti e Carte › Banca e Contanti — ogni salvadanaio ha un ⋯: lì lo rinomini, indichi dove sono i soldi (banca, busta a casa, portafoglio, altro) e se l'importo è approssimativo, imposti l'importo contato, archivi o riattivi e crei un piano. Un salvadanaio archiviato non compare più quando registri trasferimenti, ma la cronologia resta. Non c'è «elimina» perché le voci vecchie puntano a lui; archiviare dà lo stesso risultato senza rompere nulla. «Savings USA» viene dal foglio Excel ed è già archiviato.
@@ -324,7 +327,7 @@ In fondo a questo Aiuto c’è la Diagnostica. Tocca Copia il Report e incollalo
 ## Saldo Reale
 
 **Come si calcola il saldo reale?**
-Banca + contanti fisici (euro, e dollari se indichi il cambio) + ciò che è in scadenza questo mese. La posizione del contante serve solo a contare dove si trova il denaro. _(nell’app c’è uno schema)_
+Banca + contanti (quelli in altre valute solo dopo aver indicato il cambio) + ciò che deve ancora entrare questo mese. I luoghi dei contanti sono facoltativi e servono solo a contare dove sono i soldi. _(nell’app c’è uno schema)_
 
 ## Backup e Ripristino
 

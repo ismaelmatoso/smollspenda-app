@@ -125,10 +125,13 @@ Waar je geld is: het banksaldo, spaarpotjes, contant geld thuis en schulden. Kaa
 Het maakt geen deel uit van de vergelijking met de bank, dus de toekomstige bankkoppeling maakt geen verschillen. “Bij benadering” = niet op de cent tellen; het wordt geregeld wanneer de envelop wordt geopend (knop Tellen).
 
 **Hoe werkt contant geld thuis?**
-Waar het contante geld ligt. Het hoeft niet bij de rekening opgeteld te worden: het maakt al deel uit van het saldo; het gaat in het werkelijke saldo.
+Optioneel. Wil je dat het werkelijke saldo je contant geld meetelt, voeg dan een plek toe (portemonnee, envelop, kluis…) en tel het. De eerste plek (★) is de standaard: opnames en contante betalingen gaan daarheen, tenzij je een andere kiest. Dat geld is al van jou: het komt niet bij de rekening. Plekken in een andere valuta tellen mee zodra je de koers invult.
 
-**Hoe boek ik een geldopname bij de pinautomaat?**
-Kies in Nieuwe boeking Overboeking en als bestemming 💵 Contant. 'Van bank opgenomen' is voor de pinautomaat. Het is geen uitgave: het geld gaat alleen van de bank naar je portemonnee, dus budgetten en maandtotalen veranderen niet. Bij het importeren van het afschrift worden regels als 'Lev Pingo Doce' voorgesteld als geldopname. Sinds de laatste telling schat de app je contante geld: telling + opnames − contant betaald (kies in de boeking Contant als betaalwijze). Die schatting gaat mee in het echte saldo. Contant ontvangen en contant uitgegeven geld: boek de inkomsten en daarna een opname van hetzelfde bedrag. Tel het geld opnieuw wanneer je de schatting wilt herstarten.
+**Hoe boek ik een geldopname?**
+Alleen als je je contant geld bijhoudt. Kies in Nieuwe boeking Overboeking, als bestemming Contant (of de plek, als je er meerdere hebt) en dan 'Van bank opgenomen'. Het is geen uitgave: het geld gaat alleen van de bank naar je contant geld, dus budgetten en maandtotalen veranderen niet. Met twee of meer plekken verplaatst 'Naar andere plek verplaatst' geld tussen de plekken. Bij het importeren van het afschrift worden opnames als opname voorgesteld. Sinds de laatste telling schat de app elke plek: telling + opnames − wat je daaruit contant betaalde (kies bij Betaald met Contant of de plek). Houd je contante betalingen niet bij, boek de opname dan gewoon als uitgave.
+
+**Welke bankafschriften kan ik importeren?**
+Die van elke bank die transacties exporteert als CSV, XLS of XLSX (zoek op de website of in de app van de bank naar ‘transacties exporteren’). In Rekeningen en Kaarten › Bankafschrift Importeren vindt de app de kolommen datum, omschrijving en bedrag (of af en bij) op naam, in 9 talen, en ziet of de datum met de dag of de maand begint. Transacties die je al hebt ingevoerd worden vanzelf gekoppeld; alleen twijfelachtige of nieuwe regels worden gevraagd. Geldopnames en stortingen worden herkend. Het is optioneel: je kunt alles met de hand invoeren.
 
 **Hoe beheer ik spaarpotjes (hernoemen, archiveren, verwijderen)?**
 → Rekeningen en Kaarten › Bank en Contant — heeft elk spaarpotje een ⋯: daar hernoem je het, geef je aan waar het geld is (bank, envelop thuis, portemonnee, anders) en of het bedrag bij benadering is, stel je het getelde bedrag in, archiveer of heractiveer je het en maak je een plan. Een gearchiveerd spaarpotje verschijnt niet meer bij overboekingen, maar de geschiedenis blijft. Verwijderen kan niet omdat oude boekingen ernaar verwijzen; archiveren geeft hetzelfde resultaat zonder iets te breken. 'Savings USA' komt uit het Excel-blad en is al gearchiveerd.
@@ -324,7 +327,7 @@ Onderaan deze Help staat Diagnostiek. Tik op Rapport Kopiëren en plak het in ee
 ## Werkelijk Saldo
 
 **Hoe wordt het werkelijke saldo berekend?**
-Bank + fysiek contant geld (euro’s, en dollars als je de koers opgeeft) + wat deze maand verschuldigd is. De locatie van het contante geld dient alleen om te tellen waar het geld ligt. _(in de app staat hier een schema voor)_
+Bank + contant geld (in andere valuta pas als je de koers invult) + wat deze maand nog binnenkomt. De plekken voor contant geld zijn optioneel en tellen alleen waar het geld is. _(in de app staat hier een schema voor)_
 
 ## Back-ups en Herstel
 

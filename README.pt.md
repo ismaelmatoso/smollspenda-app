@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <b>Português</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.72.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.73.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -74,7 +74,8 @@ Cada família é dona dos seus dados: ficam no telemóvel, cifrados, e só vão 
 | 🌍 **A tua língua, a tua moeda** | Português, inglês, espanhol, francês, alemão, italiano, ucraniano, russo e neerlandês; 20 regiões (receitas, lojas, talões) e 14 moedas (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). A língua do sistema é detetada no primeiro arranque e podes mudar as duas quando quiseres, nas Configurações. |
 | 📱 **Telemóvel e tablet** | Num tablet ou num ecrã largo, a app usa uma coluna centrada com mosaicos em várias colunas. |
 | 🧭 **Ecrãs arrumados** | O essencial à vista em 360 px e em todas as línguas: um lançamento novo cabe num ecrã com o Guardar sempre à mão; as explicações estão no **?** de cada secção, que abre a Ajuda nessa pergunta. |
-| 🏧 **Levantamentos** | Os levantamentos no multibanco registam-se como Transferência para 💵 Dinheiro, não como despesa; a app estima o numerário que tens e reconhece no extrato linhas como «Lev …». |
+| 🏧 **Dinheiro físico, opcional** | Só se quiseres: locais como Carteira ou um envelope, cada um na sua moeda. Os levantamentos são uma Transferência para Dinheiro, não uma despesa; a app estima cada local e podes passar dinheiro entre eles. Ninguém é obrigado a dizer como pagou. |
+| 🏦 **Extratos de qualquer banco** | Importa o ficheiro CSV ou Excel do teu banco: as colunas de data, descrição e montante (ou débito/crédito) são encontradas pelo nome em 9 línguas; só pergunta o que é duvidoso ou novo. |
 
 ## Idiomas e moeda
 

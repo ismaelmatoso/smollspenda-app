@@ -2,6 +2,13 @@
 
 Prioridades, por esta ordem: **qualidade, depois esforço (ler menos), depois tempo**. Esperar mais por um teste é aceitável; voltar a ler o código todo para perceber em que ponto está, não.
 
+## Para quem é a app
+
+Muitos pedidos vêm da realidade de uma família, mas a SmollSpenda é para qualquer casa, em todas as línguas e países que suporta, e em qualquer nível de detalhe e de à-vontade com tecnologia:
+- **Níveis:** quem só regista entradas e saídas (e talvez mealheiros) nunca tem de dizer como pagou, onde está o dinheiro físico ou o que é uma coluna de extrato. As ferramentas de detalhe (locais do dinheiro, formas de pagamento, impostos, dízimo, extratos) são opcionais: desligadas, escondidas ou reduzidas a um botão até a pessoa as usar, e até lá não guardam nada.
+- **Culturas:** nada de nomes de bancos, lojas, impostos ou reguladores de um país nos textos das outras línguas; a moeda vem da casa (`CUR`, `CEM`), nunca um € fixo; datas, números, formatos de extrato e textos cobrem as 9 línguas e 20 regiões. Ferramentas de um país ligam-se por defeito pela região (ex.: `irsOn()`).
+- Quando uma mudança parece presa a uma família ou a um país, generaliza-se, ou condiciona-se à região ou ao uso, antes de publicar.
+
 ## Em que ponto está (um ecrã)
 
 ```

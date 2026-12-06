@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <b>Español</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.72.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.73.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -74,7 +74,8 @@ Cada familia es dueña de sus datos: se quedan en el móvil, cifrados, y solo va
 | 🌍 **Tu idioma, tu moneda** | Portugués, inglés, español, francés, alemán, italiano, ucraniano, ruso y neerlandés; 20 regiones (recetas, tiendas, tiques) y 14 monedas (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). El idioma del sistema se detecta en el primer arranque y puedes cambiar ambos cuando quieras en Ajustes. |
 | 📱 **Teléfono y tableta** | En una tableta o una pantalla ancha, la app usa una columna centrada con mosaicos en varias columnas. |
 | 🧭 **Pantallas ordenadas** | Lo esencial a la vista en 360 px y en todos los idiomas: un movimiento nuevo cabe en una pantalla con Guardar siempre a mano; las explicaciones están en el **?** de cada sección, que abre la Ayuda en esa pregunta. |
-| 🏧 **Retiradas de efectivo** | Las retiradas en cajero se registran como Transferencia a 💵 Efectivo, no como gasto; la app estima el efectivo que tienes y reconoce en el extracto líneas como «Lev …». |
+| 🏧 **Efectivo, opcional** | Solo si quieres: lugares como Cartera o un sobre, cada uno en su moneda. Las retiradas son una Transferencia a Efectivo, no un gasto; la app estima cada lugar y puedes mover dinero entre ellos. Nadie tiene que decir cómo pagó. |
+| 🏦 **Extractos de cualquier banco** | Importa el CSV o Excel de tu banco: las columnas de fecha, concepto e importe (o cargo/abono) se encuentran por su nombre en 9 idiomas; solo pregunta lo dudoso o nuevo. |
 
 ## Idiomas y moneda
 

@@ -125,10 +125,13 @@ Wo dein Geld ist: Banksaldo, Sparschweine, Bargeld zu Hause und Schulden. Karten
 Es fließt nicht in den Bankvergleich ein, daher entstehen durch die künftige Bankanbindung keine Differenzen. „Ungefähr“ = es muss nicht auf den Cent gezählt werden; es wird beim Öffnen des Umschlags abgeglichen (Schaltfläche Zählen).
 
 **Wie funktioniert Bargeld zu Hause?**
-Wo das Bargeld liegt. Es soll nicht zum Konto addiert werden: Es ist bereits Teil des Kontostands; es geht in den realen Kontostand ein.
+Optional. Wenn der reale Kontostand dein Bargeld einschließen soll, füge einen Ort hinzu (Geldbörse, Umschlag, Tresor…) und zähle es. Der erste Ort (★) ist der Standard: Abhebungen und Barzahlungen gehen dorthin, außer du wählst einen anderen. Dieses Geld gehört dir schon: Es wird nicht zum Konto addiert. Orte in einer anderen Währung zählen zur Summe, sobald du den Kurs angibst.
 
-**Wie erfasse ich eine Abhebung am Geldautomaten?**
-Wähle in Neuer Eintrag Überweisung und als Ziel 💵 Bargeld. „Von der Bank abgehoben“ ist für den Geldautomaten. Es ist keine Ausgabe: Das Geld wechselt nur von der Bank ins Portemonnaie, Budgets und Monatssummen ändern sich nicht. Beim Import des Kontoauszugs werden Zeilen wie „Lev Pingo Doce“ als Abhebung vorgeschlagen. Seit der letzten Zählung schätzt die App dein Bargeld: Zählung + Abhebungen − bar Bezahltes (wähle im Eintrag Bargeld als Zahlungsart). Diese Schätzung fließt in den realen Kontostand ein. Bar erhaltenes und bar ausgegebenes Geld: Erfasse die Einnahme und danach eine Abhebung über denselben Betrag. Zähle das Bargeld neu, wenn du die Schätzung neu starten willst.
+**Wie erfasse ich eine Bargeldabhebung?**
+Nur wenn du dein Bargeld verfolgst. Wähle in Neuer Eintrag Überweisung, als Ziel Bargeld (oder den Ort, wenn du mehrere hast) und dann „Von der Bank abgehoben“. Es ist keine Ausgabe: Das Geld wechselt nur von der Bank ins Bargeld, Budgets und Monatssummen ändern sich nicht. Mit zwei oder mehr Orten verschiebt „In einen anderen Ort gelegt“ Geld zwischen ihnen. Beim Import des Kontoauszugs werden Abhebungen als Abhebung vorgeschlagen. Seit der letzten Zählung schätzt die App jeden Ort: Zählung + Abhebungen − was du daraus bar bezahlt hast (unter Bezahlt mit Bargeld oder den Ort wählen). Wenn du Barzahlungen nicht erfasst, erfasse die Abhebung einfach als Ausgabe.
+
+**Welche Kontoauszüge kann ich importieren?**
+Die jeder Bank, die Umsätze als CSV, XLS oder XLSX exportiert (auf der Website oder in der App der Bank „Umsätze exportieren“ suchen). Unter Konten & Karten › Kontoauszug Importieren findet die App die Spalten Datum, Buchungstext und Betrag (oder Soll und Haben) über ihre Namen in 9 Sprachen und erkennt, ob das Datum mit Tag oder Monat beginnt. Bereits erfasste Buchungen werden selbst verknüpft; gefragt wird nur nach Unklarem oder Neuem. Bargeldabhebungen und -einzahlungen werden erkannt. Es ist optional: Du kannst alles von Hand erfassen.
 
 **Wie verwalte ich Spardosen (umbenennen, archivieren, löschen)?**
 → Konten & Karten › Bank und Bargeld — hat jede Spardose ein ⋯: Dort benennst du sie um, sagst, wo das Geld ist (Bank, Umschlag zu Hause, Geldbeutel, anderes) und ob der Betrag ungefähr ist, gibst den gezählten Betrag ein, archivierst oder reaktivierst sie und legst einen Plan an. Eine archivierte Spardose erscheint beim Erfassen von Überweisungen nicht mehr, der Verlauf bleibt. Ein „Löschen“ gibt es nicht, weil alte Einträge auf sie verweisen; Archivieren hat dasselbe Ergebnis, ohne etwas zu zerstören. „Savings USA“ stammt aus der Excel-Tabelle und ist bereits archiviert.
@@ -324,7 +327,7 @@ Am Ende dieser Hilfe steht Diagnose. Tippe auf Bericht Kopieren und füge ihn in
 ## Echter Saldo
 
 **Wie wird der echte Saldo berechnet?**
-Bank + Bargeld (Euro, und Dollar, wenn du den Kurs angibst) + das, was diesen Monat noch eingeht. Der Aufbewahrungsort des Bargelds dient nur dazu, zu zählen, wo das Geld liegt. _(in der App gibt es dazu ein Schema)_
+Bank + Bargeld (Bargeld in anderen Währungen erst, wenn du den Kurs angibst) + was diesen Monat noch eingeht. Die Bargeldorte sind optional und zählen nur, wo das Geld ist. _(in der App gibt es dazu ein Schema)_
 
 ## Backups und Wiederherstellung
 

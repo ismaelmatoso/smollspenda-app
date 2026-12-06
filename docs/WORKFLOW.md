@@ -2,6 +2,13 @@
 
 Priorities, in this order: **quality, then effort (reading less), then time**. Waiting longer for a test is fine; re-reading the code base to find out where things stand is not.
 
+## Who the app is for
+
+Many requests come from one family's real life, but SmollSpenda is for every household, in every language and country it supports, and at every level of detail and comfort with technology:
+- **Levels:** someone who only logs money in and out (and maybe piggy banks) must never have to say how they paid, where their cash is or what a statement column means. Detailed tools (cash places, payment methods, taxes, tithe, statements) stay optional: off, hidden or reduced to one button until the person uses them, and they store nothing until then.
+- **Cultures:** no names of one country's banks, shops, taxes or regulators in other languages' texts; the currency comes from the household (`CUR`, `CEM`), never a fixed €; dates, numbers, statement formats and wording cover the app's 9 languages and 20 regions. Country-specific tools default by region (e.g. `irsOn()`).
+- When a change looks tied to one family or country, generalise it, or gate it by region or by use, before shipping.
+
 ## Where things stand (one screen)
 
 ```

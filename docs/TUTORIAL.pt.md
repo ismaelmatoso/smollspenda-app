@@ -122,10 +122,13 @@ Onde está o teu dinheiro: o saldo do banco, os mealheiros, o dinheiro em casa e
 Não entra na comparação com o banco, por isso a futura ligação ao banco não cria diferenças. “Aproximado” = não é preciso contar ao cêntimo; acerta-se quando se abrir o envelope (botão Contar).
 
 **Como funciona o dinheiro físico em casa?**
-Onde está o numerário. Não é para somar à conta: já faz parte do saldo; entra no saldo real.
+Opcional. Se quiseres que o saldo real inclua o dinheiro que tens em mão, acrescenta um local (carteira, envelope, cofre…) e conta-o. O primeiro local (★) é o predefinido: levantamentos e pagamentos em dinheiro vão para lá, a não ser que escolhas outro. Esse dinheiro já é teu: não se soma à conta bancária. Locais noutra moeda entram no total quando indicares a taxa.
 
-**Como registo um levantamento no multibanco?**
-Em Novo Lançamento escolhe Transferência e, como destino, 💵 Dinheiro. «Levantei do banco» serve para o multibanco. Não é despesa: o dinheiro só passa do banco para a carteira, por isso os orçamentos e os totais do mês não mudam. Ao importar o extrato, linhas como «Lev Pingo Doce» são propostas como levantamento. Desde a última contagem, a app estima o dinheiro que tens: contagem + levantamentos − o que pagaste em dinheiro (escolhe Dinheiro como forma de pagamento no lançamento). Essa estimativa entra no saldo real. Dinheiro recebido em mão e gasto em dinheiro: lança a receita e depois um levantamento do mesmo valor. Conta o dinheiro de novo quando quiseres recomeçar a estimativa.
+**Como registo um levantamento de dinheiro?**
+Só se acompanhares o dinheiro em mão. Em Novo Lançamento escolhe Transferência, como destino Dinheiro (ou o local, se tiveres vários) e depois «Levantei do Banco». Não é despesa: o dinheiro só passa do banco para a mão, por isso os orçamentos e os totais do mês não mudam. Com dois ou mais locais, «Passei para Outro Local» move dinheiro entre eles. Ao importar o extrato, as linhas de levantamento são propostas como levantamento. Desde a última contagem, a app estima cada local: contagem + levantamentos − o que pagaste em dinheiro a partir dele (em Como Paguei, escolhe Dinheiro ou o local). Se não registas o que pagas em dinheiro, lança simplesmente o levantamento como despesa.
+
+**Que extratos bancários posso importar?**
+Os de qualquer banco que exporte os movimentos em CSV, XLS ou XLSX (no site ou na app do banco, procura «exportar movimentos»). Em Contas & Cartões › Importar Extrato do Banco, a app procura pelo nome as colunas de data, descrição e montante (ou débito e crédito), em 9 línguas, e percebe se a data começa pelo dia ou pelo mês. Movimentos já lançados ficam ligados sozinhos; só pergunta o que é duvidoso ou novo. Levantamentos e depósitos de dinheiro são reconhecidos. É opcional: podes lançar tudo à mão.
 
 **Como giro os mealheiros (mudar o nome, arquivar, apagar)?**
 → Contas & Cartões › Banco e Dinheiro — cada mealheiro tem um ⋯: aí mudas o nome, onde está o dinheiro (banco, envelope em casa, carteira, outro) e se o valor é aproximado, acertas o valor contado, arquivas ou reativas e crias um plano. Um mealheiro arquivado deixa de aparecer ao lançar transferências, mas o histórico fica. Não há «apagar» porque os lançamentos antigos apontam para ele; arquivar dá o mesmo resultado sem estragar nada. O «Savings USA» vem da folha de Excel e já está arquivado.
@@ -321,7 +324,7 @@ Ao fundo desta Ajuda está o Diagnóstico. Toca em Copiar Relatório e cola-o nu
 ## Saldo Real
 
 **Como se calcula o saldo real?**
-Banco + dinheiro físico (euros, e dólares se indicares a taxa) + o que está para receber este mês. A localização do numerário só serve para contar onde está o dinheiro. _(na app há um esquema)_
+Banco + dinheiro físico (o de outras moedas só depois de indicares a taxa) + o que está para receber este mês. Os locais do dinheiro são opcionais e só servem para contar onde ele está. _(na app há um esquema)_
 
 ## Cópias e Recuperação
 
