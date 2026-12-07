@@ -29,6 +29,9 @@ Gebruik Bon Lezen met een foto of pdf, of plak de tekst. Bevestig categorieën e
 **Waarom is een bon mislukt?**
 Probeer een pdf in plaats van een foto, of plak de tekst. Komt de som van de regels niet overeen met het totaal, corrigeer dat dan in het Lab en tik op Correcties Opslaan.
 
+**Kunnen de Bonnetjeslezer en de app QR-codes gebruiken?**
+Ja, in beide richtingen. Bij Importeren: QR voor de Lezer Tonen zet de eenmalige sleutel en je categorieën in één code; in de Lezer opent „Ler QR da App” een schermafbeelding of foto ervan (niets te typen). Terug, met de Lezer op een computer: „Mostrar QR Para a App” toont de versleutelde bonnetjes in codes die vanzelf wisselen; in de app QR van de Lezer Lezen met de camera. Bestanden en kopiëren-plakken werken nog steeds; meldingen over boekingen die er al zijn vragen het contextbestand.
+
 **Hoe stelt de app de categorie van elk artikel voor?**
 Eerst op basis van wat het al weet uit de voorraadkast en van wat je hebt gecorrigeerd. Kent het het artikel niet, dan gebruikt het gewone woorden (rijst, varkensvlees, banaan, wasmiddel…). Wat twijfelachtig blijft komt als suggestie in de verdeling: bevestig en corrigeer, en de app leert.
 
@@ -208,6 +211,12 @@ Kies pCloud bij een positie, de regio (Europa of VS, die van je account), de map
 **Hoe gebruik ik mijn VPS of server als bestemming?**
 Kies VPS / Eigen Server (WebDAV met HTTPS: Caddy, nginx, Apache, rclone serve webdav) of S3-Compatibel (MinIO). Voer adres, map, gebruiker en wachtwoord (of sleutel) in, sla op en test. SFTP/SSH wordt niet ondersteund: apps kunnen het niet gebruiken zonder tussenserver.
 
+**Hoe voeg ik een apparaat of een persoon toe met een QR-code?**
+Met beide apparaten naast elkaar. Op het nieuwe (telefoon, tablet of de online versie): Instellingen › Synchronisatie › Deelnemen aan een Huishouden via QR › Mijn Code Tonen. Op de telefoon van de beheerder of manager: Instellingen › Synchronisatie › Uitnodigen › Toevoegen via QR, richt de camera, kies de rol en keur goed; daarna leest het nieuwe apparaat de welkomstcode die verschijnt (die kan vanzelf veranderen, in meerdere delen). Het nieuwe apparaat krijgt de huishoudsleutel, de ledenlijst en de synchronisatiebestemmingen van het huishouden (WebDAV/Nextcloud en S3), en de synchronisatie start vanzelf. Er zijn twee codes nodig, want één code met de huishoudsleutel zou iedereen die hem fotografeert je gegevens laten lezen; de welkomstcode opent alleen op het apparaat dat zijn code liet zien. Voor iemand ver weg gebruik je de uitnodiging met code en wachtwoord.
+
+**Wat doet „Een Ander Apparaat van Mij”?**
+Het voegt een tablet, een tweede telefoon of de online versie toe als jou: wat het vastlegt telt als het jouwe, met jouw rol (een beheerder die niet de eigenaar is geeft het manager; een manager geeft het lid). Je aanmelding bij Google Drive, OneDrive of Dropbox gaat niet mee; de app herinnert je eraan je op het nieuwe apparaat aan te melden als je ze gebruikt.
+
 **Kan ik maar een deel van mijn gegevens bewaren of herstellen?**
 Ja. Onder Instellingen › Gegevens exporteert “Back-up per Sectie” de gekozen secties (lijsten, voorraad, uitgaven, rekeningen, plannen, maaltijden, agenda, voertuigen, personen…) in één bestand, of één bestand per sectie. Kies om te herstellen een willekeurig back-up- of sectiebestand: beheerders kunnen Alles herstellen of alleen de nodige secties aanvinken; managers herstellen huishoudsecties; leden met de rol Lijsten kunnen niet herstellen. Bevat het bestand meerdere leden, dan kun je alleen de boekingen van de aangevinkte leden terughalen (er wordt niets verwijderd). Rollen, rechten, deellinks en goedkeuringen worden nooit uit een bestand hersteld. Een bestand van een ander huishouden, of herstel in een gesynchroniseerd huishouden, vraagt om je bevestiging; je kunt het ook als apart huishouden openen. Vóór elk herstel wordt een veiligheidskopie bewaard.
 
@@ -220,55 +229,10 @@ Zet bij Instellingen → Gegevens → Offlinemodus de modus aan (tot je hem uitz
 **Hoe voeg ik gegevens van meerdere telefoons samen zonder internet?**
 Bij Offlinemodus → Gegevensuitwisseling via Bestand: ieder tikt op “Uitwisselingsbestand Aanmaken”, geeft het bestand door aan de anderen (kabel, kaart, bericht) en iedereen tikt op “Nu Samenvoegen”. Alles is versleuteld en de rechten blijven gelden.
 
-## Instellingen
-
-**Waar vind ik welke instelling?**
-De instellingen zijn gegroepeerd naar wat u wilt doen, en de knoppen bovenaan springen naar elke groep. Huishouden en Personen: naam van het huishouden, personen, leden, uitnodigingen, eigendom van het huishouden, voertuigen en delen. Uiterlijk en Meldingen: taal, thema, tekstgrootte en meldingen met de app gesloten. Categorieën en Regels: categorieën, labels, tiende, IRS, spaardoelen en automatiseringen. Slimme Functies: AI, bonnen en foto’s. Beveiliging en Toegang: appvergrendeling, bevestiging van beheerdersacties en wie de financiën ziet. Synchronisatie en Apparaten: bestemmingen, nu synchroniseren, offlinemodus en gegevensuitwisseling via bestand. Deze Telefoon en Herstel: een huishouden maken of toetreden, herstelkluis en verloren telefoon. Gegevens en Back-ups: status van de kopieën, herstel, export en back-up per onderdeel. Geavanceerd: updates, geschiedenis en gegevens verwijderen.
-
-## Uitgave
-
-**Hoe leg ik een fooi vast?**
-Tik bij een uitgave voor restaurant, kapper of barbier, wellness, garage of taxi op Fooi en voer het gegeven bedrag in (al inbegrepen in het totaal betaalde). Dat bedrag telt mee onder Vrijgevigheid en de rest blijft in de categorie van de uitgave.
-
-## Plannen
-
-**Waar dient de Agenda voor?**
-De Agenda is de maaltijdkalender van het huishouden: ze toont, dag voor dag en maaltijd voor maaltijd (ontbijt, lunch, tussendoortje, diner), wat er gekookt gaat worden, van 7 dagen terug tot 21 vooruit. Ze wordt gevoed door maaltijdplannen, dieetplannen en recepten die je handmatig in de Voorraadkast plant. Wanneer je plant, komen ontbrekende ingrediënten op de boodschappenlijst; “Gekookt” boekt af van de voorraad.
-
-**Hoe werkt de Algemene Agenda?**
-Toont maaltijden, contracten, garanties, voertuigen, leningen, aflopende kaartsaldi, vaste lasten en je herinneringen in één agenda. Je bladert per maand en jaar (« ‹ › »), filtert op type en tikt op een dag om alleen te zien wat er op staat. Alleen maaltijden en herinneringen worden opgeslagen; de rest wordt ter plekke berekend uit de gegevens die je al hebt, dus het neemt geen ruimte in. _(in de app staat hier een schema voor)_
-
-**Hoe exporteer ik de agenda naar de agenda van mijn telefoon?**
-In de Agenda, onder “Exporteren en Synchroniseren met Agenda’s”: kies de typen en download één .ics of één per type, en open die met Google, Outlook of Apple Agenda. Met een huishoudmap kun je de agenda’s publiceren en vanzelf laten bijwerken. De bestanden zijn niet versleuteld, dus ze gaan met algemene titels de deur uit tenzij je de details aanzet.
-
-**Kan een gezinsherinnering bij de meldingen op Start verschijnen?**
-Ja. Tik in Plannen → Agenda op Herinnering (een doktersafspraak, een boodschappendag, een aanbieding…), kies de datum, eventueel tijd en herhaling, en bij «Melding op Start» hoeveel dagen vooraf die moet verschijnen (op de dag zelf, 1, 2, 3, 7, 14 of 30 dagen). Vanaf dan tot de dag zelf staat ze bij de meldingen op Start, met ✕ om ze even te verbergen; iedereen kan de meldingen van Herinneringen uitzetten in de eigen meldingsinstellingen. Herinneringen synchroniseren met het huishouden zoals andere invoer, en met meldingen aan waarschuwt de telefoon je op de gekozen dag.
-
-## Verwijderen en Resetten
-
-**Kan ik maar een deel van de gegevens verwijderen?**
-Ja. Bij Instellingen → Resetten en Gegevens Verwijderen kies je de sectie (bijvoorbeeld alleen de Voorraadkast, alleen Dieetplannen, alleen Uitgaven). Elke sectie is onafhankelijk en toont wat ophoudt te bestaan en waar nog kopieën kunnen bestaan.
-
-**Wat is het verschil tussen lokaal verwijderen en het huishouden verwijderen?**
-Lokaal raakt alleen deze telefoon (handig als een update misgaat). Huishoudgegevens worden voor alle leden verwijderd, binnen wat elke rol toestaat. Alleen de beheerder kan het hele huishouden verwijderen. _(in de app staat hier een schema voor)_
-
-**Wat is geforceerd verwijderen?**
-Voor noodgevallen (verloren telefoon, iemand die het huishouden heeft verlaten). De beheerder markeert de bestemming en wanneer elke telefoon synchroniseert, verwijdert hij alles zelf zonder te vragen. Telefoons die uit staan verwijderen pas als ze weer online komen; geëxporteerde back-ups worden niet verwijderd.
-
-**Wie kan wat verwijderen?**
-Uiterlijk, vergrendeling en AI: iedereen, alleen op de eigen telefoon. Secties van het huishouden: manager en beheerder. Mensen, het verwijderen van lokale gegevens en het verwijderen van het huishouden: alleen de beheerder. De app verbergt wat je rol niet toestaat en weigert het sowieso.
-
-## Tags
-
-**Hoe hernoem of verwijder ik een tag?**
-Via Instellingen → Tags (manager en beheerder). Hernoemen wijzigt hem in alle boekingen en bij alle leden. Verwijderen haalt de tag uit alle boekingen; interne codes worden nooit hergebruikt.
-
-## Gedeelde Lijsten
-
-**Wat gebeurt er als het andere huishouden de lijst verwijdert?**
-Verwijdert het huishouden dat de lijst heeft gemaakt alles, dan wordt het andere huishouden bij de volgende synchronisatie gewaarschuwd: bij normaal verwijderen blijft de lijst alleen bij hen; bij geforceerd verwijderen wordt hij weggehaald. De gedeelde map moet bereikbaar zijn.
-
 ## Beveiliging
+
+**Waar kan ik nog meer QR-codes gebruiken?**
+Authenticator: bij Instellingen › Beveiliging, Authenticator Gebruiken › Tonen als QR, en je authenticator-app voegt het account toe door hem te scannen. Gedeelde lijst met een ander huishouden: de uitnodiging en elke update hebben Tonen als QR, en de andere telefoon gebruikt QR Lezen in plaats van kopiëren en plakken. Een welkomstcode van een uitnodiging op afstand kan ook als QR worden getoond en met de camera gelezen.
 
 **Hoe ontgrendel ik de app? En wat als ik een back-up herstel?**
 Biometrie of pincode, alleen op deze telefoon. Wanneer je een back-up of pakket herstelt, wordt de vergrendeling gereset, zodat niemand buiten de eigen app komt te staan. De authenticator-pincode (beheerder) is iets anders: die bevestigt gevoelige acties.
@@ -323,6 +287,54 @@ Ja. Via Instellingen → Synchronisatie → “Eigendom van het Huishouden” �
 
 **Moet ik een slot of een code gebruiken?**
 Nee. De appvergrendeling (biometrie of pincode) en de code voor beheeracties zijn voor iedereen optioneel, ook voor de beheerder. Zonder die twee waarschuwt de app je voor de risico’s (iedereen die de ontgrendelde telefoon pakt ziet en wijzigt alles) en laat ze je op eigen risico doorgaan. Je kunt het een of het ander op elk moment aanzetten in Instellingen.
+
+## Instellingen
+
+**Waar vind ik welke instelling?**
+De instellingen zijn gegroepeerd naar wat u wilt doen, en de knoppen bovenaan springen naar elke groep. Huishouden en Personen: naam van het huishouden, personen, leden, uitnodigingen, eigendom van het huishouden, voertuigen en delen. Uiterlijk en Meldingen: taal, thema, tekstgrootte en meldingen met de app gesloten. Categorieën en Regels: categorieën, labels, tiende, IRS, spaardoelen en automatiseringen. Slimme Functies: AI, bonnen en foto’s. Beveiliging en Toegang: appvergrendeling, bevestiging van beheerdersacties en wie de financiën ziet. Synchronisatie en Apparaten: bestemmingen, nu synchroniseren, offlinemodus en gegevensuitwisseling via bestand. Deze Telefoon en Herstel: een huishouden maken of toetreden, herstelkluis en verloren telefoon. Gegevens en Back-ups: status van de kopieën, herstel, export en back-up per onderdeel. Geavanceerd: updates, geschiedenis en gegevens verwijderen.
+
+## Uitgave
+
+**Hoe leg ik een fooi vast?**
+Tik bij een uitgave voor restaurant, kapper of barbier, wellness, garage of taxi op Fooi en voer het gegeven bedrag in (al inbegrepen in het totaal betaalde). Dat bedrag telt mee onder Vrijgevigheid en de rest blijft in de categorie van de uitgave.
+
+## Plannen
+
+**Waar dient de Agenda voor?**
+De Agenda is de maaltijdkalender van het huishouden: ze toont, dag voor dag en maaltijd voor maaltijd (ontbijt, lunch, tussendoortje, diner), wat er gekookt gaat worden, van 7 dagen terug tot 21 vooruit. Ze wordt gevoed door maaltijdplannen, dieetplannen en recepten die je handmatig in de Voorraadkast plant. Wanneer je plant, komen ontbrekende ingrediënten op de boodschappenlijst; “Gekookt” boekt af van de voorraad.
+
+**Hoe werkt de Algemene Agenda?**
+Toont maaltijden, contracten, garanties, voertuigen, leningen, aflopende kaartsaldi, vaste lasten en je herinneringen in één agenda. Je bladert per maand en jaar (« ‹ › »), filtert op type en tikt op een dag om alleen te zien wat er op staat. Alleen maaltijden en herinneringen worden opgeslagen; de rest wordt ter plekke berekend uit de gegevens die je al hebt, dus het neemt geen ruimte in. _(in de app staat hier een schema voor)_
+
+**Hoe exporteer ik de agenda naar de agenda van mijn telefoon?**
+In de Agenda, onder “Exporteren en Synchroniseren met Agenda’s”: kies de typen en download één .ics of één per type, en open die met Google, Outlook of Apple Agenda. Met een huishoudmap kun je de agenda’s publiceren en vanzelf laten bijwerken. De bestanden zijn niet versleuteld, dus ze gaan met algemene titels de deur uit tenzij je de details aanzet.
+
+**Kan een gezinsherinnering bij de meldingen op Start verschijnen?**
+Ja. Tik in Plannen → Agenda op Herinnering (een doktersafspraak, een boodschappendag, een aanbieding…), kies de datum, eventueel tijd en herhaling, en bij «Melding op Start» hoeveel dagen vooraf die moet verschijnen (op de dag zelf, 1, 2, 3, 7, 14 of 30 dagen). Vanaf dan tot de dag zelf staat ze bij de meldingen op Start, met ✕ om ze even te verbergen; iedereen kan de meldingen van Herinneringen uitzetten in de eigen meldingsinstellingen. Herinneringen synchroniseren met het huishouden zoals andere invoer, en met meldingen aan waarschuwt de telefoon je op de gekozen dag.
+
+## Verwijderen en Resetten
+
+**Kan ik maar een deel van de gegevens verwijderen?**
+Ja. Bij Instellingen → Resetten en Gegevens Verwijderen kies je de sectie (bijvoorbeeld alleen de Voorraadkast, alleen Dieetplannen, alleen Uitgaven). Elke sectie is onafhankelijk en toont wat ophoudt te bestaan en waar nog kopieën kunnen bestaan.
+
+**Wat is het verschil tussen lokaal verwijderen en het huishouden verwijderen?**
+Lokaal raakt alleen deze telefoon (handig als een update misgaat). Huishoudgegevens worden voor alle leden verwijderd, binnen wat elke rol toestaat. Alleen de beheerder kan het hele huishouden verwijderen. _(in de app staat hier een schema voor)_
+
+**Wat is geforceerd verwijderen?**
+Voor noodgevallen (verloren telefoon, iemand die het huishouden heeft verlaten). De beheerder markeert de bestemming en wanneer elke telefoon synchroniseert, verwijdert hij alles zelf zonder te vragen. Telefoons die uit staan verwijderen pas als ze weer online komen; geëxporteerde back-ups worden niet verwijderd.
+
+**Wie kan wat verwijderen?**
+Uiterlijk, vergrendeling en AI: iedereen, alleen op de eigen telefoon. Secties van het huishouden: manager en beheerder. Mensen, het verwijderen van lokale gegevens en het verwijderen van het huishouden: alleen de beheerder. De app verbergt wat je rol niet toestaat en weigert het sowieso.
+
+## Tags
+
+**Hoe hernoem of verwijder ik een tag?**
+Via Instellingen → Tags (manager en beheerder). Hernoemen wijzigt hem in alle boekingen en bij alle leden. Verwijderen haalt de tag uit alle boekingen; interne codes worden nooit hergebruikt.
+
+## Gedeelde Lijsten
+
+**Wat gebeurt er als het andere huishouden de lijst verwijdert?**
+Verwijdert het huishouden dat de lijst heeft gemaakt alles, dan wordt het andere huishouden bij de volgende synchronisatie gewaarschuwd: bij normaal verwijderen blijft de lijst alleen bij hen; bij geforceerd verwijderen wordt hij weggehaald. De gedeelde map moet bereikbaar zijn.
 
 ## Diagnostiek
 

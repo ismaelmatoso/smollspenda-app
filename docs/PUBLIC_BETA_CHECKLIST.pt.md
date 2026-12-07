@@ -117,10 +117,10 @@ _Feito: 2026-12-06_
 
 ### ⬜ P16 · 👤 Apagar as etiquetas e ramos antigos fora do main no repositório privado (A: antes de a fase acabar)
 
-1. As etiquetas v0.38 a v0.47.0 ainda apontam para o histórico antigo (13 commits com linhas de assistente, 3 com o e-mail pessoal); a v0.67.0 e a v0.67.1 apontam para um commit refeito (linhas de assistente). Os ramos wip/cash-places e wip/ux-simplification já estão integrados. O ramo wip/cdn-pins (esta versão) também fica para apagar depois de integrado.
+1. As etiquetas v0.38 a v0.47.0 ainda apontam para o histórico antigo (13 commits com linhas de assistente, 3 com o e-mail pessoal); a v0.67.0 e a v0.67.1 apontam para um commit refeito (linhas de assistente). Os ramos wip/cash-places e wip/ux-simplification já estão integrados. Os ramos wip/cdn-pins e wip/qr-join (v0.76 e v0.77) também ficam para apagar depois de integrado.
 2. Apagar remove essas etiquetas e os três ramos; o main, o repositório público e as releases dele não mudam. Não se pode desfazer.
 3. Tentado a 7 dez 2026: o git push e a API do GitHub recusaram o apagar a partir da sessão de desenvolvimento, por isso tem de ser corrido na tua conta.
-4. No terminal do teu Codespace do `smollspenda` (ou noutro clone com sessão iniciada como tu), corre: `git push origin --delete v0.38 v0.39 v0.40 v0.40.1 v0.40.2 v0.40.3 v0.41.0 v0.42.0 v0.43.0 v0.44.0 v0.45.0 v0.46.0 v0.46.1 v0.47.0 v0.67.0 v0.67.1 wip/cash-places wip/ux-simplification wip/cdn-pins`
+4. No terminal do teu Codespace do `smollspenda` (ou noutro clone com sessão iniciada como tu), corre: `git push origin --delete v0.38 v0.39 v0.40 v0.40.1 v0.40.2 v0.40.3 v0.41.0 v0.42.0 v0.43.0 v0.44.0 v0.45.0 v0.46.0 v0.46.1 v0.47.0 v0.67.0 v0.67.1 wip/cash-places wip/ux-simplification wip/cdn-pins wip/qr-join`
 5. Confirma com `git ls-remote --heads --tags origin`: só deve ficar `refs/heads/main` e as etiquetas recentes (v0.51.0 em diante). Depois marca este ponto.
 
 ### ⬜ D07 · 🤝 A sincronização com o Nextcloud no telemóvel falha com "Failed to fetch" apesar de o teste de ligação ter passado (a v0.52.0 já indica o servidor; descobrir a causa real) (A: antes de a fase acabar)
@@ -147,7 +147,8 @@ Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-ver
 4. Dois telemóveis: convite, código de segurança, código de boas-vindas; depois «Este Telemóvel Substitui o Meu Telemóvel Perdido».
 5. Modo sem ligação: nada sai do telemóvel.
 6. Tablet: o ecrã usa uma coluna centrada e mosaicos em várias colunas.
-7. Se algo falhar: **Configurações → Dados → exportar o registo de erros** e envia-mo.
+7. QR (dois telemóveis lado a lado): no novo Definições › Sincronização › Entrar numa Casa por QR › Mostrar o Meu Código; no teu Convidar › Adicionar por QR, aprova e deixa o novo ler as boas-vindas. Permite a câmara quando o Android pedir. Depois experimenta Importar › Mostrar QR para o Leitor com o Leitor de Talões.
+8. Se algo falhar: **Configurações → Dados → exportar o registo de erros** e envia-mo.
 
 ### ⬜ V11 · 👤 Ensaio de recuperação (A: antes de a fase acabar)
 

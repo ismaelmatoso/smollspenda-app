@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.76.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.77.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="piattaforme" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -68,7 +68,7 @@ Ogni famiglia è proprietaria dei suoi dati: restano sul telefono, cifrati, e va
 | 🛒 **Liste e dispensa** | Liste condivise, scadenze, minimi, prezzi e articoli essenziali. |
 | 💶 **Spese ed entrate** | Categorie, carte, estratti conto, scontrini (foto, PDF o testo), debiti, piani e agenda. I promemoria di famiglia (visite, giorni di spesa, offerte) possono comparire negli avvisi della Home con giorni di anticipo. Gli scontrini si possono leggere anche con il tuo abbonamento Claude nel Lettore di Scontrini (claude.ai) e importare già divisi per categoria. |
 | 💡 **Risparmi che si spiegano da soli** | Regole integrate, senza IA: aumenti insoliti, abbonamenti, prezzi da confrontare, proteine più economiche, obiettivi. L’IA è facoltativa e vede solo ciò che consenti. |
-| 👨‍👩‍👧 **Famiglia con ruoli** | Ognuno vede ciò che è suo e ciò che appartiene a chi sta sotto (piramide); gli junior vedono solo le liste. Inviti validi 48 h, per una persona, confermati con un codice di sicurezza letto ad alta voce; un telefono perso viene sostituito e tagliato fuori. |
+| 👨‍👩‍👧 **Famiglia con ruoli** | Ognuno vede ciò che è suo e ciò che appartiene a chi sta sotto (piramide); gli junior vedono solo le liste. Inviti validi 48 h, per una persona, confermati con un codice di sicurezza letto ad alta voce; un telefono perso viene sostituito e tagliato fuori. Uno accanto all’altro, due codici QR aggiungono una persona o un altro tuo dispositivo (anche la versione online), destinazioni di sincronizzazione comprese. |
 | 🔐 **Privacy vera** | Cifratura end-to-end, catena di membri firmata, recupero senza server. |
 | 🛟 **Mai in silenzio** | Gli errori ti avvisano e restano nel registro; un valore che bloccherebbe l’app torna all’ultimo valore valido. |
 | 🌍 **La tua lingua, la tua valuta** | Portoghese, inglese, spagnolo, francese, tedesco, italiano, ucraino, russo e olandese; 20 regioni (ricette, negozi, scontrini) e 14 valute (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). La lingua del sistema viene rilevata al primo avvio e puoi cambiare entrambe in qualsiasi momento nelle Impostazioni. |

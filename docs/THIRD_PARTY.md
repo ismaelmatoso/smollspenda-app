@@ -31,3 +31,10 @@ SOFTWARE.
 ```
 
 The paths are used unchanged; colour, depth, glow and the Kawaii bubble are applied by the app's CSS. The button icons (`src/modules/ui-icons.js`) are the app's own drawings.
+
+## QR libraries (shipped inside the app, `www/vendor`)
+
+Used to show and read QR codes (joining a household in person, the Receipt Reader, authenticator, shared lists). Taken unchanged from npm; `tools/build.py` refuses to build if a byte differs (SHA-256 in `VENDOR`). The Receipt Reader page loads the same files from jsDelivr with a pinned `integrity` hash.
+
+- **jsQR 1.4.0** by Cosmo Wolfe — QR decoder, Apache License 2.0. Full text: [`www/vendor/jsQR.LICENSE.txt`](../www/vendor/jsQR.LICENSE.txt).
+- **qrcode-generator 1.4.4** by Kazuhiko Arase — QR encoder, MIT License (notice kept at the top of `www/vendor/qrcode.js`): Copyright (c) 2009 Kazuhiko Arase. "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.

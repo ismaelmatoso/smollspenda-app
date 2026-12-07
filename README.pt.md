@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <b>Português</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.76.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.77.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -68,7 +68,7 @@ Cada família é dona dos seus dados: ficam no telemóvel, cifrados, e só vão 
 | 🛒 **Listas e dispensa** | Listas partilhadas, validades, mínimos, preços e artigos essenciais. |
 | 💶 **Gastos e receitas** | Rubricas, cartões, extratos, recibos (foto, PDF ou texto), dívidas, planos e agenda. Lembretes da família (consultas, dias de compras, promoções) podem aparecer nos alertas do Início com dias de antecedência. Os talões também podem ser lidos com a tua subscrição Claude no Leitor de Talões (claude.ai) e importados já divididos por rubricas. |
 | 💡 **Poupança que se explica** | Regras embutidas, sem IA: subidas fora do normal, subscrições, preços a comparar, proteína mais barata, objetivos. A IA é opcional e só vê o que lhe permitires. |
-| 👨‍👩‍👧 **Família com papéis** | Cada um vê o que é seu e de quem está abaixo (pirâmide); júniores só veem listas. Convites válidos 48 h, para uma pessoa, confirmados com um código de segurança lido em voz alta; um telemóvel perdido é substituído e cortado. |
+| 👨‍👩‍👧 **Família com papéis** | Cada um vê o que é seu e de quem está abaixo (pirâmide); júniores só veem listas. Convites válidos 48 h, para uma pessoa, confirmados com um código de segurança lido em voz alta; um telemóvel perdido é substituído e cortado. Lado a lado, dois códigos QR juntam uma pessoa ou outro aparelho teu (também a versão online), com os locais de sincronização incluídos. |
 | 🔐 **Privacidade a sério** | Cifra de ponta a ponta, corrente de membros assinada, recuperação sem servidor. |
 | 🛟 **Nunca em silêncio** | Erros avisam e ficam no registo; um valor que partia a app volta ao último valor bom. |
 | 🌍 **A tua língua, a tua moeda** | Português, inglês, espanhol, francês, alemão, italiano, ucraniano, russo e neerlandês; 20 regiões (receitas, lojas, talões) e 14 moedas (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). A língua do sistema é detetada no primeiro arranque e podes mudar as duas quando quiseres, nas Configurações. |

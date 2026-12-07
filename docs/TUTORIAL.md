@@ -29,6 +29,9 @@ Use Read Receipt with a photo or PDF, or paste the text. Confirm categories and 
 **Why did a receipt fail?**
 Try a PDF instead of a photo, or paste the text. If the sum of the lines does not match the total, correct it in the Lab and tap Save Corrections.
 
+**Can the Receipt Reader and the app use QR codes?**
+Yes, both ways. In Import: Show QR for the Reader puts the one-time key and your categories in one code; in the Reader, «Ler QR da App» opens a screenshot or a photo of it (nothing to type). Back, with the Reader on a computer: «Mostrar QR Para a App» shows the encrypted receipts in codes that change by themselves; in the app, Read the Reader's QR with the camera. Files and copy-paste still work; the warnings about entries already in Movements need the context file.
+
 **How does the app suggest the category of each item?**
 First from what it already knows from the pantry and from what you corrected. If it doesn't know the item, it uses common words (rice, pork, banana, detergent…). Whatever stays doubtful goes in split as a suggestion: confirm and correct, and the app learns.
 
@@ -208,6 +211,12 @@ Choose pCloud in a position, the region (Europe or US, your account’s), the fo
 **How do I use my VPS or server as a destination?**
 Choose VPS / Own Server (WebDAV with HTTPS: Caddy, nginx, Apache, rclone serve webdav) or S3-Compatible (MinIO). Enter address, folder, user and password (or key), save and test. SFTP/SSH is not supported: apps can’t use it without an intermediate server.
 
+**How do I add a device or a person with a QR code?**
+With both devices side by side. On the new one (phone, tablet or the online version): Settings › Sync › Join a Household by QR › Show My Code. On the administrator's or manager's phone: Settings › Sync › Invite › Add by QR, point the camera, choose the role and approve; then the new device reads the welcome code that appears (it may change by itself in several parts). The new device gets the household key, the member list and the household's sync destinations (WebDAV/Nextcloud and S3), and sync starts by itself. Two codes are needed because a single code carrying the household key would let anyone who photographed it read your data; the welcome code only opens on the device that showed its code. For someone far away, use the invitation by code and password.
+
+**What does “Another Device of Mine” do?**
+It adds a tablet, a second phone or the online version as you: what it records counts as yours, with your role (an administrator who is not the owner gives it manager; a manager gives it member). Your Google Drive, OneDrive or Dropbox sign-in does not travel; the app reminds you to sign in on the new device if you use them.
+
 **Can I save or restore only part of my data?**
 Yes. In Settings › Data, “Backup by Section” exports the sections you choose (lists, pantry, expenses, accounts, plans, meals, agenda, vehicles, people…) into one file, or one file per section. To restore, pick any backup or section file: administrators can restore Everything or tick only the sections they need; managers restore household sections; members with the Lists role cannot restore. If the file has several members you can bring back only the entries of the ones you tick (nothing is deleted). Roles, permissions, share links and approvals are never restored from a file. A file from another household, or a restore into a synced household, needs your confirmation, and you can open it as a separate household instead. A safety copy is kept before every restore.
 
@@ -220,55 +229,10 @@ In Settings → Data → Offline Mode, turn the mode on (until you turn it off, 
 **How do I merge data from several phones without internet?**
 In Offline Mode → Data Exchange by File: each person taps “Create Exchange File”, passes the file to the others (cable, card, message) and everyone taps “Merge Now”. Everything is encrypted and permissions still apply.
 
-## Settings
-
-**Where is each setting?**
-Settings are grouped by what you want to do, and the buttons at the top jump to each group. Household and People: household name, people, members, invitations, household ownership, vehicles and sharing. Look and Alerts: language, theme, text size and alerts with the app closed. Categories and Rules: categories, tags, tithe, IRS, savings and automations. Smart Features: AI, receipts and photos. Security and Access: app lock, confirmation of admin actions and who sees the finances. Sync and Devices: destinations, sync now, offline mode and data exchange by file. This Phone and Recovery: create or join a household, recovery vault and lost phone. Data and Backups: copy status, restore, export and backup by section. Advanced: updates, history and deleting data.
-
-## Expense
-
-**How do I record a tip?**
-On a restaurant, hairdresser or barber, wellness, garage or taxi expense, tap Tip and enter the amount you gave (already included in the total paid). That amount counts under Generosity and the rest stays in the expense’s category.
-
-## Plans
-
-**What is the Agenda for?**
-The Agenda is the household meal calendar: it shows, day by day and meal by meal (breakfast, lunch, snack, dinner), what is planned to cook, from 7 days back to 21 ahead. It is fed by meal plans, diet plans and recipes scheduled by hand in the Pantry. When you schedule, missing ingredients go to the Shopping list; “Cooked” deducts from the pantry.
-
-**How does the General Agenda work?**
-Shows meals, contracts, warranties, vehicles, loans, expiring card balances, fixed bills and your reminders in a single calendar. You browse by month and year (« ‹ › »), filter by type and tap a day to see only what’s there. Only meals and reminders are stored; the rest is calculated on the spot from the data you already have, so it takes no space. _(the app has a diagram for this)_
-
-**How do I export the agenda to my phone’s calendar?**
-In the Agenda, under “Export and Sync With Calendars”: choose the types and download a single .ics or one per type, and open it with Google, Outlook or Apple Calendar. With a household folder you can publish the calendars and let them update on their own. The files are not encrypted, so they go out with generic titles unless you turn on the details.
-
-**Can a family reminder show up in the Home alerts?**
-Yes. In Plans → Agenda, tap Reminder (a doctor's appointment, a shopping day, a sale…), choose the date, optionally the time and the repetition, and in «Alert on Home» how many days before it should appear (on the day, 1, 2, 3, 7, 14 or 30 days). From then until the day it shows in the Home alerts, with ✕ to hide it for a while; each person can turn the Reminders alerts off in their alert settings. Reminders sync with the household like the other entries, and with notifications on the phone warns you on the same day you chose.
-
-## Delete and Reset
-
-**Can I delete only part of the data?**
-Yes. In Settings → Reset and Delete Data you choose the section (for example only the Pantry, only Diet Plans, only Expenses). Each section is independent and shows what ceases to exist and where copies may still exist.
-
-**What's the difference between deleting locally and deleting the household?**
-Local only touches this phone (useful if an update goes wrong). Household data is deleted for all members, within what each role allows. Only the administrator can delete the whole household. _(the app has a diagram for this)_
-
-**What is forced deletion?**
-For emergencies (lost phone, someone who left the household). The administrator marks the destination and, when each phone syncs, it deletes everything by itself without asking. Phones that are off only delete when they come back online; exported backups are not deleted.
-
-**Who can delete what?**
-Appearance, lock and AI: everyone, only on their own phone. Household sections: manager and administrator. People, deleting local data and deleting the household: only the administrator. The app hides what your role doesn't allow and refuses it anyway.
-
-## Tags
-
-**How do I rename or delete a tag?**
-In Settings → Tags (manager and administrator). Renaming changes it in all entries and members. Deleting removes the tag from all entries; internal codes are never reused.
-
-## Shared Lists
-
-**What happens if the other household deletes the list?**
-If the household that created the list deletes everything, the other household is notified on the next sync: with normal deletion the list stays only with them; with forced deletion it is removed. The shared folder needs to be reachable.
-
 ## Security
+
+**Where else can I use QR codes?**
+Authenticator: in Settings › Security, Use Authenticator › Show as QR, and your authenticator app adds the account by scanning it. Shared list with another household: the invitation and each update have Show as QR, and the other phone uses Read QR instead of copying and pasting. A welcome code made for an invitation at a distance can also be shown as QR and read by camera.
 
 **How do I unlock the app? And what if I restore a backup?**
 Biometrics or PIN, only on this phone. When you restore a backup or pack, the lock is reset, so nobody gets locked out of their own app. The authenticator PIN (administrator) is something else: it confirms sensitive actions.
@@ -323,6 +287,54 @@ Yes. In Settings → Sync → "Household Ownership" → "Hand Over Ownership", t
 
 **Do I have to use a lock or a code?**
 No. The app lock (biometrics or PIN) and the code for admin actions are optional for everyone, administrator included. Without them the app warns you of the risks (anyone who picks up the unlocked phone sees and changes everything) and lets you carry on at your own risk. You can turn either on at any time in Settings.
+
+## Settings
+
+**Where is each setting?**
+Settings are grouped by what you want to do, and the buttons at the top jump to each group. Household and People: household name, people, members, invitations, household ownership, vehicles and sharing. Look and Alerts: language, theme, text size and alerts with the app closed. Categories and Rules: categories, tags, tithe, IRS, savings and automations. Smart Features: AI, receipts and photos. Security and Access: app lock, confirmation of admin actions and who sees the finances. Sync and Devices: destinations, sync now, offline mode and data exchange by file. This Phone and Recovery: create or join a household, recovery vault and lost phone. Data and Backups: copy status, restore, export and backup by section. Advanced: updates, history and deleting data.
+
+## Expense
+
+**How do I record a tip?**
+On a restaurant, hairdresser or barber, wellness, garage or taxi expense, tap Tip and enter the amount you gave (already included in the total paid). That amount counts under Generosity and the rest stays in the expense’s category.
+
+## Plans
+
+**What is the Agenda for?**
+The Agenda is the household meal calendar: it shows, day by day and meal by meal (breakfast, lunch, snack, dinner), what is planned to cook, from 7 days back to 21 ahead. It is fed by meal plans, diet plans and recipes scheduled by hand in the Pantry. When you schedule, missing ingredients go to the Shopping list; “Cooked” deducts from the pantry.
+
+**How does the General Agenda work?**
+Shows meals, contracts, warranties, vehicles, loans, expiring card balances, fixed bills and your reminders in a single calendar. You browse by month and year (« ‹ › »), filter by type and tap a day to see only what’s there. Only meals and reminders are stored; the rest is calculated on the spot from the data you already have, so it takes no space. _(the app has a diagram for this)_
+
+**How do I export the agenda to my phone’s calendar?**
+In the Agenda, under “Export and Sync With Calendars”: choose the types and download a single .ics or one per type, and open it with Google, Outlook or Apple Calendar. With a household folder you can publish the calendars and let them update on their own. The files are not encrypted, so they go out with generic titles unless you turn on the details.
+
+**Can a family reminder show up in the Home alerts?**
+Yes. In Plans → Agenda, tap Reminder (a doctor's appointment, a shopping day, a sale…), choose the date, optionally the time and the repetition, and in «Alert on Home» how many days before it should appear (on the day, 1, 2, 3, 7, 14 or 30 days). From then until the day it shows in the Home alerts, with ✕ to hide it for a while; each person can turn the Reminders alerts off in their alert settings. Reminders sync with the household like the other entries, and with notifications on the phone warns you on the same day you chose.
+
+## Delete and Reset
+
+**Can I delete only part of the data?**
+Yes. In Settings → Reset and Delete Data you choose the section (for example only the Pantry, only Diet Plans, only Expenses). Each section is independent and shows what ceases to exist and where copies may still exist.
+
+**What's the difference between deleting locally and deleting the household?**
+Local only touches this phone (useful if an update goes wrong). Household data is deleted for all members, within what each role allows. Only the administrator can delete the whole household. _(the app has a diagram for this)_
+
+**What is forced deletion?**
+For emergencies (lost phone, someone who left the household). The administrator marks the destination and, when each phone syncs, it deletes everything by itself without asking. Phones that are off only delete when they come back online; exported backups are not deleted.
+
+**Who can delete what?**
+Appearance, lock and AI: everyone, only on their own phone. Household sections: manager and administrator. People, deleting local data and deleting the household: only the administrator. The app hides what your role doesn't allow and refuses it anyway.
+
+## Tags
+
+**How do I rename or delete a tag?**
+In Settings → Tags (manager and administrator). Renaming changes it in all entries and members. Deleting removes the tag from all entries; internal codes are never reused.
+
+## Shared Lists
+
+**What happens if the other household deletes the list?**
+If the household that created the list deletes everything, the other household is notified on the next sync: with normal deletion the list stays only with them; with forced deletion it is removed. The shared folder needs to be reachable.
 
 ## Diagnostics
 

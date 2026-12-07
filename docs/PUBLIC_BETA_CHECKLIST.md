@@ -117,10 +117,10 @@ _Done: 2026-12-06_
 
 ### ⬜ P16 · 👤 Remove the old tags and branches outside main in the private repository (A: before the phase ends)
 
-1. The tags v0.38 to v0.47.0 still point to the old history (13 commits with assistant lines, 3 with the personal e-mail); v0.67.0 and v0.67.1 point to a commit that was redone (assistant lines). The branches wip/cash-places and wip/ux-simplification are already merged. The branch wip/cdn-pins (this release) is also left to delete once merged.
+1. The tags v0.38 to v0.47.0 still point to the old history (13 commits with assistant lines, 3 with the personal e-mail); v0.67.0 and v0.67.1 point to a commit that was redone (assistant lines). The branches wip/cash-places and wip/ux-simplification are already merged. The branches wip/cdn-pins and wip/qr-join (v0.76 and v0.77) are also left to delete once merged.
 2. Deleting them removes those tags and the three branches; main, the public repository and its releases do not change. It cannot be undone.
 3. Tried on 7 Dec 2026: both git push and the GitHub API refused the deletion from the development session, so it has to be run from your account.
-4. In the terminal of your Codespace for `smollspenda` (or any clone logged in as you), run: `git push origin --delete v0.38 v0.39 v0.40 v0.40.1 v0.40.2 v0.40.3 v0.41.0 v0.42.0 v0.43.0 v0.44.0 v0.45.0 v0.46.0 v0.46.1 v0.47.0 v0.67.0 v0.67.1 wip/cash-places wip/ux-simplification wip/cdn-pins`
+4. In the terminal of your Codespace for `smollspenda` (or any clone logged in as you), run: `git push origin --delete v0.38 v0.39 v0.40 v0.40.1 v0.40.2 v0.40.3 v0.41.0 v0.42.0 v0.43.0 v0.44.0 v0.45.0 v0.46.0 v0.46.1 v0.47.0 v0.67.0 v0.67.1 wip/cash-places wip/ux-simplification wip/cdn-pins wip/qr-join`
 5. Check with `git ls-remote --heads --tags origin`: only `refs/heads/main` and the recent tags (v0.51.0 onwards) must remain. Then tick this item.
 
 ### ⬜ D07 · 🤝 Nextcloud sync on the phone fails with "Failed to fetch" although the connection test passed (v0.52.0 now names the server; find the real cause) (A: before the phase ends)
@@ -147,7 +147,8 @@ Sources: <https://android-developers.googleblog.com/2026/03/android-developer-ve
 4. Two phones: invitation, safety code, welcome code; then «This Phone Replaces My Lost Phone».
 5. Offline mode: nothing leaves the phone.
 6. Tablet: the screen uses a centred column and tiles in several columns.
-7. If something fails: **Settings → Data → export the error log** and send it.
+7. QR (two phones side by side): on the new one Settings › Sync › Join a Household by QR › Show My Code; on yours Invite › Add by QR, approve, and let the new one read the welcome. Allow the camera when Android asks. Then try Import › Show QR for the Reader with the Receipt Reader.
+8. If something fails: **Settings → Data → export the error log** and send it.
 
 ### ⬜ V11 · 👤 Recovery drill (A: before the phase ends)
 

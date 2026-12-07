@@ -29,6 +29,9 @@ Usa Leggi Scontrino con una foto o un PDF, oppure incolla il testo. Conferma cat
 **Perché uno scontrino non è stato letto?**
 Prova un PDF invece di una foto, o incolla il testo. Se la somma delle righe non corrisponde al totale, correggila nel Laboratorio e tocca Salva Correzioni.
 
+**Il Lettore di Scontrini e l’app possono usare codici QR?**
+Sì, in entrambi i versi. In Importa: Mostra il QR per il Lettore mette la chiave monouso e le tue categorie in un solo codice; nel Lettore, «Ler QR da App» apre uno screenshot o una foto del codice (niente da scrivere). Al ritorno, con il Lettore su un computer: «Mostrar QR Para a App» mostra gli scontrini cifrati in codici che cambiano da soli; nell’app, Leggi il QR del Lettore con la fotocamera. I file e il copia-incolla funzionano ancora; gli avvisi sui movimenti già presenti richiedono il file di contesto.
+
 **Come suggerisce l’app la categoria di ogni articolo?**
 Prima da ciò che sa già dalla dispensa e da ciò che hai corretto. Se non conosce l’articolo, usa parole comuni (riso, maiale, banana, detersivo…). Ciò che resta dubbio va nella divisione come suggerimento: conferma e correggi, e l’app impara.
 
@@ -208,6 +211,12 @@ Scegli pCloud in una posizione, la regione (Europa o USA, quella del tuo account
 **Come uso il mio VPS o server come destinazione?**
 Scegli VPS / Server Proprio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatibile S3 (MinIO). Inserisci indirizzo, cartella, utente e password (o chiave), salva e prova. SFTP/SSH non è supportato: le app non possono usarlo senza un server intermedio.
 
+**Come aggiungo un dispositivo o una persona con un codice QR?**
+Con i due dispositivi uno accanto all’altro. Sul nuovo (telefono, tablet o versione online): Impostazioni › Sincronizzazione › Entra in una Casa con il QR › Mostra il Mio Codice. Sul telefono dell’amministratore o del gestore: Impostazioni › Sincronizzazione › Invita › Aggiungi con il QR, punta la fotocamera, scegli il ruolo e approva; poi il nuovo dispositivo legge il codice di benvenuto che appare (può cambiare da solo, in più parti). Il nuovo dispositivo riceve la chiave della casa, l’elenco dei membri e le destinazioni di sincronizzazione della casa (WebDAV/Nextcloud e S3), e la sincronizzazione parte da sola. Servono due codici perché uno solo, con la chiave della casa, permetterebbe a chi lo fotografasse di leggere i tuoi dati; il codice di benvenuto si apre solo sul dispositivo che ha mostrato il suo codice. Per chi è lontano, usa l’invito con codice e password.
+
+**Cosa fa «Un Altro Mio Dispositivo»?**
+Aggiunge un tablet, un secondo telefono o la versione online come se fossi tu: ciò che registra conta come tuo, con il tuo ruolo (un amministratore che non è il proprietario gli dà gestore; un gestore gli dà membro). Il tuo accesso a Google Drive, OneDrive o Dropbox non viaggia; l’app ti ricorda di accedere sul nuovo dispositivo se li usi.
+
 **Posso salvare o ripristinare solo una parte dei dati?**
 Sì. In Impostazioni › Dati, «Backup per Sezione» esporta le sezioni scelte (liste, dispensa, spese, conti, piani, pasti, agenda, veicoli, persone…) in un solo file, o un file per sezione. Per ripristinare scegli un qualsiasi file di backup o di sezione: l’amministratore può ripristinare Tutto o spuntare solo le sezioni che servono; il gestore ripristina le sezioni della casa; chi ha il ruolo Liste non può ripristinare. Se il file contiene più membri, puoi recuperare solo i movimenti di quelli che spunti (nulla viene eliminato). Ruoli, permessi, link di condivisione e approvazioni non vengono mai ripristinati da un file. Un file di un’altra casa, o un ripristino in una casa sincronizzata, chiede la tua conferma e puoi aprirlo come casa separata. Prima di ogni ripristino viene conservata una copia di sicurezza.
 
@@ -220,55 +229,10 @@ In Impostazioni → Dati → Modalità Offline, attiva la modalità (finché non
 **Come unisco i dati di più telefoni senza internet?**
 In Modalità Offline → Scambio Dati tramite File: ognuno tocca “Crea File di Scambio”, passa il file agli altri (cavo, scheda, messaggio) e tutti toccano “Unisci Ora”. Tutto è cifrato e i permessi continuano a valere.
 
-## Impostazioni
-
-**Dove si trova ogni impostazione?**
-Le impostazioni sono raggruppate per ciò che vuole fare, e i pulsanti in alto saltano a ogni gruppo. Casa e Persone: nome della casa, persone, membri, inviti, proprietà della casa, veicoli e condivisioni. Aspetto e Avvisi: lingua, tema, dimensione del testo e avvisi con l’app chiusa. Categorie e Regole: categorie, etichette, decima, IRS, risparmi e automatismi. Funzioni Intelligenti: IA, ricevute e foto. Sicurezza e Accesso: blocco dell’app, conferma delle azioni di amministratore e chi vede le finanze. Sincronizzazione e Dispositivi: destinazioni, sincronizza ora, modalità offline e scambio di dati tramite file. Questo Telefono e Recupero: creare o unirsi a una casa, cassaforte di recupero e telefono perso. Dati e Copie: stato delle copie, ripristino, esportazione e copia per sezione. Avanzate: aggiornamenti, cronologia e cancellazione dei dati.
-
-## Spesa
-
-**Come registro una mancia?**
-In una spesa di ristorante, parrucchiere o barbiere, benessere, officina o taxi, tocchi Mancia e inserisca l’importo dato (già incluso nel totale pagato). Quell’importo conta in Generosità e il resto resta nella categoria della spesa.
-
-## Piani
-
-**A cosa serve l’Agenda?**
-L’Agenda è il calendario dei pasti della casa: mostra, giorno per giorno e pasto per pasto (colazione, pranzo, merenda, cena), cosa è previsto cucinare, da 7 giorni prima a 21 dopo. È alimentata da piani pasto, piani alimentari e ricette programmate a mano nella Dispensa. Quando programmi, gli ingredienti mancanti vanno nella lista della spesa; “Cucinato” scala dalla dispensa.
-
-**Come funziona l’Agenda Generale?**
-Mostra pasti, contratti, garanzie, veicoli, prestiti, saldi delle carte in scadenza, spese fisse e i tuoi promemoria in un unico calendario. Si sfoglia per mese e anno (« ‹ › »), si filtra per tipo e si tocca un giorno per vedere solo ciò che c’è. Si salvano solo pasti e promemoria; il resto viene calcolato al momento dai dati che hai già, quindi non occupa spazio. _(nell’app c’è uno schema)_
-
-**Come esporto l’agenda nel calendario del telefono?**
-Nell’Agenda, in “Esporta e Sincronizza con i Calendari”: scegli i tipi e scarica un unico .ics o uno per tipo, poi aprilo con Google, Outlook o Calendario Apple. Con una cartella di casa puoi pubblicare i calendari e farli aggiornare da soli. I file non sono cifrati, quindi escono con titoli generici a meno che tu non attivi i dettagli.
-
-**Un promemoria di famiglia può comparire negli avvisi della Home?**
-Sì. In Piani → Agenda, tocca Promemoria (una visita medica, un giorno di spesa, un'offerta…), scegli la data, facoltativamente l'ora e la ripetizione, e in «Avviso nella Home» con quanti giorni di anticipo deve comparire (il giorno stesso, 1, 2, 3, 7, 14 o 30 giorni). Da quel momento fino al giorno compare negli avvisi della Home, con ✕ per nasconderlo per un po'; ogni persona può disattivare gli avvisi dei Promemoria nelle proprie impostazioni degli avvisi. I promemoria si sincronizzano con la casa come le altre voci e, con le notifiche attive, il telefono ti avvisa nel giorno scelto.
-
-## Elimina e Reimposta
-
-**Posso eliminare solo una parte dei dati?**
-Sì. In Impostazioni → Reimposta ed Elimina i Dati scegli la sezione (per esempio solo la Dispensa, solo i Piani Alimentari, solo Spese). Ogni sezione è indipendente e mostra cosa cessa di esistere e dove possono ancora esistere copie.
-
-**Qual è la differenza tra eliminare in locale ed eliminare la casa?**
-Locale tocca solo questo telefono (utile se un aggiornamento va storto). I dati della casa vengono eliminati per tutti i membri, entro ciò che ogni ruolo consente. Solo l’amministratore può eliminare l’intera casa. _(nell’app c’è uno schema)_
-
-**Cos’è l’eliminazione forzata?**
-Per le emergenze (telefono perso, qualcuno che ha lasciato la casa). L’amministratore segna la destinazione e, quando ogni telefono si sincronizza, elimina tutto da solo senza chiedere. I telefoni spenti eliminano solo quando tornano online; i backup esportati non vengono eliminati.
-
-**Chi può eliminare cosa?**
-Aspetto, blocco e IA: tutti, solo sul proprio telefono. Sezioni della casa: gestore e amministratore. Persone, eliminazione dei dati locali ed eliminazione della casa: solo l’amministratore. L’app nasconde ciò che il tuo ruolo non consente e lo rifiuta comunque.
-
-## Tag
-
-**Come rinomino o elimino un tag?**
-In Impostazioni → Tag (gestore e amministratore). Rinominare lo cambia in tutte le voci e per tutti i membri. Eliminare rimuove il tag da tutte le voci; i codici interni non vengono mai riutilizzati.
-
-## Liste Condivise
-
-**Cosa succede se l’altra casa elimina la lista?**
-Se la casa che ha creato la lista elimina tutto, l’altra casa viene avvisata alla sincronizzazione successiva: con l’eliminazione normale la lista resta solo da loro; con quella forzata viene rimossa. La cartella condivisa deve essere raggiungibile.
-
 ## Sicurezza
+
+**Dove altro posso usare i codici QR?**
+Autenticatore: in Impostazioni › Sicurezza, Usa Autenticatore › Mostra come QR, e la tua app di autenticazione aggiunge l’account scansionandolo. Lista condivisa con un’altra casa: l’invito e ogni aggiornamento hanno Mostra come QR, e l’altro telefono usa Leggi QR invece di copiare e incollare. Anche un codice di benvenuto di un invito a distanza si può mostrare come QR e leggere con la fotocamera.
 
 **Come sblocco l’app? E se ripristino un backup?**
 Biometria o PIN, solo su questo telefono. Quando ripristini un backup o un pacchetto, il blocco viene reimpostato, così nessuno resta chiuso fuori dalla propria app. Il PIN dell’autenticatore (amministratore) è un’altra cosa: conferma le azioni sensibili.
@@ -323,6 +287,54 @@ Sì. In Impostazioni → Sincronizzazione → “Proprietà della Casa” → �
 
 **Devo usare un blocco o un codice?**
 No. Il blocco dell’app (biometria o PIN) e il codice per le azioni di amministrazione sono facoltativi per tutti, amministratore compreso. Senza di essi l’app ti avvisa dei rischi (chiunque prenda il telefono sbloccato vede e modifica tutto) e ti lascia proseguire a tuo rischio. Puoi attivare l’uno o l’altro in qualsiasi momento in Impostazioni.
+
+## Impostazioni
+
+**Dove si trova ogni impostazione?**
+Le impostazioni sono raggruppate per ciò che vuole fare, e i pulsanti in alto saltano a ogni gruppo. Casa e Persone: nome della casa, persone, membri, inviti, proprietà della casa, veicoli e condivisioni. Aspetto e Avvisi: lingua, tema, dimensione del testo e avvisi con l’app chiusa. Categorie e Regole: categorie, etichette, decima, IRS, risparmi e automatismi. Funzioni Intelligenti: IA, ricevute e foto. Sicurezza e Accesso: blocco dell’app, conferma delle azioni di amministratore e chi vede le finanze. Sincronizzazione e Dispositivi: destinazioni, sincronizza ora, modalità offline e scambio di dati tramite file. Questo Telefono e Recupero: creare o unirsi a una casa, cassaforte di recupero e telefono perso. Dati e Copie: stato delle copie, ripristino, esportazione e copia per sezione. Avanzate: aggiornamenti, cronologia e cancellazione dei dati.
+
+## Spesa
+
+**Come registro una mancia?**
+In una spesa di ristorante, parrucchiere o barbiere, benessere, officina o taxi, tocchi Mancia e inserisca l’importo dato (già incluso nel totale pagato). Quell’importo conta in Generosità e il resto resta nella categoria della spesa.
+
+## Piani
+
+**A cosa serve l’Agenda?**
+L’Agenda è il calendario dei pasti della casa: mostra, giorno per giorno e pasto per pasto (colazione, pranzo, merenda, cena), cosa è previsto cucinare, da 7 giorni prima a 21 dopo. È alimentata da piani pasto, piani alimentari e ricette programmate a mano nella Dispensa. Quando programmi, gli ingredienti mancanti vanno nella lista della spesa; “Cucinato” scala dalla dispensa.
+
+**Come funziona l’Agenda Generale?**
+Mostra pasti, contratti, garanzie, veicoli, prestiti, saldi delle carte in scadenza, spese fisse e i tuoi promemoria in un unico calendario. Si sfoglia per mese e anno (« ‹ › »), si filtra per tipo e si tocca un giorno per vedere solo ciò che c’è. Si salvano solo pasti e promemoria; il resto viene calcolato al momento dai dati che hai già, quindi non occupa spazio. _(nell’app c’è uno schema)_
+
+**Come esporto l’agenda nel calendario del telefono?**
+Nell’Agenda, in “Esporta e Sincronizza con i Calendari”: scegli i tipi e scarica un unico .ics o uno per tipo, poi aprilo con Google, Outlook o Calendario Apple. Con una cartella di casa puoi pubblicare i calendari e farli aggiornare da soli. I file non sono cifrati, quindi escono con titoli generici a meno che tu non attivi i dettagli.
+
+**Un promemoria di famiglia può comparire negli avvisi della Home?**
+Sì. In Piani → Agenda, tocca Promemoria (una visita medica, un giorno di spesa, un'offerta…), scegli la data, facoltativamente l'ora e la ripetizione, e in «Avviso nella Home» con quanti giorni di anticipo deve comparire (il giorno stesso, 1, 2, 3, 7, 14 o 30 giorni). Da quel momento fino al giorno compare negli avvisi della Home, con ✕ per nasconderlo per un po'; ogni persona può disattivare gli avvisi dei Promemoria nelle proprie impostazioni degli avvisi. I promemoria si sincronizzano con la casa come le altre voci e, con le notifiche attive, il telefono ti avvisa nel giorno scelto.
+
+## Elimina e Reimposta
+
+**Posso eliminare solo una parte dei dati?**
+Sì. In Impostazioni → Reimposta ed Elimina i Dati scegli la sezione (per esempio solo la Dispensa, solo i Piani Alimentari, solo Spese). Ogni sezione è indipendente e mostra cosa cessa di esistere e dove possono ancora esistere copie.
+
+**Qual è la differenza tra eliminare in locale ed eliminare la casa?**
+Locale tocca solo questo telefono (utile se un aggiornamento va storto). I dati della casa vengono eliminati per tutti i membri, entro ciò che ogni ruolo consente. Solo l’amministratore può eliminare l’intera casa. _(nell’app c’è uno schema)_
+
+**Cos’è l’eliminazione forzata?**
+Per le emergenze (telefono perso, qualcuno che ha lasciato la casa). L’amministratore segna la destinazione e, quando ogni telefono si sincronizza, elimina tutto da solo senza chiedere. I telefoni spenti eliminano solo quando tornano online; i backup esportati non vengono eliminati.
+
+**Chi può eliminare cosa?**
+Aspetto, blocco e IA: tutti, solo sul proprio telefono. Sezioni della casa: gestore e amministratore. Persone, eliminazione dei dati locali ed eliminazione della casa: solo l’amministratore. L’app nasconde ciò che il tuo ruolo non consente e lo rifiuta comunque.
+
+## Tag
+
+**Come rinomino o elimino un tag?**
+In Impostazioni → Tag (gestore e amministratore). Rinominare lo cambia in tutte le voci e per tutti i membri. Eliminare rimuove il tag da tutte le voci; i codici interni non vengono mai riutilizzati.
+
+## Liste Condivise
+
+**Cosa succede se l’altra casa elimina la lista?**
+Se la casa che ha creato la lista elimina tutto, l’altra casa viene avvisata alla sincronizzazione successiva: con l’eliminazione normale la lista resta solo da loro; con quella forzata viene rimossa. La cartella condivisa deve essere raggiungibile.
 
 ## Diagnostica
 

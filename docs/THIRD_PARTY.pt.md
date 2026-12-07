@@ -31,3 +31,10 @@ SOFTWARE.
 ```
 
 Os traçados são usados sem alterações; a cor, a profundidade, o brilho e a bolha do Kawaii são aplicados pelo CSS da app. Os ícones dos botões (`src/modules/ui-icons.js`) são desenhos próprios da app.
+
+## Bibliotecas de QR (dentro da app, `www/vendor`)
+
+Servem para mostrar e ler códigos QR (entrar numa casa em pessoa, Leitor de Talões, autenticador, listas partilhadas). Copiadas do npm sem alterações; o `tools/build.py` recusa compilar se um byte mudar (SHA-256 em `VENDOR`). A página do Leitor de Talões carrega os mesmos ficheiros do jsDelivr com um hash `integrity` fixo.
+
+- **jsQR 1.4.0**, de Cosmo Wolfe — descodificador de QR, Apache License 2.0. Texto completo: [`www/vendor/jsQR.LICENSE.txt`](../www/vendor/jsQR.LICENSE.txt).
+- **qrcode-generator 1.4.4**, de Kazuhiko Arase — gerador de QR, licença MIT (aviso mantido no topo de `www/vendor/qrcode.js`): Copyright (c) 2009 Kazuhiko Arase. "QR Code" é marca registada da DENSO WAVE INCORPORATED.

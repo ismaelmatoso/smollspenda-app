@@ -26,6 +26,9 @@ Usa Leer ticket con foto o PDF, o pega el texto. Confirma categorías y artícul
 **¿Por qué falló un ticket?**
 Prueba con un PDF en vez de una foto, o pega el texto. Si la suma de las líneas no coincide con el total, corrígelo en el Laboratorio y pulsa Guardar correcciones.
 
+**¿El Lector de Tickets y la app pueden usar códigos QR?**
+Sí, en los dos sentidos. En Importar: Mostrar QR para el Lector pone la clave de un solo uso y tus categorías en un solo código; en el Lector, «Ler QR da App» abre una captura o una foto de él (nada que escribir). De vuelta, con el Lector en un ordenador: «Mostrar QR Para a App» muestra los tickets cifrados en códigos que cambian solos; en la app, Leer el QR del Lector con la cámara. Los archivos y el copiar-pegar siguen funcionando; los avisos de movimientos que ya existen necesitan el archivo de contexto.
+
 **¿Cómo sugiere la app la categoría de cada artículo?**
 Primero por lo que ya sabe de la despensa y de lo que corregiste. Si no conoce el artículo, usa palabras comunes (arroz, cerdo, plátano, detergente…). Lo que quede dudoso entra dividido como sugerencia: confirma y corrige, y la app aprende.
 
@@ -205,6 +208,12 @@ Elige pCloud en una posición, la región (Europa o EE. UU., la de tu cuenta), l
 **¿Cómo uso mi VPS o servidor como destino?**
 Elige VPS / Servidor propio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatible con S3 (MinIO). Indica dirección, carpeta, usuario y contraseña (o clave), guarda y prueba. SFTP/SSH no está soportado: las apps no pueden usarlo sin un servidor intermedio.
 
+**¿Cómo añado un dispositivo o una persona con un código QR?**
+Con los dos dispositivos uno al lado del otro. En el nuevo (teléfono, tableta o la versión online): Ajustes › Sincronización › Entrar en una Casa por QR › Mostrar Mi Código. En el teléfono del administrador o gestor: Ajustes › Sincronización › Invitar › Añadir por QR, apunta la cámara, elige el papel y aprueba; después el dispositivo nuevo lee el código de bienvenida que aparece (puede cambiar solo, en varias partes). El dispositivo nuevo recibe la clave de la casa, la lista de miembros y los destinos de sincronización de la casa (WebDAV/Nextcloud y S3), y la sincronización empieza sola. Hacen falta dos códigos porque uno solo, con la clave de la casa, dejaría leer tus datos a quien lo fotografiara; el código de bienvenida solo se abre en el dispositivo que mostró su código. Para alguien lejos, usa la invitación con código y contraseña.
+
+**¿Qué hace «Otro Dispositivo Mío»?**
+Añade una tableta, un segundo teléfono o la versión online como si fueras tú: lo que registre cuenta como tuyo, con tu papel (un administrador que no es el dueño le da gestor; un gestor le da miembro). Tu inicio de sesión en Google Drive, OneDrive o Dropbox no viaja; la app te recuerda iniciar sesión en el dispositivo nuevo si los usas.
+
 **¿Puedo guardar o restaurar solo una parte de los datos?**
 Sí. En Ajustes › Datos, «Copia por Sección» exporta las secciones que elijas (listas, despensa, gastos, cuentas, planes, comidas, agenda, vehículos, personas…) en un solo archivo, o un archivo por sección. Para restaurar, elige cualquier archivo de copia o de sección: el administrador puede restaurar Todo o marcar solo las secciones que necesita; el gestor restaura las secciones del hogar; quien tiene el rol Listas no puede restaurar. Si el archivo tiene varios miembros, puedes recuperar solo los apuntes de los que marques (no se borra nada). Los roles, permisos, enlaces compartidos y aprobaciones nunca se restauran desde un archivo. Un archivo de otro hogar, o restaurar en un hogar sincronizado, pide tu confirmación, y puedes abrirlo como hogar aparte. Antes de cada restauración se guarda una copia de seguridad.
 
@@ -217,55 +226,10 @@ En Ajustes → Datos → Modo sin Conexión activa el modo (hasta que lo desacti
 **¿Cómo junto los datos de varios teléfonos sin internet?**
 En Modo sin Conexión → Intercambio de Datos por Archivo: cada uno toca “Crear Archivo de Intercambio”, pasa el archivo a los demás (cable, tarjeta, mensaje) y todos tocan “Fusionar Ahora”. Todo va cifrado y los permisos siguen valiendo.
 
-## Ajustes
-
-**¿Dónde está cada ajuste?**
-Los ajustes están agrupados por lo que quiere hacer, y los botones de arriba saltan a cada grupo. Casa y Personas: nombre de la casa, personas, miembros, invitaciones, propiedad de la casa, vehículos y compartir. Aspecto y Avisos: idioma, tema, tamaño del texto y avisos con la app cerrada. Categorías y Reglas: categorías, etiquetas, diezmo, IRS, ahorros y automatismos. Funciones Inteligentes: IA, recibos y fotos. Seguridad y Acceso: bloqueo de la app, confirmación de acciones de administrador y quién ve las finanzas. Sincronización y Dispositivos: destinos, sincronizar ahora, modo sin conexión e intercambio de datos por archivo. Este Teléfono y Recuperación: crear o unirse a una casa, caja fuerte de recuperación y teléfono perdido. Datos y Copias: estado de las copias, restauración, exportación y copia por sección. Avanzado: actualizaciones, historial y borrar datos.
-
-## Gasto
-
-**¿Cómo registro una propina?**
-En un gasto de restaurante, peluquería o barbería, bienestar, taller o taxi, toque Propina e introduzca el valor que dio (ya incluido en el total pagado). Ese valor cuenta en Generosidad y el resto queda en la categoría del gasto.
-
-## Planes
-
-**¿Para qué sirve la Agenda?**
-La Agenda es el calendario de comidas de la casa: muestra, día a día y por comida (desayuno, almuerzo, merienda, cena), lo que está planeado cocinar, de 7 días atrás a 21 por delante. Se alimenta de planes de comidas, planes de dieta y recetas agendadas a mano en la Despensa. Al agendar, los ingredientes que faltan van a la lista de la Compra; “Cociné” da de baja en la despensa.
-
-**¿Cómo funciona la Agenda general?**
-Muestra en un solo calendario comidas, contratos, garantías, vehículos, créditos, saldos de tarjeta a punto de caducar, cuentas fijas y tus recordatorios. Navegas por mes y por año (« ‹ › »), filtras por tipo y tocas un día para ver solo lo que hay. Solo las comidas y los recordatorios se guardan; lo demás se calcula al momento con los datos que ya tienes, por lo que no ocupa espacio. _(en la app hay un esquema)_
-
-**¿Cómo exporto la agenda al calendario del móvil?**
-En la Agenda, en «Exportar y Sincronizar con Calendarios»: elige los tipos y descarga un .ics único o uno por tipo, y ábrelo con Google, Outlook o Apple Calendar. Con carpeta de la casa puedes publicar los calendarios y dejar que se actualicen solos. Los archivos no están cifrados, por lo que salen con títulos genéricos salvo que actives los detalles.
-
-**¿Puede un recordatorio familiar aparecer en los avisos de Inicio?**
-Sí. En Planes → Agenda, toca Recordatorio (una cita médica, un día de compras, una oferta…), elige la fecha, opcionalmente la hora y la repetición, y en «Aviso en Inicio» con cuántos días de antelación debe aparecer (el mismo día, 1, 2, 3, 7, 14 o 30 días). Desde entonces y hasta el día aparece en los avisos de Inicio, con ✕ para ocultarlo un tiempo; cada persona puede desactivar los avisos de Recordatorios en sus ajustes de avisos. Los recordatorios se sincronizan con la casa como los demás registros y, con las notificaciones activadas, el teléfono te avisa el mismo día que elegiste.
-
-## Borrar y Restablecer
-
-**¿Puedo borrar solo una parte de los datos?**
-Sí. En Ajustes → Restablecer y Borrar Datos eliges la sección (por ejemplo solo la Despensa, solo los Planes de Dieta, solo los Gastos). Cada sección es independiente y muestra lo que deja de existir y dónde aún puede haber copias.
-
-**¿Cuál es la diferencia entre borrar en local y borrar la casa?**
-Local solo afecta a este teléfono (útil si una actualización sale mal). Los datos de la casa se borran para todos los miembros, dentro de lo que permite el rol de cada uno. Solo el administrador puede borrar la casa entera. _(en la app hay un esquema)_
-
-**¿Qué es el borrado forzado?**
-Para emergencias (teléfono perdido, persona que dejó la casa). El administrador marca el destino y, cuando cada teléfono sincroniza, borra todo solo sin preguntar. Los teléfonos apagados solo borran cuando vuelvan a conectarse; las copias exportadas no se borran.
-
-**¿Quién puede borrar qué?**
-Apariencia, bloqueo e IA: todos, solo en su teléfono. Secciones de la casa: gestor y administrador. Personas, borrar datos locales y borrar la casa: solo el administrador. La app oculta lo que tu rol no permite y lo rechaza igualmente.
-
-## Etiquetas
-
-**¿Cómo cambio el nombre o borro una etiqueta?**
-En Ajustes → Etiquetas (gestor y administrador). Cambiar el nombre lo cambia en todos los registros y miembros. Borrar quita la etiqueta de todos los registros; los códigos internos nunca se reutilizan.
-
-## Listas Compartidas
-
-**¿Qué pasa si la otra casa borra la lista?**
-Si la casa que creó la lista borra todo, la otra casa es avisada en la próxima sincronización: en el borrado normal la lista queda solo en ella; en el forzado se elimina. Hace falta que la carpeta común sea accesible.
-
 ## Seguridad
+
+**¿Dónde más puedo usar códigos QR?**
+Autenticador: en Ajustes › Seguridad, Usar Autenticador › Mostrar en QR, y tu app de autenticación añade la cuenta al escanearlo. Lista compartida con otra casa: la invitación y cada actualización tienen Mostrar en QR, y el otro teléfono usa Leer QR en vez de copiar y pegar. Un código de bienvenida de una invitación a distancia también puede mostrarse en QR y leerse con la cámara.
 
 **¿Cómo desbloqueo la app? ¿Y si restauro una copia?**
 Biometría o PIN, solo en este teléfono. Al restaurar una copia o paquete el bloqueo se restablece, para que nadie se quede fuera de su propia app. El PIN del autenticador (administrador) es otra cosa: confirma acciones sensibles.
@@ -320,6 +284,54 @@ Sí. En Ajustes → Sincronización → «Propiedad del Hogar» → «Entregar l
 
 **¿Estoy obligado a usar un bloqueo o un código?**
 No. El bloqueo de la app (biometría o PIN) y el código para acciones de administración son opcionales para todos, administrador incluido. Sin ellos, la app te avisa de los riesgos (quien coja el móvil desbloqueado lo ve y cambia todo) y te deja continuar bajo tu responsabilidad. Puedes activar cualquiera en Ajustes cuando quieras.
+
+## Ajustes
+
+**¿Dónde está cada ajuste?**
+Los ajustes están agrupados por lo que quiere hacer, y los botones de arriba saltan a cada grupo. Casa y Personas: nombre de la casa, personas, miembros, invitaciones, propiedad de la casa, vehículos y compartir. Aspecto y Avisos: idioma, tema, tamaño del texto y avisos con la app cerrada. Categorías y Reglas: categorías, etiquetas, diezmo, IRS, ahorros y automatismos. Funciones Inteligentes: IA, recibos y fotos. Seguridad y Acceso: bloqueo de la app, confirmación de acciones de administrador y quién ve las finanzas. Sincronización y Dispositivos: destinos, sincronizar ahora, modo sin conexión e intercambio de datos por archivo. Este Teléfono y Recuperación: crear o unirse a una casa, caja fuerte de recuperación y teléfono perdido. Datos y Copias: estado de las copias, restauración, exportación y copia por sección. Avanzado: actualizaciones, historial y borrar datos.
+
+## Gasto
+
+**¿Cómo registro una propina?**
+En un gasto de restaurante, peluquería o barbería, bienestar, taller o taxi, toque Propina e introduzca el valor que dio (ya incluido en el total pagado). Ese valor cuenta en Generosidad y el resto queda en la categoría del gasto.
+
+## Planes
+
+**¿Para qué sirve la Agenda?**
+La Agenda es el calendario de comidas de la casa: muestra, día a día y por comida (desayuno, almuerzo, merienda, cena), lo que está planeado cocinar, de 7 días atrás a 21 por delante. Se alimenta de planes de comidas, planes de dieta y recetas agendadas a mano en la Despensa. Al agendar, los ingredientes que faltan van a la lista de la Compra; “Cociné” da de baja en la despensa.
+
+**¿Cómo funciona la Agenda general?**
+Muestra en un solo calendario comidas, contratos, garantías, vehículos, créditos, saldos de tarjeta a punto de caducar, cuentas fijas y tus recordatorios. Navegas por mes y por año (« ‹ › »), filtras por tipo y tocas un día para ver solo lo que hay. Solo las comidas y los recordatorios se guardan; lo demás se calcula al momento con los datos que ya tienes, por lo que no ocupa espacio. _(en la app hay un esquema)_
+
+**¿Cómo exporto la agenda al calendario del móvil?**
+En la Agenda, en «Exportar y Sincronizar con Calendarios»: elige los tipos y descarga un .ics único o uno por tipo, y ábrelo con Google, Outlook o Apple Calendar. Con carpeta de la casa puedes publicar los calendarios y dejar que se actualicen solos. Los archivos no están cifrados, por lo que salen con títulos genéricos salvo que actives los detalles.
+
+**¿Puede un recordatorio familiar aparecer en los avisos de Inicio?**
+Sí. En Planes → Agenda, toca Recordatorio (una cita médica, un día de compras, una oferta…), elige la fecha, opcionalmente la hora y la repetición, y en «Aviso en Inicio» con cuántos días de antelación debe aparecer (el mismo día, 1, 2, 3, 7, 14 o 30 días). Desde entonces y hasta el día aparece en los avisos de Inicio, con ✕ para ocultarlo un tiempo; cada persona puede desactivar los avisos de Recordatorios en sus ajustes de avisos. Los recordatorios se sincronizan con la casa como los demás registros y, con las notificaciones activadas, el teléfono te avisa el mismo día que elegiste.
+
+## Borrar y Restablecer
+
+**¿Puedo borrar solo una parte de los datos?**
+Sí. En Ajustes → Restablecer y Borrar Datos eliges la sección (por ejemplo solo la Despensa, solo los Planes de Dieta, solo los Gastos). Cada sección es independiente y muestra lo que deja de existir y dónde aún puede haber copias.
+
+**¿Cuál es la diferencia entre borrar en local y borrar la casa?**
+Local solo afecta a este teléfono (útil si una actualización sale mal). Los datos de la casa se borran para todos los miembros, dentro de lo que permite el rol de cada uno. Solo el administrador puede borrar la casa entera. _(en la app hay un esquema)_
+
+**¿Qué es el borrado forzado?**
+Para emergencias (teléfono perdido, persona que dejó la casa). El administrador marca el destino y, cuando cada teléfono sincroniza, borra todo solo sin preguntar. Los teléfonos apagados solo borran cuando vuelvan a conectarse; las copias exportadas no se borran.
+
+**¿Quién puede borrar qué?**
+Apariencia, bloqueo e IA: todos, solo en su teléfono. Secciones de la casa: gestor y administrador. Personas, borrar datos locales y borrar la casa: solo el administrador. La app oculta lo que tu rol no permite y lo rechaza igualmente.
+
+## Etiquetas
+
+**¿Cómo cambio el nombre o borro una etiqueta?**
+En Ajustes → Etiquetas (gestor y administrador). Cambiar el nombre lo cambia en todos los registros y miembros. Borrar quita la etiqueta de todos los registros; los códigos internos nunca se reutilizan.
+
+## Listas Compartidas
+
+**¿Qué pasa si la otra casa borra la lista?**
+Si la casa que creó la lista borra todo, la otra casa es avisada en la próxima sincronización: en el borrado normal la lista queda solo en ella; en el forzado se elimina. Hace falta que la carpeta común sea accesible.
 
 ## Diagnóstico
 

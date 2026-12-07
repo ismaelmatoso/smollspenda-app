@@ -26,6 +26,9 @@ Usa Ler talão com foto ou PDF, ou cola o texto. Confirma rubricas e artigos ant
 **Porque falhou um talão?**
 Experimenta um PDF em vez de foto, ou cola o texto. Se a soma das linhas não bate com o total, corrige no Laboratório e carrega em Guardar correções.
 
+**O Leitor de Talões e a app podem usar códigos QR?**
+Sim, nos dois sentidos. Em Importar: Mostrar QR para o Leitor põe a chave de uso único e as tuas rubricas num só código; no Leitor, «Ler QR da App» abre uma captura de ecrã ou fotografia dele (nada para escrever). No regresso, com o Leitor num computador: «Mostrar QR Para a App» mostra os talões cifrados em códigos que mudam sozinhos; na app, Ler o QR do Leitor com a câmara. Os ficheiros e o copiar-colar continuam a funcionar; os avisos de lançamentos que já estão nos Movimentos precisam do ficheiro de contexto.
+
 **Como a app sugere a rubrica de cada artigo?**
 Primeiro pelo que já sabe da dispensa e do que corrigiste. Se não conhece o artigo, usa palavras comuns (arroz, porco, banana, detergente…). O que ficar duvidoso entra dividido como sugestão: confirma e corrige, e a app aprende.
 
@@ -205,6 +208,12 @@ Escolhe pCloud numa posição, a região (Europa ou EUA, a da tua conta), a past
 **Como uso o meu VPS ou servidor como destino?**
 Escolhe VPS / Servidor Próprio (WebDAV com HTTPS: Caddy, nginx, Apache, rclone serve webdav) ou S3 Compatível (MinIO). Indica endereço, pasta, utilizador e palavra-passe (ou chave), guarda e testa. O SFTP/SSH não é suportado: as apps não o conseguem usar sem um servidor intermédio.
 
+**Como adiciono um aparelho ou uma pessoa com um código QR?**
+Com os dois aparelhos lado a lado. No novo (telemóvel, tablet ou a versão online): Definições › Sincronização › Entrar numa Casa por QR › Mostrar o Meu Código. No telemóvel do administrador ou gestor: Definições › Sincronização › Convidar › Adicionar por QR, aponta a câmara, escolhe o papel e aprova; depois o aparelho novo lê o código de boas-vindas que aparece (pode mudar sozinho, em várias partes). O aparelho novo recebe a chave da casa, a lista de membros e os locais de sincronização da casa (WebDAV/Nextcloud e S3), e a sincronização começa sozinha. São precisos dois códigos porque um só, com a chave da casa, deixaria ler os teus dados a quem o fotografasse; o código de boas-vindas só abre no aparelho que mostrou o seu código. Para quem está longe, usa o convite com código e palavra-passe.
+
+**O que faz «Outro Aparelho Meu»?**
+Junta um tablet, um segundo telemóvel ou a versão online como sendo tu: o que registar conta como teu, com o teu papel (um administrador que não é o dono dá-lhe gestor; um gestor dá-lhe membro). O teu início de sessão no Google Drive, OneDrive ou Dropbox não viaja; a app lembra-te de iniciar sessão no aparelho novo se os usares.
+
 **Posso guardar ou restaurar só uma parte dos dados?**
 Sim. Em Configurações › Dados, “Backup por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de backup ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
 
@@ -217,55 +226,10 @@ Em Configurações → Dados → Modo Offline liga o modo (até desligares, ou p
 **Como junto os dados de vários telemóveis sem internet?**
 Em Modo Offline → Troca de Dados por Ficheiro: cada um toca em “Criar Ficheiro de Troca”, passa o ficheiro aos outros (cabo, cartão, mensagem) e todos tocam em “Fundir Agora”. Vai tudo cifrado e as permissões continuam a valer.
 
-## Configurações
-
-**Onde está cada definição?**
-As Definições estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo. Casa e Pessoas: nome da casa, pessoas, membros, convites, propriedade da casa, veículos e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos com a app fechada. Categorias e Regras: categorias, etiquetas, dízimo, IRS, poupanças e automatismos. Funções Inteligentes: IA, recibos e fotos. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: destinos, sincronizar agora, modo offline e troca de dados por ficheiro. Este Telemóvel e Recuperação: criar ou juntar-se a uma casa, cofre de recuperação e telemóvel perdido. Dados e Cópias: estado das cópias, restauro, exportação e cópia por secção. Avançado: atualizações, histórico e apagar dados.
-
-## Gasto
-
-**Como registo uma gorjeta?**
-Numa despesa de restaurante, cabeleireiro ou barbeiro, bem-estar, oficina ou táxi, toca em Gorjeta e escreve o valor que deste (já incluído no total pago). Esse valor conta em Generosidade e o resto fica na rubrica da despesa.
-
-## Planos
-
-**Para que serve a Agenda?**
-A Agenda é o calendário de refeições da casa: mostra, dia a dia e por refeição (pequeno-almoço, almoço, lanche, jantar), o que está planeado cozinhar, de 7 dias atrás a 21 à frente. Alimenta-se de planos de refeições, de planos de dieta e de receitas agendadas à mão na Dispensa. Ao agendar, os ingredientes em falta vão para a lista Compras; “Cozinhei” dá baixa na dispensa.
-
-**Como funciona a Agenda Geral?**
-Mostra num só calendário refeições, contratos, garantias, veículos, créditos, saldos de cartão a expirar, contas fixas e os teus lembretes. Navegas por mês e por ano (« ‹ › »), filtras por tipo e tocas num dia para ver só o que lá está. Só as refeições e os lembretes ficam guardados; o resto calcula-se na hora a partir dos dados que já tens, por isso não ocupa espaço. _(na app há um esquema)_
-
-**Como exporto a agenda para o calendário do telemóvel?**
-Na Agenda, em “Exportar e Sincronizar com Calendários”: escolhe os tipos e descarrega um .ics único ou um por tipo, e abre-o com Google, Outlook ou Apple Calendar. Com pasta da casa podes publicar os calendários e deixar atualizar sozinhos. Os ficheiros não são cifrados, por isso saem com títulos genéricos, a não ser que atives os detalhes.
-
-**Um lembrete da família pode aparecer nos alertas do Início?**
-Sim. Em Planeamentos → Agenda, toca em Lembrete (uma consulta médica, um dia de compras, uma promoção…), escolhe a data, opcionalmente a hora e a repetição, e em «Alerta no Início» com quantos dias de antecedência deve aparecer (no próprio dia, 1, 2, 3, 7, 14 ou 30 dias). A partir daí e até ao dia aparece nos alertas do Início, com ✕ para o ocultar durante algum tempo; cada pessoa pode desligar os alertas de Lembretes nas suas definições de alertas. Os lembretes sincronizam com a casa como os outros registos e, com as notificações ligadas, o telemóvel avisa-te no mesmo dia que escolheste.
-
-## Apagar e Repor
-
-**Posso apagar só uma parte dos dados?**
-Sim. Em Configurações → Repor e Apagar Dados escolhes a secção (por exemplo só a Dispensa, só os Planos de Dieta, só os Gastos). Cada secção é independente e mostra o que deixa de existir e onde ainda pode haver cópias.
-
-**Qual a diferença entre apagar local e apagar a casa?**
-Local mexe só neste telemóvel (útil se uma atualização correr mal). Os dados da casa apagam-se para todos os membros, dentro do que o papel de cada um permite. Só o administrador pode apagar a casa inteira. _(na app há um esquema)_
-
-**O que é o apagamento forçado?**
-Para emergências (telemóvel perdido, pessoa que saiu da casa). O administrador marca o destino e, quando cada telemóvel sincroniza, apaga tudo sozinho sem perguntar. Telemóveis desligados só apagam quando voltarem a ligar; backups exportados não são apagados.
-
-**Quem pode apagar o quê?**
-Aparência, bloqueio e IA: toda a gente, só no seu telemóvel. Secções da casa: gestor e administrador. Pessoas, apagar dados locais e apagar a casa: só o administrador. A app esconde o que o teu papel não permite e recusa-o mesmo assim.
-
-## Etiquetas
-
-**Como mudo o nome ou apago uma etiqueta?**
-Em Configurações → Etiquetas (gestor e administrador). Mudar o nome altera-o em todos os lançamentos e membros. Apagar tira a etiqueta de todos os lançamentos; os códigos internos nunca se reutilizam.
-
-## Listas Partilhadas
-
-**O que acontece se a outra casa apagar a lista?**
-Se a casa que criou a lista apagar tudo, a outra casa é avisada na próxima sincronização: no apagamento normal a lista fica só nela; no forçado é removida. Precisa de a pasta comum estar acessível.
-
 ## Segurança
+
+**Onde mais posso usar códigos QR?**
+Autenticador: em Definições › Segurança, Usar Autenticador › Mostrar em QR, e a tua app autenticadora junta a conta ao ler o código. Lista partilhada com outra casa: o convite e cada atualização têm Mostrar em QR, e o outro telemóvel usa Ler QR em vez de copiar e colar. Um código de boas-vindas de um convite à distância também pode ser mostrado em QR e lido pela câmara.
 
 **Como desbloqueio a app? E se restaurar um backup?**
 Biometria ou PIN, só neste telemóvel. Ao restaurar um backup ou pacote o bloqueio é reposto, para ninguém ficar fora da própria app. O PIN do autenticador (administrador) é outra coisa: confirma ações sensíveis.
@@ -320,6 +284,54 @@ Sim. Em Configurações → Sincronização → «Propriedade da Casa» → «En
 
 **Sou obrigado a usar bloqueio ou código?**
 Não. O bloqueio da app (biometria ou PIN) e o código para ações de administração são opcionais, para toda a gente, administrador incluído. Sem eles, a app avisa dos riscos (quem pegar no telemóvel desbloqueado vê e altera tudo) e deixa-te continuar por tua conta e risco. Podes ativar qualquer um a qualquer momento em Definições.
+
+## Configurações
+
+**Onde está cada definição?**
+As Definições estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo. Casa e Pessoas: nome da casa, pessoas, membros, convites, propriedade da casa, veículos e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos com a app fechada. Categorias e Regras: categorias, etiquetas, dízimo, IRS, poupanças e automatismos. Funções Inteligentes: IA, recibos e fotos. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: destinos, sincronizar agora, modo offline e troca de dados por ficheiro. Este Telemóvel e Recuperação: criar ou juntar-se a uma casa, cofre de recuperação e telemóvel perdido. Dados e Cópias: estado das cópias, restauro, exportação e cópia por secção. Avançado: atualizações, histórico e apagar dados.
+
+## Gasto
+
+**Como registo uma gorjeta?**
+Numa despesa de restaurante, cabeleireiro ou barbeiro, bem-estar, oficina ou táxi, toca em Gorjeta e escreve o valor que deste (já incluído no total pago). Esse valor conta em Generosidade e o resto fica na rubrica da despesa.
+
+## Planos
+
+**Para que serve a Agenda?**
+A Agenda é o calendário de refeições da casa: mostra, dia a dia e por refeição (pequeno-almoço, almoço, lanche, jantar), o que está planeado cozinhar, de 7 dias atrás a 21 à frente. Alimenta-se de planos de refeições, de planos de dieta e de receitas agendadas à mão na Dispensa. Ao agendar, os ingredientes em falta vão para a lista Compras; “Cozinhei” dá baixa na dispensa.
+
+**Como funciona a Agenda Geral?**
+Mostra num só calendário refeições, contratos, garantias, veículos, créditos, saldos de cartão a expirar, contas fixas e os teus lembretes. Navegas por mês e por ano (« ‹ › »), filtras por tipo e tocas num dia para ver só o que lá está. Só as refeições e os lembretes ficam guardados; o resto calcula-se na hora a partir dos dados que já tens, por isso não ocupa espaço. _(na app há um esquema)_
+
+**Como exporto a agenda para o calendário do telemóvel?**
+Na Agenda, em “Exportar e Sincronizar com Calendários”: escolhe os tipos e descarrega um .ics único ou um por tipo, e abre-o com Google, Outlook ou Apple Calendar. Com pasta da casa podes publicar os calendários e deixar atualizar sozinhos. Os ficheiros não são cifrados, por isso saem com títulos genéricos, a não ser que atives os detalhes.
+
+**Um lembrete da família pode aparecer nos alertas do Início?**
+Sim. Em Planeamentos → Agenda, toca em Lembrete (uma consulta médica, um dia de compras, uma promoção…), escolhe a data, opcionalmente a hora e a repetição, e em «Alerta no Início» com quantos dias de antecedência deve aparecer (no próprio dia, 1, 2, 3, 7, 14 ou 30 dias). A partir daí e até ao dia aparece nos alertas do Início, com ✕ para o ocultar durante algum tempo; cada pessoa pode desligar os alertas de Lembretes nas suas definições de alertas. Os lembretes sincronizam com a casa como os outros registos e, com as notificações ligadas, o telemóvel avisa-te no mesmo dia que escolheste.
+
+## Apagar e Repor
+
+**Posso apagar só uma parte dos dados?**
+Sim. Em Configurações → Repor e Apagar Dados escolhes a secção (por exemplo só a Dispensa, só os Planos de Dieta, só os Gastos). Cada secção é independente e mostra o que deixa de existir e onde ainda pode haver cópias.
+
+**Qual a diferença entre apagar local e apagar a casa?**
+Local mexe só neste telemóvel (útil se uma atualização correr mal). Os dados da casa apagam-se para todos os membros, dentro do que o papel de cada um permite. Só o administrador pode apagar a casa inteira. _(na app há um esquema)_
+
+**O que é o apagamento forçado?**
+Para emergências (telemóvel perdido, pessoa que saiu da casa). O administrador marca o destino e, quando cada telemóvel sincroniza, apaga tudo sozinho sem perguntar. Telemóveis desligados só apagam quando voltarem a ligar; backups exportados não são apagados.
+
+**Quem pode apagar o quê?**
+Aparência, bloqueio e IA: toda a gente, só no seu telemóvel. Secções da casa: gestor e administrador. Pessoas, apagar dados locais e apagar a casa: só o administrador. A app esconde o que o teu papel não permite e recusa-o mesmo assim.
+
+## Etiquetas
+
+**Como mudo o nome ou apago uma etiqueta?**
+Em Configurações → Etiquetas (gestor e administrador). Mudar o nome altera-o em todos os lançamentos e membros. Apagar tira a etiqueta de todos os lançamentos; os códigos internos nunca se reutilizam.
+
+## Listas Partilhadas
+
+**O que acontece se a outra casa apagar a lista?**
+Se a casa que criou a lista apagar tudo, a outra casa é avisada na próxima sincronização: no apagamento normal a lista fica só nela; no forçado é removida. Precisa de a pasta comum estar acessível.
 
 ## Diagnóstico
 

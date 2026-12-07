@@ -29,6 +29,9 @@ Nutze Kassenbon lesen mit Foto oder PDF, oder füge den Text ein. Bestätige Kat
 **Warum ist ein Kassenbon fehlgeschlagen?**
 Probiere ein PDF statt eines Fotos oder füge den Text ein. Wenn die Summe der Zeilen nicht mit der Gesamtsumme übereinstimmt, korrigiere sie im Labor und tippe auf Korrekturen speichern.
 
+**Können der Beleg-Leser und die App QR-Codes nutzen?**
+Ja, in beide Richtungen. Unter Importieren: QR für den Leser Zeigen packt den Einmalschlüssel und deine Kategorien in einen Code; im Leser öffnet „Ler QR da App“ einen Screenshot oder ein Foto davon (nichts zu tippen). Zurück, mit dem Leser am Computer: „Mostrar QR Para a App“ zeigt die verschlüsselten Belege in Codes, die sich von selbst ändern; in der App QR des Lesers Lesen mit der Kamera. Dateien und Kopieren-Einfügen funktionieren weiter; die Hinweise auf schon vorhandene Buchungen brauchen die Kontextdatei.
+
 **Wie schlägt die App die Rubrik jedes Artikels vor?**
 Zuerst nach dem, was sie schon aus dem Vorrat und aus deinen Korrekturen weiß. Kennt sie den Artikel nicht, nutzt sie gängige Wörter (Reis, Schwein, Banane, Spülmittel…). Was zweifelhaft bleibt, kommt geteilt als Vorschlag: bestätigen und korrigieren, und die App lernt.
 
@@ -208,6 +211,12 @@ Wähle pCloud an einer Position, die Region (Europa oder USA, die deines Kontos)
 **Wie nutze ich meinen VPS oder Server als Ziel?**
 Wähle VPS / Eigener Server (WebDAV mit HTTPS: Caddy, nginx, Apache, rclone serve webdav) oder S3-kompatibel (MinIO). Gib Adresse, Ordner, Benutzer und Passwort (oder Schlüssel) an, speichere und teste. SFTP/SSH wird nicht unterstützt: Apps können es ohne Zwischenserver nicht nutzen.
 
+**Wie füge ich ein Gerät oder eine Person per QR-Code hinzu?**
+Mit beiden Geräten nebeneinander. Auf dem neuen (Handy, Tablet oder Online-Version): Einstellungen › Synchronisierung › Einem Haushalt per QR Beitreten › Meinen Code Zeigen. Auf dem Handy des Administrators oder Verwalters: Einstellungen › Synchronisierung › Einladen › Per QR Hinzufügen, Kamera darauf richten, Rolle wählen und genehmigen; danach liest das neue Gerät den Willkommenscode, der erscheint (er kann sich von selbst ändern, in mehreren Teilen). Das neue Gerät erhält den Haushaltsschlüssel, die Mitgliederliste und die Sync-Ziele des Haushalts (WebDAV/Nextcloud und S3), und die Synchronisierung startet von selbst. Es braucht zwei Codes, weil ein einziger Code mit dem Haushaltsschlüssel jedem, der ihn fotografiert, deine Daten zugänglich machen würde; der Willkommenscode öffnet sich nur auf dem Gerät, das seinen Code gezeigt hat. Für jemanden in der Ferne nutze die Einladung mit Code und Passwort.
+
+**Was bewirkt „Ein Weiteres Gerät von Mir“?**
+Es fügt ein Tablet, ein zweites Handy oder die Online-Version als dich hinzu: Was es erfasst, zählt als deins, mit deiner Rolle (ein Administrator, der nicht der Eigentümer ist, gibt ihm Verwalter; ein Verwalter gibt ihm Mitglied). Deine Anmeldung bei Google Drive, OneDrive oder Dropbox wird nicht übertragen; die App erinnert dich, dich auf dem neuen Gerät anzumelden, wenn du sie nutzt.
+
 **Kann ich nur einen Teil der Daten sichern oder wiederherstellen?**
 Ja. Unter Einstellungen › Daten exportiert „Sicherung nach Abschnitt“ die gewählten Abschnitte (Listen, Vorrat, Ausgaben, Konten, Pläne, Mahlzeiten, Agenda, Fahrzeuge, Personen …) in eine Datei oder je Abschnitt eine Datei. Zum Wiederherstellen wählen Sie eine beliebige Sicherungs- oder Abschnittsdatei: Administratoren können Alles wiederherstellen oder nur die benötigten Abschnitte ankreuzen; Manager stellen Haushaltsabschnitte wieder her; Mitglieder mit der Rolle Listen können nicht wiederherstellen. Enthält die Datei mehrere Mitglieder, können Sie nur die Buchungen der angekreuzten zurückholen (nichts wird gelöscht). Rollen, Berechtigungen, Freigabelinks und Genehmigungen werden nie aus einer Datei wiederhergestellt. Eine Datei aus einem anderen Haushalt oder eine Wiederherstellung in einem synchronisierten Haushalt braucht Ihre Bestätigung; Sie können sie auch als getrennten Haushalt öffnen. Vor jeder Wiederherstellung bleibt eine Sicherheitskopie.
 
@@ -220,55 +229,10 @@ Aktiviere unter Einstellungen → Daten → Offline-Modus den Modus (bis du ihn 
 **Wie führe ich Daten mehrerer Handys ohne Internet zusammen?**
 Unter Offline-Modus → Datenaustausch per Datei: Jeder tippt auf „Austauschdatei Erstellen“, gibt die Datei an die anderen weiter (Kabel, Karte, Nachricht) und alle tippen auf „Jetzt Zusammenführen“. Alles ist verschlüsselt, und die Berechtigungen gelten weiter.
 
-## Einstellungen
-
-**Wo finde ich welche Einstellung?**
-Die Einstellungen sind danach gruppiert, was Sie tun möchten, und die Schaltflächen oben springen zu jeder Gruppe. Haushalt und Personen: Haushaltsname, Personen, Mitglieder, Einladungen, Haushaltseigentum, Fahrzeuge und Freigaben. Darstellung und Hinweise: Sprache, Design, Textgröße und Hinweise bei geschlossener App. Kategorien und Regeln: Kategorien, Tags, Zehnt, IRS, Sparziele und Automatiken. Intelligente Funktionen: KI, Belege und Fotos. Sicherheit und Zugriff: App-Sperre, Bestätigung von Admin-Aktionen und wer die Finanzen sieht. Synchronisierung und Geräte: Ziele, jetzt synchronisieren, Offline-Modus und Datenaustausch per Datei. Dieses Telefon und Wiederherstellung: Haushalt erstellen oder beitreten, Wiederherstellungstresor und verlorenes Telefon. Daten und Sicherungen: Zustand der Kopien, Wiederherstellung, Export und Sicherung nach Bereich. Erweitert: Updates, Verlauf und Daten löschen.
-
-## Ausgabe
-
-**Wie erfasse ich ein Trinkgeld?**
-Tippen Sie bei einer Ausgabe für Restaurant, Friseur oder Barbier, Wellness, Werkstatt oder Taxi auf Trinkgeld und geben Sie den gegebenen Betrag ein (bereits im gezahlten Gesamtbetrag enthalten). Dieser Betrag zählt zu Großzügigkeit, der Rest bleibt in der Kategorie der Ausgabe.
-
-## Pläne
-
-**Wofür ist die Agenda da?**
-Die Agenda ist der Mahlzeitenkalender des Haushalts: Sie zeigt Tag für Tag und Mahlzeit für Mahlzeit (Frühstück, Mittagessen, Snack, Abendessen), was zum Kochen geplant ist, von 7 Tagen zurück bis 21 voraus. Sie speist sich aus Essensplänen, Diätplänen und von Hand im Vorrat eingeplanten Rezepten. Beim Einplanen landen fehlende Zutaten auf der Einkaufsliste; „Gekocht“ bucht vom Vorrat ab.
-
-**Wie funktioniert der allgemeine Kalender?**
-Zeigt Mahlzeiten, Verträge, Garantien, Fahrzeuge, Kredite, ablaufende Kartenguthaben, Fixkosten und deine Erinnerungen in einem einzigen Kalender. Du blätterst nach Monat und Jahr (« ‹ › »), filterst nach Typ und tippst auf einen Tag, um nur das dort Befindliche zu sehen. Nur Mahlzeiten und Erinnerungen werden gespeichert; der Rest wird sofort aus den vorhandenen Daten berechnet und braucht daher keinen Platz. _(in der App gibt es dazu ein Schema)_
-
-**Wie exportiere ich den Kalender in den Handy-Kalender?**
-Im Kalender unter „Exportieren und mit Kalendern Synchronisieren“: Wähle die Typen und lade eine einzelne .ics oder eine pro Typ herunter und öffne sie mit Google, Outlook oder Apple Kalender. Mit einem Haushaltsordner kannst du die Kalender veröffentlichen und sie sich selbst aktualisieren lassen. Die Dateien sind nicht verschlüsselt, daher erscheinen sie mit allgemeinen Titeln, sofern du die Details nicht einschaltest.
-
-**Kann eine Familienerinnerung bei den Hinweisen auf der Startseite erscheinen?**
-Ja. Tippe unter Planungen → Agenda auf Erinnerung (ein Arzttermin, ein Einkaufstag, ein Angebot…), wähle das Datum, optional Uhrzeit und Wiederholung, und unter «Hinweis auf der Startseite», wie viele Tage vorher er erscheinen soll (am Tag selbst, 1, 2, 3, 7, 14 oder 30 Tage). Ab dann bis zum Tag erscheint er bei den Hinweisen auf der Startseite, mit ✕ zum zeitweisen Ausblenden; jede Person kann die Erinnerungshinweise in ihren Hinweis-Einstellungen ausschalten. Erinnerungen werden wie andere Einträge mit dem Haushalt synchronisiert, und mit eingeschalteten Benachrichtigungen warnt dich das Handy am gewählten Tag.
-
-## Löschen und Zurücksetzen
-
-**Kann ich nur einen Teil der Daten löschen?**
-Ja. Unter Einstellungen → Daten Zurücksetzen und Löschen wählst du den Bereich (zum Beispiel nur den Vorrat, nur Diätpläne, nur Ausgaben). Jeder Bereich ist unabhängig und zeigt, was nicht mehr existiert und wo noch Kopien vorhanden sein können.
-
-**Was ist der Unterschied zwischen lokal löschen und den Haushalt löschen?**
-Lokal betrifft nur dieses Handy (nützlich, wenn ein Update schiefgeht). Haushaltsdaten werden für alle Mitglieder gelöscht, im Rahmen dessen, was die jeweilige Rolle erlaubt. Nur der Administrator kann den ganzen Haushalt löschen. _(in der App gibt es dazu ein Schema)_
-
-**Was ist erzwungenes Löschen?**
-Für Notfälle (verlorenes Handy, jemand hat den Haushalt verlassen). Der Administrator markiert das Ziel, und sobald jedes Handy synchronisiert, löscht es alles selbst, ohne zu fragen. Ausgeschaltete Handys löschen erst, wenn sie wieder online sind; exportierte Backups werden nicht gelöscht.
-
-**Wer kann was löschen?**
-Darstellung, Sperre und KI: alle, nur auf dem eigenen Handy. Haushaltsbereiche: Manager und Administrator. Personen, lokale Daten löschen und Haushalt löschen: nur der Administrator. Die App blendet aus, was deine Rolle nicht erlaubt, und lehnt es trotzdem ab.
-
-## Tags
-
-**Wie benenne ich einen Tag um oder lösche ihn?**
-Unter Einstellungen → Tags (Manager und Administrator). Umbenennen ändert den Namen in allen Einträgen und bei allen Mitgliedern. Löschen entfernt den Tag aus allen Einträgen; interne Codes werden nie wiederverwendet.
-
-## Geteilte Listen
-
-**Was passiert, wenn der andere Haushalt die Liste löscht?**
-Löscht der Haushalt, der die Liste angelegt hat, alles, wird der andere Haushalt bei der nächsten Synchronisierung benachrichtigt: Beim normalen Löschen bleibt die Liste nur bei ihm; beim erzwungenen wird sie entfernt. Der gemeinsame Ordner muss erreichbar sein.
-
 ## Sicherheit
+
+**Wo kann ich QR-Codes noch nutzen?**
+Authenticator: unter Einstellungen › Sicherheit, Authenticator Verwenden › Als QR Zeigen, und deine Authenticator-App fügt das Konto durch Scannen hinzu. Mit einem anderen Haushalt geteilte Liste: Die Einladung und jedes Update haben Als QR Zeigen, und das andere Handy nutzt QR Lesen statt Kopieren und Einfügen. Ein Willkommenscode einer Einladung aus der Ferne lässt sich ebenfalls als QR zeigen und mit der Kamera lesen.
 
 **Wie entsperre ich die App? Und was, wenn ich ein Backup wiederherstelle?**
 Biometrie oder PIN, nur auf diesem Handy. Beim Wiederherstellen eines Backups oder Pakets wird die Sperre zurückgesetzt, damit niemand aus der eigenen App ausgesperrt wird. Die Authenticator-PIN (Administrator) ist etwas anderes: Sie bestätigt sensible Aktionen.
@@ -323,6 +287,54 @@ Ja. Unter Einstellungen → Synchronisierung → „Eigentum am Haushalt“ → 
 
 **Muss ich eine Sperre oder einen Code verwenden?**
 Nein. Die App-Sperre (Biometrie oder PIN) und der Code für Admin-Aktionen sind für alle optional, auch für Administratoren. Ohne sie warnt die App vor den Risiken (wer das entsperrte Handy nimmt, sieht und ändert alles) und lässt dich auf eigenes Risiko weitermachen. Du kannst beides jederzeit in den Einstellungen aktivieren.
+
+## Einstellungen
+
+**Wo finde ich welche Einstellung?**
+Die Einstellungen sind danach gruppiert, was Sie tun möchten, und die Schaltflächen oben springen zu jeder Gruppe. Haushalt und Personen: Haushaltsname, Personen, Mitglieder, Einladungen, Haushaltseigentum, Fahrzeuge und Freigaben. Darstellung und Hinweise: Sprache, Design, Textgröße und Hinweise bei geschlossener App. Kategorien und Regeln: Kategorien, Tags, Zehnt, IRS, Sparziele und Automatiken. Intelligente Funktionen: KI, Belege und Fotos. Sicherheit und Zugriff: App-Sperre, Bestätigung von Admin-Aktionen und wer die Finanzen sieht. Synchronisierung und Geräte: Ziele, jetzt synchronisieren, Offline-Modus und Datenaustausch per Datei. Dieses Telefon und Wiederherstellung: Haushalt erstellen oder beitreten, Wiederherstellungstresor und verlorenes Telefon. Daten und Sicherungen: Zustand der Kopien, Wiederherstellung, Export und Sicherung nach Bereich. Erweitert: Updates, Verlauf und Daten löschen.
+
+## Ausgabe
+
+**Wie erfasse ich ein Trinkgeld?**
+Tippen Sie bei einer Ausgabe für Restaurant, Friseur oder Barbier, Wellness, Werkstatt oder Taxi auf Trinkgeld und geben Sie den gegebenen Betrag ein (bereits im gezahlten Gesamtbetrag enthalten). Dieser Betrag zählt zu Großzügigkeit, der Rest bleibt in der Kategorie der Ausgabe.
+
+## Pläne
+
+**Wofür ist die Agenda da?**
+Die Agenda ist der Mahlzeitenkalender des Haushalts: Sie zeigt Tag für Tag und Mahlzeit für Mahlzeit (Frühstück, Mittagessen, Snack, Abendessen), was zum Kochen geplant ist, von 7 Tagen zurück bis 21 voraus. Sie speist sich aus Essensplänen, Diätplänen und von Hand im Vorrat eingeplanten Rezepten. Beim Einplanen landen fehlende Zutaten auf der Einkaufsliste; „Gekocht“ bucht vom Vorrat ab.
+
+**Wie funktioniert der allgemeine Kalender?**
+Zeigt Mahlzeiten, Verträge, Garantien, Fahrzeuge, Kredite, ablaufende Kartenguthaben, Fixkosten und deine Erinnerungen in einem einzigen Kalender. Du blätterst nach Monat und Jahr (« ‹ › »), filterst nach Typ und tippst auf einen Tag, um nur das dort Befindliche zu sehen. Nur Mahlzeiten und Erinnerungen werden gespeichert; der Rest wird sofort aus den vorhandenen Daten berechnet und braucht daher keinen Platz. _(in der App gibt es dazu ein Schema)_
+
+**Wie exportiere ich den Kalender in den Handy-Kalender?**
+Im Kalender unter „Exportieren und mit Kalendern Synchronisieren“: Wähle die Typen und lade eine einzelne .ics oder eine pro Typ herunter und öffne sie mit Google, Outlook oder Apple Kalender. Mit einem Haushaltsordner kannst du die Kalender veröffentlichen und sie sich selbst aktualisieren lassen. Die Dateien sind nicht verschlüsselt, daher erscheinen sie mit allgemeinen Titeln, sofern du die Details nicht einschaltest.
+
+**Kann eine Familienerinnerung bei den Hinweisen auf der Startseite erscheinen?**
+Ja. Tippe unter Planungen → Agenda auf Erinnerung (ein Arzttermin, ein Einkaufstag, ein Angebot…), wähle das Datum, optional Uhrzeit und Wiederholung, und unter «Hinweis auf der Startseite», wie viele Tage vorher er erscheinen soll (am Tag selbst, 1, 2, 3, 7, 14 oder 30 Tage). Ab dann bis zum Tag erscheint er bei den Hinweisen auf der Startseite, mit ✕ zum zeitweisen Ausblenden; jede Person kann die Erinnerungshinweise in ihren Hinweis-Einstellungen ausschalten. Erinnerungen werden wie andere Einträge mit dem Haushalt synchronisiert, und mit eingeschalteten Benachrichtigungen warnt dich das Handy am gewählten Tag.
+
+## Löschen und Zurücksetzen
+
+**Kann ich nur einen Teil der Daten löschen?**
+Ja. Unter Einstellungen → Daten Zurücksetzen und Löschen wählst du den Bereich (zum Beispiel nur den Vorrat, nur Diätpläne, nur Ausgaben). Jeder Bereich ist unabhängig und zeigt, was nicht mehr existiert und wo noch Kopien vorhanden sein können.
+
+**Was ist der Unterschied zwischen lokal löschen und den Haushalt löschen?**
+Lokal betrifft nur dieses Handy (nützlich, wenn ein Update schiefgeht). Haushaltsdaten werden für alle Mitglieder gelöscht, im Rahmen dessen, was die jeweilige Rolle erlaubt. Nur der Administrator kann den ganzen Haushalt löschen. _(in der App gibt es dazu ein Schema)_
+
+**Was ist erzwungenes Löschen?**
+Für Notfälle (verlorenes Handy, jemand hat den Haushalt verlassen). Der Administrator markiert das Ziel, und sobald jedes Handy synchronisiert, löscht es alles selbst, ohne zu fragen. Ausgeschaltete Handys löschen erst, wenn sie wieder online sind; exportierte Backups werden nicht gelöscht.
+
+**Wer kann was löschen?**
+Darstellung, Sperre und KI: alle, nur auf dem eigenen Handy. Haushaltsbereiche: Manager und Administrator. Personen, lokale Daten löschen und Haushalt löschen: nur der Administrator. Die App blendet aus, was deine Rolle nicht erlaubt, und lehnt es trotzdem ab.
+
+## Tags
+
+**Wie benenne ich einen Tag um oder lösche ihn?**
+Unter Einstellungen → Tags (Manager und Administrator). Umbenennen ändert den Namen in allen Einträgen und bei allen Mitgliedern. Löschen entfernt den Tag aus allen Einträgen; interne Codes werden nie wiederverwendet.
+
+## Geteilte Listen
+
+**Was passiert, wenn der andere Haushalt die Liste löscht?**
+Löscht der Haushalt, der die Liste angelegt hat, alles, wird der andere Haushalt bei der nächsten Synchronisierung benachrichtigt: Beim normalen Löschen bleibt die Liste nur bei ihm; beim erzwungenen wird sie entfernt. Der gemeinsame Ordner muss erreichbar sein.
 
 ## Diagnose
 

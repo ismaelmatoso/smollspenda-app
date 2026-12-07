@@ -26,6 +26,9 @@ Utilisez Lire le ticket avec une photo ou un PDF, ou collez le texte. Confirmez 
 **Pourquoi un ticket a-t-il échoué ?**
 Essayez un PDF au lieu d’une photo, ou collez le texte. Si la somme des lignes ne correspond pas au total, corrigez dans le Laboratoire et appuyez sur Enregistrer les corrections.
 
+**Le Lecteur de Tickets et l’appli peuvent-ils utiliser des codes QR ?**
+Oui, dans les deux sens. Dans Importer : Afficher le QR pour le Lecteur met la clé à usage unique et tes catégories dans un seul code ; dans le Lecteur, « Ler QR da App » ouvre une capture ou une photo de ce code (rien à taper). Au retour, avec le Lecteur sur un ordinateur : « Mostrar QR Para a App » montre les tickets chiffrés en codes qui changent tout seuls ; dans l’appli, Lire le QR du Lecteur avec la caméra. Les fichiers et le copier-coller marchent toujours ; les alertes sur les écritures déjà présentes demandent le fichier de contexte.
+
 **Comment l'appli suggère-t-elle la rubrique de chaque article ?**
 D'abord d'après ce qu'elle sait déjà du garde-manger et de vos corrections. Si elle ne connaît pas l'article, elle utilise des mots courants (riz, porc, banane, détergent…). Ce qui reste douteux entre divisé comme suggestion : confirmez et corrigez, et l'appli apprend.
 
@@ -205,6 +208,12 @@ Choisissez pCloud dans une position, la région (Europe ou États-Unis, celle de
 **Comment utiliser mon VPS ou serveur comme destination ?**
 Choisissez VPS / Serveur personnel (WebDAV avec HTTPS : Caddy, nginx, Apache, rclone serve webdav) ou Compatible S3 (MinIO). Indiquez adresse, dossier, utilisateur et mot de passe (ou clé), enregistrez et testez. SFTP/SSH n’est pas pris en charge : les apps ne peuvent pas l’utiliser sans serveur intermédiaire.
 
+**Comment ajouter un appareil ou une personne avec un code QR ?**
+Avec les deux appareils côte à côte. Sur le nouveau (téléphone, tablette ou version en ligne) : Réglages › Synchronisation › Rejoindre une Maison par QR › Afficher Mon Code. Sur le téléphone de l’administrateur ou du gestionnaire : Réglages › Synchronisation › Inviter › Ajouter par QR, pointe la caméra, choisis le rôle et approuve ; ensuite le nouvel appareil lit le code de bienvenue qui apparaît (il peut changer tout seul, en plusieurs parties). Le nouvel appareil reçoit la clé de la maison, la liste des membres et les destinations de synchronisation de la maison (WebDAV/Nextcloud et S3), et la synchronisation démarre toute seule. Il faut deux codes, car un seul code avec la clé de la maison permettrait de lire tes données à quiconque le photographierait ; le code de bienvenue ne s’ouvre que sur l’appareil qui a montré son code. Pour quelqu’un d’éloigné, utilise l’invitation avec code et mot de passe.
+
+**Que fait « Un Autre de Mes Appareils » ?**
+Il ajoute une tablette, un deuxième téléphone ou la version en ligne en tant que toi : ce qu’il enregistre compte comme le tien, avec ton rôle (un administrateur qui n’est pas le propriétaire lui donne gestionnaire ; un gestionnaire lui donne membre). Ta connexion Google Drive, OneDrive ou Dropbox ne voyage pas ; l’appli te rappelle de te connecter sur le nouvel appareil si tu les utilises.
+
 **Puis-je enregistrer ou restaurer seulement une partie des données ?**
 Oui. Dans Réglages › Données, « Sauvegarde par Section » exporte les sections choisies (listes, garde-manger, dépenses, comptes, plans, repas, agenda, véhicules, personnes…) dans un seul fichier, ou un fichier par section. Pour restaurer, choisissez n’importe quel fichier de sauvegarde ou de section : l’administrateur peut tout restaurer ou cocher seulement les sections voulues ; le gestionnaire restaure les sections du foyer ; avec le rôle Listes on ne peut pas restaurer. Si le fichier contient plusieurs membres, vous pouvez ne récupérer que les écritures de ceux que vous cochez (rien n’est supprimé). Les rôles, autorisations, liens de partage et approbations ne sont jamais restaurés depuis un fichier. Un fichier d’un autre foyer, ou une restauration dans un foyer synchronisé, demande votre confirmation, et vous pouvez l’ouvrir comme foyer séparé. Une copie de sécurité est conservée avant chaque restauration.
 
@@ -217,55 +226,10 @@ Dans Réglages → Données → Mode Hors Ligne, activez le mode (jusqu'à ce qu
 **Comment fusionner les données de plusieurs téléphones sans internet ?**
 Dans Mode Hors Ligne → Échange de Données par Fichier : chacun appuie sur « Créer le Fichier d'Échange », transmet le fichier aux autres (câble, carte, message) et tous appuient sur « Fusionner Maintenant ». Tout est chiffré et les permissions restent valables.
 
-## Réglages
-
-**Où se trouve chaque réglage ?**
-Les réglages sont regroupés selon ce que vous voulez faire, et les boutons du haut mènent à chaque groupe. Foyer et Personnes : nom du foyer, personnes, membres, invitations, propriété du foyer, véhicules et partage. Apparence et Alertes : langue, thème, taille du texte et alertes app fermée. Catégories et Règles : catégories, étiquettes, dîme, IRS, épargne et automatismes. Fonctions Intelligentes : IA, reçus et photos. Sécurité et Accès : verrouillage de l’appli, confirmation des actions d’administrateur et qui voit les finances. Synchronisation et Appareils : destinations, synchroniser maintenant, mode hors ligne et échange de données par fichier. Ce Téléphone et Récupération : créer ou rejoindre un foyer, coffre de récupération et téléphone perdu. Données et Sauvegardes : état des copies, restauration, export et sauvegarde par section. Avancé : mises à jour, historique et suppression des données.
-
-## Dépense
-
-**Comment enregistrer un pourboire ?**
-Sur une dépense de restaurant, coiffeur ou barbier, bien-être, garage ou taxi, touchez Pourboire et saisissez le montant donné (déjà inclus dans le total payé). Ce montant compte dans Générosité et le reste reste dans la catégorie de la dépense.
-
-## Plans
-
-**À quoi sert l'Agenda ?**
-L'Agenda est le calendrier des repas du foyer : il montre, jour par jour et repas par repas (petit-déjeuner, déjeuner, goûter, dîner), ce qui est prévu de cuisiner, de 7 jours en arrière à 21 jours devant. Il est alimenté par les plans de repas, les plans de régime et les recettes programmées à la main dans le Garde-manger. En programmant, les ingrédients manquants vont dans la liste Courses ; « J'ai cuisiné » déduit du garde-manger.
-
-**Comment fonctionne l’Agenda général ?**
-Affiche dans un seul calendrier repas, contrats, garanties, véhicules, crédits, soldes de carte bientôt expirés, factures fixes et vos rappels. Vous naviguez par mois et par année (« ‹ › »), filtrez par type et touchez un jour pour ne voir que ce qui s’y trouve. Seuls les repas et les rappels sont enregistrés ; le reste est calculé à la volée à partir des données que vous avez déjà, donc cela ne prend pas de place. _(un schéma est disponible dans l’appli)_
-
-**Comment exporter l’agenda vers le calendrier du téléphone ?**
-Dans l’Agenda, sous « Exporter et Synchroniser avec les Calendriers » : choisissez les types et téléchargez un .ics unique ou un par type, puis ouvrez-le avec Google, Outlook ou Apple Calendar. Avec un dossier de maison, vous pouvez publier les calendriers et les laisser se mettre à jour tout seuls. Les fichiers ne sont pas chiffrés, donc ils sortent avec des titres génériques sauf si vous activez les détails.
-
-**Un rappel familial peut-il apparaître dans les alertes de l'Accueil ?**
-Oui. Dans Plans → Agenda, touche Rappel (un rendez-vous médical, un jour de courses, une promotion…), choisis la date, éventuellement l'heure et la répétition, et dans « Alerte sur l'Accueil » combien de jours avant elle doit apparaître (le jour même, 1, 2, 3, 7, 14 ou 30 jours). Dès lors et jusqu'au jour, elle s'affiche dans les alertes de l'Accueil, avec ✕ pour la masquer un moment ; chaque personne peut désactiver les alertes Rappels dans ses réglages d'alertes. Les rappels se synchronisent avec le foyer comme les autres saisies et, avec les notifications activées, le téléphone te prévient le jour choisi.
-
-## Supprimer et Réinitialiser
-
-**Puis-je supprimer seulement une partie des données ?**
-Oui. Dans Réglages → Réinitialiser et Supprimer les Données, vous choisissez la section (par exemple seulement le Garde-manger, seulement les Plans de Régime, seulement les Dépenses). Chaque section est indépendante et montre ce qui cesse d'exister et où il peut encore y avoir des copies.
-
-**Quelle différence entre supprimer en local et supprimer le foyer ?**
-Local ne touche que ce téléphone (utile si une mise à jour se passe mal). Les données du foyer sont supprimées pour tous les membres, dans la limite de ce que permet le rôle de chacun. Seul l'administrateur peut supprimer le foyer entier. _(un schéma est disponible dans l’appli)_
-
-**Qu'est-ce que la suppression forcée ?**
-Pour les urgences (téléphone perdu, personne ayant quitté le foyer). L'administrateur marque la destination et, quand chaque téléphone se synchronise, il supprime tout tout seul sans demander. Les téléphones éteints ne suppriment qu'à leur reconnexion ; les sauvegardes exportées ne sont pas supprimées.
-
-**Qui peut supprimer quoi ?**
-Apparence, verrouillage et IA : tout le monde, uniquement sur son téléphone. Sections du foyer : gestionnaire et administrateur. Personnes, suppression des données locales et suppression du foyer : seul l'administrateur. L'appli masque ce que votre rôle n'autorise pas et le refuse de toute façon.
-
-## Étiquettes
-
-**Comment renommer ou supprimer une étiquette ?**
-Dans Réglages → Étiquettes (gestionnaire et administrateur). Renommer le change dans toutes les écritures et chez tous les membres. Supprimer retire l'étiquette de toutes les écritures ; les codes internes ne sont jamais réutilisés.
-
-## Listes Partagées
-
-**Que se passe-t-il si l'autre foyer supprime la liste ?**
-Si le foyer qui a créé la liste supprime tout, l'autre foyer en est informé à la prochaine synchronisation : lors d'une suppression normale, la liste ne reste que chez lui ; lors d'une suppression forcée, elle est retirée. Le dossier commun doit être accessible.
-
 ## Sécurité
+
+**Où d’autre puis-je utiliser des codes QR ?**
+Authentificateur : dans Réglages › Sécurité, Utiliser un Authentificateur › Afficher en QR, et ton appli d’authentification ajoute le compte en le scannant. Liste partagée avec une autre maison : l’invitation et chaque mise à jour ont Afficher en QR, et l’autre téléphone utilise Lire le QR au lieu de copier-coller. Un code de bienvenue d’une invitation à distance peut aussi être affiché en QR et lu par la caméra.
 
 **Comment déverrouiller l'appli ? Et si je restaure une sauvegarde ?**
 Biométrie ou code PIN, uniquement sur ce téléphone. Lors de la restauration d'une sauvegarde ou d'un pack, le verrouillage est réinitialisé, pour que personne ne soit exclu de sa propre appli. Le code PIN de l'authentificateur (administrateur) est autre chose : il confirme les actions sensibles.
@@ -320,6 +284,54 @@ Oui. Dans Réglages → Synchronisation → « Propriété du Foyer » → « Tr
 
 **Dois-je obligatoirement utiliser un verrouillage ou un code ?**
 Non. Le verrouillage de l'appli (biométrie ou PIN) et le code pour les actions d'administration sont facultatifs pour tous, administrateur compris. Sans eux, l'appli vous avertit des risques (quiconque prend le téléphone déverrouillé voit et modifie tout) et vous laisse continuer à vos risques. Vous pouvez activer l'un ou l'autre à tout moment dans les Réglages.
+
+## Réglages
+
+**Où se trouve chaque réglage ?**
+Les réglages sont regroupés selon ce que vous voulez faire, et les boutons du haut mènent à chaque groupe. Foyer et Personnes : nom du foyer, personnes, membres, invitations, propriété du foyer, véhicules et partage. Apparence et Alertes : langue, thème, taille du texte et alertes app fermée. Catégories et Règles : catégories, étiquettes, dîme, IRS, épargne et automatismes. Fonctions Intelligentes : IA, reçus et photos. Sécurité et Accès : verrouillage de l’appli, confirmation des actions d’administrateur et qui voit les finances. Synchronisation et Appareils : destinations, synchroniser maintenant, mode hors ligne et échange de données par fichier. Ce Téléphone et Récupération : créer ou rejoindre un foyer, coffre de récupération et téléphone perdu. Données et Sauvegardes : état des copies, restauration, export et sauvegarde par section. Avancé : mises à jour, historique et suppression des données.
+
+## Dépense
+
+**Comment enregistrer un pourboire ?**
+Sur une dépense de restaurant, coiffeur ou barbier, bien-être, garage ou taxi, touchez Pourboire et saisissez le montant donné (déjà inclus dans le total payé). Ce montant compte dans Générosité et le reste reste dans la catégorie de la dépense.
+
+## Plans
+
+**À quoi sert l'Agenda ?**
+L'Agenda est le calendrier des repas du foyer : il montre, jour par jour et repas par repas (petit-déjeuner, déjeuner, goûter, dîner), ce qui est prévu de cuisiner, de 7 jours en arrière à 21 jours devant. Il est alimenté par les plans de repas, les plans de régime et les recettes programmées à la main dans le Garde-manger. En programmant, les ingrédients manquants vont dans la liste Courses ; « J'ai cuisiné » déduit du garde-manger.
+
+**Comment fonctionne l’Agenda général ?**
+Affiche dans un seul calendrier repas, contrats, garanties, véhicules, crédits, soldes de carte bientôt expirés, factures fixes et vos rappels. Vous naviguez par mois et par année (« ‹ › »), filtrez par type et touchez un jour pour ne voir que ce qui s’y trouve. Seuls les repas et les rappels sont enregistrés ; le reste est calculé à la volée à partir des données que vous avez déjà, donc cela ne prend pas de place. _(un schéma est disponible dans l’appli)_
+
+**Comment exporter l’agenda vers le calendrier du téléphone ?**
+Dans l’Agenda, sous « Exporter et Synchroniser avec les Calendriers » : choisissez les types et téléchargez un .ics unique ou un par type, puis ouvrez-le avec Google, Outlook ou Apple Calendar. Avec un dossier de maison, vous pouvez publier les calendriers et les laisser se mettre à jour tout seuls. Les fichiers ne sont pas chiffrés, donc ils sortent avec des titres génériques sauf si vous activez les détails.
+
+**Un rappel familial peut-il apparaître dans les alertes de l'Accueil ?**
+Oui. Dans Plans → Agenda, touche Rappel (un rendez-vous médical, un jour de courses, une promotion…), choisis la date, éventuellement l'heure et la répétition, et dans « Alerte sur l'Accueil » combien de jours avant elle doit apparaître (le jour même, 1, 2, 3, 7, 14 ou 30 jours). Dès lors et jusqu'au jour, elle s'affiche dans les alertes de l'Accueil, avec ✕ pour la masquer un moment ; chaque personne peut désactiver les alertes Rappels dans ses réglages d'alertes. Les rappels se synchronisent avec le foyer comme les autres saisies et, avec les notifications activées, le téléphone te prévient le jour choisi.
+
+## Supprimer et Réinitialiser
+
+**Puis-je supprimer seulement une partie des données ?**
+Oui. Dans Réglages → Réinitialiser et Supprimer les Données, vous choisissez la section (par exemple seulement le Garde-manger, seulement les Plans de Régime, seulement les Dépenses). Chaque section est indépendante et montre ce qui cesse d'exister et où il peut encore y avoir des copies.
+
+**Quelle différence entre supprimer en local et supprimer le foyer ?**
+Local ne touche que ce téléphone (utile si une mise à jour se passe mal). Les données du foyer sont supprimées pour tous les membres, dans la limite de ce que permet le rôle de chacun. Seul l'administrateur peut supprimer le foyer entier. _(un schéma est disponible dans l’appli)_
+
+**Qu'est-ce que la suppression forcée ?**
+Pour les urgences (téléphone perdu, personne ayant quitté le foyer). L'administrateur marque la destination et, quand chaque téléphone se synchronise, il supprime tout tout seul sans demander. Les téléphones éteints ne suppriment qu'à leur reconnexion ; les sauvegardes exportées ne sont pas supprimées.
+
+**Qui peut supprimer quoi ?**
+Apparence, verrouillage et IA : tout le monde, uniquement sur son téléphone. Sections du foyer : gestionnaire et administrateur. Personnes, suppression des données locales et suppression du foyer : seul l'administrateur. L'appli masque ce que votre rôle n'autorise pas et le refuse de toute façon.
+
+## Étiquettes
+
+**Comment renommer ou supprimer une étiquette ?**
+Dans Réglages → Étiquettes (gestionnaire et administrateur). Renommer le change dans toutes les écritures et chez tous les membres. Supprimer retire l'étiquette de toutes les écritures ; les codes internes ne sont jamais réutilisés.
+
+## Listes Partagées
+
+**Que se passe-t-il si l'autre foyer supprime la liste ?**
+Si le foyer qui a créé la liste supprime tout, l'autre foyer en est informé à la prochaine synchronisation : lors d'une suppression normale, la liste ne reste que chez lui ; lors d'une suppression forcée, elle est retirée. Le dossier commun doit être accessible.
 
 ## Diagnostic
 
