@@ -2,7 +2,7 @@
 
 Generated from `docs/roadmap.json` by `node tools/roadmap.cjs` — edit the JSON, not this file. ✅ done · ⬜ open · 👤 owner · 🛠 development · 🤝 both · ✋ an authorisation for development to act.
 
-## Before the public repository (beta testers) — 14/16
+## Before the public repository (beta testers) — 15/17
 
 ### ✅ P01 · 👤 GitHub: keep your email private (stops it from coming back)
 
@@ -109,11 +109,17 @@ _Done: 2026-11-30_
 
 1. It keeps the old history (with the personal addresses). Once the new APK is installed and working: private repository → **Branches** → delete `main-old`.
 
-### ⬜ P15 · 🤝 Final check before opening to beta testers (A: before the phase ends)
+### ✅ P15 · 🤝 Final check before opening to beta testers
 
-1. In each Codespace (or clone) first refresh it: `git fetch origin --tags --force && git reset --hard origin/main` (history was rewritten, an old clone keeps showing the old addresses). Then `git log --format='%an %ae' | sort -u` in both repositories: only `ismaelmatoso ismaelmatoso@users.noreply.github.com`.
-2. The latest release is green, marked pre-release, with the APK and its checksum.
-3. Your public GitHub profile shows no email.
+_Done: 2026-12-06_
+
+1. Checked on 6 Dec 2026: every commit on main in both repositories is signed with the private GitHub address and carries no assistant lines. What is left (old tags and branches outside main) is P16.
+
+### ⬜ P16 · 👤 ✋ Remove the old tags and branches outside main in the private repository (A: before the phase ends)
+
+1. The tags v0.38 to v0.47.0 still point to the old history (13 commits with assistant lines, 3 with the personal e-mail); v0.67.0 and v0.67.1 point to a commit that was redone (assistant lines). The branches wip/cash-places and wip/ux-simplification are already merged.
+2. Deleting them removes those tags, their GitHub releases in the private repository and the two branches; main, the public repository and its releases do not change. It cannot be undone.
+3. Tick to authorise: development deletes them and checks that only main remains.
 
 ### ⬜ D07 · 🤝 Nextcloud sync on the phone fails with "Failed to fetch" although the connection test passed (v0.52.0 now names the server; find the real cause) (A: before the phase ends)
 
@@ -121,7 +127,15 @@ _Done: 2026-11-30_
 2. Check whether the address only works on the home Wi-Fi, whether it is https with a valid certificate, and whether the app is the APK (not the browser version)
 3. Send the diagnostic report (Destinations and Recent events) if it still fails
 
-## Before v1.0 — 0/14
+## Before v1.0 — 0/15
+
+### ⬜ V06 · 👤 Android developer verification (needed for installs outside Google Play) (A: before the phase ends)
+
+1. Google now requires apps installed on certified phones to be registered by a verified developer: enforcement started on 30 Sep 2026 in Brazil, Indonesia, Singapore and Thailand, and reaches the rest of the world from 2027. Unregistered apps only install through ADB or a slower «advanced flow».
+2. Free option now: **Android Developer Console** → limited distribution account (Google account with 2-step verification and a payments profile, no ID): up to 20 authorised devices, enough for the family and a closed beta.
+3. Before public distribution: full account (25 USD one-time fee plus identity check) and register the package `app.smollspenda.family` with the signing key.
+
+Sources: <https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html>
 
 ### ⬜ V01 · 👤 Test on a real Android phone (and a tablet if you have one) (A: before the phase ends)
 
@@ -132,6 +146,20 @@ _Done: 2026-11-30_
 5. Offline mode: nothing leaves the phone.
 6. Tablet: the screen uses a centred column and tiles in several columns.
 7. If something fails: **Settings → Data → export the error log** and send it.
+
+### ⬜ V11 · 👤 Recovery drill (A: before the phase ends)
+
+1. On a test phone: restore from a backup (Everything and Choose What to Restore), from the vault and from the family recovery package.
+2. Lost phone: an administrator's (vault + «Invalidate the Lost Phone») and a member's («Replace the Phone of …»).
+3. After a phone replacement: change the shared folder's password at the provider and give the new one to the household (the lost phone still knows the old one).
+
+### ⬜ V10 · 👤 Closed beta: 2 or 3 real families for 2 to 4 weeks (A: before the phase ends)
+
+1. Include a modest phone. At the end, ask for the error log (Settings → Data).
+
+### ⬜ V12 · 🤝 Freeze the data model (A: before the phase ends)
+
+1. After v1.0 every change of what is stored needs a migration step. Development prepares a one-page summary of the stored data; you approve it.
 
 ### ⬜ V02 · 👤 Google Drive: register the app and avoid security warnings (free) (A: before the phase ends)
 
@@ -144,6 +172,8 @@ _Done: 2026-11-30_
 7. Send the client IDs (they are not secrets): development puts them in `www/config.js` and tests on the phone.
 
 Sources: <https://developers.google.com/workspace/drive/api/guides/api-specific-auth> · <https://support.google.com/cloud/answer/15549945> · <https://support.google.com/cloud/answer/7454865> · <https://developers.googleblog.com/improving-user-safety-in-oauth-flows-through-new-oauth-custom-uri-scheme-restrictions/>
+
+### ⬜ D10 · 🛠 Google Drive on Android: Google no longer accepts custom URI scheme redirects for Android OAuth clients, which is how the app signs in today (app.smollspenda.family://oauth); needs the Android authorization API (Google Identity Services) through a native plugin, or an https App Link redirect; until then use OneDrive, Dropbox, Nextcloud or S3 on Android (A: before the phase ends)
 
 ### ⬜ V03 · 👤 OneDrive: register the app (personal Microsoft accounts) (A: before the phase ends)
 
@@ -168,13 +198,10 @@ Sources: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/devel
 
 1. After V02–V04. If Google refuses the return address, switch to the single-slash form `app.smollspenda.family:/oauth` for Google only.
 
-### ⬜ V06 · 👤 Android developer verification (needed for installs outside Google Play) (A: before the phase ends)
+### ⬜ V08 · 🤝 Home page and privacy policy (for Google brand verification and app stores) (B: soon after)
 
-1. Google now requires apps installed on certified phones to be registered by a verified developer: enforcement started on 30 Sep 2026 in Brazil, Indonesia, Singapore and Thailand, and reaches the rest of the world from 2027. Unregistered apps only install through ADB or a slower «advanced flow».
-2. Free option now: **Android Developer Console** → limited distribution account (Google account with 2-step verification and a payments profile, no ID): up to 20 authorised devices, enough for the family and a closed beta.
-3. Before public distribution: full account (25 USD one-time fee plus identity check) and register the package `app.smollspenda.family` with the signing key.
-
-Sources: <https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html>
+1. Development writes the pages (9 languages) and publishes them on GitHub Pages or your domain.
+2. You verify the domain in Google Search Console and add it to **Branding → Authorised domains**.
 
 ### ⬜ V07 · 👤 Brand and domain (B: soon after)
 
@@ -182,30 +209,11 @@ Sources: <https://android-developers.googleblog.com/2026/03/android-developer-ve
 2. Domain: `smollspenda.app`, `.com`, `.pt` at a registrar; turn on auto-renew.
 3. If something similar exists in the same area, talk to an intellectual property lawyer first.
 
-### ⬜ V08 · 🤝 Home page and privacy policy (for Google brand verification and app stores) (B: soon after)
-
-1. Development writes the pages (9 languages) and publishes them on GitHub Pages or your domain.
-2. You verify the domain in Google Search Console and add it to **Branding → Authorised domains**.
-
 ### ⬜ V09 · 👤 Native speakers review the translations (B: soon after)
 
 1. One person per language; priority IT, UK, RU, NL, then EN, ES, FR, DE. Send them `docs/TUTORIAL.<language>.md` and the app in their language.
 2. Ask only for: sentences that sound translated, wrong finance terms, recipes or products not used in their country.
 3. Collect «current text → suggested text» and send it.
-
-### ⬜ V10 · 👤 Closed beta: 2 or 3 real families for 2 to 4 weeks (A: before the phase ends)
-
-1. Include a modest phone. At the end, ask for the error log (Settings → Data).
-
-### ⬜ V11 · 👤 Recovery drill (A: before the phase ends)
-
-1. On a test phone: restore from a backup (Everything and Choose What to Restore), from the vault and from the family recovery package.
-2. Lost phone: an administrator's (vault + «Invalidate the Lost Phone») and a member's («Replace the Phone of …»).
-3. After a phone replacement: change the shared folder's password at the provider and give the new one to the household (the lost phone still knows the old one).
-
-### ⬜ V12 · 🤝 Freeze the data model (A: before the phase ends)
-
-1. After v1.0 every change of what is stored needs a migration step. Development prepares a one-page summary of the stored data; you approve it.
 
 ### ⬜ V13 · 👤 Stores (optional): Google Play or F-Droid (C: when convenient)
 

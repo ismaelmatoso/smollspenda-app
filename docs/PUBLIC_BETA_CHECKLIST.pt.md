@@ -2,7 +2,7 @@
 
 Gerado a partir de `docs/roadmap.json` por `node tools/roadmap.cjs` — edita o JSON, não este ficheiro. ✅ feito · ⬜ por fazer · 👤 dono · 🛠 desenvolvimento · 🤝 ambos · ✋ uma autorização para o desenvolvimento agir.
 
-## Antes do repositório público (beta testers) — 14/16
+## Antes do repositório público (beta testers) — 15/17
 
 ### ✅ P01 · 👤 GitHub: e-mail privado (impede que volte a aparecer)
 
@@ -109,11 +109,17 @@ _Feito: 2026-11-30_
 
 1. Guarda o histórico antigo (com os endereços pessoais). Quando o APK novo estiver instalado e a funcionar: repositório privado → **Branches** → apaga `main-old`.
 
-### ⬜ P15 · 🤝 Verificação final antes de abrir aos beta testers (A: antes de a fase acabar)
+### ✅ P15 · 🤝 Verificação final antes de abrir aos beta testers
 
-1. Em cada Codespace (ou clone) atualiza primeiro: `git fetch origin --tags --force && git reset --hard origin/main` (o histórico foi reescrito; um clone antigo continua a mostrar os endereços antigos). Depois `git log --format='%an %ae' | sort -u` nos dois repositórios: só `ismaelmatoso ismaelmatoso@users.noreply.github.com`.
-2. A última release está verde, marcada como pré-lançamento, com o APK e a soma de verificação.
-3. O teu perfil público do GitHub não mostra e-mail.
+_Feito: 2026-12-06_
+
+1. Verificado a 6 dez 2026: todos os commits do main nos dois repositórios usam o endereço privado do GitHub e não têm linhas de assistente. O que sobra (etiquetas e ramos antigos fora do main) é o P16.
+
+### ⬜ P16 · 👤 ✋ Apagar as etiquetas e ramos antigos fora do main no repositório privado (A: antes de a fase acabar)
+
+1. As etiquetas v0.38 a v0.47.0 ainda apontam para o histórico antigo (13 commits com linhas de assistente, 3 com o e-mail pessoal); a v0.67.0 e a v0.67.1 apontam para um commit refeito (linhas de assistente). Os ramos wip/cash-places e wip/ux-simplification já estão integrados.
+2. Apagar remove essas etiquetas, as releases delas no repositório privado e os dois ramos; o main, o repositório público e as releases dele não mudam. Não se pode desfazer.
+3. Marca para autorizar: o desenvolvimento apaga e confirma que só fica o main.
 
 ### ⬜ D07 · 🤝 A sincronização com o Nextcloud no telemóvel falha com "Failed to fetch" apesar de o teste de ligação ter passado (a v0.52.0 já indica o servidor; descobrir a causa real) (A: antes de a fase acabar)
 
@@ -121,7 +127,15 @@ _Feito: 2026-11-30_
 2. Ver se o endereço só funciona na Wi-Fi de casa, se é https com certificado válido e se a app é o APK (não a versão no navegador)
 3. Enviar o relatório de diagnóstico (Destinations e Recent events) se continuar a falhar
 
-## Antes da v1.0 — 0/14
+## Antes da v1.0 — 0/15
+
+### ⬜ V06 · 👤 Verificação de programador Android (necessária para instalar fora da Google Play) (A: antes de a fase acabar)
+
+1. O Google passou a exigir que as apps instaladas em telemóveis certificados estejam registadas por um programador verificado: começou a 30 set 2026 no Brasil, Indonésia, Singapura e Tailândia e chega ao resto do mundo a partir de 2027. Apps não registadas só se instalam por ADB ou por um «fluxo avançado» mais lento.
+2. Opção grátis já: **Android Developer Console** → conta de distribuição limitada (conta Google com verificação em 2 passos e perfil de pagamentos, sem documento de identificação): até 20 aparelhos autorizados, chega para a família e uma beta fechada.
+3. Antes da distribuição pública: conta completa (taxa única de 25 USD e verificação de identidade) e registar o pacote `app.smollspenda.family` com a chave de assinatura.
+
+Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html>
 
 ### ⬜ V01 · 👤 Testar num Android a sério (e num tablet, se tiveres) (A: antes de a fase acabar)
 
@@ -132,6 +146,20 @@ _Feito: 2026-11-30_
 5. Modo sem ligação: nada sai do telemóvel.
 6. Tablet: o ecrã usa uma coluna centrada e mosaicos em várias colunas.
 7. Se algo falhar: **Configurações → Dados → exportar o registo de erros** e envia-mo.
+
+### ⬜ V11 · 👤 Ensaio de recuperação (A: antes de a fase acabar)
+
+1. Num telemóvel de teste: restaurar a partir de uma cópia (Tudo e Escolher o Que Restaurar), do cofre e do pacote de recuperação da família.
+2. Telemóvel perdido: o de um administrador (cofre + «Invalidar o Telemóvel Perdido») e o de um membro («Substituir o Telemóvel de …»).
+3. Depois de substituir um telemóvel: muda a palavra-passe da pasta partilhada no fornecedor e dá a nova à casa (o telemóvel perdido ainda sabe a antiga).
+
+### ⬜ V10 · 👤 Beta fechada: 2 ou 3 famílias reais durante 2 a 4 semanas (A: antes de a fase acabar)
+
+1. Inclui um telemóvel modesto. No fim, pede o registo de erros (Configurações → Dados).
+
+### ⬜ V12 · 🤝 Congelar o modelo de dados (A: antes de a fase acabar)
+
+1. Depois da v1.0 cada mudança no que se guarda precisa de um passo de migração. O desenvolvimento prepara um resumo de uma página dos dados guardados; tu aprovas.
 
 ### ⬜ V02 · 👤 Google Drive: registar a app e evitar avisos de segurança (grátis) (A: antes de a fase acabar)
 
@@ -144,6 +172,8 @@ _Feito: 2026-11-30_
 7. Envia os IDs dos clientes (não são segredos): o desenvolvimento põe-nos no `www/config.js` e testa no telemóvel.
 
 Fontes: <https://developers.google.com/workspace/drive/api/guides/api-specific-auth> · <https://support.google.com/cloud/answer/15549945> · <https://support.google.com/cloud/answer/7454865> · <https://developers.googleblog.com/improving-user-safety-in-oauth-flows-through-new-oauth-custom-uri-scheme-restrictions/>
+
+### ⬜ D10 · 🛠 Google Drive no Android: a Google já não aceita redirecionamentos com esquema de URI próprio em clientes OAuth Android, que é como a app entra hoje (app.smollspenda.family://oauth); precisa da API de autorização Android (Google Identity Services) com um plugin nativo, ou de um redirecionamento https por App Link; até lá usar OneDrive, Dropbox, Nextcloud ou S3 no Android (A: antes de a fase acabar)
 
 ### ⬜ V03 · 👤 OneDrive: registar a app (contas Microsoft pessoais) (A: antes de a fase acabar)
 
@@ -168,13 +198,10 @@ Fontes: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/develo
 
 1. Depois do V02–V04. Se o Google recusar o endereço de regresso, passar à forma com uma barra `app.smollspenda.family:/oauth` só para o Google.
 
-### ⬜ V06 · 👤 Verificação de programador Android (necessária para instalar fora da Google Play) (A: antes de a fase acabar)
+### ⬜ V08 · 🤝 Página inicial e política de privacidade (para a verificação da marca da Google e lojas) (B: logo a seguir)
 
-1. O Google passou a exigir que as apps instaladas em telemóveis certificados estejam registadas por um programador verificado: começou a 30 set 2026 no Brasil, Indonésia, Singapura e Tailândia e chega ao resto do mundo a partir de 2027. Apps não registadas só se instalam por ADB ou por um «fluxo avançado» mais lento.
-2. Opção grátis já: **Android Developer Console** → conta de distribuição limitada (conta Google com verificação em 2 passos e perfil de pagamentos, sem documento de identificação): até 20 aparelhos autorizados, chega para a família e uma beta fechada.
-3. Antes da distribuição pública: conta completa (taxa única de 25 USD e verificação de identidade) e registar o pacote `app.smollspenda.family` com a chave de assinatura.
-
-Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html>
+1. O desenvolvimento escreve as páginas (9 idiomas) e publica-as no GitHub Pages ou no teu domínio.
+2. Tu verificas o domínio no Google Search Console e juntas-o em **Branding → Domínios autorizados**.
 
 ### ⬜ V07 · 👤 Marca e domínio (B: logo a seguir)
 
@@ -182,30 +209,11 @@ Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-ver
 2. Domínio: `smollspenda.app`, `.com`, `.pt` num registador; liga a renovação automática.
 3. Se existir algo parecido na mesma área, fala primeiro com um advogado de propriedade intelectual.
 
-### ⬜ V08 · 🤝 Página inicial e política de privacidade (para a verificação da marca da Google e lojas) (B: logo a seguir)
-
-1. O desenvolvimento escreve as páginas (9 idiomas) e publica-as no GitHub Pages ou no teu domínio.
-2. Tu verificas o domínio no Google Search Console e juntas-o em **Branding → Domínios autorizados**.
-
 ### ⬜ V09 · 👤 Revisão das traduções por falantes nativos (B: logo a seguir)
 
 1. Uma pessoa por idioma; prioridade IT, UK, RU, NL, depois EN, ES, FR, DE. Envia-lhes `docs/TUTORIAL.<idioma>.md` e a app na língua delas.
 2. Pede só: frases que soam a tradução, termos financeiros errados, receitas ou produtos que não se usam no país.
 3. Junta «texto atual → texto sugerido» e envia-mo.
-
-### ⬜ V10 · 👤 Beta fechada: 2 ou 3 famílias reais durante 2 a 4 semanas (A: antes de a fase acabar)
-
-1. Inclui um telemóvel modesto. No fim, pede o registo de erros (Configurações → Dados).
-
-### ⬜ V11 · 👤 Ensaio de recuperação (A: antes de a fase acabar)
-
-1. Num telemóvel de teste: restaurar a partir de uma cópia (Tudo e Escolher o Que Restaurar), do cofre e do pacote de recuperação da família.
-2. Telemóvel perdido: o de um administrador (cofre + «Invalidar o Telemóvel Perdido») e o de um membro («Substituir o Telemóvel de …»).
-3. Depois de substituir um telemóvel: muda a palavra-passe da pasta partilhada no fornecedor e dá a nova à casa (o telemóvel perdido ainda sabe a antiga).
-
-### ⬜ V12 · 🤝 Congelar o modelo de dados (A: antes de a fase acabar)
-
-1. Depois da v1.0 cada mudança no que se guarda precisa de um passo de migração. O desenvolvimento prepara um resumo de uma página dos dados guardados; tu aprovas.
 
 ### ⬜ V13 · 👤 Lojas (opcional): Google Play ou F-Droid (C: quando der jeito)
 
