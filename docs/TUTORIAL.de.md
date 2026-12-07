@@ -212,7 +212,7 @@ Wähle pCloud an einer Position, die Region (Europa oder USA, die deines Kontos)
 Wähle VPS / Eigener Server (WebDAV mit HTTPS: Caddy, nginx, Apache, rclone serve webdav) oder S3-kompatibel (MinIO). Gib Adresse, Ordner, Benutzer und Passwort (oder Schlüssel) an, speichere und teste. SFTP/SSH wird nicht unterstützt: Apps können es ohne Zwischenserver nicht nutzen.
 
 **Wie füge ich ein Gerät oder eine Person per QR-Code hinzu?**
-Mit beiden Geräten nebeneinander. Auf dem neuen (Handy, Tablet oder Online-Version): Einstellungen › Synchronisierung › Einem Haushalt per QR Beitreten › Meinen Code Zeigen. Auf dem Handy des Administrators oder Verwalters: Einstellungen › Synchronisierung › Einladen › Per QR Hinzufügen, Kamera darauf richten, Rolle wählen und genehmigen; danach liest das neue Gerät den Willkommenscode, der erscheint (er kann sich von selbst ändern, in mehreren Teilen). Das neue Gerät erhält den Haushaltsschlüssel, die Mitgliederliste und die Sync-Ziele des Haushalts (WebDAV/Nextcloud und S3), und die Synchronisierung startet von selbst. Es braucht zwei Codes, weil ein einziger Code mit dem Haushaltsschlüssel jedem, der ihn fotografiert, deine Daten zugänglich machen würde; der Willkommenscode öffnet sich nur auf dem Gerät, das seinen Code gezeigt hat. Für jemanden in der Ferne nutze die Einladung mit Code und Passwort.
+Mit beiden Geräten nebeneinander. Auf dem neuen (Handy, Tablet oder Online-Version): Einstellungen › Synchronisierung › Einem Haushalt mit QR Beitreten › Meinen Code Zeigen. Auf dem Handy des Administrators oder Verwalters: Einstellungen › Synchronisierung › Einladen › Mit QR Hinzufügen, Kamera darauf richten, Rolle wählen und genehmigen; danach liest das neue Gerät den Willkommenscode, der erscheint (er kann sich von selbst ändern, in mehreren Teilen). Das neue Gerät erhält den Haushaltsschlüssel, die Mitgliederliste und die Sync-Ziele des Haushalts (WebDAV/Nextcloud und S3), und die Synchronisierung startet von selbst. Es braucht zwei Codes, weil ein einziger Code mit dem Haushaltsschlüssel jedem, der ihn fotografiert, deine Daten zugänglich machen würde; der Willkommenscode öffnet sich nur auf dem Gerät, das seinen Code gezeigt hat. Für jemanden in der Ferne nutze die Einladung mit Code und Passwort.
 
 **Was bewirkt „Ein Weiteres Gerät von Mir“?**
 Es fügt ein Tablet, ein zweites Handy oder die Online-Version als dich hinzu: Was es erfasst, zählt als deins, mit deiner Rolle (ein Administrator, der nicht der Eigentümer ist, gibt ihm Verwalter; ein Verwalter gibt ihm Mitglied). Deine Anmeldung bei Google Drive, OneDrive oder Dropbox wird nicht übertragen; die App erinnert dich, dich auf dem neuen Gerät anzumelden, wenn du sie nutzt.
@@ -228,6 +228,9 @@ Aktiviere unter Einstellungen → Daten → Offline-Modus den Modus (bis du ihn 
 
 **Wie führe ich Daten mehrerer Handys ohne Internet zusammen?**
 Unter Offline-Modus → Datenaustausch per Datei: Jeder tippt auf „Austauschdatei Erstellen“, gibt die Datei an die anderen weiter (Kabel, Karte, Nachricht) und alle tippen auf „Jetzt Zusammenführen“. Alles ist verschlüsselt, und die Berechtigungen gelten weiter.
+
+**Kann ich die App am Computer mit den Daten meines Handys nutzen?**
+Ja, wie das alte WhatsApp Web und ohne Server. Öffne am Computer die Online-Version: Mit dem Handy Nutzen. Auf dem Handy: Einstellungen › Mit einem Computer Verbinden › Code des Computers Lesen; halte dann den Code des Handys vor die Kamera des Computers (oder füge seinen Text ein). Die ganze App öffnet sich am Computer mit den Daten des Handys; was du dort änderst, wird auf dem Handy gespeichert und von dort synchronisiert (oder nur dort behalten, wenn das Handy nur offline ist). Beide müssen im selben Netz sein, die App auf dem Handy offen und der Bildschirm an; während der Verbindung zeigt das Handy einen Verbindungsbildschirm, damit niemand auf beiden Seiten bearbeitet. Die Sitzung endet nach 20 Minuten ohne Nutzung, nach 12 Stunden oder wenn eine Seite sie beendet; um zurückzukommen, ein neuer Code.
 
 ## Sicherheit
 
@@ -287,6 +290,9 @@ Ja. Unter Einstellungen → Synchronisierung → „Eigentum am Haushalt“ → 
 
 **Muss ich eine Sperre oder einen Code verwenden?**
 Nein. Die App-Sperre (Biometrie oder PIN) und der Code für Admin-Aktionen sind für alle optional, auch für Administratoren. Ohne sie warnt die App vor den Risiken (wer das entsperrte Handy nimmt, sieht und ändert alles) und lässt dich auf eigenes Risiko weitermachen. Du kannst beides jederzeit in den Einstellungen aktivieren.
+
+**Ist die Verbindung zwischen Computer und Handy sicher?**
+Es ist eine direkte, Ende-zu-Ende verschlüsselte Verbindung (WebRTC mit DTLS); jede Seite akzeptiert nur das Zertifikat, dessen Fingerabdruck in den Codes kam, und beide Bildschirme zeigen denselben Prüfcode. Nichts läuft über einen Server, und auf dem Computer wird nichts gespeichert. Der Computer erhält nie den Haushaltsschlüssel, die Cloud-Passwörter oder die Identität, kann also keine Mitglieder genehmigen und die Synchronisierung nicht ändern. Grenzen: Wer während der Sitzung am Computer sitzt, sieht, was deine Rolle sieht, also beende die Sitzung, wenn du gehst; und die Seite kommt von der Adresse der Online-Version, nutze die offizielle.
 
 ## Einstellungen
 

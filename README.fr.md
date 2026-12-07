@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.77.0-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.78.2-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plateformes" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -68,7 +68,7 @@ Chaque famille est propriétaire de ses données : elles restent sur le téléph
 | 🛒 **Listes et garde-manger** | Listes partagées, dates de péremption, minimums, prix et articles essentiels. |
 | 💶 **Dépenses et revenus** | Rubriques, cartes, relevés, reçus (photo, PDF ou texte), dettes, plans et agenda. Les rappels familiaux (rendez-vous, jours de courses, promotions) peuvent apparaître dans les alertes de l’Accueil quelques jours avant. Les tickets peuvent aussi être lus avec ton abonnement Claude dans le Lecteur de Tickets (claude.ai) et importés déjà répartis par catégorie. |
 | 💡 **Des économies qui s’expliquent** | Règles intégrées, sans IA : hausses anormales, abonnements, prix à comparer, protéines moins chères, objectifs. L’IA est facultative et ne voit que ce que tu autorises. |
-| 👨‍👩‍👧 **Famille avec des rôles** | Chacun voit ce qui est à lui et à ceux qui sont en dessous (pyramide) ; les juniors ne voient que les listes. Invitations valables 48 h, pour une personne, confirmées par un code de sécurité lu à voix haute ; un téléphone perdu est remplacé et coupé. Côte à côte, deux codes QR ajoutent une personne ou un autre de tes appareils (la version en ligne aussi), destinations de synchronisation comprises. |
+| 👨‍👩‍👧 **Famille avec des rôles** | Chacun voit ce qui est à lui et à ceux qui sont en dessous (pyramide) ; les juniors ne voient que les listes. Invitations valables 48 h, pour une personne, confirmées par un code de sécurité lu à voix haute ; un téléphone perdu est remplacé et coupé. Côte à côte, deux codes QR ajoutent une personne ou un autre de tes appareils (la version en ligne aussi), destinations de synchronisation comprises. La version en ligne peut aussi travailler sur un ordinateur avec les données de ton téléphone, reliée directement par le réseau de la maison avec deux codes QR et sans serveur. |
 | 🔐 **Une vraie confidentialité** | Chiffrement de bout en bout, chaîne de membres signée, récupération sans serveur. |
 | 🛟 **Jamais en silence** | Les erreurs avertissent et restent dans le journal ; une valeur qui casserait l’appli revient à la dernière bonne valeur. |
 | 🌍 **Ta langue, ta monnaie** | Portugais, anglais, espagnol, français, allemand, italien, ukrainien, russe et néerlandais ; 20 régions (recettes, magasins, tickets) et 14 devises (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). La langue du système est détectée au premier lancement et tu peux changer les deux à tout moment dans les Réglages. |

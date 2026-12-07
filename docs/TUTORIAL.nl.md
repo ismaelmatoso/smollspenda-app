@@ -212,7 +212,7 @@ Kies pCloud bij een positie, de regio (Europa of VS, die van je account), de map
 Kies VPS / Eigen Server (WebDAV met HTTPS: Caddy, nginx, Apache, rclone serve webdav) of S3-Compatibel (MinIO). Voer adres, map, gebruiker en wachtwoord (of sleutel) in, sla op en test. SFTP/SSH wordt niet ondersteund: apps kunnen het niet gebruiken zonder tussenserver.
 
 **Hoe voeg ik een apparaat of een persoon toe met een QR-code?**
-Met beide apparaten naast elkaar. Op het nieuwe (telefoon, tablet of de online versie): Instellingen › Synchronisatie › Deelnemen aan een Huishouden via QR › Mijn Code Tonen. Op de telefoon van de beheerder of manager: Instellingen › Synchronisatie › Uitnodigen › Toevoegen via QR, richt de camera, kies de rol en keur goed; daarna leest het nieuwe apparaat de welkomstcode die verschijnt (die kan vanzelf veranderen, in meerdere delen). Het nieuwe apparaat krijgt de huishoudsleutel, de ledenlijst en de synchronisatiebestemmingen van het huishouden (WebDAV/Nextcloud en S3), en de synchronisatie start vanzelf. Er zijn twee codes nodig, want één code met de huishoudsleutel zou iedereen die hem fotografeert je gegevens laten lezen; de welkomstcode opent alleen op het apparaat dat zijn code liet zien. Voor iemand ver weg gebruik je de uitnodiging met code en wachtwoord.
+Met beide apparaten naast elkaar. Op het nieuwe (telefoon, tablet of de online versie): Instellingen › Synchronisatie › Deelnemen aan een Huishouden met QR › Mijn Code Tonen. Op de telefoon van de beheerder of manager: Instellingen › Synchronisatie › Uitnodigen › Toevoegen met QR, richt de camera, kies de rol en keur goed; daarna leest het nieuwe apparaat de welkomstcode die verschijnt (die kan vanzelf veranderen, in meerdere delen). Het nieuwe apparaat krijgt de huishoudsleutel, de ledenlijst en de synchronisatiebestemmingen van het huishouden (WebDAV/Nextcloud en S3), en de synchronisatie start vanzelf. Er zijn twee codes nodig, want één code met de huishoudsleutel zou iedereen die hem fotografeert je gegevens laten lezen; de welkomstcode opent alleen op het apparaat dat zijn code liet zien. Voor iemand ver weg gebruik je de uitnodiging met code en wachtwoord.
 
 **Wat doet „Een Ander Apparaat van Mij”?**
 Het voegt een tablet, een tweede telefoon of de online versie toe als jou: wat het vastlegt telt als het jouwe, met jouw rol (een beheerder die niet de eigenaar is geeft het manager; een manager geeft het lid). Je aanmelding bij Google Drive, OneDrive of Dropbox gaat niet mee; de app herinnert je eraan je op het nieuwe apparaat aan te melden als je ze gebruikt.
@@ -229,10 +229,13 @@ Zet bij Instellingen → Gegevens → Offlinemodus de modus aan (tot je hem uitz
 **Hoe voeg ik gegevens van meerdere telefoons samen zonder internet?**
 Bij Offlinemodus → Gegevensuitwisseling via Bestand: ieder tikt op “Uitwisselingsbestand Aanmaken”, geeft het bestand door aan de anderen (kabel, kaart, bericht) en iedereen tikt op “Nu Samenvoegen”. Alles is versleuteld en de rechten blijven gelden.
 
+**Kan ik de app op een computer gebruiken met de gegevens van mijn telefoon?**
+Ja, zoals het oude WhatsApp Web en zonder server. Open op de computer de online versie: Gebruiken met de Telefoon. Op de telefoon: Instellingen › Koppelen aan een Computer › Code van de Computer Lezen; houd daarna de code van de telefoon voor de camera van de computer (of plak de tekst). De volledige app opent op de computer met de gegevens van de telefoon; wat je daar wijzigt wordt op de telefoon bewaard en van daaruit gesynchroniseerd (of alleen daar bewaard, als de telefoon alleen offline werkt). Beide moeten op hetzelfde netwerk zitten en de app open op de telefoon met het scherm aan; tijdens de koppeling toont de telefoon een koppelscherm zodat niemand aan beide kanten bewerkt. De sessie stopt na 20 minuten zonder gebruik, na 12 uur of als een van beide kanten haar beëindigt; om terug te komen, een nieuwe code.
+
 ## Beveiliging
 
 **Waar kan ik nog meer QR-codes gebruiken?**
-Authenticator: bij Instellingen › Beveiliging, Authenticator Gebruiken › Tonen als QR, en je authenticator-app voegt het account toe door hem te scannen. Gedeelde lijst met een ander huishouden: de uitnodiging en elke update hebben Tonen als QR, en de andere telefoon gebruikt QR Lezen in plaats van kopiëren en plakken. Een welkomstcode van een uitnodiging op afstand kan ook als QR worden getoond en met de camera gelezen.
+Authenticator: bij Instellingen › Beveiliging, Authenticator Gebruiken › Als QR Tonen, en je authenticator-app voegt het account toe door hem te scannen. Gedeelde lijst met een ander huishouden: de uitnodiging en elke update hebben Als QR Tonen, en de andere telefoon gebruikt QR Lezen in plaats van kopiëren en plakken. Een welkomstcode van een uitnodiging op afstand kan ook als QR worden getoond en met de camera gelezen.
 
 **Hoe ontgrendel ik de app? En wat als ik een back-up herstel?**
 Biometrie of pincode, alleen op deze telefoon. Wanneer je een back-up of pakket herstelt, wordt de vergrendeling gereset, zodat niemand buiten de eigen app komt te staan. De authenticator-pincode (beheerder) is iets anders: die bevestigt gevoelige acties.
@@ -287,6 +290,9 @@ Ja. Via Instellingen → Synchronisatie → “Eigendom van het Huishouden” �
 
 **Moet ik een slot of een code gebruiken?**
 Nee. De appvergrendeling (biometrie of pincode) en de code voor beheeracties zijn voor iedereen optioneel, ook voor de beheerder. Zonder die twee waarschuwt de app je voor de risico’s (iedereen die de ontgrendelde telefoon pakt ziet en wijzigt alles) en laat ze je op eigen risico doorgaan. Je kunt het een of het ander op elk moment aanzetten in Instellingen.
+
+**Is de koppeling tussen computer en telefoon veilig?**
+Het is een directe, end-to-end versleutelde koppeling (WebRTC met DTLS); elke kant accepteert alleen het certificaat waarvan de vingerafdruk in de codes zat, en beide schermen tonen dezelfde controlecode. Niets gaat via een server en niets wordt op de computer bewaard. De computer krijgt nooit de huishoudsleutel, de cloudwachtwoorden of de identiteit, dus kan geen leden goedkeuren of de synchronisatie wijzigen. Grenzen: wie tijdens de sessie achter de computer zit, ziet wat jouw rol ziet, dus beëindig de sessie als je weggaat; en de pagina komt van het adres van de online versie, gebruik het officiële.
 
 ## Instellingen
 

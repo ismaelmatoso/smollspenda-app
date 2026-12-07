@@ -226,6 +226,9 @@ En Ajustes → Datos → Modo sin Conexión activa el modo (hasta que lo desacti
 **¿Cómo junto los datos de varios teléfonos sin internet?**
 En Modo sin Conexión → Intercambio de Datos por Archivo: cada uno toca “Crear Archivo de Intercambio”, pasa el archivo a los demás (cable, tarjeta, mensaje) y todos tocan “Fusionar Ahora”. Todo va cifrado y los permisos siguen valiendo.
 
+**¿Puedo usar la app en un ordenador con los datos de mi teléfono?**
+Sí, como el antiguo WhatsApp Web y sin servidor. En el ordenador, abre la versión online: Usar con el Teléfono. En el teléfono: Ajustes › Vincular a un Ordenador › Leer el Código del Ordenador; después acerca el código del teléfono a la cámara del ordenador (o pega su texto). La app completa se abre en el ordenador con los datos del teléfono; lo que cambies se guarda en el teléfono y se sincroniza desde él (o solo queda allí, si el teléfono está solo sin conexión). Los dos deben estar en la misma red y la app abierta en el teléfono con la pantalla encendida; mientras están vinculados, el teléfono muestra una pantalla de vínculo para que nadie edite en los dos lados. La sesión termina tras 20 minutos sin uso, a las 12 horas o cuando uno de los lados la termina; para volver, un código nuevo.
+
 ## Seguridad
 
 **¿Dónde más puedo usar códigos QR?**
@@ -284,6 +287,9 @@ Sí. En Ajustes → Sincronización → «Propiedad del Hogar» → «Entregar l
 
 **¿Estoy obligado a usar un bloqueo o un código?**
 No. El bloqueo de la app (biometría o PIN) y el código para acciones de administración son opcionales para todos, administrador incluido. Sin ellos, la app te avisa de los riesgos (quien coja el móvil desbloqueado lo ve y cambia todo) y te deja continuar bajo tu responsabilidad. Puedes activar cualquiera en Ajustes cuando quieras.
+
+**¿Es segura la conexión entre el ordenador y el teléfono?**
+Es una conexión directa y cifrada de extremo a extremo (WebRTC con DTLS); cada lado solo acepta el certificado cuya huella llegó en los códigos, y las dos pantallas muestran el mismo código de verificación. Nada pasa por un servidor y nada se guarda en el ordenador. El ordenador nunca recibe la clave de la casa, las contraseñas de la nube ni la identidad, así que no puede aprobar miembros ni cambiar la sincronización. Límites: quien esté en el ordenador durante la sesión ve lo que ve tu papel, así que termina la sesión al irte; y la página viene de la dirección de la versión online, usa la oficial.
 
 ## Ajustes
 

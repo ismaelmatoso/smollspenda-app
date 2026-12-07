@@ -226,6 +226,9 @@ Em Configurações → Dados → Modo Offline liga o modo (até desligares, ou p
 **Como junto os dados de vários telemóveis sem internet?**
 Em Modo Offline → Troca de Dados por Ficheiro: cada um toca em “Criar Ficheiro de Troca”, passa o ficheiro aos outros (cabo, cartão, mensagem) e todos tocam em “Fundir Agora”. Vai tudo cifrado e as permissões continuam a valer.
 
+**Posso usar a app num computador com os dados do meu telemóvel?**
+Sim, como o antigo WhatsApp Web e sem servidor. No computador, abre a versão online: Usar Com o Telemóvel. No telemóvel: Definições › Ligar a um Computador › Ler o Código do Computador; depois aproxima o código do telemóvel da câmara do computador (ou cola o texto dele). A app completa abre no computador com os dados do telemóvel; o que mudares fica guardado no telemóvel e é sincronizado a partir dele (ou só fica lá, se o telemóvel estiver só offline). Os dois têm de estar na mesma rede e a app aberta no telemóvel com o ecrã ligado; enquanto estiverem ligados, o telemóvel mostra um ecrã de ligação para ninguém editar dos dois lados. A sessão termina após 20 minutos sem uso, ao fim de 12 horas ou quando um dos lados a termina; para voltar, um código novo.
+
 ## Segurança
 
 **Onde mais posso usar códigos QR?**
@@ -284,6 +287,9 @@ Sim. Em Configurações → Sincronização → «Propriedade da Casa» → «En
 
 **Sou obrigado a usar bloqueio ou código?**
 Não. O bloqueio da app (biometria ou PIN) e o código para ações de administração são opcionais, para toda a gente, administrador incluído. Sem eles, a app avisa dos riscos (quem pegar no telemóvel desbloqueado vê e altera tudo) e deixa-te continuar por tua conta e risco. Podes ativar qualquer um a qualquer momento em Definições.
+
+**A ligação entre o computador e o telemóvel é segura?**
+É uma ligação direta e cifrada de ponta a ponta (WebRTC com DTLS); cada lado só aceita o certificado cuja impressão digital veio nos códigos, e os dois ecrãs mostram o mesmo código de verificação. Nada passa por um servidor e nada é gravado no computador. O computador nunca recebe a chave da casa, as palavras-passe da nuvem nem a identidade, por isso não pode aprovar membros nem mudar a sincronização. Limites: quem estiver ao computador durante a sessão vê o que o teu papel vê, por isso termina a sessão quando saíres; e a página vem do endereço da versão online, por isso usa o oficial.
 
 ## Configurações
 

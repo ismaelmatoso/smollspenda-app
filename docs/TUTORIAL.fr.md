@@ -226,6 +226,9 @@ Dans Réglages → Données → Mode Hors Ligne, activez le mode (jusqu'à ce qu
 **Comment fusionner les données de plusieurs téléphones sans internet ?**
 Dans Mode Hors Ligne → Échange de Données par Fichier : chacun appuie sur « Créer le Fichier d'Échange », transmet le fichier aux autres (câble, carte, message) et tous appuient sur « Fusionner Maintenant ». Tout est chiffré et les permissions restent valables.
 
+**Puis-je utiliser l’appli sur un ordinateur avec les données de mon téléphone ?**
+Oui, comme l’ancien WhatsApp Web et sans serveur. Sur l’ordinateur, ouvre la version en ligne : Utiliser avec le Téléphone. Sur le téléphone : Réglages › Relier à un Ordinateur › Lire le Code de l’Ordinateur ; puis présente le code du téléphone à la caméra de l’ordinateur (ou colle son texte). L’appli complète s’ouvre sur l’ordinateur avec les données du téléphone ; ce que tu modifies est enregistré sur le téléphone et synchronisé depuis lui (ou seulement gardé là, si le téléphone est hors ligne uniquement). Les deux doivent être sur le même réseau et l’appli ouverte sur le téléphone, écran allumé ; pendant la liaison, le téléphone affiche un écran de liaison pour que personne ne modifie des deux côtés. La session se termine après 20 minutes sans utilisation, au bout de 12 heures ou quand un côté la termine ; pour revenir, un nouveau code.
+
 ## Sécurité
 
 **Où d’autre puis-je utiliser des codes QR ?**
@@ -284,6 +287,9 @@ Oui. Dans Réglages → Synchronisation → « Propriété du Foyer » → « Tr
 
 **Dois-je obligatoirement utiliser un verrouillage ou un code ?**
 Non. Le verrouillage de l'appli (biométrie ou PIN) et le code pour les actions d'administration sont facultatifs pour tous, administrateur compris. Sans eux, l'appli vous avertit des risques (quiconque prend le téléphone déverrouillé voit et modifie tout) et vous laisse continuer à vos risques. Vous pouvez activer l'un ou l'autre à tout moment dans les Réglages.
+
+**La liaison entre l’ordinateur et le téléphone est-elle sûre ?**
+C’est une liaison directe chiffrée de bout en bout (WebRTC avec DTLS) ; chaque côté n’accepte que le certificat dont l’empreinte est venue dans les codes, et les deux écrans affichent le même code de vérification. Rien ne passe par un serveur et rien n’est écrit sur l’ordinateur. L’ordinateur ne reçoit jamais la clé de la maison, les mots de passe du cloud ni l’identité : il ne peut ni approuver des membres ni changer la synchronisation. Limites : qui est devant l’ordinateur pendant la session voit ce que voit ton rôle, alors termine la session en partant ; et la page vient de l’adresse de la version en ligne, utilise l’officielle.
 
 ## Réglages
 

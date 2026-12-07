@@ -229,6 +229,9 @@ In Settings → Data → Offline Mode, turn the mode on (until you turn it off, 
 **How do I merge data from several phones without internet?**
 In Offline Mode → Data Exchange by File: each person taps “Create Exchange File”, passes the file to the others (cable, card, message) and everyone taps “Merge Now”. Everything is encrypted and permissions still apply.
 
+**Can I use the app on a computer with my phone's data?**
+Yes, like the old WhatsApp Web and with no server. On the computer, open the online version: Use With the Phone. On the phone: Settings › Link to a Computer › Read the Computer's Code; then hold the phone's code in front of the computer's camera (or paste its text). The full app opens on the computer with the phone's data; what you change there is saved on the phone and synced from it (or only kept there, if the phone is offline only). Both must be on the same network and the phone app open with the screen on; while linked, the phone shows a linked screen so nobody edits on both sides. The session ends after 20 minutes without use, after 12 hours or when either side ends it; to come back, a new code.
+
 ## Security
 
 **Where else can I use QR codes?**
@@ -287,6 +290,9 @@ Yes. In Settings → Sync → "Household Ownership" → "Hand Over Ownership", t
 
 **Do I have to use a lock or a code?**
 No. The app lock (biometrics or PIN) and the code for admin actions are optional for everyone, administrator included. Without them the app warns you of the risks (anyone who picks up the unlocked phone sees and changes everything) and lets you carry on at your own risk. You can turn either on at any time in Settings.
+
+**Is the link between the computer and the phone safe?**
+It is a direct, end-to-end encrypted link (WebRTC with DTLS); each side only accepts the certificate whose fingerprint came in the codes, and both screens show the same check code. Nothing passes through a server and nothing is written on the computer. The computer never gets the household key, the cloud passwords or the identity, so it cannot approve members or change sync. Limits: whoever sits at the computer during the session sees what your role sees, so end the session when you leave; and the page comes from the online version's address, so use the official one.
 
 ## Settings
 

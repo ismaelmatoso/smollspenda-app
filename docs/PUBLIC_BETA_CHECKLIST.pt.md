@@ -2,7 +2,7 @@
 
 Gerado a partir de `docs/roadmap.json` por `node tools/roadmap.cjs` — edita o JSON, não este ficheiro. ✅ feito · ⬜ por fazer · 👤 dono · 🛠 desenvolvimento · 🤝 ambos · ✋ uma autorização para o desenvolvimento agir.
 
-## Antes do repositório público (beta testers) — 15/17
+## Antes do repositório público (beta testers) — 17/17
 
 ### ✅ P01 · 👤 GitHub: e-mail privado (impede que volte a aparecer)
 
@@ -115,19 +115,25 @@ _Feito: 2026-12-06_
 
 1. Verificado a 6 dez 2026: todos os commits do main nos dois repositórios usam o endereço privado do GitHub e não têm linhas de assistente. O que sobra (etiquetas e ramos antigos fora do main) é o P16.
 
-### ⬜ P16 · 👤 Apagar as etiquetas e ramos antigos fora do main no repositório privado (A: antes de a fase acabar)
+### ✅ P16 · 👤 Apagar as etiquetas e ramos antigos fora do main no repositório privado
 
-1. As etiquetas v0.38 a v0.47.0 ainda apontam para o histórico antigo (13 commits com linhas de assistente, 3 com o e-mail pessoal); a v0.67.0 e a v0.67.1 apontam para um commit refeito (linhas de assistente). Os ramos wip/cash-places e wip/ux-simplification já estão integrados. Os ramos wip/cdn-pins e wip/qr-join (v0.76 e v0.77) também ficam para apagar depois de integrado.
+_Feito: 2026-12-07_
+
+1. As etiquetas v0.38 a v0.47.0 ainda apontam para o histórico antigo (13 commits com linhas de assistente, 3 com o e-mail pessoal); a v0.67.0 e a v0.67.1 apontam para um commit refeito (linhas de assistente). Os ramos wip/cash-places e wip/ux-simplification já estão integrados. Os ramos wip/cdn-pins, wip/qr-join e wip/web-link (v0.76 a v0.78) também ficam para apagar depois de integrado.
 2. Apagar remove essas etiquetas e os três ramos; o main, o repositório público e as releases dele não mudam. Não se pode desfazer.
 3. Tentado a 7 dez 2026: o git push e a API do GitHub recusaram o apagar a partir da sessão de desenvolvimento, por isso tem de ser corrido na tua conta.
-4. No terminal do teu Codespace do `smollspenda` (ou noutro clone com sessão iniciada como tu), corre: `git push origin --delete v0.38 v0.39 v0.40 v0.40.1 v0.40.2 v0.40.3 v0.41.0 v0.42.0 v0.43.0 v0.44.0 v0.45.0 v0.46.0 v0.46.1 v0.47.0 v0.67.0 v0.67.1 wip/cash-places wip/ux-simplification wip/cdn-pins wip/qr-join`
+4. No terminal do teu Codespace do `smollspenda` (ou noutro clone com sessão iniciada como tu), corre: `git push origin --delete v0.38 v0.39 v0.40 v0.40.1 v0.40.2 v0.40.3 v0.41.0 v0.42.0 v0.43.0 v0.44.0 v0.45.0 v0.46.0 v0.46.1 v0.47.0 v0.67.0 v0.67.1 wip/cash-places wip/ux-simplification wip/cdn-pins wip/qr-join wip/web-link`
 5. Confirma com `git ls-remote --heads --tags origin`: só deve ficar `refs/heads/main` e as etiquetas recentes (v0.51.0 em diante). Depois marca este ponto.
+6. Feito a 7 dez 2026 pelo dono; verificado a partir da sessão de desenvolvimento: só fica refs/heads/main e nenhuma das etiquetas antigas.
 
-### ⬜ D07 · 🤝 A sincronização com o Nextcloud no telemóvel falha com "Failed to fetch" apesar de o teste de ligação ter passado (a v0.52.0 já indica o servidor; descobrir a causa real) (A: antes de a fase acabar)
+### ✅ D07 · 🤝 A sincronização com o Nextcloud no telemóvel falha com "Failed to fetch" apesar de o teste de ligação ter passado (a v0.52.0 já indica o servidor; descobrir a causa real)
+
+_Feito: 2026-12-07_
 
 1. Abrir Definições, Sincronização e Aparelhos: ler a mensagem na linha do Nextcloud (agora diz que servidor não respondeu)
 2. Ver se o endereço só funciona na Wi-Fi de casa, se é https com certificado válido e se a app é o APK (não a versão no navegador)
 3. Enviar o relatório de diagnóstico (Destinations e Recent events) se continuar a falhar
+4. Marcado como resolvido pelo dono a 7 dez 2026.
 
 ## Antes da v1.0 — 0/15
 
@@ -148,7 +154,8 @@ Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-ver
 5. Modo sem ligação: nada sai do telemóvel.
 6. Tablet: o ecrã usa uma coluna centrada e mosaicos em várias colunas.
 7. QR (dois telemóveis lado a lado): no novo Definições › Sincronização › Entrar numa Casa por QR › Mostrar o Meu Código; no teu Convidar › Adicionar por QR, aprova e deixa o novo ler as boas-vindas. Permite a câmara quando o Android pedir. Depois experimenta Importar › Mostrar QR para o Leitor com o Leitor de Talões.
-8. Se algo falhar: **Configurações → Dados → exportar o registo de erros** e envia-mo.
+8. Web ligada ao telemóvel: num computador em casa abre a versão online › Usar Com o Telemóvel; no telemóvel Definições › Ligar a um Computador; cria um lançamento no computador e confirma que aparece no telemóvel (e sincroniza).
+9. Se algo falhar: **Configurações → Dados → exportar o registo de erros** e envia-mo.
 
 ### ⬜ V11 · 👤 Ensaio de recuperação (A: antes de a fase acabar)
 

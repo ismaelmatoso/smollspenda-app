@@ -229,10 +229,13 @@ In Impostazioni → Dati → Modalità Offline, attiva la modalità (finché non
 **Come unisco i dati di più telefoni senza internet?**
 In Modalità Offline → Scambio Dati tramite File: ognuno tocca “Crea File di Scambio”, passa il file agli altri (cavo, scheda, messaggio) e tutti toccano “Unisci Ora”. Tutto è cifrato e i permessi continuano a valere.
 
+**Posso usare l’app su un computer con i dati del mio telefono?**
+Sì, come il vecchio WhatsApp Web e senza server. Sul computer apri la versione online: Usa con il Telefono. Sul telefono: Impostazioni › Collega a un Computer › Leggi il Codice del Computer; poi avvicina il codice del telefono alla fotocamera del computer (o incolla il suo testo). L’app completa si apre sul computer con i dati del telefono; ciò che cambi si salva sul telefono e si sincronizza da lì (o resta solo lì, se il telefono è solo offline). I due devono stare sulla stessa rete e l’app aperta sul telefono con lo schermo acceso; durante il collegamento il telefono mostra una schermata di collegamento, così nessuno modifica da entrambe le parti. La sessione termina dopo 20 minuti senza uso, dopo 12 ore o quando una delle parti la chiude; per tornare, un nuovo codice.
+
 ## Sicurezza
 
 **Dove altro posso usare i codici QR?**
-Autenticatore: in Impostazioni › Sicurezza, Usa Autenticatore › Mostra come QR, e la tua app di autenticazione aggiunge l’account scansionandolo. Lista condivisa con un’altra casa: l’invito e ogni aggiornamento hanno Mostra come QR, e l’altro telefono usa Leggi QR invece di copiare e incollare. Anche un codice di benvenuto di un invito a distanza si può mostrare come QR e leggere con la fotocamera.
+Autenticatore: in Impostazioni › Sicurezza, Usa Autenticatore › Mostra in QR, e la tua app di autenticazione aggiunge l’account scansionandolo. Lista condivisa con un’altra casa: l’invito e ogni aggiornamento hanno Mostra in QR, e l’altro telefono usa Leggi QR invece di copiare e incollare. Anche un codice di benvenuto di un invito a distanza si può mostrare come QR e leggere con la fotocamera.
 
 **Come sblocco l’app? E se ripristino un backup?**
 Biometria o PIN, solo su questo telefono. Quando ripristini un backup o un pacchetto, il blocco viene reimpostato, così nessuno resta chiuso fuori dalla propria app. Il PIN dell’autenticatore (amministratore) è un’altra cosa: conferma le azioni sensibili.
@@ -287,6 +290,9 @@ Sì. In Impostazioni → Sincronizzazione → “Proprietà della Casa” → �
 
 **Devo usare un blocco o un codice?**
 No. Il blocco dell’app (biometria o PIN) e il codice per le azioni di amministrazione sono facoltativi per tutti, amministratore compreso. Senza di essi l’app ti avvisa dei rischi (chiunque prenda il telefono sbloccato vede e modifica tutto) e ti lascia proseguire a tuo rischio. Puoi attivare l’uno o l’altro in qualsiasi momento in Impostazioni.
+
+**Il collegamento tra computer e telefono è sicuro?**
+È un collegamento diretto e cifrato da un capo all’altro (WebRTC con DTLS); ogni parte accetta solo il certificato la cui impronta è arrivata nei codici, e i due schermi mostrano lo stesso codice di verifica. Niente passa da un server e niente si scrive sul computer. Il computer non riceve mai la chiave della casa, le password del cloud né l’identità, quindi non può approvare membri né cambiare la sincronizzazione. Limiti: chi siede al computer durante la sessione vede ciò che vede il tuo ruolo, quindi chiudi la sessione quando te ne vai; e la pagina arriva dall’indirizzo della versione online, usa quello ufficiale.
 
 ## Impostazioni
 
