@@ -176,7 +176,7 @@ Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-ver
 1. console.cloud.google.com → novo projeto **SmollSpenda** → **APIs e serviços → Biblioteca → Google Drive API → Ativar**.
 2. **Google Auth Platform → Branding**: nome SmollSpenda, e-mail de suporte, logótipo opcional. **Audience**: Externo.
 3. **Data Access**: junta só `https://www.googleapis.com/auth/drive.appdata`. É um âmbito **não sensível** (a app só vê a sua pasta escondida), por isso o Google **não mostra o ecrã de “app não verificada”** nem exige **avaliação de segurança**.
-4. **Clients → Criar cliente**: tipo **Android**, pacote `app.smollspenda.family`, SHA-1 da tua chave de assinatura (`keytool -list -v -keystore smollspenda.jks`). Depois **Definições avançadas → Ativar esquema de URI personalizado** (nos clientes Android novos vem desligado). Para a versão web, um segundo cliente do tipo **Aplicação Web** com o endereço do site.
+4. **Clients → Criar cliente**: tipo **Android**, pacote `app.smollspenda.family`, SHA-1 `AD:A0:53:76:D3:1A:27:E1:6E:10:79:68:75:97:34:7B:70:D4:CB:53` (lido do APK publicado; não precisas da keystore nem da palavra-passe). Depois **Definições avançadas → Ativar esquema de URI personalizado** (nos clientes Android novos vem desligado). Para a versão web, um segundo cliente do tipo **Aplicação Web** com o endereço do site.
 5. **Audience → Publicar app** (de Teste para Em produção). Em Teste só até 100 utilizadores de teste e cada sessão expira ao fim de 7 dias; em produção qualquer pessoa usa.
 6. Opcional e grátis: **verificação da marca** para o ecrã de consentimento mostrar o nome e o logótipo. Precisa de página inicial e política de privacidade num domínio que proves ser teu no Google Search Console (um site do GitHub Pages pode servir; um domínio próprio serve sempre). Ver V08.
 7. Envia os IDs dos clientes (não são segredos): o desenvolvimento põe-nos no `www/config.js` e testa no telemóvel.
@@ -210,8 +210,8 @@ Fontes: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/develo
 
 ### ⬜ V08 · 🤝 Página inicial e política de privacidade (para a verificação da marca da Google e lojas) (B: logo a seguir)
 
-1. O desenvolvimento escreve as páginas (9 idiomas) e publica-as no GitHub Pages ou no teu domínio.
-2. Tu verificas o domínio no Google Search Console e juntas-o em **Branding → Domínios autorizados**.
+1. Feito (v0.78.3): a Política de Privacidade e os Termos de Utilização estão no site (`privacy.html`, `terms.html`), em inglês e português, com ligação nas Definições e na página inicial. Faltam as outras 7 línguas, que ficam comigo.
+2. Tu verificas o domínio no Google Search Console e juntas-o em **Branding → Domínios autorizados**. O Google pode não aceitar um endereço `github.io` como domínio autorizado (pertence ao GitHub), por isso um domínio teu (V07) é o caminho limpo.
 
 ### ⬜ V07 · 👤 Marca e domínio (B: logo a seguir)
 

@@ -176,7 +176,7 @@ Sources: <https://android-developers.googleblog.com/2026/03/android-developer-ve
 1. console.cloud.google.com → new project **SmollSpenda** → **APIs & Services → Library → Google Drive API → Enable**.
 2. **Google Auth Platform → Branding**: app name SmollSpenda, support email, logo optional. **Audience**: External.
 3. **Data Access**: add only `https://www.googleapis.com/auth/drive.appdata`. It is a **non-sensitive** scope (the app only sees its own hidden folder), so Google shows **no “unverified app” screen** and needs **no security assessment**.
-4. **Clients → Create client**: type **Android**, package `app.smollspenda.family`, SHA-1 of your signing key (`keytool -list -v -keystore smollspenda.jks`). Then **Advanced settings → Enable custom URI scheme** (new Android clients have it off). For the web version, a second client of type **Web application** with the site address.
+4. **Clients → Create client**: type **Android**, package `app.smollspenda.family`, SHA-1 `AD:A0:53:76:D3:1A:27:E1:6E:10:79:68:75:97:34:7B:70:D4:CB:53` (read from the published APK; no keystore or password needed). Then **Advanced settings → Enable custom URI scheme** (new Android clients have it off). For the web version, a second client of type **Web application** with the site address.
 5. **Audience → Publish app** (from Testing to In production). In Testing only up to 100 test users and every sign-in expires after 7 days; in production anyone can use it.
 6. Optional, free: **brand verification** so the consent screen shows the name and logo. Needs a home page and a privacy policy on a domain you prove you own in Google Search Console (a GitHub Pages site can work; a custom domain always does). See V08.
 7. Send the client IDs (they are not secrets): development puts them in `www/config.js` and tests on the phone.
@@ -210,8 +210,8 @@ Sources: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/devel
 
 ### ⬜ V08 · 🤝 Home page and privacy policy (for Google brand verification and app stores) (B: soon after)
 
-1. Development writes the pages (9 languages) and publishes them on GitHub Pages or your domain.
-2. You verify the domain in Google Search Console and add it to **Branding → Authorised domains**.
+1. Done (v0.78.3): the Privacy Policy and the Terms of Service are on the site (`privacy.html`, `terms.html`), in English and Portuguese, linked from Settings and from the home page. The other 7 languages remain for development.
+2. You verify the domain in Google Search Console and add it to **Branding → Authorised domains**. Google may not accept a `github.io` address as an authorised domain (it belongs to GitHub), so a domain of your own (V07) is the clean way.
 
 ### ⬜ V07 · 👤 Brand and domain (B: soon after)
 
