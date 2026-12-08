@@ -57,7 +57,7 @@ Cada produto tem um stock mínimo. Quando fica abaixo, aparece nos alertas e sug
 ## Listas
 
 **Como partilho uma lista?**
-Em Configurações → Partilha. Podes dar só leitura ou também marcar e acrescentar, com código e prazo.
+Em Configurações → Partilhar com outra casa. Podes dar só leitura ou também marcar e acrescentar, com código e prazo.
 
 **O que acontece ao riscar um artigo da lista?**
 Riscar marca como comprado. O stock entra na dispensa quando lançares o talão (os artigos do talão riscam a lista sozinhos); sem talão, usa “→ dispensa”.
@@ -89,7 +89,7 @@ As pequenas ofertas dos outros domingos (≈2 €). Não abatem no dízimo nem s
 O mealheiro só fica com o que sobra depois do dízimo. Se a receita conta para o dízimo (oferta, gorjeta, venda), a parte do dízimo, por exemplo 10%, fica no fluxo da conta até a entregares, e o mealheiro recebe o resto. O formulário mostra a divisão assim que escolhes o mealheiro. As ofertas do abono dos filhos são retidas da mesma forma. Se a receita não conta para o dízimo, ou o dízimo está oculto, o mealheiro fica com tudo. O total nunca muda, só o sítio onde está.
 
 **Como configuro o dízimo?**
-Em Definições, no cartão “Dízimo”: escolhe a percentagem (10, 11, 15, 20 % ou outro valor), o arredondamento (nenhum, à décima mais próxima, de 0,50 em 0,50 ou de 1 € em 1 € por excesso) e o domingo/dia habitual da entrega. Podes entregar o dízimo em partes, em dias diferentes: o que falta continua em dívida. “Esconder Dízimo” remove todas as referências na app, depois de um aviso; podes voltar a mostrá-lo sempre que quiseres sem perder dados.
+Em Configurações, no cartão “Dízimo”: escolhe a percentagem (10, 11, 15, 20 % ou outro valor), o arredondamento (nenhum, à décima mais próxima, de 0,50 em 0,50 ou de 1 € em 1 € por excesso) e o domingo/dia habitual da entrega. Podes entregar o dízimo em partes, em dias diferentes: o que falta continua em dívida. “Esconder Dízimo” remove todas as referências na app, depois de um aviso; podes voltar a mostrá-lo sempre que quiseres sem perder dados.
 
 ## Casa e pessoas
 
@@ -101,8 +101,8 @@ A app junta as alterações. Gastos diferentes intercalam-se por data e hora; um
 
 ## Dados
 
-**Como faço backup?**
-Em Configurações → Dados: exportar um ficheiro assinado ou guardar um snapshot. Antes de repor, a app confirma que o ficheiro é da mesma casa.
+**Como faço uma cópia de segurança?**
+Em Configurações → Dados e Cópias: exportar um ficheiro assinado ou guardar uma cópia nos destinos. Antes de restaurar, a app confirma que o ficheiro é da mesma casa.
 
 **Os meus dados saem do telemóvel?**
 Só vão para o destino que escolheres (o teu servidor ou a tua nuvem). A IA só é chamada se a ligares, com as tuas contas.
@@ -111,10 +111,10 @@ Só vão para o destino que escolheres (o teu servidor ou a tua nuvem). A IA só
 No primeiro arranque a app cria dados de exemplo do país do teu idioma (Portugal, EUA, Espanha, França, Alemanha, Itália, Ucrânia, Rússia ou Países Baixos): lojas, produtos da dispensa com embalagens locais, lista de compras e receitas. São só exemplos: edita ou apaga à vontade. Mudar de idioma depois não reescreve os teus dados, mas as sugestões de receitas passam a ser do novo país.
 
 **O que acontece quando algo corre mal?**
-A app nunca falha em silêncio: avisa no fundo do ecrã e regista o erro em Ajuda → Erros Registados. Se escreveres um valor que não é número, volta ao último valor aceite. Se um ecrã der erro, volta ao Início; se a última alteração impedir a app de abrir, é desfeita. Se os dados do dispositivo estiverem danificados, repõe a cópia automática do dia (são guardadas 3) e guarda o original à parte.
+A app nunca falha em silêncio: avisa no fundo do ecrã e regista o erro em Ajuda → Erros Registados. Se escreveres um valor que não é número, volta ao último valor aceite. Se um ecrã der erro, volta ao Início; se a última alteração impedir a app de abrir, é desfeita. Se os dados do dispositivo estiverem danificados, restaura a cópia automática do dia (são guardadas 3) e guarda o original à parte.
 
 **Como passo os meus dados para outro telemóvel ou para a app instalada?**
-Em Configurações → Cópias e Recuperação, “Exportar Backup (JSON)” guarda tudo (com o histórico do Excel). No outro aparelho, “Repor Backup” com esse ficheiro: na app instalada fica em Documentos/SmollSpenda e podes partilhá-lo. Depois liga a sincronização e convida a família.
+Em Configurações → Dados e Cópias, “Exportar Cópia (JSON)” guarda tudo (com o histórico do Excel). No outro aparelho, “Restaurar Cópia” com esse ficheiro: na app instalada fica em Documentos/SmollSpenda e podes partilhá-lo. Depois liga a sincronização e convida a família.
 
 ## Entradas & Saídas
 
@@ -191,7 +191,7 @@ Tudo o que faz fica guardado no telemóvel dela e é sincronizado como o de qual
 Pouco. Só se envia o que mudou (uma entrada, um movimento, uma definição) e, ao verificar, só se descarrega o ficheiro de quem realmente alterou algo: se nada mudou, não se descarrega nada. A verificação só corre com a app aberta e online; se várias verificações seguidas não encontram novidades, o intervalo vai aumentando (até 6 vezes o escolhido) e volta ao normal quando editas, voltas à app ou a rede regressa. «Sincronizar agora» lê sempre tudo.
 
 **Posso guardar em mais do que um sítio e escolher a ordem?**
-Sim. Em Configurações → Dados → Destinos de Sincronização, cada posição (1.º, 2.º…) tem uma lista onde escolhes o tipo; ao escolher abre-se a configuração, com “Guardar” e “Testar”. Usa as setas para mudar a ordem. A app grava em todos, um a seguir ao outro.
+Sim. Em Configurações → Sincronização e Aparelhos → Destinos de Sincronização, cada posição (1.º, 2.º…) tem uma lista onde escolhes o tipo; ao escolher abre-se a configuração, com “Guardar” e “Testar”. Usa as setas para mudar a ordem. A app grava em todos, um a seguir ao outro.
 
 **O que acontece se um destino estiver em baixo?**
 A app não pára: grava nos outros, regista que aquele ficou pendente e tenta de novo sozinha (por defeito aos 2 min, depois 4, 8… até ao teto que escolheres). Quando ele volta, recebe tudo o que lhe faltava. Se nenhum responder, vês um aviso e os dados ficam seguros no telemóvel.
@@ -209,36 +209,36 @@ Escolhe pCloud numa posição, a região (Europa ou EUA, a da tua conta), a past
 Escolhe VPS / Servidor Próprio (WebDAV com HTTPS: Caddy, nginx, Apache, rclone serve webdav) ou S3 Compatível (MinIO). Indica endereço, pasta, utilizador e palavra-passe (ou chave), guarda e testa. O SFTP/SSH não é suportado: as apps não o conseguem usar sem um servidor intermédio.
 
 **Como adiciono um aparelho ou uma pessoa com um código QR?**
-Com os dois aparelhos lado a lado. No novo (telemóvel, tablet ou a versão online): Definições › Sincronização › Entrar numa Casa por QR › Mostrar o Meu Código. No telemóvel do administrador ou gestor: Definições › Sincronização › Convidar › Adicionar por QR, aponta a câmara, escolhe o papel e aprova; depois o aparelho novo lê o código de boas-vindas que aparece (pode mudar sozinho, em várias partes). O aparelho novo recebe a chave da casa, a lista de membros e os locais de sincronização da casa (WebDAV/Nextcloud e S3), e a sincronização começa sozinha. São precisos dois códigos porque um só, com a chave da casa, deixaria ler os teus dados a quem o fotografasse; o código de boas-vindas só abre no aparelho que mostrou o seu código. Para quem está longe, usa o convite com código e palavra-passe.
+Com os dois aparelhos lado a lado. No novo (telemóvel, tablet ou a versão online): Configurações › Entrar numa Casa por QR › Mostrar o Meu Código. No telemóvel do administrador ou gestor: Configurações › Convidar › Adicionar por QR, aponta a câmara, escolhe o papel e aprova; depois o aparelho novo lê o código de boas-vindas que aparece (pode mudar sozinho, em várias partes). O aparelho novo recebe a chave da casa, a lista de membros e os locais de sincronização da casa (WebDAV/Nextcloud e S3), e a sincronização começa sozinha. São precisos dois códigos porque um só, com a chave da casa, deixaria ler os teus dados a quem o fotografasse; o código de boas-vindas só abre no aparelho que mostrou o seu código. Para quem está longe, usa o convite com código e palavra-passe.
 
 **O que faz «Outro Aparelho Meu»?**
 Junta um tablet, um segundo telemóvel ou a versão online como sendo tu: o que registar conta como teu, com o teu papel (um administrador que não é o dono dá-lhe gestor; um gestor dá-lhe membro). O teu início de sessão no Google Drive, OneDrive ou Dropbox não viaja; a app lembra-te de iniciar sessão no aparelho novo se os usares.
 
 **Posso guardar ou restaurar só uma parte dos dados?**
-Sim. Em Configurações › Dados, “Backup por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de backup ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
+Sim. Em Configurações › Dados e Cópias, “Cópia por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de cópia ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
 
 **Como estão os meus dados protegidos contra perdas?**
-Cada alteração é guardada primeiro no telemóvel, por isso nada depende da rede. Um ficheiro danificado é recuperado das cópias diárias (3) ou da cópia feita antes de cada atualização. A sincronização só junta, nunca substitui, e «Desfazer a Última Fusão» anula a última; com dois ou mais destinos, cada um guarda a casa completa. Além disso, a app Android grava uma vez por dia um ficheiro de cópia verificado (7 ficheiros rotativos em Documentos/SmollSpenda/auto, que se mantêm mesmo que desinstales a app), e Definições → Dados mostra o que está protegido e avisa quando não está. Para estares a salvo da perda do telemóvel, mantém a sincronização ligada ou copia esses ficheiros para outro sítio de vez em quando.
+Cada alteração é guardada primeiro no telemóvel, por isso nada depende da rede. Um ficheiro danificado é recuperado das cópias diárias (3) ou da cópia feita antes de cada atualização. A sincronização só junta, nunca substitui, e «Desfazer a Última Fusão» anula a última; com dois ou mais destinos, cada um guarda a casa completa. Além disso, a app Android grava uma vez por dia um ficheiro de cópia verificado (7 ficheiros rotativos em Documentos/SmollSpenda/auto, que se mantêm mesmo que desinstales a app), e Configurações → Dados mostra o que está protegido e avisa quando não está. Para estares a salvo da perda do telemóvel, mantém a sincronização ligada ou copia esses ficheiros para outro sítio de vez em quando.
 
 **Como uso a app 100 % offline?**
-Em Configurações → Dados → Modo Offline liga o modo (até desligares, ou por 1 hora, 1 dia ou 1 semana). A sincronização, as contas ligadas, a IA online e os leitores descarregados ficam desligados. Escolhes se a app pode avisar de versões novas, atualizar-se sozinha ou ficar mesmo muda. Os backups e a troca por ficheiro continuam a funcionar.
+Em Configurações → Sincronização e Aparelhos → Modo Offline liga o modo (até desligares, ou por 1 hora, 1 dia ou 1 semana). A sincronização, as contas ligadas, a IA online e os leitores descarregados ficam desligados. Escolhes se a app pode avisar de versões novas, atualizar-se sozinha ou ficar mesmo muda. As cópias e a troca por ficheiro continuam a funcionar.
 
 **Como junto os dados de vários telemóveis sem internet?**
 Em Modo Offline → Troca de Dados por Ficheiro: cada um toca em “Criar Ficheiro de Troca”, passa o ficheiro aos outros (cabo, cartão, mensagem) e todos tocam em “Fundir Agora”. Vai tudo cifrado e as permissões continuam a valer.
 
 **Posso usar a app num computador com os dados do meu telemóvel?**
-Sim, como o antigo WhatsApp Web e sem servidor. No computador, abre a versão online: Usar Com o Telemóvel. No telemóvel: Definições › Ligar a um Computador › Ler o Código do Computador; depois aproxima o código do telemóvel da câmara do computador (ou cola o texto dele). A app completa abre no computador com os dados do telemóvel; o que mudares fica guardado no telemóvel e é sincronizado a partir dele (ou só fica lá, se o telemóvel estiver só offline). Os dois têm de estar na mesma rede e a app aberta no telemóvel com o ecrã ligado; enquanto estiverem ligados, o telemóvel mostra um ecrã de ligação para ninguém editar dos dois lados. A sessão termina após 20 minutos sem uso, ao fim de 12 horas ou quando um dos lados a termina; para voltar, um código novo.
+Sim, como o antigo WhatsApp Web e sem servidor. No computador, abre a versão online: Usar Com o Telemóvel. No telemóvel: Configurações › Ligar a um Computador › Ler o Código do Computador; depois aproxima o código do telemóvel da câmara do computador (ou cola o texto dele). A app completa abre no computador com os dados do telemóvel; o que mudares fica guardado no telemóvel e é sincronizado a partir dele (ou só fica lá, se o telemóvel estiver só offline). Os dois têm de estar na mesma rede e a app aberta no telemóvel com o ecrã ligado; enquanto estiverem ligados, o telemóvel mostra um ecrã de ligação para ninguém editar dos dois lados. A sessão termina após 20 minutos sem uso, ao fim de 12 horas ou quando um dos lados a termina; para voltar, um código novo.
 
 ## Segurança
 
 **Onde mais posso usar códigos QR?**
-Autenticador: em Definições › Segurança, Usar Autenticador › Mostrar em QR, e a tua app autenticadora junta a conta ao ler o código. Lista partilhada com outra casa: o convite e cada atualização têm Mostrar em QR, e o outro telemóvel usa Ler QR em vez de copiar e colar. Um código de boas-vindas de um convite à distância também pode ser mostrado em QR e lido pela câmara.
+Autenticador: em Configurações › Segurança, Usar Autenticador › Mostrar em QR, e a tua app autenticadora junta a conta ao ler o código. Lista partilhada com outra casa: o convite e cada atualização têm Mostrar em QR, e o outro telemóvel usa Ler QR em vez de copiar e colar. Um código de boas-vindas de um convite à distância também pode ser mostrado em QR e lido pela câmara.
 
-**Como desbloqueio a app? E se restaurar um backup?**
-Biometria ou PIN, só neste telemóvel. Ao restaurar um backup ou pacote o bloqueio é reposto, para ninguém ficar fora da própria app. O PIN do autenticador (administrador) é outra coisa: confirma ações sensíveis.
+**Como desbloqueio a app? E se restaurar uma cópia?**
+Biometria ou PIN, só neste telemóvel. Ao restaurar uma cópia ou pacote, o bloqueio recomeça, para ninguém ficar fora da própria app. O PIN do autenticador (administrador) é outra coisa: confirma ações sensíveis.
 
 **Perdi o telemóvel. O que faço?**
-Em Configurações → Sincronização → «Perdi um Telemóvel». Se o perdido foi o teu (e és administrador): restaura a identidade no telemóvel novo com o cofre e a chave de recuperação e carrega em «Invalidar o Telemóvel Perdido». Se foi de outro membro: remove-o já (as chaves rodam) e, quando tiver telemóvel novo, convida-o e ao aprovar escolhe «Substituir o Telemóvel de …»: mantém o histórico. Se foi o do proprietário e não há cofre, usa a chave de sucessão do herdeiro. Não precisa de nuvem: os passos vão no registo assinado da casa e chegam aos outros telemóveis na próxima sincronização ou ficheiro de troca.
+Em Configurações → «Perdi um Telemóvel». Se o perdido foi o teu (e és administrador): restaura a identidade no telemóvel novo com o cofre e a chave de recuperação e carrega em «Invalidar o Telemóvel Perdido». Se foi de outro membro: remove-o já (as chaves rodam) e, quando tiver telemóvel novo, convida-o e ao aprovar escolhe «Substituir o Telemóvel de …»: mantém o histórico. Se foi o do proprietário e não há cofre, usa a chave de sucessão do herdeiro. Não precisa de nuvem: os passos vão no registo assinado da casa e chegam aos outros telemóveis na próxima sincronização ou ficheiro de troca.
 
 **Como é que alguém entra na casa, e porque é seguro?**
 1) Um administrador (ou um gestor, para papéis abaixo) gera um convite em Configurações → Sincronização: um código e uma palavra-passe, para enviar por dois canais diferentes. É válido 48 horas e para uma só pessoa, e não contém a chave da casa. 2) No telemóvel novo, cola os dois: a app mostra um pedido e um código de segurança. 3) O administrador cola o pedido, pede à pessoa que leia o código de segurança por chamada ou em pessoa, confirma que coincide e escolhe o papel, ou «Substituir o Telemóvel de …» se substitui um telemóvel perdido. 4) O administrador envia de volta o código de boas-vindas: só aquele telemóvel o consegue abrir. Quem intercetar o código e a palavra-passe não obtém nada legível nem consegue entrar sem o administrador confirmar o código de segurança. O código de boas-vindas também dá acesso à pasta da casa: o convite, por si só, nunca dá.
@@ -274,7 +274,7 @@ Toca no olho no topo do Início: os cartões fecham, ficam só os pontos (vermel
 Ao remover um membro, o administrador roda as chaves da casa (uma «época» nova): só os membros ativos recebem a chave nova. Quem foi removido continua a ler o que já tinha, mas não lê nada novo. Se a pessoa estiver sem sincronizar há semanas, apanha todas as épocas de uma vez quando voltar.
 
 **Posso rodar as chaves sem remover ninguém?**
-Sim. Em Configurações → Sincronização → «Rodar as Chaves da Casa» (só administrador). Usa se suspeitas que uma chave vazou. Convém ter dois administradores e um herdeiro designado, para a casa não depender de um único telemóvel.
+Sim. Em Configurações → «Rodar as Chaves da Casa» (só administrador). Usa se suspeitas que uma chave vazou. Convém ter dois administradores e um herdeiro designado, para a casa não depender de um único telemóvel.
 
 **Quem é o proprietário da casa e o que isso significa?**
 O proprietário é quem criou a casa. É o único que cria, despromove ou remove administradores, entrega a propriedade ou apaga a casa na nuvem. Nenhum administrador que ele promova o consegue remover, despromover ou trocar-lhe a chave, e ninguém se promove a si próprio. Um administrador só deixa de o ser se houver outro já sincronizado.
@@ -283,10 +283,10 @@ O proprietário é quem criou a casa. É o único que cria, despromove ou remove
 1) Com o cofre e a chave de recuperação, restaura-se a identidade num telemóvel novo («Perdi um Telemóvel»). 2) Se o proprietário designou um herdeiro (um administrador) e guardou a chave de sucessão, o herdeiro escreve essa chave e passa a proprietário; depois remove o antigo e roda as chaves. 3) Sem nada disto, os administradores continuam a gerir a casa, mas ninguém cria ou remove administradores: um administrador sai da casa mantendo os dados, cria uma casa nova e convida todos.
 
 **Posso entregar a casa a outra pessoa?**
-Sim. Em Configurações → Sincronização → «Propriedade da Casa» → «Entregar a Propriedade», a um administrador que já sincronizou. Continuas administrador, mas passas a ser um administrador comum.
+Sim. Em Configurações → «Propriedade da Casa» → «Entregar a Propriedade», a um administrador que já sincronizou. Continuas administrador, mas passas a ser um administrador comum.
 
 **Sou obrigado a usar bloqueio ou código?**
-Não. O bloqueio da app (biometria ou PIN) e o código para ações de administração são opcionais, para toda a gente, administrador incluído. Sem eles, a app avisa dos riscos (quem pegar no telemóvel desbloqueado vê e altera tudo) e deixa-te continuar por tua conta e risco. Podes ativar qualquer um a qualquer momento em Definições.
+Não. O bloqueio da app (biometria ou PIN) e o código para ações de administração são opcionais, para toda a gente, administrador incluído. Sem eles, a app avisa dos riscos (quem pegar no telemóvel desbloqueado vê e altera tudo) e deixa-te continuar por tua conta e risco. Podes ativar qualquer um a qualquer momento em Configurações.
 
 **A ligação entre o computador e o telemóvel é segura?**
 É uma ligação direta e cifrada de ponta a ponta (WebRTC com DTLS); cada lado só aceita o certificado cuja impressão digital veio nos códigos, e os dois ecrãs mostram o mesmo código de verificação. Nada passa por um servidor e nada é gravado no computador. O computador nunca recebe a chave da casa, as palavras-passe da nuvem nem a identidade, por isso não pode aprovar membros nem mudar a sincronização. Limites: quem estiver ao computador durante a sessão vê o que o teu papel vê, por isso termina a sessão quando saíres; e a página vem do endereço da versão online, por isso usa o oficial.
@@ -294,7 +294,7 @@ Não. O bloqueio da app (biometria ou PIN) e o código para ações de administr
 ## Configurações
 
 **Onde está cada definição?**
-As Definições estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo. Casa e Pessoas: nome da casa, pessoas, membros, convites, propriedade da casa, veículos e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos com a app fechada. Categorias e Regras: categorias, etiquetas, dízimo, IRS, poupanças e automatismos. Funções Inteligentes: IA, recibos e fotos. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: destinos, sincronizar agora, modo offline e troca de dados por ficheiro. Este Telemóvel e Recuperação: criar ou juntar-se a uma casa, cofre de recuperação e telemóvel perdido. Dados e Cópias: estado das cópias, restauro, exportação e cópia por secção. Avançado: atualizações, histórico e apagar dados.
+As Configurações estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo. Casa e Pessoas: nome da casa, pessoas, membros, convites, propriedade da casa, veículos e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos com a app fechada. Categorias e Regras: categorias, etiquetas, dízimo, IRS, poupanças e automatismos. Funções Inteligentes: IA, recibos e fotos. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: destinos, sincronizar agora, modo offline e troca de dados por ficheiro. Este Telemóvel e Recuperação: criar ou juntar-se a uma casa, cofre de recuperação e telemóvel perdido. Dados e Cópias: estado das cópias, restauro, exportação e cópia por secção. Avançado: atualizações, histórico e apagar dados.
 
 ## Gasto
 
@@ -318,13 +318,13 @@ Sim. Em Planeamentos → Agenda, toca em Lembrete (uma consulta médica, um dia 
 ## Apagar e Repor
 
 **Posso apagar só uma parte dos dados?**
-Sim. Em Configurações → Repor e Apagar Dados escolhes a secção (por exemplo só a Dispensa, só os Planos de Dieta, só os Gastos). Cada secção é independente e mostra o que deixa de existir e onde ainda pode haver cópias.
+Sim. Em Configurações → Avançado escolhes a secção (por exemplo só a Dispensa, só os Planos de Dieta, só os Gastos). Cada secção é independente e mostra o que deixa de existir e onde ainda pode haver cópias.
 
 **Qual a diferença entre apagar local e apagar a casa?**
 Local mexe só neste telemóvel (útil se uma atualização correr mal). Os dados da casa apagam-se para todos os membros, dentro do que o papel de cada um permite. Só o administrador pode apagar a casa inteira. _(na app há um esquema)_
 
 **O que é o apagamento forçado?**
-Para emergências (telemóvel perdido, pessoa que saiu da casa). O administrador marca o destino e, quando cada telemóvel sincroniza, apaga tudo sozinho sem perguntar. Telemóveis desligados só apagam quando voltarem a ligar; backups exportados não são apagados.
+Para emergências (telemóvel perdido, pessoa que saiu da casa). O administrador marca o destino e, quando cada telemóvel sincroniza, apaga tudo sozinho sem perguntar. Telemóveis desligados só apagam quando voltarem a ligar; cópias exportadas não são apagadas.
 
 **Quem pode apagar o quê?**
 Aparência, bloqueio e IA: toda a gente, só no seu telemóvel. Secções da casa: gestor e administrador. Pessoas, apagar dados locais e apagar a casa: só o administrador. A app esconde o que o teu papel não permite e recusa-o mesmo assim.
@@ -351,8 +351,8 @@ Banco + dinheiro físico (o de outras moedas só depois de indicares a taxa) + o
 
 ## Cópias e Recuperação
 
-**Onde estão os backups e a recuperação?**
-Em Configurações → Cópias e Recuperação: backups, cópias automáticas, exportar e pacote de recuperação, tudo no mesmo sítio. Apagar dados não apaga backups já exportados.
+**Onde estão as cópias e a recuperação?**
+Em Configurações → Dados e Cópias: cópias em ficheiro, cópias automáticas, cópias nos destinos e cópia por secção, tudo no mesmo sítio. O pacote de recuperação está em Sincronização e Aparelhos. Apagar dados não apaga cópias já exportadas.
 
 ## Poupança
 
@@ -383,9 +383,9 @@ Mais meses de movimentos (com 12, compara com o mesmo período do ano passado), 
 ## Atualizações
 
 **Como atualizo a app sem ligar à internet?**
-Descarrega o ficheiro novo (.apk) noutro sítio, passa-o para o telemóvel e escolhe-o em Modo Offline → Atualizar a App Manualmente. A app compara versões, diz-te se podes sobrepor ou se deves fazer backup e restauro, e abre o instalador do Android. Os teus dados ficam.
+Descarrega o ficheiro novo (.apk) noutro sítio, passa-o para o telemóvel e escolhe-o em Configurações → Atualizações da App → Atualizar a App Manualmente. A app compara versões, diz-te se podes sobrepor ou se deves fazer uma cópia e restaurar, e abre o instalador do Android. Os teus dados ficam.
 
-**Posso sobrepor uma atualização ou tenho de fazer backup e restauro?**
+**Posso sobrepor uma atualização ou tenho de fazer uma cópia e restaurar?**
 Em Configurações → Atualizações da App → Atualizar a App Manualmente, a app diz-te se o ficheiro serve. Em regra instala-se por cima; só quando a tua versão é muito antiga, ou ao saltar várias versões principais, é melhor copiar e restaurar. Em qualquer caso, a app converte sozinha os dados antigos para a nova arquitetura e guarda antes uma cópia de segurança.
 
 ## Começar
@@ -397,13 +397,13 @@ Sim. Numa instalação nova a app abre um assistente curto: língua e moeda, exe
 Depois do assistente de configuração, o Início mostra três passos: lançar um movimento, criar a lista de compras e juntar um contrato ou conta. Cada um abre o ecrã certo, fica marcado quando feito e o cartão desaparece quando os três estiverem concluídos. Ocultar remove-o mais cedo. No Modo Simples, o passo do contrato fica de fora.
 
 **O que é o Modo Simples?**
-Um modo opcional que deixa o Início e a barra de baixo só com Entradas e Saídas, Listas, Dispensa e Finanças, mais os alertas, as Definições e a Ajuda. Contas e Cartões, Dízimos, Contratos, Planeamentos e os cartões extra do Início ficam apenas arrumados, não apagados: os dados continuam a sincronizar, os formulários funcionam e um alerta ou ligação ainda os abre. Escolhe-se no assistente ou nas Definições. Mostrar Tudo no Início desliga-o.
+Um modo opcional que deixa o Início e a barra de baixo só com Entradas e Saídas, Listas, Dispensa e Finanças, mais os alertas, as Configurações e a Ajuda. Contas e Cartões, Dízimos, Contratos, Planeamentos e os cartões extra do Início ficam apenas arrumados, não apagados: os dados continuam a sincronizar, os formulários funcionam e um alerta ou ligação ainda os abre. Escolhe-se no assistente ou nas Configurações. Mostrar Tudo no Início desliga-o.
 
 **Posso usar a SmollSpenda no navegador?**
-Sim. A versão online está em ismaelmatoso.github.io/smollspenda-app e complementa a app do telemóvel: serve para experimentar, para enviar dados do computador para o servidor da casa ou para explicar a app a alguém. Na primeira visita escolhes o idioma (vem já o do navegador) e uma de três entradas: Primeira Vez (explicação curta), Modo Demo (família inventada para treinar) ou Já Uso a SmollSpenda. O idioma muda-se a qualquer momento no botão 🌐. Os dados ficam só nesse navegador, por isso guarda uma cópia de segurança (Definições, Dados). Online não aparece o que precisa da app Android: bloqueio por impressão digital, alertas com a app fechada, atualizações, Modo Offline e ligação a Google Drive, OneDrive e Dropbox; a sincronização funciona com servidores WebDAV ou S3 que permitam o site (CORS).
+Sim. A versão online está em ismaelmatoso.github.io/smollspenda-app e complementa a app do telemóvel: serve para experimentar, para enviar dados do computador para o servidor da casa ou para explicar a app a alguém. Na primeira visita escolhes o idioma (vem já o do navegador) e uma de três entradas: Primeira Vez (explicação curta), Modo Demo (família inventada para treinar) ou Já Uso a SmollSpenda. O idioma muda-se a qualquer momento no botão 🌐. Os dados ficam só nesse navegador, por isso guarda uma cópia de segurança (Configurações, Dados). Online não aparece o que precisa da app Android: bloqueio por impressão digital, alertas com a app fechada, atualizações, Modo Offline e ligação a Google Drive, OneDrive e Dropbox; a sincronização funciona com servidores WebDAV ou S3 que permitam o site (CORS).
 
 **Posso experimentar a app sem os meus dados?**
-Sim, na versão online: Modo Demo. Abre uma casa à parte com uma família inventada, meses de movimentos, contratos, um plano de poupança e planos de refeições e de dieta. Serve para treinar ou para explicar a app a alguém. Não sincroniza, não usa IA e a tua casa fica intacta. Repor Demo cria dados novos; Sair do Modo Demo volta à tua casa. Também está em Definições, Versão Online.
+Sim, na versão online: Modo Demo. Abre uma casa à parte com uma família inventada, meses de movimentos, contratos, um plano de poupança e planos de refeições e de dieta. Serve para treinar ou para explicar a app a alguém. Não sincroniza, não usa IA e a tua casa fica intacta. Repor Demo cria dados novos; Sair do Modo Demo volta à tua casa. Também está em Configurações, Versão Online.
 
 ## Palavras Usadas na App
 
@@ -424,7 +424,7 @@ Quando uma ação demora (sincronizar, restaurar, ler um talão ou extrato), o e
 ## Aparência
 
 **Posso ter só ícones ou só texto nos botões?**
-Misto junta ícone e texto. Só Ícones esconde o texto onde o ícone chega para perceber (mantém o dedo no botão para ver o nome). Só Texto tira também os emojis à frente das palavras. O estilo dos ícones segue o tema. Sim. Em Definições › Aparência › Ícones escolhe Só Texto, Misto ou Só Ícones. Em Só Ícones, ações com nome comprido ou ambíguo continuam com texto; mantém o dedo em qualquer botão para ver o que faz. Cada tema tem o seu traço: Cyberpunk fino e com brilho, Kawaii grosso e redondo, Fantasia e Clean equilibrados. Os cartões do Início têm imagens próprias em cada tema (Clean clássico, Cyberpunk tecnológico com néon, Kawaii fofo numa bolha, Fantasia mágico); em Só Texto mantêm o emoji.
+Misto junta ícone e texto. Só Ícones esconde o texto onde o ícone chega para perceber (mantém o dedo no botão para ver o nome). Só Texto tira também os emojis à frente das palavras. O estilo dos ícones segue o tema. Sim. Em Configurações › Aparência › Ícones escolhe Só Texto, Misto ou Só Ícones. Em Só Ícones, ações com nome comprido ou ambíguo continuam com texto; mantém o dedo em qualquer botão para ver o que faz. Cada tema tem o seu traço: Cyberpunk fino e com brilho, Kawaii grosso e redondo, Fantasia e Clean equilibrados. Os cartões do Início têm imagens próprias em cada tema (Clean clássico, Cyberpunk tecnológico com néon, Kawaii fofo numa bolha, Fantasia mágico); em Só Texto mantêm o emoji.
 
 **Como mudo o ícone da app? Posso combinar temas e ícones?**
 Em Configurações → Aparência, no fim da lista de temas, está “Ícone da App”. Liga “Mudar o Ícone com o Tema” para o ícone acompanhar o tema, ou desliga e escolhe um ícone qualquer na lista (mix and match: por exemplo o tema Cyberpunk com o ícone Base). Cada ícone tem versão clara e escura: em “Versão”, a Automática usa a clara no modo claro e a escura nos modos escuro e OLED (ou força uma delas). A pré-visualização mostra a app e o ecrã inicial. No Android o ícone do ecrã inicial muda mesmo; no iPhone e na versão web muda só dentro da app e no separador do navegador. É uma opção deste telemóvel. Cada ícone tem versão clara e escura: na Automática, o modo claro usa a clara e os modos escuro e OLED usam a escura. Podes combinar qualquer tema com qualquer ícone. No Android o ícone do ecrã inicial também muda (pode demorar uns segundos); no iPhone e na versão web muda só dentro da app e no separador do navegador. _(na app há um esquema)_
@@ -433,7 +433,7 @@ Em Configurações → Aparência, no fim da lista de temas, está “Ícone da 
 Sim. A leitura local reconhece talões em português, inglês, espanhol, francês, alemão, italiano, neerlandês, ucraniano e russo, seja qual for o idioma da app. Noutro idioma (chinês, hindi, árabe, polaco, turco…) a app deteta-o pelo texto, avisa e deixa-te confirmar o idioma; com a IA ligada, ela lê o talão em qualquer idioma. Numa fotografia sem IA o texto não é lido: só PDF ou texto colado.
 
 **Como ensino palavras de outro idioma?**
-Ao ler um talão, escolhe a rubrica de uma linha: a app guarda a palavra mais característica dessa linha para o idioma do talão e reconhece-a da próxima vez. Em Configurações → Aparência → «Palavras dos Talões» vês, juntas ou removes palavras por idioma. As tuas palavras passam à frente das de origem e são partilhadas com a casa.
+Ao ler um talão, escolhe a rubrica de uma linha: a app guarda a palavra mais característica dessa linha para o idioma do talão e reconhece-a da próxima vez. Em Configurações → Funções Inteligentes → «Palavras dos Talões» vês, juntas ou removes palavras por idioma. As tuas palavras passam à frente das de origem e são partilhadas com a casa.
 
 **Em que idiomas está a app e como mudo?**
 Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский e Nederlands. Na primeira abertura a app usa o idioma do telemóvel; se não for um destes, usa inglês. Para mudar: Aparência → Idioma. A app recarrega e os dados mantêm-se. Os nomes que já guardaste (rubricas, listas, itens) não são traduzidos: são teus.
@@ -442,7 +442,7 @@ Português (Portugal), English (US), Español (España), Français, Deutsch, Ita
 Nada se perde: só muda a língua do ecrã. O que escreveste (nomes de listas, produtos, planos, contas, notas) fica exatamente como o escreveste. Os nomes que a app traz de origem (rubricas, receitas, ingredientes, horários das refeições) e os textos que ela gera, como “Plano: Férias” nas transferências automáticas ou o nome por omissão de um plano de refeições ou de dieta, passam a aparecer na nova língua. Os lançamentos já registados são histórico e não se reescrevem. Valores, datas e moeda não mudam, só a forma de os mostrar. Em casa, cada pessoa pode usar a sua língua no seu telemóvel: ninguém altera nem traduz os dados da outra.
 
 **Como mudo o país usado nas receitas e na IA?**
-Em Definições → Aparência → País. Por defeito segue o idioma (inglês → Estados Unidos, português → Portugal, etc.). Escolhe o país onde vives: a app recarrega e os teus dados não são tocados. Também podes voltar a “Automático”.
+Em Configurações → Aparência → País. Por defeito segue o idioma (inglês → Estados Unidos, português → Portugal, etc.). Escolhe o país onde vives: a app recarrega e os teus dados não são tocados. Também podes voltar a “Automático”.
 
 **Como mudo a moeda (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲)?**
 Em Aparência → Moeda (ou no assistente inicial). Muda só o símbolo e a formatação; os valores não são convertidos. A escolha é deste telemóvel.

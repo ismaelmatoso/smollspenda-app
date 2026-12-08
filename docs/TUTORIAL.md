@@ -60,7 +60,7 @@ Each product has a minimum stock. When it drops below, it shows up in alerts and
 ## Lists
 
 **How do I share a list?**
-In Settings → Sharing. You can give read-only access or also allow ticking and adding, with a code and a deadline.
+In Settings → Share with Another Household. You can give read-only access or also allow ticking and adding, with a code and a deadline.
 
 **What happens when I tick off a list item?**
 Crossing off marks as bought. Stock enters the pantry when you post the receipt (receipt items cross off the list by themselves); without a receipt, use “→ pantry”.
@@ -117,7 +117,7 @@ On first run the app creates sample data for the country of your language (Portu
 The app never fails silently: it warns you at the bottom of the screen and logs the error in Help → Logged Errors. If you type a value that is not a number, it goes back to the last accepted value. If a screen errors, it goes back to Home; if the last change stops the app from opening, it is undone. If the device data is damaged, restore the day’s automatic copy (3 are kept) and keep the original aside.
 
 **How do I move my data to another phone or to the installed app?**
-In Settings → Backups and Recovery, “Export Backup (JSON)” saves everything (with the Excel history). On the other device, “Restore Backup” with that file: in the installed app it ends up in Documents/SmollSpenda and you can share it. Then turn on sync and invite the family.
+In Settings → Data and Backups, “Export Backup (JSON)” saves everything (with the Excel history). On the other device, “Restore Backup” with that file: in the installed app it ends up in Documents/SmollSpenda and you can share it. Then turn on sync and invite the family.
 
 ## In & Out
 
@@ -194,7 +194,7 @@ Everything they do is saved on their own phone and synced like any member's. Wit
 Very little. Only what changed is sent (one entry, one movement, one setting) and, when checking, only the file of someone who actually changed something is downloaded: if nothing changed, nothing is downloaded. Checks only run while the app is open and online; if several checks in a row find nothing new, the interval grows (up to 6 times the one you chose) and goes back to normal when you edit, return to the app or the network comes back. “Sync Now” always reads everything.
 
 **Can I save in more than one place and choose the order?**
-Yes. In Settings → Data → Sync Destinations, each position (1st, 2nd…) has a list where you choose the type; picking one opens its configuration, with “Save” and “Test”. Use the arrows to change the order. The app writes to all of them, one after another.
+Yes. In Settings → Sync and Devices → Sync Destinations, each position (1st, 2nd…) has a list where you choose the type; picking one opens its configuration, with “Save” and “Test”. Use the arrows to change the order. The app writes to all of them, one after another.
 
 **What happens if a destination is down?**
 The app doesn’t stop: it writes to the others, records that one as pending and retries on its own (by default after 2 min, then 4, 8… up to the ceiling you choose). When it comes back, it receives everything it missed. If none responds, you see a warning and the data stays safe on the phone.
@@ -212,7 +212,7 @@ Choose pCloud in a position, the region (Europe or US, your account’s), the fo
 Choose VPS / Own Server (WebDAV with HTTPS: Caddy, nginx, Apache, rclone serve webdav) or S3-Compatible (MinIO). Enter address, folder, user and password (or key), save and test. SFTP/SSH is not supported: apps can’t use it without an intermediate server.
 
 **How do I add a device or a person with a QR code?**
-With both devices side by side. On the new one (phone, tablet or the online version): Settings › Sync › Join a Household by QR › Show My Code. On the administrator's or manager's phone: Settings › Sync › Invite › Add by QR, point the camera, choose the role and approve; then the new device reads the welcome code that appears (it may change by itself in several parts). The new device gets the household key, the member list and the household's sync destinations (WebDAV/Nextcloud and S3), and sync starts by itself. Two codes are needed because a single code carrying the household key would let anyone who photographed it read your data; the welcome code only opens on the device that showed its code. For someone far away, use the invitation by code and password.
+With both devices side by side. On the new one (phone, tablet or the online version): Settings › Join a Household by QR › Show My Code. On the administrator's or manager's phone: Settings › Invite › Add by QR, point the camera, choose the role and approve; then the new device reads the welcome code that appears (it may change by itself in several parts). The new device gets the household key, the member list and the household's sync destinations (WebDAV/Nextcloud and S3), and sync starts by itself. Two codes are needed because a single code carrying the household key would let anyone who photographed it read your data; the welcome code only opens on the device that showed its code. For someone far away, use the invitation by code and password.
 
 **What does “Another Device of Mine” do?**
 It adds a tablet, a second phone or the online version as you: what it records counts as yours, with your role (an administrator who is not the owner gives it manager; a manager gives it member). Your Google Drive, OneDrive or Dropbox sign-in does not travel; the app reminds you to sign in on the new device if you use them.
@@ -224,7 +224,7 @@ Yes. In Settings › Data, “Backup by Section” exports the sections you choo
 Every change is saved on the phone first, so nothing depends on the network. A damaged file is restored from the daily copies (3) or the copy taken before each update. Sync only merges, it never overwrites, and "Undo Last Merge" reverses the last one; with two or more destinations each one holds the full household. On top of that, the Android app saves a verified backup file once a day (7 rotating files in Documents/SmollSpenda/auto, kept even if the app is uninstalled), and Settings → Data shows what is protected and warns when it isn't. To be safe against losing the phone, keep sync on or copy those files to another place now and then.
 
 **How do I use the app 100 % offline?**
-In Settings → Data → Offline Mode, turn the mode on (until you turn it off, or for 1 hour, 1 day or 1 week). Sync, linked accounts, online AI and downloaded readers are switched off. You choose whether the app may notify you of new versions, update itself or stay completely silent. Backups and exchange by file keep working.
+In Settings → Sync and Devices → Offline Mode, turn the mode on (until you turn it off, or for 1 hour, 1 day or 1 week). Sync, linked accounts, online AI and downloaded readers are switched off. You choose whether the app may notify you of new versions, update itself or stay completely silent. Backups and exchange by file keep working.
 
 **How do I merge data from several phones without internet?**
 In Offline Mode → Data Exchange by File: each person taps “Create Exchange File”, passes the file to the others (cable, card, message) and everyone taps “Merge Now”. Everything is encrypted and permissions still apply.
@@ -241,7 +241,7 @@ Authenticator: in Settings › Security, Use Authenticator › Show as QR, and y
 Biometrics or PIN, only on this phone. When you restore a backup or pack, the lock is reset, so nobody gets locked out of their own app. The authenticator PIN (administrator) is something else: it confirms sensitive actions.
 
 **I lost my phone. What do I do?**
-In Settings → Sync → "Lost a Phone". If it was yours (and you are an administrator): restore your identity on the new phone with the vault and recovery key, then tap "Invalidate the Lost Phone". If it was another member's: remove them right away (the keys rotate) and, when they have a new phone, invite them and on approval choose «Replace the Phone of …»: they keep their history. If it was the owner's and there is no vault, the heir uses the succession key. No cloud needed: the steps travel in the household's signed record and reach the other phones on the next sync or exchange file.
+In Settings → "Lost a Phone". If it was yours (and you are an administrator): restore your identity on the new phone with the vault and recovery key, then tap "Invalidate the Lost Phone". If it was another member's: remove them right away (the keys rotate) and, when they have a new phone, invite them and on approval choose «Replace the Phone of …»: they keep their history. If it was the owner's and there is no vault, the heir uses the succession key. No cloud needed: the steps travel in the household's signed record and reach the other phones on the next sync or exchange file.
 
 **How does someone join the household, and why is it safe?**
 1) An administrator (or a manager, for lower roles) generates an invitation in Settings → Sync: a code and a password, to send through two different channels. It is valid for 48 hours and for one person, and it does not contain the household key. 2) On the new phone, paste both: the app shows a request and a safety code. 3) The administrator pastes the request, asks the person to read the safety code by phone call or in person, confirms it matches and chooses the role, or «Replace the Phone of …» if it replaces a lost phone. 4) The administrator sends back the welcome code: only that phone can open it. Someone who intercepts the code and the password gets nothing readable and cannot join without the administrator confirming the safety code. The welcome code also gives access to the household folder: the invitation itself never does.
@@ -277,7 +277,7 @@ Tap the eye at the top of Home: the cards close up, only dots stay (red for urge
 When a member is removed, the administrator rotates the household keys (a new "epoch"): only active members receive the new key. The removed person can still read what they already had but nothing new. A phone that has been offline for weeks catches up on all epochs at once when it returns.
 
 **Can I rotate the keys without removing anyone?**
-Yes. In Settings → Sync → "Rotate the Household Keys" (administrator only). Use it if you suspect a key leaked. It is wise to have two administrators and a named heir so the household doesn't depend on a single phone.
+Yes. In Settings → "Rotate the Household Keys" (administrator only). Use it if you suspect a key leaked. It is wise to have two administrators and a named heir so the household doesn't depend on a single phone.
 
 **Who is the household owner and what does that mean?**
 The owner is the person who created the household. Only the owner creates, demotes or removes administrators, hands over ownership or deletes the household from the cloud. No administrator the owner promotes can remove, demote or change the owner's key, and nobody can promote themselves. An administrator can only step down if another one has already synced.
@@ -286,7 +286,7 @@ The owner is the person who created the household. Only the owner creates, demot
 1) With the vault and recovery key, the identity is restored on a new phone ("Lost a Phone"). 2) If the owner named an heir (an administrator) and kept the succession key, the heir types that key and becomes the owner, then removes the old one and rotates the keys. 3) Without either, the administrators keep running the household but nobody can add or remove administrators: one administrator leaves the household keeping the data, creates a new household and invites everyone.
 
 **Can I hand the household over to someone else?**
-Yes. In Settings → Sync → "Household Ownership" → "Hand Over Ownership", to an administrator who has already synced. You stay an administrator, but an ordinary one.
+Yes. In Settings → "Household Ownership" → "Hand Over Ownership", to an administrator who has already synced. You stay an administrator, but an ordinary one.
 
 **Do I have to use a lock or a code?**
 No. The app lock (biometrics or PIN) and the code for admin actions are optional for everyone, administrator included. Without them the app warns you of the risks (anyone who picks up the unlocked phone sees and changes everything) and lets you carry on at your own risk. You can turn either on at any time in Settings.
@@ -321,7 +321,7 @@ Yes. In Plans → Agenda, tap Reminder (a doctor's appointment, a shopping day, 
 ## Delete and Reset
 
 **Can I delete only part of the data?**
-Yes. In Settings → Reset and Delete Data you choose the section (for example only the Pantry, only Diet Plans, only Expenses). Each section is independent and shows what ceases to exist and where copies may still exist.
+Yes. In Settings → Advanced you choose the section (for example only the Pantry, only Diet Plans, only Expenses). Each section is independent and shows what ceases to exist and where copies may still exist.
 
 **What's the difference between deleting locally and deleting the household?**
 Local only touches this phone (useful if an update goes wrong). Household data is deleted for all members, within what each role allows. Only the administrator can delete the whole household. _(the app has a diagram for this)_
@@ -355,7 +355,7 @@ Bank + physical cash (cash in other currencies only once you give the rate) + wh
 ## Backups and Recovery
 
 **Where are the backups and recovery?**
-In Settings → Backups and Recovery: backups, automatic copies, export and recovery pack, all in one place. Deleting data does not delete backups already exported.
+In Settings → Data and Backups: backups, automatic copies, export and recovery pack, all in one place. Deleting data does not delete backups already exported.
 
 ## Savings
 
@@ -436,7 +436,7 @@ In Settings → Appearance, at the end of the theme list, you'll find “App Ico
 Yes. The built-in reader recognises receipts in Portuguese, English, Spanish, French, German, Italian, Dutch, Ukrainian and Russian, whatever language the app is in. For another language (Chinese, Hindi, Arabic, Polish, Turkish…) the app detects it from the text, warns you and lets you confirm the language; with AI on, it reads the receipt in any language. A photo without AI is not read as text: only PDFs or pasted text.
 
 **How do I teach words from another language?**
-While reading a receipt, pick the category of a line: the app keeps the most telling word of that line for the receipt's language and recognises it next time. In Settings → Appearance → "Receipt Words" you can see, add or remove words per language. Your words take priority over the built-in ones and are shared with the household.
+While reading a receipt, pick the category of a line: the app keeps the most telling word of that line for the receipt's language and recognises it next time. In Settings → Smart Features → "Receipt Words" you can see, add or remove words per language. Your words take priority over the built-in ones and are shared with the household.
 
 **Which languages is the app in and how do I change it?**
 Portuguese (Portugal), English (US), Spanish (Spain), French, German, Italian, Ukrainian, Russian and Dutch. On first launch the app uses your phone's language; if it isn't one of these, it uses English. To change: Appearance → Language. The app reloads and your data stays. Names you have already saved (categories, lists, items) are not translated: they are yours.

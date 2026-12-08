@@ -60,7 +60,7 @@ Elk product heeft een minimumvoorraad. Zakt het eronder, dan verschijnt het in d
 ## Lijsten
 
 **Hoe deel ik een lijst?**
-Via Instellingen → Delen. Je kunt alleen-lezentoegang geven of ook afvinken en toevoegen toestaan, met een code en een einddatum.
+Via Instellingen → Delen met een Ander Huishouden. Je kunt alleen-lezentoegang geven of ook afvinken en toevoegen toestaan, met een code en een einddatum.
 
 **Wat gebeurt er als ik een artikel afvink?**
 Afstrepen markeert als gekocht. De voorraad komt in de voorraadkast wanneer je de bon boekt (bonartikelen worden vanzelf van de lijst afgestreept); zonder bon gebruik je “→ Voorraadkast”.
@@ -117,7 +117,7 @@ Bij de eerste start maakt de app voorbeeldgegevens voor het land van je taal (Po
 De app faalt nooit in stilte: ze waarschuwt je onderaan het scherm en legt de fout vast in Help → Vastgelegde Fouten. Typ je een waarde die geen getal is, dan keert ze terug naar de laatst geaccepteerde waarde. Geeft een scherm een fout, dan ga je terug naar Home; belet de laatste wijziging dat de app opent, dan wordt die ongedaan gemaakt. Zijn de gegevens van het apparaat beschadigd, herstel dan de automatische kopie van de dag (er worden 3 bewaard) en bewaar het origineel apart.
 
 **Hoe verplaats ik mijn gegevens naar een andere telefoon of naar de geïnstalleerde app?**
-Via Instellingen → Back-ups en Herstel slaat “Back-up Exporteren (JSON)” alles op (met de Excel-geschiedenis). Op het andere apparaat gebruik je “Back-up Herstellen” met dat bestand: in de geïnstalleerde app komt het in Documenten/SmollSpenda en kun je het delen. Zet daarna de synchronisatie aan en nodig het gezin uit.
+Via Instellingen → Gegevens en Back-ups slaat “Back-up Exporteren (JSON)” alles op (met de Excel-geschiedenis). Op het andere apparaat gebruik je “Back-up Herstellen” met dat bestand: in de geïnstalleerde app komt het in Documenten/SmollSpenda en kun je het delen. Zet daarna de synchronisatie aan en nodig het gezin uit.
 
 ## In en Uit
 
@@ -194,7 +194,7 @@ Alles wat hij of zij doet, wordt op de eigen telefoon bewaard en gesynchroniseer
 Heel weinig. Alleen wat is gewijzigd wordt verzonden (één item, één boeking, één instelling) en bij het controleren wordt alleen het bestand gedownload van iemand die echt iets heeft gewijzigd: is er niets veranderd, dan wordt niets gedownload. Controles lopen alleen als de app open en online is; vinden meerdere controles achter elkaar niets nieuws, dan wordt het interval langer (tot 6 keer het gekozen) en keert het terug naar normaal als je iets wijzigt, terugkeert naar de app of het netwerk terugkomt. “Nu Synchroniseren” leest altijd alles.
 
 **Kan ik op meer dan één plek opslaan en de volgorde kiezen?**
-Ja. Bij Instellingen → Gegevens → Synchronisatiebestemmingen heeft elke positie (1e, 2e…) een lijst waarin je het type kiest; kiezen opent de configuratie, met “Opslaan” en “Testen”. Gebruik de pijlen om de volgorde te wijzigen. De app schrijft naar alle, na elkaar.
+Ja. Bij Instellingen → Synchronisatie en Apparaten → Synchronisatiebestemmingen heeft elke positie (1e, 2e…) een lijst waarin je het type kiest; kiezen opent de configuratie, met “Opslaan” en “Testen”. Gebruik de pijlen om de volgorde te wijzigen. De app schrijft naar alle, na elkaar.
 
 **Wat gebeurt er als een bestemming uitvalt?**
 De app stopt niet: ze schrijft naar de andere, legt die ene vast als wachtend en probeert het zelf opnieuw (standaard na 2 min, dan 4, 8… tot het maximum dat je kiest). Als die terugkomt, ontvangt ze alles wat ze miste. Reageert er geen, dan zie je een waarschuwing en blijven de gegevens veilig op de telefoon.
@@ -212,7 +212,7 @@ Kies pCloud bij een positie, de regio (Europa of VS, die van je account), de map
 Kies VPS / Eigen Server (WebDAV met HTTPS: Caddy, nginx, Apache, rclone serve webdav) of S3-Compatibel (MinIO). Voer adres, map, gebruiker en wachtwoord (of sleutel) in, sla op en test. SFTP/SSH wordt niet ondersteund: apps kunnen het niet gebruiken zonder tussenserver.
 
 **Hoe voeg ik een apparaat of een persoon toe met een QR-code?**
-Met beide apparaten naast elkaar. Op het nieuwe (telefoon, tablet of de online versie): Instellingen › Synchronisatie › Deelnemen aan een Huishouden met QR › Mijn Code Tonen. Op de telefoon van de beheerder of manager: Instellingen › Synchronisatie › Uitnodigen › Toevoegen met QR, richt de camera, kies de rol en keur goed; daarna leest het nieuwe apparaat de welkomstcode die verschijnt (die kan vanzelf veranderen, in meerdere delen). Het nieuwe apparaat krijgt de huishoudsleutel, de ledenlijst en de synchronisatiebestemmingen van het huishouden (WebDAV/Nextcloud en S3), en de synchronisatie start vanzelf. Er zijn twee codes nodig, want één code met de huishoudsleutel zou iedereen die hem fotografeert je gegevens laten lezen; de welkomstcode opent alleen op het apparaat dat zijn code liet zien. Voor iemand ver weg gebruik je de uitnodiging met code en wachtwoord.
+Met beide apparaten naast elkaar. Op het nieuwe (telefoon, tablet of de online versie): Instellingen › Deelnemen aan een Huishouden met QR › Mijn Code Tonen. Op de telefoon van de beheerder of manager: Instellingen › Uitnodigen › Toevoegen met QR, richt de camera, kies de rol en keur goed; daarna leest het nieuwe apparaat de welkomstcode die verschijnt (die kan vanzelf veranderen, in meerdere delen). Het nieuwe apparaat krijgt de huishoudsleutel, de ledenlijst en de synchronisatiebestemmingen van het huishouden (WebDAV/Nextcloud en S3), en de synchronisatie start vanzelf. Er zijn twee codes nodig, want één code met de huishoudsleutel zou iedereen die hem fotografeert je gegevens laten lezen; de welkomstcode opent alleen op het apparaat dat zijn code liet zien. Voor iemand ver weg gebruik je de uitnodiging met code en wachtwoord.
 
 **Wat doet „Een Ander Apparaat van Mij”?**
 Het voegt een tablet, een tweede telefoon of de online versie toe als jou: wat het vastlegt telt als het jouwe, met jouw rol (een beheerder die niet de eigenaar is geeft het manager; een manager geeft het lid). Je aanmelding bij Google Drive, OneDrive of Dropbox gaat niet mee; de app herinnert je eraan je op het nieuwe apparaat aan te melden als je ze gebruikt.
@@ -224,7 +224,7 @@ Ja. Onder Instellingen › Gegevens exporteert “Back-up per Sectie” de gekoz
 Elke wijziging wordt eerst op de telefoon opgeslagen, dus niets hangt van het netwerk af. Een beschadigd bestand wordt hersteld uit de dagelijkse kopieën (3) of de kopie van vóór elke update. Synchronisatie voegt alleen samen en overschrijft nooit, en 'Laatste Samenvoeging Ongedaan Maken' draait de laatste terug; met twee of meer bestemmingen bewaart elke het volledige huishouden. Daarnaast slaat de Android-app één keer per dag een gecontroleerd back-upbestand op (7 roterende bestanden in Documenten/SmollSpenda/auto, die blijven bestaan als je de app verwijdert), en Instellingen → Gegevens toont wat beschermd is en waarschuwt als dat niet zo is. Om veilig te zijn bij verlies van de telefoon: houd synchronisatie aan of kopieer die bestanden af en toe naar een andere plek.
 
 **Hoe gebruik ik de app 100 % offline?**
-Zet bij Instellingen → Gegevens → Offlinemodus de modus aan (tot je hem uitzet, of voor 1 uur, 1 dag of 1 week). Synchronisatie, gekoppelde accounts, online AI en gedownloade lezers worden uitgeschakeld. Jij kiest of de app je nieuwe versies mag melden, zichzelf mag bijwerken of helemaal stil moet blijven. Back-ups en uitwisseling via bestand blijven werken.
+Zet bij Instellingen → Synchronisatie en Apparaten → Offlinemodus de modus aan (tot je hem uitzet, of voor 1 uur, 1 dag of 1 week). Synchronisatie, gekoppelde accounts, online AI en gedownloade lezers worden uitgeschakeld. Jij kiest of de app je nieuwe versies mag melden, zichzelf mag bijwerken of helemaal stil moet blijven. Back-ups en uitwisseling via bestand blijven werken.
 
 **Hoe voeg ik gegevens van meerdere telefoons samen zonder internet?**
 Bij Offlinemodus → Gegevensuitwisseling via Bestand: ieder tikt op “Uitwisselingsbestand Aanmaken”, geeft het bestand door aan de anderen (kabel, kaart, bericht) en iedereen tikt op “Nu Samenvoegen”. Alles is versleuteld en de rechten blijven gelden.
@@ -241,7 +241,7 @@ Authenticator: bij Instellingen › Beveiliging, Authenticator Gebruiken › Als
 Biometrie of pincode, alleen op deze telefoon. Wanneer je een back-up of pakket herstelt, wordt de vergrendeling gereset, zodat niemand buiten de eigen app komt te staan. De authenticator-pincode (beheerder) is iets anders: die bevestigt gevoelige acties.
 
 **Ik ben mijn telefoon kwijt. Wat nu?**
-Via Instellingen → Synchronisatie → “Ik Ben Een Telefoon Kwijt”. Was het die van jou (en ben je beheerder): herstel je identiteit op de nieuwe telefoon met de kluis en de herstelsleutel en tik dan op “Verloren Telefoon Ongeldig Maken”. Was het van een ander lid: verwijder die persoon meteen (de sleutels worden vernieuwd) en nodig die met de nieuwe telefoon uit; kies bij goedkeuring «Telefoon van … Vervangen»: de geschiedenis blijft. Was het van de eigenaar en is er geen kluis, dan gebruikt de erfgenaam de opvolgingssleutel. Geen cloud nodig: de stappen reizen mee in het ondertekende grootboek van het huishouden en bereiken de andere telefoons bij de volgende synchronisatie of bestandsuitwisseling.
+Via Instellingen → “Ik Ben Een Telefoon Kwijt”. Was het die van jou (en ben je beheerder): herstel je identiteit op de nieuwe telefoon met de kluis en de herstelsleutel en tik dan op “Verloren Telefoon Ongeldig Maken”. Was het van een ander lid: verwijder die persoon meteen (de sleutels worden vernieuwd) en nodig die met de nieuwe telefoon uit; kies bij goedkeuring «Telefoon van … Vervangen»: de geschiedenis blijft. Was het van de eigenaar en is er geen kluis, dan gebruikt de erfgenaam de opvolgingssleutel. Geen cloud nodig: de stappen reizen mee in het ondertekende grootboek van het huishouden en bereiken de andere telefoons bij de volgende synchronisatie of bestandsuitwisseling.
 
 **Hoe komt iemand bij het huishouden, en waarom is dat veilig?**
 1) Een beheerder (of een manager, voor lagere rollen) maakt een uitnodiging in Instellingen → Synchronisatie: een code en een wachtwoord, te sturen via twee verschillende kanalen. Ze is 48 uur geldig, voor één persoon, en bevat de sleutel van het huishouden niet. 2) Plak op de nieuwe telefoon beide: de app toont een verzoek en een veiligheidscode. 3) De beheerder plakt het verzoek, laat de persoon de veiligheidscode telefonisch of persoonlijk voorlezen, bevestigt dat die klopt en kiest de rol, of «Telefoon van … Vervangen» als die een verloren telefoon vervangt. 4) De beheerder stuurt de welkomstcode terug: alleen die telefoon kan hem openen. Wie code en wachtwoord onderschept, krijgt niets leesbaars en kan niet binnenkomen zonder dat de beheerder de veiligheidscode bevestigt. De welkomstcode geeft ook toegang tot de map van het huishouden: de uitnodiging zelf nooit.
@@ -277,7 +277,7 @@ Tik op het oog bovenaan Start: de kaarten klappen dicht, alleen stippen blijven 
 Wanneer een lid wordt verwijderd, roteert de beheerder de sleutels van het huishouden (een nieuw “tijdperk”): alleen actieve leden ontvangen de nieuwe sleutel. De verwijderde persoon kan nog lezen wat die al had, maar niets nieuws. Een telefoon die weken offline was, haalt bij terugkomst alle tijdperken in één keer in.
 
 **Kan ik de sleutels roteren zonder iemand te verwijderen?**
-Ja. Via Instellingen → Synchronisatie → “Sleutels van het Huishouden Roteren” (alleen beheerder). Gebruik het als je vermoedt dat een sleutel is uitgelekt. Het is verstandig twee beheerders en een benoemde erfgenaam te hebben, zodat het huishouden niet van één telefoon afhangt.
+Ja. Via Instellingen → “Sleutels van het Huishouden Roteren” (alleen beheerder). Gebruik het als je vermoedt dat een sleutel is uitgelekt. Het is verstandig twee beheerders en een benoemde erfgenaam te hebben, zodat het huishouden niet van één telefoon afhangt.
 
 **Wie is de eigenaar van het huishouden en wat betekent dat?**
 De eigenaar is de persoon die het huishouden heeft aangemaakt. Alleen de eigenaar maakt beheerders aan, degradeert of verwijdert ze, draagt het eigendom over of verwijdert het huishouden uit de cloud. Geen enkele beheerder die de eigenaar bevordert kan de sleutel van de eigenaar verwijderen, degraderen of wijzigen, en niemand kan zichzelf bevorderen. Een beheerder kan alleen terugtreden als een andere al gesynchroniseerd is.
@@ -286,7 +286,7 @@ De eigenaar is de persoon die het huishouden heeft aangemaakt. Alleen de eigenaa
 1) Met de kluis en de herstelsleutel wordt de identiteit op een nieuwe telefoon hersteld (“Ik Ben Een Telefoon Kwijt”). 2) Heeft de eigenaar een erfgenaam (een beheerder) benoemd en de opvolgingssleutel bewaard, dan typt de erfgenaam die sleutel en wordt eigenaar, verwijdert daarna de oude en roteert de sleutels. 3) Zonder een van beide blijven de beheerders het huishouden besturen maar kan niemand beheerders toevoegen of verwijderen: één beheerder verlaat het huishouden met behoud van de gegevens, maakt een nieuw huishouden aan en nodigt iedereen uit.
 
 **Kan ik het huishouden aan iemand anders overdragen?**
-Ja. Via Instellingen → Synchronisatie → “Eigendom van het Huishouden” → “Eigendom Overdragen”, aan een beheerder die al gesynchroniseerd is. Je blijft beheerder, maar een gewone.
+Ja. Via Instellingen → “Eigendom van het Huishouden” → “Eigendom Overdragen”, aan een beheerder die al gesynchroniseerd is. Je blijft beheerder, maar een gewone.
 
 **Moet ik een slot of een code gebruiken?**
 Nee. De appvergrendeling (biometrie of pincode) en de code voor beheeracties zijn voor iedereen optioneel, ook voor de beheerder. Zonder die twee waarschuwt de app je voor de risico’s (iedereen die de ontgrendelde telefoon pakt ziet en wijzigt alles) en laat ze je op eigen risico doorgaan. Je kunt het een of het ander op elk moment aanzetten in Instellingen.
@@ -321,7 +321,7 @@ Ja. Tik in Plannen → Agenda op Herinnering (een doktersafspraak, een boodschap
 ## Verwijderen en Resetten
 
 **Kan ik maar een deel van de gegevens verwijderen?**
-Ja. Bij Instellingen → Resetten en Gegevens Verwijderen kies je de sectie (bijvoorbeeld alleen de Voorraadkast, alleen Dieetplannen, alleen Uitgaven). Elke sectie is onafhankelijk en toont wat ophoudt te bestaan en waar nog kopieën kunnen bestaan.
+Ja. Bij Instellingen → Geavanceerd kies je de sectie (bijvoorbeeld alleen de Voorraadkast, alleen Dieetplannen, alleen Uitgaven). Elke sectie is onafhankelijk en toont wat ophoudt te bestaan en waar nog kopieën kunnen bestaan.
 
 **Wat is het verschil tussen lokaal verwijderen en het huishouden verwijderen?**
 Lokaal raakt alleen deze telefoon (handig als een update misgaat). Huishoudgegevens worden voor alle leden verwijderd, binnen wat elke rol toestaat. Alleen de beheerder kan het hele huishouden verwijderen. _(in de app staat hier een schema voor)_
@@ -355,7 +355,7 @@ Bank + contant geld (in andere valuta pas als je de koers invult) + wat deze maa
 ## Back-ups en Herstel
 
 **Waar staan de back-ups en het herstel?**
-Via Instellingen → Back-ups en Herstel: back-ups, automatische kopieën, export en herstelpakket, alles op één plek. Het verwijderen van gegevens verwijdert reeds geëxporteerde back-ups niet.
+Via Instellingen → Gegevens en Back-ups: back-ups, automatische kopieën, export en herstelpakket, alles op één plek. Het verwijderen van gegevens verwijdert reeds geëxporteerde back-ups niet.
 
 ## Spaargeld
 
@@ -436,7 +436,7 @@ Bij Instellingen → Uiterlijk vind je aan het eind van de themalijst “App-pic
 Ja. De ingebouwde lezer herkent bonnen in het Portugees, Engels, Spaans, Frans, Duits, Italiaans, Nederlands, Oekraïens en Russisch, ongeacht de taal van de app. Voor een andere taal (Chinees, Hindi, Arabisch, Pools, Turks…) herkent de app hem aan de tekst, waarschuwt je en laat je de taal bevestigen; met AI aan leest ze de bon in elke taal. Een foto zonder AI wordt niet als tekst gelezen: alleen pdf’s of geplakte tekst.
 
 **Hoe leer ik woorden uit een andere taal aan?**
-Kies tijdens het lezen van een bon de categorie van een regel: de app bewaart het meest veelzeggende woord van die regel voor de taal van de bon en herkent het de volgende keer. Bij Instellingen → Uiterlijk → “Bonwoorden” kun je woorden per taal bekijken, toevoegen of verwijderen. Jouw woorden hebben voorrang op de ingebouwde en worden gedeeld met het huishouden.
+Kies tijdens het lezen van een bon de categorie van een regel: de app bewaart het meest veelzeggende woord van die regel voor de taal van de bon en herkent het de volgende keer. Bij Instellingen → Slimme Functies → “Bonwoorden” kun je woorden per taal bekijken, toevoegen of verwijderen. Jouw woorden hebben voorrang op de ingebouwde en worden gedeeld met het huishouden.
 
 **In welke talen is de app beschikbaar en hoe wijzig ik de taal?**
 Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский en Nederlands. Bij de eerste start gebruikt de app de taal van je telefoon; als die er niet bij zit, gebruikt ze Engels. Wijzigen: Uiterlijk → Taal. De app laadt opnieuw en je gegevens blijven. Namen die je al hebt opgeslagen (rubrieken, lijsten, items) worden niet vertaald: ze zijn van jou.

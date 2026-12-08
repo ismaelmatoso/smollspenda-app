@@ -111,7 +111,7 @@ O fluxo `.github/workflows/ios.yml` gera `smollspenda.ipa` **sem assinatura** (r
 - **Etiquetas:** os lançamentos guardam um código curto (`g1`…`g19` de origem; `n1a`, `n2a`… criadas por pessoas, com a letra do membro). Os códigos nunca se reutilizam: apagar arquiva. O registo `S.tgr` sincroniza (nomes iguais em todos os telemóveis). Configurações → Etiquetas: renomear, criar e apagar (gestor e administrador). Dados antigos migram sozinhos.
 - **Purge em dois níveis:** Normal (cada membro decide) e Forçado (cada telemóvel apaga sozinho, sem avisar, ao sincronizar; marca assinada com `f`). Listas partilhadas que a casa criou recebem um aviso selado com a chave da lista (`gone`), a casa de destino deixa de sincronizar ou remove a lista.
 - **Secções independentes:** Planos de Poupança, Refeições, Planos de Dieta e Agenda, Etiquetas Personalizadas, além das anteriores. Local e casa separados no ecrã.
-- **Cópias e Recuperação:** backups, cópias automáticas, exportar e pacote de recuperação num só grupo.
+- **Dados e Cópias:** cópias em ficheiro, cópias automáticas, cópias nos destinos e cópia por secção num só grupo.
 - **Ajuda e tutorial:** novas perguntas com esquemas; `docs/TUTORIAL.md` é gerado a partir da Ajuda (`gen_tut.js`) em cada versão.
 - Corrigido: `tests/t_cloud.mjs` usava um caminho absoluto e falhava no GitHub Actions.
 

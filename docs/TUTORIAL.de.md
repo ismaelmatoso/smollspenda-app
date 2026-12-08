@@ -60,7 +60,7 @@ Jedes Produkt hat einen Mindestbestand. Fällt er darunter, erscheint er in den 
 ## Listen
 
 **Wie teile ich eine Liste?**
-Unter Einstellungen → Teilen. Du kannst nur Lesezugriff geben oder auch Abhaken und Hinzufügen erlauben, mit Code und Frist.
+Unter Einstellungen → Mit Anderem Haushalt Teilen. Du kannst nur Lesezugriff geben oder auch Abhaken und Hinzufügen erlauben, mit Code und Frist.
 
 **Was passiert beim Abhaken eines Listeneintrags?**
 Abhaken markiert als gekauft. Der Bestand kommt in den Vorrat, wenn du den Beleg buchst (Belegartikel haken die Liste von selbst ab); ohne Beleg nutze „→ Vorrat“.
@@ -117,7 +117,7 @@ Beim ersten Start erstellt die App Beispieldaten für das Land deiner Sprache (P
 Die App scheitert nie stillschweigend: Sie warnt dich unten am Bildschirm und protokolliert den Fehler unter Hilfe → Protokollierte Fehler. Wenn du einen Wert eingibst, der keine Zahl ist, springt sie auf den zuletzt akzeptierten Wert zurück. Wenn ein Bildschirm einen Fehler hat, geht sie zurück zum Start; wenn die letzte Änderung das Öffnen der App verhindert, wird sie rückgängig gemacht. Wenn die Gerätedaten beschädigt sind, stelle die automatische Kopie des Tages wieder her (3 werden aufbewahrt) und bewahre das Original separat auf.
 
 **Wie übertrage ich meine Daten auf ein anderes Handy oder in die installierte App?**
-Unter Einstellungen → Backups und Wiederherstellung speichert „Backup exportieren (JSON)“ alles (mit dem Excel-Verlauf). Auf dem anderen Gerät „Backup Wiederherstellen“ mit dieser Datei: In der installierten App liegt sie unter Dokumente/SmollSpenda und du kannst sie teilen. Schalte danach die Synchronisierung ein und lade die Familie ein.
+Unter Einstellungen → Daten und Sicherungen speichert „Backup exportieren (JSON)“ alles (mit dem Excel-Verlauf). Auf dem anderen Gerät „Backup Wiederherstellen“ mit dieser Datei: In der installierten App liegt sie unter Dokumente/SmollSpenda und du kannst sie teilen. Schalte danach die Synchronisierung ein und lade die Familie ein.
 
 ## Ein- & Ausgänge
 
@@ -194,7 +194,7 @@ Alles, was er tut, wird auf seinem eigenen Telefon gespeichert und wie bei jedem
 Sehr wenig. Es wird nur gesendet, was sich geändert hat (ein Eintrag, eine Buchung, eine Einstellung), und beim Prüfen wird nur die Datei von jemandem geladen, der tatsächlich etwas geändert hat: Hat sich nichts geändert, wird nichts geladen. Geprüft wird nur bei geöffneter App und Verbindung; finden mehrere Prüfungen hintereinander nichts Neues, wird der Abstand größer (bis zum 6-Fachen des gewählten) und kehrt zurück, wenn Sie etwas ändern, zur App zurückkehren oder das Netz wieder da ist. „Jetzt synchronisieren“ liest immer alles.
 
 **Kann ich an mehreren Orten speichern und die Reihenfolge wählen?**
-Ja. Unter Einstellungen → Daten → Synchronisierungsziele hat jede Position (1., 2.…) eine Liste, in der du den Typ wählst; beim Auswählen öffnet sich die Konfiguration mit „Speichern“ und „Testen“. Mit den Pfeilen änderst du die Reihenfolge. Die App schreibt in alle, eins nach dem anderen.
+Ja. Unter Einstellungen → Synchronisierung und Geräte → Synchronisierungsziele hat jede Position (1., 2.…) eine Liste, in der du den Typ wählst; beim Auswählen öffnet sich die Konfiguration mit „Speichern“ und „Testen“. Mit den Pfeilen änderst du die Reihenfolge. Die App schreibt in alle, eins nach dem anderen.
 
 **Was passiert, wenn ein Ziel ausfällt?**
 Die App hält nicht an: Sie schreibt in die anderen, vermerkt dieses als ausstehend und versucht es selbst erneut (standardmäßig nach 2 Min., dann 4, 8… bis zur gewählten Obergrenze). Kehrt es zurück, bekommt es alles Fehlende. Antwortet keines, siehst du eine Warnung und die Daten bleiben sicher auf dem Handy.
@@ -212,7 +212,7 @@ Wähle pCloud an einer Position, die Region (Europa oder USA, die deines Kontos)
 Wähle VPS / Eigener Server (WebDAV mit HTTPS: Caddy, nginx, Apache, rclone serve webdav) oder S3-kompatibel (MinIO). Gib Adresse, Ordner, Benutzer und Passwort (oder Schlüssel) an, speichere und teste. SFTP/SSH wird nicht unterstützt: Apps können es ohne Zwischenserver nicht nutzen.
 
 **Wie füge ich ein Gerät oder eine Person per QR-Code hinzu?**
-Mit beiden Geräten nebeneinander. Auf dem neuen (Handy, Tablet oder Online-Version): Einstellungen › Synchronisierung › Einem Haushalt mit QR Beitreten › Meinen Code Zeigen. Auf dem Handy des Administrators oder Verwalters: Einstellungen › Synchronisierung › Einladen › Mit QR Hinzufügen, Kamera darauf richten, Rolle wählen und genehmigen; danach liest das neue Gerät den Willkommenscode, der erscheint (er kann sich von selbst ändern, in mehreren Teilen). Das neue Gerät erhält den Haushaltsschlüssel, die Mitgliederliste und die Sync-Ziele des Haushalts (WebDAV/Nextcloud und S3), und die Synchronisierung startet von selbst. Es braucht zwei Codes, weil ein einziger Code mit dem Haushaltsschlüssel jedem, der ihn fotografiert, deine Daten zugänglich machen würde; der Willkommenscode öffnet sich nur auf dem Gerät, das seinen Code gezeigt hat. Für jemanden in der Ferne nutze die Einladung mit Code und Passwort.
+Mit beiden Geräten nebeneinander. Auf dem neuen (Handy, Tablet oder Online-Version): Einstellungen › Einem Haushalt mit QR Beitreten › Meinen Code Zeigen. Auf dem Handy des Administrators oder Verwalters: Einstellungen › Einladen › Mit QR Hinzufügen, Kamera darauf richten, Rolle wählen und genehmigen; danach liest das neue Gerät den Willkommenscode, der erscheint (er kann sich von selbst ändern, in mehreren Teilen). Das neue Gerät erhält den Haushaltsschlüssel, die Mitgliederliste und die Sync-Ziele des Haushalts (WebDAV/Nextcloud und S3), und die Synchronisierung startet von selbst. Es braucht zwei Codes, weil ein einziger Code mit dem Haushaltsschlüssel jedem, der ihn fotografiert, deine Daten zugänglich machen würde; der Willkommenscode öffnet sich nur auf dem Gerät, das seinen Code gezeigt hat. Für jemanden in der Ferne nutze die Einladung mit Code und Passwort.
 
 **Was bewirkt „Ein Weiteres Gerät von Mir“?**
 Es fügt ein Tablet, ein zweites Handy oder die Online-Version als dich hinzu: Was es erfasst, zählt als deins, mit deiner Rolle (ein Administrator, der nicht der Eigentümer ist, gibt ihm Verwalter; ein Verwalter gibt ihm Mitglied). Deine Anmeldung bei Google Drive, OneDrive oder Dropbox wird nicht übertragen; die App erinnert dich, dich auf dem neuen Gerät anzumelden, wenn du sie nutzt.
@@ -224,7 +224,7 @@ Ja. Unter Einstellungen › Daten exportiert „Sicherung nach Abschnitt“ die 
 Jede Änderung wird zuerst auf dem Telefon gespeichert, nichts hängt also vom Netzwerk ab. Eine beschädigte Datei wird aus den täglichen Kopien (3) oder der vor jedem Update erstellten Kopie wiederhergestellt. Die Synchronisierung führt nur zusammen und überschreibt nie, und „Letzten Abgleich Rückgängig Machen“ macht die letzte rückgängig; bei zwei oder mehr Zielen hält jedes den vollständigen Haushalt. Zusätzlich speichert die Android-App einmal täglich eine geprüfte Sicherungsdatei (7 rotierende Dateien in Dokumente/SmollSpenda/auto, die auch nach Deinstallation der App erhalten bleiben), und Einstellungen → Daten zeigt, was geschützt ist, und warnt, wenn nicht. Um gegen den Verlust des Telefons gewappnet zu sein, lassen Sie die Synchronisierung an oder kopieren Sie diese Dateien ab und zu an einen anderen Ort.
 
 **Wie nutze ich die App 100 % offline?**
-Aktiviere unter Einstellungen → Daten → Offline-Modus den Modus (bis du ihn ausschaltest, oder für 1 Stunde, 1 Tag oder 1 Woche). Synchronisierung, verknüpfte Konten, Online-KI und heruntergeladene Reader sind dann aus. Du wählst, ob die App auf neue Versionen hinweisen, sich selbst aktualisieren oder ganz stumm bleiben darf. Backups und der Austausch per Datei funktionieren weiter.
+Aktiviere unter Einstellungen → Synchronisierung und Geräte → Offline-Modus den Modus (bis du ihn ausschaltest, oder für 1 Stunde, 1 Tag oder 1 Woche). Synchronisierung, verknüpfte Konten, Online-KI und heruntergeladene Reader sind dann aus. Du wählst, ob die App auf neue Versionen hinweisen, sich selbst aktualisieren oder ganz stumm bleiben darf. Backups und der Austausch per Datei funktionieren weiter.
 
 **Wie führe ich Daten mehrerer Handys ohne Internet zusammen?**
 Unter Offline-Modus → Datenaustausch per Datei: Jeder tippt auf „Austauschdatei Erstellen“, gibt die Datei an die anderen weiter (Kabel, Karte, Nachricht) und alle tippen auf „Jetzt Zusammenführen“. Alles ist verschlüsselt, und die Berechtigungen gelten weiter.
@@ -241,7 +241,7 @@ Authenticator: unter Einstellungen › Sicherheit, Authenticator Verwenden › A
 Biometrie oder PIN, nur auf diesem Handy. Beim Wiederherstellen eines Backups oder Pakets wird die Sperre zurückgesetzt, damit niemand aus der eigenen App ausgesperrt wird. Die Authenticator-PIN (Administrator) ist etwas anderes: Sie bestätigt sensible Aktionen.
 
 **Ich habe mein Handy verloren. Was tun?**
-Unter Einstellungen → Synchronisierung → „Handy Verloren“. War es deins (und du bist Administrator): Stelle deine Identität auf dem neuen Handy mit Tresor und Wiederherstellungsschlüssel wieder her und tippe auf „Verlorenes Handy Sperren“. War es das eines anderen Mitglieds: Entferne es sofort (die Schlüssel werden erneuert) und lade es mit dem neuen Handy ein; wähle bei der Genehmigung «Handy von … Ersetzen»: der Verlauf bleibt erhalten. War es das des Eigentümers und gibt es keinen Tresor, nutzt der Erbe den Nachfolgeschlüssel. Keine Cloud nötig: Die Schritte reisen im signierten Haushaltsprotokoll und erreichen die anderen Handys bei der nächsten Synchronisierung oder per Austauschdatei.
+Unter Einstellungen → „Handy Verloren“. War es deins (und du bist Administrator): Stelle deine Identität auf dem neuen Handy mit Tresor und Wiederherstellungsschlüssel wieder her und tippe auf „Verlorenes Handy Sperren“. War es das eines anderen Mitglieds: Entferne es sofort (die Schlüssel werden erneuert) und lade es mit dem neuen Handy ein; wähle bei der Genehmigung «Handy von … Ersetzen»: der Verlauf bleibt erhalten. War es das des Eigentümers und gibt es keinen Tresor, nutzt der Erbe den Nachfolgeschlüssel. Keine Cloud nötig: Die Schritte reisen im signierten Haushaltsprotokoll und erreichen die anderen Handys bei der nächsten Synchronisierung oder per Austauschdatei.
 
 **Wie tritt jemand dem Haushalt bei, und warum ist das sicher?**
 1) Ein Administrator (oder ein Verwalter, für niedrigere Rollen) erstellt unter Einstellungen → Synchronisierung eine Einladung: einen Code und ein Passwort, über zwei verschiedene Kanäle zu senden. Sie gilt 48 Stunden und für eine Person und enthält nicht den Haushaltsschlüssel. 2) Auf dem neuen Handy beides einfügen: die App zeigt eine Anfrage und einen Sicherheitscode. 3) Der Administrator fügt die Anfrage ein, lässt sich den Sicherheitscode per Anruf oder persönlich vorlesen, bestätigt die Übereinstimmung und wählt die Rolle oder «Handy von … Ersetzen», wenn es ein verlorenes Handy ersetzt. 4) Der Administrator schickt den Willkommenscode zurück: nur dieses Handy kann ihn öffnen. Wer Code und Passwort abfängt, bekommt nichts Lesbares und kann nicht beitreten, ohne dass der Administrator den Sicherheitscode bestätigt. Der Willkommenscode gibt auch Zugang zum Haushaltsordner: die Einladung allein nie.
@@ -277,7 +277,7 @@ Tippe oben auf der Startseite auf das Auge: Die Karten klappen zu, es bleiben nu
 Beim Entfernen eines Mitglieds erneuert der Administrator die Haushaltsschlüssel (eine neue „Epoche"): Nur aktive Mitglieder erhalten den neuen Schlüssel. Die entfernte Person liest weiter, was sie schon hatte, aber nichts Neues. Ein Handy, das wochenlang nicht synchronisiert hat, holt bei der Rückkehr alle Epochen auf einmal nach.
 
 **Kann ich die Schlüssel erneuern, ohne jemanden zu entfernen?**
-Ja. Unter Einstellungen → Synchronisierung → „Haushaltsschlüssel Erneuern“ (nur Administrator). Nutze es, wenn du einen Schlüsselverlust vermutest. Zwei Administratoren und ein benannter Erbe sind ratsam, damit der Haushalt nicht von einem einzigen Handy abhängt.
+Ja. Unter Einstellungen → „Haushaltsschlüssel Erneuern“ (nur Administrator). Nutze es, wenn du einen Schlüsselverlust vermutest. Zwei Administratoren und ein benannter Erbe sind ratsam, damit der Haushalt nicht von einem einzigen Handy abhängt.
 
 **Wer ist der Eigentümer des Haushalts und was bedeutet das?**
 Eigentümer ist, wer den Haushalt angelegt hat. Nur er legt Administratoren an, stuft sie herab oder entfernt sie, übergibt das Eigentum oder löscht den Haushalt in der Cloud. Kein von ihm beförderter Administrator kann ihn entfernen, herabstufen oder seinen Schlüssel ändern, und niemand befördert sich selbst. Ein Administrator kann nur zurücktreten, wenn bereits ein anderer synchronisiert hat.
@@ -286,7 +286,7 @@ Eigentümer ist, wer den Haushalt angelegt hat. Nur er legt Administratoren an, 
 1) Mit Tresor und Wiederherstellungsschlüssel wird die Identität auf einem neuen Handy wiederhergestellt („Handy Verloren“). 2) Hat der Eigentümer einen Erben (einen Administrator) benannt und den Nachfolgeschlüssel aufbewahrt, gibt der Erbe diesen Schlüssel ein und wird Eigentümer, entfernt dann den alten und erneuert die Schlüssel. 3) Ohne beides verwalten die Administratoren den Haushalt weiter, aber niemand fügt Administratoren hinzu oder entfernt sie: Ein Administrator verlässt den Haushalt mit den Daten, legt einen neuen an und lädt alle ein.
 
 **Kann ich den Haushalt an jemand anderen übergeben?**
-Ja. Unter Einstellungen → Synchronisierung → „Eigentum am Haushalt“ → „Eigentum Übergeben“, an einen Administrator, der bereits synchronisiert hat. Du bleibst Administrator, aber ein gewöhnlicher.
+Ja. Unter Einstellungen → „Eigentum am Haushalt“ → „Eigentum Übergeben“, an einen Administrator, der bereits synchronisiert hat. Du bleibst Administrator, aber ein gewöhnlicher.
 
 **Muss ich eine Sperre oder einen Code verwenden?**
 Nein. Die App-Sperre (Biometrie oder PIN) und der Code für Admin-Aktionen sind für alle optional, auch für Administratoren. Ohne sie warnt die App vor den Risiken (wer das entsperrte Handy nimmt, sieht und ändert alles) und lässt dich auf eigenes Risiko weitermachen. Du kannst beides jederzeit in den Einstellungen aktivieren.
@@ -321,7 +321,7 @@ Ja. Tippe unter Planungen → Agenda auf Erinnerung (ein Arzttermin, ein Einkauf
 ## Löschen und Zurücksetzen
 
 **Kann ich nur einen Teil der Daten löschen?**
-Ja. Unter Einstellungen → Daten Zurücksetzen und Löschen wählst du den Bereich (zum Beispiel nur den Vorrat, nur Diätpläne, nur Ausgaben). Jeder Bereich ist unabhängig und zeigt, was nicht mehr existiert und wo noch Kopien vorhanden sein können.
+Ja. Unter Einstellungen → Erweitert wählst du den Bereich (zum Beispiel nur den Vorrat, nur Diätpläne, nur Ausgaben). Jeder Bereich ist unabhängig und zeigt, was nicht mehr existiert und wo noch Kopien vorhanden sein können.
 
 **Was ist der Unterschied zwischen lokal löschen und den Haushalt löschen?**
 Lokal betrifft nur dieses Handy (nützlich, wenn ein Update schiefgeht). Haushaltsdaten werden für alle Mitglieder gelöscht, im Rahmen dessen, was die jeweilige Rolle erlaubt. Nur der Administrator kann den ganzen Haushalt löschen. _(in der App gibt es dazu ein Schema)_
@@ -355,7 +355,7 @@ Bank + Bargeld (Bargeld in anderen Währungen erst, wenn du den Kurs angibst) + 
 ## Backups und Wiederherstellung
 
 **Wo sind Backups und Wiederherstellung?**
-Unter Einstellungen → Backups und Wiederherstellung: Backups, automatische Kopien, Export und Wiederherstellungspaket, alles an einem Ort. Daten löschen löscht bereits exportierte Backups nicht.
+Unter Einstellungen → Daten und Sicherungen: Backups, automatische Kopien, Export und Wiederherstellungspaket, alles an einem Ort. Daten löschen löscht bereits exportierte Backups nicht.
 
 ## Sparen
 
@@ -436,7 +436,7 @@ Unter Einstellungen → Darstellung findest du am Ende der Designliste „App-Sy
 Ja. Das lokale Lesen erkennt Belege auf Portugiesisch, Englisch, Spanisch, Französisch, Deutsch, Italienisch, Niederländisch, Ukrainisch und Russisch, egal in welcher Sprache die App läuft. Bei einer anderen Sprache (Chinesisch, Hindi, Arabisch, Polnisch, Türkisch…) erkennt die App sie am Text, warnt dich und lässt dich die Sprache bestätigen; mit eingeschalteter KI liest sie den Beleg in jeder Sprache. Ein Foto ohne KI wird nicht als Text gelesen: nur PDF oder eingefügter Text.
 
 **Wie bringe ich der App Wörter aus einer anderen Sprache bei?**
-Wähle beim Lesen eines Belegs die Kategorie einer Zeile: Die App merkt sich das aussagekräftigste Wort dieser Zeile für die Sprache des Belegs und erkennt es beim nächsten Mal. Unter Einstellungen → Darstellung → „Belegwörter“ siehst du Wörter pro Sprache, fügst sie hinzu oder entfernst sie. Deine Wörter haben Vorrang vor den eingebauten und werden mit dem Haushalt geteilt.
+Wähle beim Lesen eines Belegs die Kategorie einer Zeile: Die App merkt sich das aussagekräftigste Wort dieser Zeile für die Sprache des Belegs und erkennt es beim nächsten Mal. Unter Einstellungen → Intelligente Funktionen → „Belegwörter“ siehst du Wörter pro Sprache, fügst sie hinzu oder entfernst sie. Deine Wörter haben Vorrang vor den eingebauten und werden mit dem Haushalt geteilt.
 
 **In welchen Sprachen gibt es die App und wie wechsle ich?**
 Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский und Nederlands. Beim ersten Start verwendet die App die Sprache des Telefons; ist sie nicht dabei, nimmt sie Englisch. Ändern: Darstellung → Sprache. Die App lädt neu, deine Daten bleiben. Bereits gespeicherte Namen (Rubriken, Listen, Artikel) werden nicht übersetzt: sie gehören dir.

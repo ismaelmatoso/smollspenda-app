@@ -57,7 +57,7 @@ Cada producto tiene un stock mínimo. Cuando baja de él, aparece en las alertas
 ## Listas
 
 **¿Cómo comparto una lista?**
-En Ajustes → Compartir. Puedes dar solo lectura o también marcar y añadir, con código y plazo.
+En Ajustes → Compartir con Otra Casa. Puedes dar solo lectura o también marcar y añadir, con código y plazo.
 
 **¿Qué pasa al tachar un artículo de la lista?**
 Tachar marca como comprado. El stock entra en la despensa cuando registras el ticket (los artículos del ticket tachan la lista solos); sin ticket, usa «→ Despensa».
@@ -114,7 +114,7 @@ En el primer arranque la app crea datos de ejemplo del país de tu idioma (Portu
 La app nunca falla en silencio: avisa en la parte inferior de la pantalla y registra el error en Ayuda → Errores registrados. Si escribes un valor que no es un número, vuelve al último valor aceptado. Si una pantalla da error, vuelve al Inicio; si el último cambio impide que la app se abra, se deshace. Si los datos del dispositivo están dañados, restaura la copia automática del día (se guardan 3) y guarda el original aparte.
 
 **¿Cómo paso mis datos a otro móvil o a la app instalada?**
-En Ajustes → Copias y Recuperación, «Exportar copia (JSON)» guarda todo (con el historial de Excel). En el otro dispositivo, «Restaurar Copia» con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después activa la sincronización e invita a la familia.
+En Ajustes → Datos y Copias, «Exportar copia (JSON)» guarda todo (con el historial de Excel). En el otro dispositivo, «Restaurar Copia» con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después activa la sincronización e invita a la familia.
 
 ## Entradas y Salidas
 
@@ -191,7 +191,7 @@ Todo lo que hace se guarda en su propio teléfono y se sincroniza como el de cua
 Muy poco. Solo se envía lo que cambió (una entrada, un movimiento, un ajuste) y, al comprobar, solo se descarga el archivo de quien realmente cambió algo: si nada cambió, no se descarga nada. La comprobación solo se ejecuta con la app abierta y con conexión; si varias comprobaciones seguidas no encuentran novedades, el intervalo aumenta (hasta 6 veces el elegido) y vuelve a la normalidad cuando editas, vuelves a la app o regresa la red. «Sincronizar ahora» siempre lee todo.
 
 **¿Puedo guardar en más de un sitio y elegir el orden?**
-Sí. En Configuración → Datos → Destinos de sincronización, cada posición (1.º, 2.º…) tiene una lista donde eliges el tipo; al elegir se abre la configuración, con «Guardar» y «Probar». Usa las flechas para cambiar el orden. La app graba en todos, uno tras otro.
+Sí. En Ajustes → Sincronización y Dispositivos → Destinos de sincronización, cada posición (1.º, 2.º…) tiene una lista donde eliges el tipo; al elegir se abre la configuración, con «Guardar» y «Probar». Usa las flechas para cambiar el orden. La app graba en todos, uno tras otro.
 
 **¿Qué pasa si un destino está caído?**
 La app no se detiene: graba en los demás, registra que ese quedó pendiente y reintenta sola (por defecto a los 2 min, luego 4, 8… hasta el tope que elijas). Cuando vuelve, recibe todo lo que le faltaba. Si ninguno responde, ves un aviso y los datos quedan seguros en el móvil.
@@ -209,7 +209,7 @@ Elige pCloud en una posición, la región (Europa o EE. UU., la de tu cuenta), l
 Elige VPS / Servidor propio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatible con S3 (MinIO). Indica dirección, carpeta, usuario y contraseña (o clave), guarda y prueba. SFTP/SSH no está soportado: las apps no pueden usarlo sin un servidor intermedio.
 
 **¿Cómo añado un dispositivo o una persona con un código QR?**
-Con los dos dispositivos uno al lado del otro. En el nuevo (teléfono, tableta o la versión online): Ajustes › Sincronización › Entrar en una Casa por QR › Mostrar Mi Código. En el teléfono del administrador o gestor: Ajustes › Sincronización › Invitar › Añadir por QR, apunta la cámara, elige el papel y aprueba; después el dispositivo nuevo lee el código de bienvenida que aparece (puede cambiar solo, en varias partes). El dispositivo nuevo recibe la clave de la casa, la lista de miembros y los destinos de sincronización de la casa (WebDAV/Nextcloud y S3), y la sincronización empieza sola. Hacen falta dos códigos porque uno solo, con la clave de la casa, dejaría leer tus datos a quien lo fotografiara; el código de bienvenida solo se abre en el dispositivo que mostró su código. Para alguien lejos, usa la invitación con código y contraseña.
+Con los dos dispositivos uno al lado del otro. En el nuevo (teléfono, tableta o la versión online): Ajustes › Entrar en una Casa por QR › Mostrar Mi Código. En el teléfono del administrador o gestor: Ajustes › Invitar › Añadir por QR, apunta la cámara, elige el papel y aprueba; después el dispositivo nuevo lee el código de bienvenida que aparece (puede cambiar solo, en varias partes). El dispositivo nuevo recibe la clave de la casa, la lista de miembros y los destinos de sincronización de la casa (WebDAV/Nextcloud y S3), y la sincronización empieza sola. Hacen falta dos códigos porque uno solo, con la clave de la casa, dejaría leer tus datos a quien lo fotografiara; el código de bienvenida solo se abre en el dispositivo que mostró su código. Para alguien lejos, usa la invitación con código y contraseña.
 
 **¿Qué hace «Otro Dispositivo Mío»?**
 Añade una tableta, un segundo teléfono o la versión online como si fueras tú: lo que registre cuenta como tuyo, con tu papel (un administrador que no es el dueño le da gestor; un gestor le da miembro). Tu inicio de sesión en Google Drive, OneDrive o Dropbox no viaja; la app te recuerda iniciar sesión en el dispositivo nuevo si los usas.
@@ -221,7 +221,7 @@ Sí. En Ajustes › Datos, «Copia por Sección» exporta las secciones que elij
 Cada cambio se guarda primero en el teléfono, así que nada depende de la red. Un archivo dañado se recupera de las copias diarias (3) o de la copia hecha antes de cada actualización. La sincronización solo combina, nunca sobrescribe, y «Deshacer la Última Fusión» revierte la última; con dos o más destinos, cada uno guarda el hogar completo. Además, la app de Android guarda una vez al día un archivo de copia verificado (7 archivos rotativos en Documentos/SmollSpenda/auto, que se conservan aunque desinstales la app), y Ajustes → Datos muestra qué está protegido y avisa cuando no lo está. Para estar a salvo si pierdes el teléfono, mantén la sincronización activa o copia esos archivos a otro sitio de vez en cuando.
 
 **¿Cómo uso la app 100 % sin conexión?**
-En Ajustes → Datos → Modo sin Conexión activa el modo (hasta que lo desactives, o durante 1 hora, 1 día o 1 semana). La sincronización, las cuentas vinculadas, la IA en línea y los lectores descargados quedan desactivados. Tú eliges si la app puede avisar de versiones nuevas, actualizarse sola o quedarse totalmente callada. Las copias y el intercambio por archivo siguen funcionando.
+En Ajustes → Sincronización y Dispositivos → Modo sin Conexión activa el modo (hasta que lo desactives, o durante 1 hora, 1 día o 1 semana). La sincronización, las cuentas vinculadas, la IA en línea y los lectores descargados quedan desactivados. Tú eliges si la app puede avisar de versiones nuevas, actualizarse sola o quedarse totalmente callada. Las copias y el intercambio por archivo siguen funcionando.
 
 **¿Cómo junto los datos de varios teléfonos sin internet?**
 En Modo sin Conexión → Intercambio de Datos por Archivo: cada uno toca “Crear Archivo de Intercambio”, pasa el archivo a los demás (cable, tarjeta, mensaje) y todos tocan “Fusionar Ahora”. Todo va cifrado y los permisos siguen valiendo.
@@ -238,7 +238,7 @@ Autenticador: en Ajustes › Seguridad, Usar Autenticador › Mostrar en QR, y t
 Biometría o PIN, solo en este teléfono. Al restaurar una copia o paquete el bloqueo se restablece, para que nadie se quede fuera de su propia app. El PIN del autenticador (administrador) es otra cosa: confirma acciones sensibles.
 
 **He perdido el móvil. ¿Qué hago?**
-En Ajustes → Sincronización → «Perdí un Móvil». Si era el tuyo (y eres administrador): restaura tu identidad en el móvil nuevo con la caja fuerte y la clave de recuperación y pulsa «Invalidar el Móvil Perdido». Si era de otro miembro: elimínalo ya (las claves rotan) y, cuando tenga móvil nuevo, invítalo y al aprobar elige «Sustituir el Teléfono de …»: conserva su historial. Si era el del propietario y no hay caja fuerte, el heredero usa la clave de sucesión. No hace falta nube: los pasos viajan en el registro firmado del hogar y llegan a los demás móviles en la próxima sincronización o archivo de intercambio.
+En Ajustes → «Perdí un Móvil». Si era el tuyo (y eres administrador): restaura tu identidad en el móvil nuevo con la caja fuerte y la clave de recuperación y pulsa «Invalidar el Móvil Perdido». Si era de otro miembro: elimínalo ya (las claves rotan) y, cuando tenga móvil nuevo, invítalo y al aprobar elige «Sustituir el Teléfono de …»: conserva su historial. Si era el del propietario y no hay caja fuerte, el heredero usa la clave de sucesión. No hace falta nube: los pasos viajan en el registro firmado del hogar y llegan a los demás móviles en la próxima sincronización o archivo de intercambio.
 
 **¿Cómo entra alguien en la casa y por qué es seguro?**
 1) Un administrador (o un gestor, para roles inferiores) genera una invitación en Ajustes → Sincronización: un código y una contraseña, para enviar por dos canales distintos. Es válida 48 horas y para una sola persona, y no contiene la clave de la casa. 2) En el teléfono nuevo, pega ambos: la app muestra una solicitud y un código de seguridad. 3) El administrador pega la solicitud, pide a la persona que lea el código de seguridad por llamada o en persona, confirma que coincide y elige el rol, o «Sustituir el Teléfono de …» si sustituye a un teléfono perdido. 4) El administrador devuelve el código de bienvenida: solo ese teléfono puede abrirlo. Quien intercepte el código y la contraseña no obtiene nada legible ni puede entrar sin que el administrador confirme el código de seguridad. El código de bienvenida también da acceso a la carpeta de la casa: la invitación, por sí sola, nunca lo da.
@@ -274,7 +274,7 @@ Toca el ojo en la parte superior de Inicio: las tarjetas se cierran, solo quedan
 Al eliminar a un miembro, el administrador rota las claves del hogar (una «época» nueva): solo los miembros activos reciben la clave nueva. Quien fue eliminado sigue leyendo lo que ya tenía, pero nada nuevo. Un móvil sin sincronizar durante semanas recupera todas las épocas de golpe al volver.
 
 **¿Puedo rotar las claves sin eliminar a nadie?**
-Sí. En Ajustes → Sincronización → «Rotar las Claves del Hogar» (solo administrador). Úsalo si sospechas que se filtró una clave. Conviene tener dos administradores y un heredero designado para que el hogar no dependa de un único móvil.
+Sí. En Ajustes → «Rotar las Claves del Hogar» (solo administrador). Úsalo si sospechas que se filtró una clave. Conviene tener dos administradores y un heredero designado para que el hogar no dependa de un único móvil.
 
 **¿Quién es el propietario del hogar y qué significa?**
 El propietario es quien creó el hogar. Solo él crea, degrada o quita administradores, entrega la propiedad o borra el hogar de la nube. Ningún administrador a quien él ascienda puede quitarlo, degradarlo ni cambiarle la clave, y nadie se asciende a sí mismo. Un administrador solo puede dejar de serlo si hay otro ya sincronizado.
@@ -283,7 +283,7 @@ El propietario es quien creó el hogar. Solo él crea, degrada o quita administr
 1) Con la caja fuerte y la clave de recuperación se restaura la identidad en un móvil nuevo («Perdí un Móvil»). 2) Si el propietario designó un heredero (un administrador) y guardó la clave de sucesión, el heredero escribe esa clave y pasa a ser propietario; luego quita al anterior y rota las claves. 3) Sin nada de esto, los administradores siguen gestionando el hogar, pero nadie añade ni quita administradores: un administrador sale del hogar conservando los datos, crea un hogar nuevo e invita a todos.
 
 **¿Puedo entregar el hogar a otra persona?**
-Sí. En Ajustes → Sincronización → «Propiedad del Hogar» → «Entregar la Propiedad», a un administrador que ya se ha sincronizado. Sigues siendo administrador, pero uno normal.
+Sí. En Ajustes → «Propiedad del Hogar» → «Entregar la Propiedad», a un administrador que ya se ha sincronizado. Sigues siendo administrador, pero uno normal.
 
 **¿Estoy obligado a usar un bloqueo o un código?**
 No. El bloqueo de la app (biometría o PIN) y el código para acciones de administración son opcionales para todos, administrador incluido. Sin ellos, la app te avisa de los riesgos (quien coja el móvil desbloqueado lo ve y cambia todo) y te deja continuar bajo tu responsabilidad. Puedes activar cualquiera en Ajustes cuando quieras.
@@ -318,7 +318,7 @@ Sí. En Planes → Agenda, toca Recordatorio (una cita médica, un día de compr
 ## Borrar y Restablecer
 
 **¿Puedo borrar solo una parte de los datos?**
-Sí. En Ajustes → Restablecer y Borrar Datos eliges la sección (por ejemplo solo la Despensa, solo los Planes de Dieta, solo los Gastos). Cada sección es independiente y muestra lo que deja de existir y dónde aún puede haber copias.
+Sí. En Ajustes → Avanzado eliges la sección (por ejemplo solo la Despensa, solo los Planes de Dieta, solo los Gastos). Cada sección es independiente y muestra lo que deja de existir y dónde aún puede haber copias.
 
 **¿Cuál es la diferencia entre borrar en local y borrar la casa?**
 Local solo afecta a este teléfono (útil si una actualización sale mal). Los datos de la casa se borran para todos los miembros, dentro de lo que permite el rol de cada uno. Solo el administrador puede borrar la casa entera. _(en la app hay un esquema)_
@@ -352,7 +352,7 @@ Banco + efectivo (el de otras monedas solo cuando indiques el cambio) + lo que f
 ## Copias y Recuperación
 
 **¿Dónde están las copias y la recuperación?**
-En Ajustes → Copias y Recuperación: copias, copias automáticas, exportar y paquete de recuperación, todo en el mismo sitio. Borrar datos no borra copias ya exportadas.
+En Ajustes → Datos y Copias: copias, copias automáticas, exportar y paquete de recuperación, todo en el mismo sitio. Borrar datos no borra copias ya exportadas.
 
 ## Ahorro
 
@@ -433,7 +433,7 @@ En Ajustes → Apariencia, al final de la lista de temas, está “Icono de la A
 Sí. La lectura local reconoce tickets en portugués, inglés, español, francés, alemán, italiano, neerlandés, ucraniano y ruso, sea cual sea el idioma de la app. En otro idioma (chino, hindi, árabe, polaco, turco…) la app lo detecta por el texto, avisa y te deja confirmar el idioma; con la IA activada, lee el ticket en cualquier idioma. Una foto sin IA no se lee como texto: solo PDF o texto pegado.
 
 **¿Cómo enseño palabras de otro idioma?**
-Al leer un ticket, elige la categoría de una línea: la app guarda la palabra más característica de esa línea para el idioma del ticket y la reconoce la próxima vez. En Ajustes → Apariencia → «Palabras de los Tickets» ves, añades o quitas palabras por idioma. Tus palabras van por delante de las de origen y se comparten con el hogar.
+Al leer un ticket, elige la categoría de una línea: la app guarda la palabra más característica de esa línea para el idioma del ticket y la reconoce la próxima vez. En Ajustes → Funciones Inteligentes → «Palabras de los Tickets» ves, añades o quitas palabras por idioma. Tus palabras van por delante de las de origen y se comparten con el hogar.
 
 **¿En qué idiomas está la app y cómo lo cambio?**
 Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский y Nederlands. En el primer arranque la app usa el idioma del teléfono; si no es uno de estos, usa inglés. Para cambiarlo: Apariencia → Idioma. La app se recarga y tus datos se mantienen. Los nombres que ya guardaste (categorías, listas, artículos) no se traducen: son tuyos.
