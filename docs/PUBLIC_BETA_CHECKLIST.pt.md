@@ -186,6 +186,8 @@ Fontes: <https://developers.google.com/workspace/drive/api/guides/api-specific-a
 
 ### ⬜ D10 · 🛠 Google Drive no Android: a Google já não aceita redirecionamentos com esquema de URI próprio em clientes OAuth Android, que é como a app entra hoje (app.smollspenda.family://oauth); precisa da API de autorização Android (Google Identity Services) com um plugin nativo, ou de um redirecionamento https por App Link; até lá usar OneDrive, Dropbox, Nextcloud ou S3 no Android (A: antes de a fase acabar)
 
+1. Contorno ativo desde a v0.80.2: o cliente Android tem «Ativar esquema de URI personalizado» ligado, por isso o início de sessão pelo navegador funciona. O Google pode retirar essa opção; a solução duradoura é a API de autorização Android (Google Identity Services) com um plugin nativo.
+
 ### ⬜ V03 · 👤 OneDrive: registar a app (contas Microsoft pessoais) (A: antes de a fase acabar)
 
 1. entra.microsoft.com → **Registos de aplicações → Novo registo**, nome SmollSpenda, tipo de conta **Só contas Microsoft pessoais** (a app só usa estas).
@@ -208,6 +210,7 @@ Fontes: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/develo
 ### ⬜ V05 · 🛠 Pôr os IDs das nuvens na app e testar cada início de sessão no telemóvel (A: antes de a fase acabar)
 
 1. Depois do V02–V04. Se o Google recusar o endereço de regresso, passar à forma com uma barra `app.smollspenda.family:/oauth` só para o Google.
+2. Google (v0.80.2): ID do cliente Android no www/config.js; a app regressa por app.smollspenda.family:/oauth2redirect (uma barra, a forma que o Google exige para um esquema próprio) e o filtro de intents do Android passa a aceitar só o esquema. Falta confirmar no telemóvel: Configurações › Sincronização e Aparelhos › Destinos de Sincronização › Google Drive (o teu Gmail tem de ser utilizador de teste).
 
 ### ⬜ V08 · 🤝 Página inicial e política de privacidade (para a verificação da marca da Google e lojas) (B: logo a seguir)
 

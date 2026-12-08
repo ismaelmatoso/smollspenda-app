@@ -186,6 +186,8 @@ Sources: <https://developers.google.com/workspace/drive/api/guides/api-specific-
 
 ### ⬜ D10 · 🛠 Google Drive on Android: Google no longer accepts custom URI scheme redirects for Android OAuth clients, which is how the app signs in today (app.smollspenda.family://oauth); needs the Android authorization API (Google Identity Services) through a native plugin, or an https App Link redirect; until then use OneDrive, Dropbox, Nextcloud or S3 on Android (A: before the phase ends)
 
+1. Workaround in place since v0.80.2: the Android client has "Enable custom URI scheme" on, so the browser sign-in works. Google may remove that switch; the lasting fix is the Android authorization API (Google Identity Services) with a native plugin.
+
 ### ⬜ V03 · 👤 OneDrive: register the app (personal Microsoft accounts) (A: before the phase ends)
 
 1. entra.microsoft.com → **App registrations → New registration**, name SmollSpenda, account type **Personal Microsoft accounts only** (the app uses only these).
@@ -208,6 +210,7 @@ Sources: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/devel
 ### ⬜ V05 · 🛠 Put the cloud IDs in the app and test each sign-in on the phone (A: before the phase ends)
 
 1. After V02–V04. If Google refuses the return address, switch to the single-slash form `app.smollspenda.family:/oauth` for Google only.
+2. Google (v0.80.2): Android client ID in www/config.js; the app returns to app.smollspenda.family:/oauth2redirect (single slash, the form Google wants for a custom scheme) and the Android intent filter now matches the scheme alone. To confirm on the phone: Settings › Sync and Devices › Sync Destinations › Google Drive (your Gmail must be a test user).
 
 ### ⬜ V08 · 🤝 Home page and privacy policy (for Google brand verification and app stores) (B: soon after)
 
