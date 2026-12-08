@@ -210,7 +210,7 @@ Sources: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/devel
 
 ### ⬜ V08 · 🤝 Home page and privacy policy (for Google brand verification and app stores) (B: soon after)
 
-1. Done (v0.78.3): the Privacy Policy and the Terms of Service are on the site (`privacy.html`, `terms.html`), in English and Portuguese, linked from Settings and from the home page. The other 7 languages remain for development.
+1. Done (v0.78.4): the Privacy Policy and the Terms of Service are on the site (`privacy.html`, `terms.html`) in the 9 languages, covering Google Drive, OneDrive, Dropbox, Nextcloud/WebDAV, S3 and the AI providers; linked from Settings and the home page. Text in `tools/legal_text*.py`, generated with `python3 tools/gen_legal.py`.
 2. You verify the domain in Google Search Console and add it to **Branding → Authorised domains**. Google may not accept a `github.io` address as an authorised domain (it belongs to GitHub), so a domain of your own (V07) is the clean way.
 
 ### ⬜ V07 · 👤 Brand and domain (B: soon after)

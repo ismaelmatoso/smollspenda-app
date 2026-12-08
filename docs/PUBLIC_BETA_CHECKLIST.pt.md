@@ -210,7 +210,7 @@ Fontes: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/develo
 
 ### ⬜ V08 · 🤝 Página inicial e política de privacidade (para a verificação da marca da Google e lojas) (B: logo a seguir)
 
-1. Feito (v0.78.3): a Política de Privacidade e os Termos de Utilização estão no site (`privacy.html`, `terms.html`), em inglês e português, com ligação nas Definições e na página inicial. Faltam as outras 7 línguas, que ficam comigo.
+1. Feito (v0.78.4): a Política de Privacidade e os Termos de Utilização estão no site (`privacy.html`, `terms.html`) nos 9 idiomas, a cobrir Google Drive, OneDrive, Dropbox, Nextcloud/WebDAV, S3 e os fornecedores de IA; com ligação nas Definições e na página inicial. Texto em `tools/legal_text*.py`, gerado com `python3 tools/gen_legal.py`.
 2. Tu verificas o domínio no Google Search Console e juntas-o em **Branding → Domínios autorizados**. O Google pode não aceitar um endereço `github.io` como domínio autorizado (pertence ao GitHub), por isso um domínio teu (V07) é o caminho limpo.
 
 ### ⬜ V07 · 👤 Marca e domínio (B: logo a seguir)
