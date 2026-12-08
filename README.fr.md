@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.80.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.81.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plateformes" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -125,6 +125,7 @@ flowchart LR
 * Pas de synchronisation depuis plus d’**1 h** avec de nouvelles données ? L’écran principal te prévient : *« Non synchronisé depuis 22/11/26, 10:00 »*.
 * Une destination injoignable depuis plus de **24 h** déclenche sa propre alerte.
 * À son retour, la destination reçoit tout ce qui lui manquait (et répare les copies en retard).
+* Chaque synchronisation n'envoie **que ce qui a changé**, dans un petit fichier ; en **données mobiles**, vous choisissez petits envois seulement (par défaut), tout, ou attendre le Wi-Fi. Les synchronisations ratées ne font jamais grossir le journal, et l'app range seule les restes.
 
 ## 100 % hors ligne, si tu veux
 

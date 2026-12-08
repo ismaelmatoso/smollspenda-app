@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <b>Русский</b> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.80.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.81.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="платформы" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="офлайн" src="https://img.shields.io/badge/100%20%25-%D0%BE%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-0f766e?style=flat-square">
@@ -125,6 +125,7 @@ flowchart LR
 * Не синхронизировалось более **1 ч** при новых данных? Главный экран предупредит: *«Не синхронизировано с 22.11.26, 10:00»*.
 * Место назначения, недоступное более **24 ч**, вызывает отдельное уведомление.
 * Когда оно возвращается, то получает всё, что пропустило (и исправляет устаревшие копии).
+* Каждая синхронизация отправляет **только изменённое**, в небольшом файле; в **мобильной сети** вы выбираете только малые отправки (по умолчанию), всё или ждать Wi-Fi. Неудачные синхронизации никогда не раздувают журнал, а приложение само убирает остатки.
 
 ## 100 % офлайн, если хотите
 

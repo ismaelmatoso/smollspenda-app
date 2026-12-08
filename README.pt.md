@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <b>Português</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.80.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.81.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -125,6 +125,7 @@ flowchart LR
 * Sem sincronizar há mais de **1 h** com dados novos? O ecrã principal avisa: *“Sem sincronizar desde 22/11/26, 10:00”*.
 * Um destino inacessível há mais de **24 h** gera um aviso próprio.
 * Ao voltar, o destino recebe tudo o que lhe faltava (e repara cópias atrasadas).
+* Cada sincronização envia **só o que mudou**, num ficheiro pequeno; com **dados móveis** escolhes só envios pequenos (por defeito), tudo, ou esperar pelo Wi-Fi. Sincronizações falhadas nunca fazem crescer o registo, e a app arruma sozinha o que sobra.
 
 ## 100 % offline, se quiseres
 

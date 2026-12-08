@@ -70,7 +70,7 @@ O fluxo `.github/workflows/ios.yml` gera `smollspenda.ipa` **sem assinatura** (r
 `www/` é um site estático (manifest + service worker). Alojar em GitHub Pages, Cloudflare Pages ou no teu servidor, **sempre em HTTPS** (a criptografia do navegador exige-o). Para guardar cópias no Nextcloud a partir do navegador, o servidor Nextcloud tem de permitir CORS para o endereço da app; na app Android/iOS isso não é preciso.
 
 ## v0.21 – o que mudou
-- **Fusão em tempo real (Fase 2):** cada membro publica um registo de operações cifrado e assinado (`smollspenda-<casa>-<membro>.ops`); todos o fundem respeitando os papéis (`native/merge-ops.js`, testes em `tests/t_m2.mjs`). Sem rede, guarda localmente e envia depois.
+- **Fusão em tempo real (Fase 2):** cada membro publica um registo de operações cifrado e assinado (`smollspenda-<casa>-<membro>.ops` mais segmentos `-<n>.opd` só com o que é novo, ver SYNC_MODEL.pt.md); todos o fundem respeitando os papéis (`native/merge-ops.js`, testes em `tests/t_m2.mjs`). Sem rede, guarda localmente e envia depois.
 - **Cópia local duradoura:** localStorage + espelho em IndexedDB + pedido de armazenamento persistente; se o navegador apagar o localStorage, recupera do espelho.
 - **Destinos:** Nextcloud/WebDAV (partilhado), Google Drive e OneDrive (pasta privada da conta, OAuth PKCE; precisam de `google.id` / `ms.id` em `www/config.js`).
 - **Autenticador (TOTP)** opcional para ações de administração.

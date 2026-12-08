@@ -77,7 +77,7 @@ The `.github/workflows/ios.yml` workflow generates an **unsigned** `smollspenda.
 `www/` is a static site (manifest + service worker). Host it on GitHub Pages, Cloudflare Pages or your own server, **always over HTTPS** (browser cryptography requires it). To store copies on Nextcloud from the browser, the Nextcloud server must allow CORS for the app's address; on Android/iOS this is not needed.
 
 ## v0.21: What Changed
-- **Real-time merge (Phase 2):** each member publishes an encrypted, signed operation log (`smollspenda-<house>-<member>.ops`); everyone merges it respecting roles (`native/merge-ops.js`, tests in `tests/t_m2.mjs`). Without network, it saves locally and sends later.
+- **Real-time merge (Phase 2):** each member publishes an encrypted, signed operation log (`smollspenda-<house>-<member>.ops` plus segments `-<n>.opd` holding only what is new, see SYNC_MODEL.md); everyone merges it respecting roles (`native/merge-ops.js`, tests in `tests/t_m2.mjs`). Without network, it saves locally and sends later.
 - **Durable local copy:** localStorage + IndexedDB mirror + persistent-storage request; if the browser clears localStorage, it recovers from the mirror.
 - **Destinations:** Nextcloud/WebDAV (shared), Google Drive and OneDrive (the account's private folder, OAuth PKCE; they need `google.id` / `ms.id` in `www/config.js`).
 - Optional **authenticator (TOTP)** for admin actions.

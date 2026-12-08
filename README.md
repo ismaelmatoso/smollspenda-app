@@ -8,7 +8,7 @@
 <p align="center"><b>English</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.80.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.81.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -125,6 +125,7 @@ flowchart LR
 * Not synced for more than **1 h** with new data? The main screen warns you: *“Not synced since 22/11/26, 10:00”*.
 * A destination unreachable for more than **24 h** raises its own alert.
 * When it comes back, the destination receives everything it missed (and repairs stale copies).
+* Each sync uploads **only what changed**, in a small file; on **mobile data** you choose small uploads only (default), everything, or wait for Wi-Fi. Failed syncs never make the sync log grow, and the app tidies leftovers by itself.
 
 ## 100 % offline, if you want
 

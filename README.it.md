@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.80.4-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.81.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="piattaforme" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -125,6 +125,7 @@ flowchart LR
 * Non sincronizzato da più di **1 h** con dati nuovi? La schermata principale ti avvisa: *«Non sincronizzato dal 22/11/26, 10:00»*.
 * Una destinazione irraggiungibile per più di **24 h** genera un avviso a parte.
 * Quando torna disponibile, la destinazione riceve tutto ciò che ha perso (e ripara le copie obsolete).
+* Ogni sincronizzazione invia **solo ciò che è cambiato**, in un file piccolo; con i **dati mobili** scegli solo invii piccoli (predefinito), tutto, o aspettare il Wi-Fi. Le sincronizzazioni fallite non fanno mai crescere il registro, e l'app pulisce da sola ciò che avanza.
 
 ## 100 % offline, se vuoi
 
