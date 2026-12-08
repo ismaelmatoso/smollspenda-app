@@ -185,6 +185,11 @@ Unter Finanzen: „12-Monats-Durchschnitt“ nutzt die letzten 12 Monate mit Dat
 **Welches Jahr zeigt die Einkommensteuer an?**
 Rechnungen mit Steuernummer werden nach Steuerjahr gruppiert. Bis Juni zeigt die App zuerst das Vorjahr (das der Abgabe der Steuererklärung); du kannst im Auswahlfeld ein anderes Jahr wählen.
 
+## Vorschläge
+
+**Kann ich meine Vorschläge löschen?**
+Ja. Unter Hilfe und Vorschläge hat jeder Vorschlag Löschen, und ab zwei gibt es Alle Vorschläge Löschen; der erste Tipp fragt nur, der zweite löscht. Sie werden nur von diesem Telefon gelöscht (Vorschläge werden nie synchronisiert). Eine bereits gesendete E-Mail bleibt im Postfach, an das sie ging, und Löschen gibt das Limit von 3 pro Stunde nicht zurück.
+
 ## Synchronisierung
 
 **Was synchronisiert das Konto eines Teenagers oder Kindes?**
@@ -454,9 +459,6 @@ Unter Darstellung → Währung (oder im Einrichtungsassistenten). Es ändert nur
 Das Erscheinungsbild gilt pro Gerät: Jede Person im Haushalt wählt ihr eigenes. Gilt für den gesamten Bildschirm. Wird nur auf diesem Gerät gespeichert. Farben mit Bedeutung bleiben in jedem Design gleich: grün für Einnahmen, rot für Ausgaben, blau und gelb für Sparschweine.
 
 ## Projektstatus
-
-**🐞 Synchronisierung mit Nextcloud Schlägt Fehl**
-Der Verbindungstest klappt, aber die Synchronisierung mit manchen Nextcloud-Servern schlägt fehl. Wir untersuchen das; tippe bis dahin oben auf das Sync-Symbol, um Ziel und Grund zu sehen, oder nutze ein anderes Ziel.
 
 **🐞 Zwei Schlüsselrotationen Gleichzeitig**
 Wenn zwei Administratoren den Familienschlüssel genau gleichzeitig rotieren, kann die Mitgliederliste zwischen Handys abweichen. Das ist selten; rotiere nacheinander und prüfe danach die Mitgliederliste.

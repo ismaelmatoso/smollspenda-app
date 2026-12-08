@@ -182,6 +182,11 @@ Em Finanças: “Média 12 Meses” usa os últimos 12 meses com dados (ignora m
 **O IRS mostra que ano?**
 As faturas com NIF são agrupadas por ano fiscal. Até junho a app mostra primeiro o ano anterior (o da entrega da declaração); podes escolher outro ano no seletor.
 
+## Sugestões
+
+**Posso apagar as minhas sugestões?**
+Sim. Em Ajuda e Sugestões, cada sugestão tem Apagar e, com duas ou mais, há Apagar Todas as Sugestões; o primeiro toque só pergunta, o segundo apaga. São apagadas só deste telemóvel (as sugestões nunca são sincronizadas). Um e-mail já enviado fica na caixa para onde foi, e apagar não devolve o limite de 3 por hora.
+
 ## Sincronização
 
 **O que sincroniza a conta de um adolescente ou criança?**
@@ -451,9 +456,6 @@ Em Aparência → Moeda (ou no assistente inicial). Muda só o símbolo e a form
 A aparência é deste dispositivo: cada pessoa da casa escolhe a sua. Aplica-se a todo o ecrã. Fica guardado só neste dispositivo. As cores com significado mantêm-se em todos os temas: verde entradas, vermelho gastos, azul para mealheiros, amarelo de mealheiros.
 
 ## Estado do Projeto
-
-**🐞 Falha de Sincronização com Nextcloud**
-O teste de ligação passa, mas a sincronização com alguns servidores Nextcloud falha. Estamos a investigar; entretanto, toca no ícone de sincronização no topo para ver o destino e o motivo, ou usa outro destino.
 
 **🐞 Duas Rotações de Chave em Simultâneo**
 Se dois administradores rodarem a chave da família exatamente ao mesmo tempo, a lista de membros pode ficar diferente entre telemóveis. É raro; faz uma rotação de cada vez e confirma a lista de membros depois.

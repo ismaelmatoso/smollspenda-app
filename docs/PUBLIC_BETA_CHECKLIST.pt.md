@@ -134,6 +134,7 @@ _Feito: 2026-12-07_
 2. Ver se o endereço só funciona na Wi-Fi de casa, se é https com certificado válido e se a app é o APK (não a versão no navegador)
 3. Enviar o relatório de diagnóstico (Destinations e Recent events) se continuar a falhar
 4. Marcado como resolvido pelo dono a 7 dez 2026.
+5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
 ## Antes da v1.0 — 0/15
 

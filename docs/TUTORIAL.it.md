@@ -185,6 +185,11 @@ In Finanze: “Media a 12 Mesi” usa gli ultimi 12 mesi con dati (i mesi vuoti 
 **Quale anno mostra la vista dell’imposta sul reddito?**
 Le fatture con codice fiscale sono raggruppate per anno fiscale. Fino a giugno l’app mostra prima l’anno precedente (quello della dichiarazione); puoi scegliere un altro anno nel selettore.
 
+## Suggerimenti
+
+**Posso eliminare i miei suggerimenti?**
+Sì. In Aiuto e Suggerimenti ogni suggerimento ha Elimina e, da due in su, c’è Elimina Tutti i Suggerimenti; il primo tocco chiede soltanto, il secondo elimina. Vengono eliminati solo da questo telefono (i suggerimenti non si sincronizzano mai). Un’e-mail già inviata resta nella casella in cui è arrivata, ed eliminare non restituisce il limite di 3 all’ora.
+
 ## Sincronizzazione
 
 **Che cosa sincronizza l'account di un adolescente o di un bambino?**
@@ -454,9 +459,6 @@ In Aspetto → Valuta (o nella procedura guidata). Cambia solo il simbolo e la f
 L’aspetto è per dispositivo: ogni persona della casa sceglie il proprio. Vale per tutta la schermata. Salvato solo su questo dispositivo. I colori con significato restano uguali in ogni tema: verde per le entrate, rosso per le spese, blu e giallo per i salvadanai.
 
 ## Stato del Progetto
-
-**🐞 Sincronizzazione con Nextcloud Non Riuscita**
-Il test di connessione riesce, ma la sincronizzazione con alcuni server Nextcloud fallisce. Stiamo indagando; nel frattempo tocca l’icona di sincronizzazione in alto per vedere destinazione e motivo, oppure usa un’altra destinazione.
 
 **🐞 Due Rotazioni di Chiave Contemporanee**
 Se due amministratori ruotano la chiave della famiglia esattamente nello stesso momento, l’elenco dei membri può differire tra i telefoni. È raro; ruota una alla volta e controlla poi l’elenco dei membri.

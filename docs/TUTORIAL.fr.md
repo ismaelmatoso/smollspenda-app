@@ -182,6 +182,11 @@ Dans Finances : « Moyenne 12 Mois » utilise les 12 derniers mois avec des donn
 **Quelle année l’IRS affiche-t-il ?**
 Les factures avec NIF sont regroupées par année fiscale. Jusqu’en juin, l’app affiche d’abord l’année précédente (celle du dépôt de la déclaration) ; vous pouvez choisir une autre année dans le sélecteur.
 
+## Suggestions
+
+**Puis-je supprimer mes suggestions ?**
+Oui. Dans Aide et Suggestions, chaque suggestion a Supprimer et, à partir de deux, il y a Supprimer Toutes les Suggestions ; le premier appui demande seulement, le second supprime. Elles sont supprimées de ce téléphone uniquement (les suggestions ne sont jamais synchronisées). Un e-mail déjà envoyé reste dans la boîte qui l’a reçu, et supprimer ne rend pas la limite de 3 par heure.
+
 ## Synchronisation
 
 **Que synchronise le compte d'un adolescent ou d'un enfant ?**
@@ -451,9 +456,6 @@ Dans Apparence → Devise (ou dans l’assistant initial). Cela ne change que le
 L’apparence est propre à cet appareil : chaque personne du foyer choisit la sienne. S'applique à tout l'écran. Enregistré uniquement sur cet appareil. Les couleurs porteuses de sens restent les mêmes dans tous les thèmes : vert pour les entrées, rouge pour les dépenses, bleu et jaune pour les tirelires.
 
 ## État du Projet
-
-**🐞 Échec de la Synchronisation avec Nextcloud**
-Le test de connexion réussit, mais la synchronisation avec certains serveurs Nextcloud échoue. Nous enquêtons ; en attendant, touche l’icône de synchronisation en haut pour voir la destination et la raison, ou utilise une autre destination.
 
 **🐞 Deux Rotations de Clé en Même Temps**
 Si deux administrateurs font tourner la clé de la famille exactement en même temps, la liste des membres peut différer entre téléphones. C’est rare ; fais une rotation à la fois et vérifie ensuite la liste des membres.

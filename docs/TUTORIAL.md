@@ -185,6 +185,11 @@ In Finances: “12-Month Average” uses the last 12 months with data (empty mon
 **Which year does the income tax view show?**
 Invoices with a tax ID are grouped by tax year. Until June the app shows the previous year first (the one for filing the return); you can pick another year in the selector.
 
+## Suggestions
+
+**Can I delete my suggestions?**
+Yes. In Help and Suggestions, each suggestion has Delete, and with two or more there is Delete All Suggestions; the first tap only asks, the second deletes. They are deleted from this phone only (suggestions never sync). An email already sent stays in the inbox it went to, and deleting does not give back the limit of 3 per hour.
+
 ## Sync
 
 **What does a teen or child account sync?**
@@ -454,9 +459,6 @@ In Appearance → Currency (or in the setup wizard). It only changes the symbol 
 Appearance is per device: each person in the household picks their own. Applies to the whole screen. Saved only on this device. Colors with meaning stay the same in every theme: green for income, red for spending, blue and yellow for piggy banks.
 
 ## Project Status
-
-**🐞 Nextcloud Sync Fails on the Phone**
-The connection test passes, but syncing with some Nextcloud servers fails. We are investigating; meanwhile tap the sync icon at the top to see the destination and the reason, or use another destination.
 
 **🐞 Two Key Rotations at the Same Time**
 If two administrators rotate the family key at exactly the same time, the member list can differ between phones. It is rare; rotate one at a time and check the member list afterwards.

@@ -182,6 +182,11 @@ En Finanzas: «Media 12 Meses» usa los últimos 12 meses con datos (ignora los 
 **¿Qué año muestra el IRS?**
 Las facturas con NIF se agrupan por año fiscal. Hasta junio la app muestra primero el año anterior (el de la presentación de la declaración); puedes elegir otro año en el selector.
 
+## Sugerencias
+
+**¿Puedo borrar mis sugerencias?**
+Sí. En Ayuda y Sugerencias, cada sugerencia tiene Borrar y, con dos o más, hay Borrar Todas las Sugerencias; el primer toque solo pregunta, el segundo borra. Se borran solo de este teléfono (las sugerencias nunca se sincronizan). Un correo ya enviado sigue en el buzón al que llegó, y borrar no devuelve el límite de 3 por hora.
+
 ## Sincronización
 
 **¿Qué sincroniza la cuenta de un adolescente o un niño?**
@@ -451,9 +456,6 @@ En Apariencia → Moneda (o en el asistente inicial). Solo cambia el símbolo y 
 La apariencia es de este dispositivo: cada persona del hogar elige la suya. Se aplica a toda la pantalla. Se guarda solo en este dispositivo. Los colores con significado se mantienen en todos los temas: verde ingresos, rojo gastos, azul y amarillo para huchas.
 
 ## Estado del Proyecto
-
-**🐞 Falla la Sincronización con Nextcloud**
-La prueba de conexión pasa, pero la sincronización con algunos servidores Nextcloud falla. Lo estamos investigando; mientras tanto, toca el icono de sincronización arriba para ver el destino y el motivo, o usa otro destino.
 
 **🐞 Dos Rotaciones de Clave a la Vez**
 Si dos administradores rotan la clave de la familia exactamente a la vez, la lista de miembros puede diferir entre móviles. Es raro; rota de uno en uno y revisa la lista de miembros después.

@@ -134,6 +134,7 @@ _Done: 2026-12-07_
 2. Check whether the address only works on the home Wi-Fi, whether it is https with a valid certificate, and whether the app is the APK (not the browser version)
 3. Send the diagnostic report (Destinations and Recent events) if it still fails
 4. Marked as solved by the owner on 7 Dec 2026.
+5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
 ## Before v1.0 — 0/15
 

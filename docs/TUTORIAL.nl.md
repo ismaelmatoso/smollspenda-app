@@ -185,6 +185,11 @@ In Financiën: “Gemiddelde over 12 Maanden” gebruikt de laatste 12 maanden m
 **Welk jaar toont het overzicht van de inkomstenbelasting?**
 Facturen met een belastingnummer worden per belastingjaar gegroepeerd. Tot juni toont de app eerst het vorige jaar (dat van de aangifte); in de keuzelijst kun je een ander jaar kiezen.
 
+## Suggesties
+
+**Kan ik mijn suggesties verwijderen?**
+Ja. Bij Hulp en Suggesties heeft elke suggestie Verwijderen, en vanaf twee is er Alle Suggesties Verwijderen; de eerste tik vraagt alleen, de tweede verwijdert. Ze worden alleen van deze telefoon verwijderd (suggesties worden nooit gesynchroniseerd). Een al verstuurde e-mail blijft in de inbox waar hij aankwam, en verwijderen geeft de limiet van 3 per uur niet terug.
+
 ## Synchronisatie
 
 **Wat synchroniseert het account van een tiener of kind?**
@@ -454,9 +459,6 @@ Via Uiterlijk → Valuta (of in de installatiewizard). Alleen het symbool en de 
 Het uiterlijk is per apparaat: iedereen in het huishouden kiest zijn eigen. Geldt voor het hele scherm. Alleen op dit apparaat opgeslagen. Kleuren met een betekenis blijven in elk thema hetzelfde: groen voor inkomsten, rood voor uitgaven, blauw en geel voor spaarpotten.
 
 ## Projectstatus
-
-**🐞 Synchronisatie met Nextcloud Mislukt**
-De verbindingstest slaagt, maar synchroniseren met sommige Nextcloud-servers mislukt. We onderzoeken het; tik ondertussen bovenaan op het synchronisatiepictogram om bestemming en reden te zien, of gebruik een andere bestemming.
 
 **🐞 Twee Sleutelrotaties Tegelijk**
 Als twee beheerders de gezinssleutel precies tegelijk roteren, kan de ledenlijst tussen telefoons verschillen. Dat is zeldzaam; roteer na elkaar en controleer daarna de ledenlijst.
