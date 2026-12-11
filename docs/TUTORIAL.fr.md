@@ -10,6 +10,9 @@ Dans Mouv., appuyez sur Dépense et renseignez le jour, la description, le monta
 **À quoi servent les boutons facultatifs ?**
 Chacun ouvre une section seulement quand vous en avez besoin : répartir entre rubriques, moyen de paiement, articles du garde-manger, étiquettes, crédit, achat commun, IRS, garantie, véhicule et ticket.
 
+**Comment trouver vite une catégorie ?**
+En saisissant une dépense, commence à écrire dans le champ de recherche à côté de la catégorie : la liste saute à la première correspondance, sans tenir compte des accents ni des majuscules.
+
 ## Rubriques
 
 **Pourquoi ne vois-je pas toutes les rubriques ?**
@@ -57,7 +60,7 @@ Chaque produit a un stock minimum. Quand il passe en dessous, il apparaît dans 
 ## Listes
 
 **Comment partager une liste ?**
-Dans Réglages → Partager avec une Autre Maison. Vous pouvez donner un accès en lecture seule ou aussi permettre de cocher et d’ajouter, avec un code et une échéance.
+Dans Réglages → Autres Foyers et Partage → Partager avec une Autre Maison. Vous pouvez donner un accès en lecture seule ou aussi permettre de cocher et d’ajouter, avec un code et une échéance.
 
 **Que se passe-t-il quand je coche un article ?**
 Barrer marque comme acheté. Le stock entre dans le garde-manger quand tu saisis le ticket (les articles du ticket barrent la liste seuls) ; sans ticket, utilise « → Garde-manger ».
@@ -102,7 +105,7 @@ L’app fusionne les modifications. Les dépenses différentes s’intercalent p
 ## Données
 
 **Comment faire une sauvegarde ?**
-Dans Réglages → Données : exportez un fichier signé ou enregistrez un instantané. Avant de restaurer, l’app vérifie que le fichier provient de la même maison.
+Dans Réglages → Copies et Récupération : Sauvegarder Maintenant enregistre un fichier signé et, s'il y a des destinations, l'y envoie. Avant de restaurer, l'app vérifie que le fichier vient du même foyer.
 
 **Mes données quittent-elles le téléphone ?**
 Elles ne vont que vers la destination que vous choisissez (votre propre serveur ou cloud). L’IA n’est appelée que si vous l’activez, avec vos propres comptes.
@@ -114,7 +117,7 @@ Au premier lancement, l’appli crée des données d’exemple pour le pays de t
 L’app n’échoue jamais en silence : elle vous prévient en bas de l’écran et enregistre l’erreur dans Aide → Erreurs enregistrées. Si vous saisissez une valeur qui n’est pas un nombre, elle revient à la dernière valeur acceptée. Si un écran plante, elle revient à l’Accueil ; si la dernière modification empêche l’app de s’ouvrir, elle est annulée. Si les données de l’appareil sont endommagées, restaurez la copie automatique du jour (3 sont conservées) et gardez l’original à part.
 
 **Comment transférer mes données vers un autre téléphone ou vers l’app installée ?**
-Dans Réglages → Données et Sauvegardes, « Exporter la sauvegarde (JSON) » enregistre tout (avec l’historique Excel). Sur l’autre appareil, « Restaurer la Sauvegarde » avec ce fichier : dans l’app installée, il se trouve dans Documents/SmollSpenda et vous pouvez le partager. Activez ensuite la synchronisation et invitez la famille.
+Dans Réglages → Copies et Récupération, « Exporter la sauvegarde (JSON) » enregistre tout (avec l'historique Excel). Sur l'autre appareil, Restaurer une Copie › Depuis un Fichier de Copie avec ce fichier : dans l'app installée il se trouve dans Documents/SmollSpenda et tu peux le partager. Ensuite relie les deux dans Relier un Appareil pour qu'ils se synchronisent.
 
 ## Entrées & Sorties
 
@@ -195,8 +198,11 @@ Tout ce qu'il fait est enregistré sur son propre téléphone et synchronisé co
 **La synchronisation consomme-t-elle beaucoup de données ou de batterie ?**
 Très peu. Chaque synchronisation n'envoie qu'un petit fichier avec ce qui a changé depuis la précédente (une saisie, un mouvement, un réglage) ; le journal complet n'est réécrit que de temps en temps, pour le ranger, de préférence en Wi-Fi. Lors d'une vérification, seul ce qui est nouveau est téléchargé : si rien n'a changé, rien n'est téléchargé. Deux synchronisations automatiques sont espacées d'au moins 2 minutes (10 en données mobiles) et, si toutes les destinations attendent après un échec, rien ne s'exécute. Dans Réglages › Synchronisation › « Avec Données Mobiles », vous choisissez Petits Envois Seulement (par défaut), Tout, Comme en Wi-Fi, ou Attendre le Wi-Fi. Les vérifications n'ont lieu qu'avec l'app ouverte et en ligne, et s'espacent quand il n'y a rien de nouveau. « Synchroniser maintenant » lit toujours tout.
 
+**Je vois des mouvements ou produits en double. Comment les retirer ?**
+Dans Réglages › Synchronisation, touchez « Retirer les Doublons ». L’app liste les groupes d’éléments identiques ; décochez ce qui est répété exprès et confirmez. Une copie de chacun reste et les autres disparaissent sur tous les appareils à la prochaine synchronisation. « Remettre les Retirés » annule.
+
 **Puis-je enregistrer à plusieurs endroits et choisir l’ordre ?**
-Oui. Dans Réglages → Synchronisation et Appareils → Destinations de synchronisation, chaque position (1re, 2e…) a une liste où vous choisissez le type ; en choisissant, la configuration s’ouvre, avec « Enregistrer » et « Tester ». Utilisez les flèches pour changer l’ordre. L’app écrit sur toutes, l’une après l’autre.
+Oui. Dans Réglages → Synchronisation et Appareils → Synchronisation → Destinations de synchronisation, chaque position (1re, 2e…) a une liste où vous choisissez le type ; en choisissant, la configuration s’ouvre, avec « Enregistrer » et « Tester ». Utilisez les flèches pour changer l’ordre. L’app écrit sur toutes, l’une après l’autre.
 
 **Que se passe-t-il si une destination est hors service ?**
 L’app ne s’arrête pas : elle écrit sur les autres, note que celle-là est en attente et réessaie toute seule (par défaut après 2 min, puis 4, 8… jusqu’au plafond que vous choisissez). Quand elle revient, elle reçoit tout ce qui lui manquait. Si aucune ne répond, vous voyez un avertissement et les données restent en sécurité sur le téléphone.
@@ -213,31 +219,37 @@ Choisissez pCloud dans une position, la région (Europe ou États-Unis, celle de
 **Comment utiliser mon VPS ou serveur comme destination ?**
 Choisissez VPS / Serveur personnel (WebDAV avec HTTPS : Caddy, nginx, Apache, rclone serve webdav) ou Compatible S3 (MinIO). Indiquez adresse, dossier, utilisateur et mot de passe (ou clé), enregistrez et testez. SFTP/SSH n’est pas pris en charge : les apps ne peuvent pas l’utiliser sans serveur intermédiaire.
 
+**Pourquoi dit-il que les horloges diffèrent si les appareils sont dans des fuseaux horaires différents ?**
+Le fuseau horaire ne compte pas : l'app compare l'instant réel (le même partout dans le monde), donc un téléphone en Espagne et un autre au Portugal concordent si chacun a le bon fuseau. L'avertissement n'apparaît que si l'instant d'un appareil est faux, et un écart d'exactement 1 heure vient presque toujours d'un fuseau mal choisi ou d'une heure réglée à la main. Sur les deux appareils, dans Réglages › Date et heure, active la date et l'heure automatiques et le fuseau horaire automatique, puis affiche un nouveau code.
+
 **Comment ajouter un appareil ou une personne avec un code QR ?**
-Avec les deux appareils côte à côte. Sur le nouveau (téléphone, tablette ou version en ligne) : Réglages › Rejoindre une Maison par QR › Afficher Mon Code. Sur le téléphone de l’administrateur ou du gestionnaire : Réglages › Inviter › Ajouter par QR, pointe la caméra, choisis le rôle et approuve ; ensuite le nouvel appareil lit le code de bienvenue qui apparaît (il peut changer tout seul, en plusieurs parties). Le nouvel appareil reçoit la clé de la maison, la liste des membres et les destinations de synchronisation de la maison (WebDAV/Nextcloud et S3), et la synchronisation démarre toute seule. Il faut deux codes, car un seul code avec la clé de la maison permettrait de lire tes données à quiconque le photographierait ; le code de bienvenue ne s’ouvre que sur l’appareil qui a montré son code. Pour quelqu’un d’éloigné, utilise l’invitation avec code et mot de passe.
+Avec les deux appareils côte à côte, au même endroit sur les deux : Réglages › Relier un Appareil. Le nouvel appareil (téléphone, tablette ou version en ligne) affiche son code ; celui de l'administrateur ou du gestionnaire ouvre la caméra, le lit, vérifie que le numéro est le même sur les deux écrans et choisit qui c'est (Un Autre de Mes Appareils, Une Personne du Foyer ou Remplace un Téléphone) ; ensuite le nouvel appareil lit le code de bienvenue (il peut changer tout seul, en plusieurs parties). Le nouvel appareil reçoit la clé du foyer, la liste des membres et les destinations de synchronisation, et la synchronisation démarre seule. Il faut deux codes car un seul, avec la clé du foyer, permettrait à quiconque le photographie de lire tes données. Pour quelqu'un qui est loin : Autres Façons › La Personne Est Loin : Envoyer une Invitation.
 
 **Que fait « Un Autre de Mes Appareils » ?**
 Il ajoute une tablette, un deuxième téléphone ou la version en ligne en tant que toi : ce qu’il enregistre compte comme le tien, avec ton rôle (un administrateur qui n’est pas le propriétaire lui donne gestionnaire ; un gestionnaire lui donne membre). Ta connexion Google Drive, OneDrive ou Dropbox ne voyage pas ; l’appli te rappelle de te connecter sur le nouvel appareil si tu les utilises.
 
 **Puis-je enregistrer ou restaurer seulement une partie des données ?**
-Oui. Dans Réglages › Données, « Sauvegarde par Section » exporte les sections choisies (listes, garde-manger, dépenses, comptes, plans, repas, agenda, véhicules, personnes…) dans un seul fichier, ou un fichier par section. Pour restaurer, choisissez n’importe quel fichier de sauvegarde ou de section : l’administrateur peut tout restaurer ou cocher seulement les sections voulues ; le gestionnaire restaure les sections du foyer ; avec le rôle Listes on ne peut pas restaurer. Si le fichier contient plusieurs membres, vous pouvez ne récupérer que les écritures de ceux que vous cochez (rien n’est supprimé). Les rôles, autorisations, liens de partage et approbations ne sont jamais restaurés depuis un fichier. Un fichier d’un autre foyer, ou une restauration dans un foyer synchronisé, demande votre confirmation, et vous pouvez l’ouvrir comme foyer séparé. Une copie de sécurité est conservée avant chaque restauration.
+Oui. Dans Réglages › Copies et Récupération, « Sauvegarde par Section » exporte les sections choisies (listes, garde-manger, dépenses, comptes, plans, repas, agenda, véhicules, personnes…) dans un seul fichier, ou un fichier par section. Pour restaurer, choisissez n’importe quel fichier de sauvegarde ou de section : l’administrateur peut tout restaurer ou cocher seulement les sections voulues ; le gestionnaire restaure les sections du foyer ; avec le rôle Listes on ne peut pas restaurer. Si le fichier contient plusieurs membres, vous pouvez ne récupérer que les écritures de ceux que vous cochez (rien n’est supprimé). Les rôles, autorisations, liens de partage et approbations ne sont jamais restaurés depuis un fichier. Un fichier d’un autre foyer, ou une restauration dans un foyer synchronisé, demande votre confirmation, et vous pouvez l’ouvrir comme foyer séparé. Une copie de sécurité est conservée avant chaque restauration.
 
 **Comment mes données sont-elles protégées contre la perte ?**
 Chaque modification est d'abord enregistrée sur le téléphone, rien ne dépend donc du réseau. Un fichier endommagé est restauré à partir des copies quotidiennes (3) ou de la copie faite avant chaque mise à jour. La synchronisation ne fait que fusionner, jamais écraser, et « Annuler la Dernière Fusion » annule la dernière ; avec deux destinations ou plus, chacune conserve le foyer complet. De plus, l'appli Android enregistre une fois par jour un fichier de sauvegarde vérifié (7 fichiers tournants dans Documents/SmollSpenda/auto, conservés même si vous désinstallez l'appli), et Réglages → Données montre ce qui est protégé et prévient quand ce n'est pas le cas. Pour être à l'abri de la perte du téléphone, gardez la synchronisation activée ou copiez ces fichiers ailleurs de temps en temps.
 
 **Comment utiliser l'appli 100 % hors ligne ?**
-Dans Réglages → Synchronisation et Appareils → Mode Hors Ligne, activez le mode (jusqu'à ce que vous le désactiviez, ou pendant 1 heure, 1 jour ou 1 semaine). La synchronisation, les comptes liés, l'IA en ligne et les lecteurs téléchargés sont désactivés. Vous choisissez si l'appli peut signaler les nouvelles versions, se mettre à jour seule ou rester totalement muette. Les sauvegardes et l'échange par fichier continuent de fonctionner.
+Dans Réglages → Synchronisation et Appareils → Synchronisation → Mode Hors Ligne, activez le mode (jusqu'à ce que vous le désactiviez, ou pendant 1 heure, 1 jour ou 1 semaine). La synchronisation, les comptes liés, l'IA en ligne et les lecteurs téléchargés sont désactivés. Vous choisissez si l'appli peut signaler les nouvelles versions, se mettre à jour seule ou rester totalement muette. Les sauvegardes et l'échange par fichier continuent de fonctionner.
 
 **Comment fusionner les données de plusieurs téléphones sans internet ?**
 Dans Mode Hors Ligne → Échange de Données par Fichier : chacun appuie sur « Créer le Fichier d'Échange », transmet le fichier aux autres (câble, carte, message) et tous appuient sur « Fusionner Maintenant ». Tout est chiffré et les permissions restent valables.
 
 **Puis-je utiliser l’appli sur un ordinateur avec les données de mon téléphone ?**
-Oui, comme l’ancien WhatsApp Web et sans serveur. Sur l’ordinateur, ouvre la version en ligne : Utiliser avec le Téléphone. Sur le téléphone : Réglages › Relier à un Ordinateur › Lire le Code de l’Ordinateur ; puis présente le code du téléphone à la caméra de l’ordinateur (ou colle son texte). L’appli complète s’ouvre sur l’ordinateur avec les données du téléphone ; ce que tu modifies est enregistré sur le téléphone et synchronisé depuis lui (ou seulement gardé là, si le téléphone est hors ligne uniquement). Les deux doivent être sur le même réseau et l’appli ouverte sur le téléphone, écran allumé ; pendant la liaison, le téléphone affiche un écran de liaison pour que personne ne modifie des deux côtés. La session se termine après 20 minutes sans utilisation, au bout de 12 heures ou quand un côté la termine ; pour revenir, un nouveau code.
+Oui, comme l’ancien WhatsApp Web et sans serveur. Sur l’ordinateur, ouvre la version en ligne : Utiliser avec le Téléphone. Sur le téléphone : Réglages › Relier un Appareil › Autres Façons › Relier à un Ordinateur › Lire le Code de l’Ordinateur ; puis présente le code du téléphone à la caméra de l’ordinateur (ou colle son texte). L’appli complète s’ouvre sur l’ordinateur avec les données du téléphone ; ce que tu modifies est enregistré sur le téléphone et synchronisé depuis lui (ou seulement gardé là, si le téléphone est hors ligne uniquement). Les deux doivent être sur le même réseau et l’appli ouverte sur le téléphone, écran allumé ; pendant la liaison, le téléphone affiche un écran de liaison pour que personne ne modifie des deux côtés. La session se termine après 20 minutes sans utilisation, au bout de 12 heures ou quand un côté la termine ; pour revenir, un nouveau code.
 
 ## Sécurité
 
 **Où d’autre puis-je utiliser des codes QR ?**
 Authentificateur : dans Réglages › Sécurité, Utiliser un Authentificateur › Afficher en QR, et ton appli d’authentification ajoute le compte en le scannant. Liste partagée avec une autre maison : l’invitation et chaque mise à jour ont Afficher en QR, et l’autre téléphone utilise Lire le QR au lieu de copier-coller. Un code de bienvenue d’une invitation à distance peut aussi être affiché en QR et lu par la caméra.
+
+**Que faire si j'oublie le PIN ou si la biométrie tombe en panne ?**
+Avec la biométrie, Android accepte aussi le PIN ou schéma du téléphone : inutile d'en créer un autre. À l'activation du verrouillage, l'app affiche un code de récupération (une seule fois) : garde-le hors du téléphone. Sur l'écran de verrouillage, « Je ne Peux pas Déverrouiller » accepte ce code (ou celui de l'authentificateur, le PIN d'administration ou un code de secours) et désactive le verrouillage sans rien effacer. Tu peux créer un nouveau code dans Réglages › Verrouillage de l'App. Ce n'est que sans aucun d'eux qu'il reste à effacer les données de ce téléphone : l'app te dit d'abord s'il y a une copie pour les restaurer.
 
 **Comment déverrouiller l'appli ? Et si je restaure une sauvegarde ?**
 Biométrie ou code PIN, uniquement sur ce téléphone. Lors de la restauration d'une sauvegarde ou d'un pack, le verrouillage est réinitialisé, pour que personne ne soit exclu de sa propre appli. Le code PIN de l'authentificateur (administrateur) est autre chose : il confirme les actions sensibles.
@@ -246,10 +258,10 @@ Biométrie ou code PIN, uniquement sur ce téléphone. Lors de la restauration d
 Dans Réglages → « J'ai Perdu un Téléphone ». Si c'était le vôtre (et que vous êtes administrateur) : restaurez votre identité sur le nouveau téléphone avec le coffre et la clé de récupération, puis appuyez sur « Invalider le Téléphone Perdu ». Si c'était celui d'un autre membre : retirez-le tout de suite (les clés sont renouvelées) et, quand il a un nouveau téléphone, invitez-le et, en approuvant, choisissez « Remplacer le Téléphone de … » : il garde son historique. Si c'était celui du propriétaire et qu'il n'y a pas de coffre, l'héritier utilise la clé de succession. Pas besoin de cloud : les étapes voyagent dans le registre signé du foyer et arrivent aux autres téléphones à la prochaine synchronisation ou au prochain fichier d'échange.
 
 **Comment quelqu'un rejoint-il le foyer, et pourquoi est-ce sûr ?**
-1) Un administrateur (ou un gestionnaire, pour les rôles inférieurs) crée une invitation dans Réglages → Synchronisation : un code et un mot de passe, à envoyer par deux canaux différents. Elle est valable 48 heures et pour une seule personne, et ne contient pas la clé du foyer. 2) Sur le nouveau téléphone, colle les deux : l'app affiche une demande et un code de sécurité. 3) L'administrateur colle la demande, demande à la personne de lire le code de sécurité par appel ou en personne, confirme qu'il correspond et choisit le rôle, ou « Remplacer le Téléphone de … » s'il remplace un téléphone perdu. 4) L'administrateur renvoie le code de bienvenue : seul ce téléphone peut l'ouvrir. Qui intercepte le code et le mot de passe n'obtient rien de lisible et ne peut pas entrer sans que l'administrateur confirme le code de sécurité. Le code de bienvenue donne aussi accès au dossier du foyer : l'invitation seule ne le donne jamais.
+1) Un administrateur (ou un gestionnaire, pour les rôles inférieurs) crée une invitation dans Réglages → Relier un Appareil → Autres Façons → La Personne Est Loin : Envoyer une Invitation : un code et un mot de passe, à envoyer par deux canaux différents. Elle est valable 48 heures et pour une seule personne, et ne contient pas la clé du foyer. 2) Sur le nouveau téléphone, colle les deux : l'app affiche une demande et un code de sécurité. 3) L'administrateur colle la demande, demande à la personne de lire le code de sécurité par appel ou en personne, confirme qu'il correspond et choisit le rôle, ou « Remplacer le Téléphone de … » s'il remplace un téléphone perdu. 4) L'administrateur renvoie le code de bienvenue : seul ce téléphone peut l'ouvrir. Qui intercepte le code et le mot de passe n'obtient rien de lisible et ne peut pas entrer sans que l'administrateur confirme le code de sécurité. Le code de bienvenue donne aussi accès au dossier du foyer : l'invitation seule ne le donne jamais.
 
 **Puis-je utiliser l’app sur deux téléphones ou une tablette avec le même compte ?**
-Oui, avec le même rôle et sans conflit : chacun de vos appareils intègre ce que les autres ont écrit avant d’envoyer. Sur celui que vous utilisez déjà : Réglages → 📱 Ce Téléphone et Récupération → Envoyer le Coffre à Mon E-mail. Sur le nouveau : Réglages → 📱 Ce Téléphone et Récupération → Récupérer avec le Coffre, choisissez le fichier et tapez votre clé de récupération. N’utilisez pas « Ce Téléphone Remplace Mon Téléphone Perdu » pour cela : il désactive l’ancien téléphone.
+Oui, avec le même rôle et sans conflits : chaque appareil à toi fusionne ce que les autres ont écrit avant d'envoyer. Le plus simple : sur les deux, Réglages › Relier un Appareil ; le nouveau affiche son code, celui que tu utilises déjà le lit et choisit Un Autre de Mes Appareils. Sans l'autre appareil à côté : sur celui que tu utilises, Envoyer le Coffre à Mon E-mail (dans Copies et Récupération) ; sur le nouveau, Copies et Récupération › Restaurer une Copie › Récupérer avec le Coffre, avec ta clé de récupération. N'utilise pas « Remplace un Téléphone » pour cela : celui-ci désactive l'ancien téléphone.
 
 **Comment activer l’IA (tickets, coach d’épargne, recettes) ?**
 Réglages → Fonctions Intelligentes → Ajouter un Compte. Choisissez le service (Google Gemini est gratuit et le plus simple), touchez Ouvrir la Page des Clés, créez-y une clé, revenez et touchez Coller, puis Tester et Enregistrer. L’app n’enregistre le compte que si le service répond, et dit quoi corriger sinon. Nom, modèle et adresse sont préremplis (Options Avancées est réservé aux experts).
@@ -264,7 +276,7 @@ Pas directement : l'abonnement couvre seulement claude.ai, et une clé d'API pou
 Surchargé (503) : l'app réessaie déjà une fois ; attends une minute et réessaie. Limite gratuite atteinte : attends quelques minutes ou ajoute un autre compte. Clé refusée : copie-la à nouveau, sans espaces. Modèle inconnu : dans Options Avancées, vide le champ Modèle. Si Coller est bloqué, appuie longuement sur le champ de la clé et choisis Coller ; aucune permission n'est nécessaire.
 
 **Comment lire des tickets avec mon abonnement Claude ?**
-Mouvements → Nouveau Mouvement → Importer. Touche Nouvelle Clé et Enregistrer le Fichier de Contexte. Dans le Lecteur de Tickets (un artefact dans claude.ai, source dans le dossier tools du projet) saisis la clé, charge le fichier de contexte, envoie tes tickets, relis-les et exporte. De retour dans l'app, touche Choisir un Fichier et importe : les mouvements apparaissent répartis par catégorie. La clé ne sert qu'une fois et est oubliée après l'import ; le lecteur oublie tout après l'export.
+Mouvements → Nouveau Mouvement → Importer. Touche Nouvelle Clé et Enregistrer le Fichier de Contexte. Dans le Lecteur de Tickets (un artefact dans claude.ai, source dans le dossier tools du projet) saisis la clé, charge le fichier de contexte, envoie tes tickets, relis-les et exporte. De retour dans l'app, touche Choisir un Fichier et importe : les mouvements apparaissent répartis par catégorie. La clé ne sert qu'une fois et est oubliée après l'import ; le lecteur oublie tout après l'export. Si un ticket doit être corrigé, touche Corriger le Ticket : il s'ouvre dans le formulaire normal, tu corriges lignes, catégories ou total, et l'enregistrement te ramène à la liste. Les écarts de quelques centimes entrent seuls comme une ligne d'Ajustement.
 
 **Comment le Lecteur de Tickets remplit-il le Garde-manger ?**
 Chaque ligne de nourriture, boisson, hygiène ou ménage est marquée Garde-manger, avec unités et quantité ou poids. Dans le lecteur tu peux cocher ou décocher la case Garde-manger et corriger les chiffres. Les articles vendus au poids mais qui sont des pièces (burgers, daurades, saucisses) comptent en unités et gardent le poids approximatif de chacune. À l'import, les articles entrent dans le Garde-manger avec l'écriture. Les factures d'eau, d'électricité, de gaz ou d'internet n'affichent que le total, sans Garde-manger.
@@ -299,7 +311,7 @@ C’est une liaison directe chiffrée de bout en bout (WebRTC avec DTLS) ; chaqu
 ## Réglages
 
 **Où se trouve chaque réglage ?**
-Les réglages sont regroupés selon ce que vous voulez faire, et les boutons du haut mènent à chaque groupe. Foyer et Personnes : nom du foyer, personnes, membres, invitations, propriété du foyer, véhicules et partage. Apparence et Alertes : langue, thème, taille du texte et alertes app fermée. Catégories et Règles : catégories, étiquettes, dîme, IRS, épargne et automatismes. Fonctions Intelligentes : IA, reçus et photos. Sécurité et Accès : verrouillage de l’appli, confirmation des actions d’administrateur et qui voit les finances. Synchronisation et Appareils : destinations, synchroniser maintenant, mode hors ligne et échange de données par fichier. Ce Téléphone et Récupération : créer ou rejoindre un foyer, coffre de récupération et téléphone perdu. Données et Sauvegardes : état des copies, restauration, export et sauvegarde par section. Avancé : mises à jour, historique et suppression des données.
+Les Réglages sont groupés selon ce que tu veux faire, et les boutons en haut sautent à chaque groupe ; chaque fonction a un seul endroit. Foyer et Personnes : le foyer et les horaires des repas, personnes, membres, propriété, véhicules, autres foyers et partage. Apparence et Alertes : langue, thème, taille du texte et alertes. Catégories et Règles : rubriques, étiquettes, dîme et IRS. Fonctions Intelligentes : IA et tickets. Sécurité et Accès : verrouillage de l'app, confirmation des actions d'administrateur et qui voit les finances. Synchronisation et Appareils : Relier un Appareil (ajouter un téléphone, une tablette ou un ordinateur) et Synchronisation (destinations, mode hors ligne et échange par fichier). Copies et Récupération : si tes données sont protégées, Sauvegarder Maintenant, Restaurer une Copie et J'ai Perdu un Téléphone. Mises à Jour de l’App : version et mises à jour. Avancé : supprimer des données.
 
 ## Dépense
 
@@ -323,7 +335,7 @@ Oui. Dans Plans → Agenda, touche Rappel (un rendez-vous médical, un jour de c
 ## Supprimer et Réinitialiser
 
 **Puis-je supprimer seulement une partie des données ?**
-Oui. Dans Réglages → Avancé, vous choisissez la section (par exemple seulement le Garde-manger, seulement les Plans de Régime, seulement les Dépenses). Chaque section est indépendante et montre ce qui cesse d'exister et où il peut encore y avoir des copies.
+Oui. Dans Réglages → Avancé → Réinitialiser et Supprimer les Données tu choisis où (Uniquement sur ce téléphone (local) ou Données de la maison (chaque section séparément)) puis la section (par exemple seulement le Garde-manger ou seulement les Dépenses). Avant de supprimer, l'app garde une copie ; chaque section montre ce qui disparaît et où il peut encore y avoir des copies.
 
 **Quelle différence entre supprimer en local et supprimer le foyer ?**
 Local ne touche que ce téléphone (utile si une mise à jour se passe mal). Les données du foyer sont supprimées pour tous les membres, dans la limite de ce que permet le rôle de chacun. Seul l'administrateur peut supprimer le foyer entier. _(un schéma est disponible dans l’appli)_
@@ -357,7 +369,7 @@ Banque + espèces (celles d’autres devises seulement une fois le taux indiqué
 ## Sauvegardes et Récupération
 
 **Où sont les sauvegardes et la récupération ?**
-Dans Réglages → Données et Sauvegardes : sauvegardes, copies automatiques, export et pack de récupération, tout au même endroit. Supprimer des données ne supprime pas les sauvegardes déjà exportées.
+Dans Réglages → Copies et Récupération, tout au même endroit : l'état de la protection avec Sauvegarder Maintenant (fichier et destinations en une fois), Restaurer une Copie (copies automatiques, un fichier, le coffre ou la copie d'un autre membre) et J'ai Perdu un Téléphone. Supprimer des données ne supprime pas les copies déjà faites.
 
 ## Épargne
 
@@ -438,7 +450,7 @@ Dans Réglages → Apparence, à la fin de la liste des thèmes, se trouve « Ic
 Oui. La lecture locale reconnaît les tickets en portugais, anglais, espagnol, français, allemand, italien, néerlandais, ukrainien et russe, quelle que soit la langue de l’app. Pour une autre langue (chinois, hindi, arabe, polonais, turc…) l’app la détecte d’après le texte, vous prévient et vous laisse confirmer la langue ; avec l’IA activée, elle lit le ticket dans n’importe quelle langue. Une photo sans IA n’est pas lue comme texte : seulement un PDF ou du texte collé.
 
 **Comment enseigner des mots d’une autre langue ?**
-En lisant un ticket, choisissez la catégorie d’une ligne : l’app garde le mot le plus caractéristique de cette ligne pour la langue du ticket et le reconnaît la fois suivante. Dans Réglages → Fonctions Intelligentes → « Mots des Tickets » vous voyez, ajoutez ou retirez des mots par langue. Vos mots passent avant ceux d’origine et sont partagés avec le foyer.
+En lisant un ticket, choisissez la catégorie d’une ligne : l’app garde le mot le plus caractéristique de cette ligne pour la langue du ticket et le reconnaît la fois suivante. Dans Réglages → Fonctions Intelligentes → Tickets → « Mots des Tickets » vous voyez, ajoutez ou retirez des mots par langue. Vos mots passent avant ceux d’origine et sont partagés avec le foyer.
 
 **Dans quelles langues l'appli est-elle disponible et comment la changer ?**
 Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский et Nederlands. Au premier lancement, l’app utilise la langue du téléphone ; si ce n’en est pas une, elle utilise l’anglais. Pour changer : Apparence → Langue. L’app se recharge et vos données restent. Les noms déjà enregistrés (rubriques, listes, articles) ne sont pas traduits : ils sont à vous.
@@ -471,8 +483,3 @@ Prévu, après la version 1 : recevoir les versions de test seulement si tu le s
 
 **🛠 Relecture des Traductions par des Locuteurs Natifs**
 Prévu : des locuteurs natifs reliront les 9 langues avant la version 1. Si tu trouves une erreur de traduction, dis-le-nous.
-
-## Mouv.
-
-**Comment trouver vite une catégorie ?**
-En saisissant une dépense, commence à écrire dans le champ de recherche à côté de la catégorie : la liste saute à la première correspondance, sans tenir compte des accents ni des majuscules.

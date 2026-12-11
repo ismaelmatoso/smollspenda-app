@@ -154,7 +154,7 @@ Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-ver
 4. Dois telemóveis: convite, código de segurança, código de boas-vindas; depois «Este Telemóvel Substitui o Meu Telemóvel Perdido».
 5. Modo sem ligação: nada sai do telemóvel.
 6. Tablet: o ecrã usa uma coluna centrada e mosaicos em várias colunas.
-7. QR (dois telemóveis lado a lado): no novo Definições › Sincronização › Entrar numa Casa por QR › Mostrar o Meu Código; no teu Convidar › Adicionar por QR, aprova e deixa o novo ler as boas-vindas. Permite a câmara quando o Android pedir. Depois experimenta Importar › Mostrar QR para o Leitor com o Leitor de Talões.
+7. QR (dois telemóveis lado a lado): nos dois telemóveis Configurações › Ligar um Aparelho: o novo mostra o código, o teu lê-o (Ler o Código do Aparelho Novo), confirma que o número é igual, escolhe Outro Aparelho Meu e deixa o novo ler as boas-vindas. Permite a câmara quando o Android pedir. Depois experimenta Importar › Mostrar QR para o Leitor com o Leitor de Talões.
 8. Web ligada ao telemóvel: num computador em casa abre a versão online › Usar Com o Telemóvel; no telemóvel Definições › Ligar a um Computador; cria um lançamento no computador e confirma que aparece no telemóvel (e sincroniza).
 9. Se algo falhar: **Configurações → Dados → exportar o registo de erros** e envia-mo.
 

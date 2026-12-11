@@ -60,7 +60,7 @@ Ogni prodotto ha una scorta minima. Quando scende sotto, compare negli avvisi e 
 ## Liste
 
 **Come condivido una lista?**
-In Impostazioni → Condividi con un’Altra Casa. Puoi dare accesso in sola lettura o permettere anche di spuntare e aggiungere, con un codice e una scadenza.
+In Impostazioni → Altre Case e Condivisione → Condividi con un’Altra Casa. Puoi dare accesso in sola lettura o permettere anche di spuntare e aggiungere, con un codice e una scadenza.
 
 **Cosa succede quando spunto un articolo?**
 Spuntare segna come comprato. La scorta entra in dispensa quando registri lo scontrino (gli articoli dello scontrino si spuntano da soli dalla lista); senza scontrino, usa “→ Dispensa”.
@@ -105,7 +105,7 @@ L’app unisce le modifiche. Spese diverse vengono intercalate per data e ora; u
 ## Dati
 
 **Come faccio un backup?**
-In Impostazioni → Dati: esporta un file firmato o salva un’istantanea. Prima di ripristinare, l’app verifica che il file sia della stessa casa.
+In Impostazioni → Copie e Recupero: Esegui Backup Ora salva un file firmato e, se ci sono destinazioni, lo invia a esse. Prima di ripristinare, l'app verifica che il file sia della stessa casa.
 
 **I miei dati lasciano il telefono?**
 Va solo alla destinazione che scegli (il tuo server o il tuo cloud). L’IA viene chiamata solo se la attivi, con i tuoi account.
@@ -117,7 +117,7 @@ Al primo avvio l’app crea dati di esempio per il paese della tua lingua (Porto
 L’app non fallisce mai in silenzio: ti avvisa in fondo allo schermo e registra l’errore in Aiuto → Errori Registrati. Se digiti un valore che non è un numero, torna all’ultimo valore accettato. Se una schermata dà errore, torna alla Home; se l’ultima modifica impedisce all’app di aprirsi, viene annullata. Se i dati del dispositivo sono danneggiati, ripristina la copia automatica del giorno (ne vengono conservate 3) e tieni da parte l’originale.
 
 **Come sposto i miei dati su un altro telefono o sull’app installata?**
-In Impostazioni → Dati e Copie, “Esporta Backup (JSON)” salva tutto (con lo storico Excel). Sull’altro dispositivo, “Ripristina Backup” con quel file: nell’app installata finisce in Documenti/SmollSpenda e puoi condividerlo. Poi attiva la sincronizzazione e invita la famiglia.
+In Impostazioni → Copie e Recupero, “Esporta Backup (JSON)” salva tutto (con lo storico di Excel). Sull'altro dispositivo, Ripristina una Copia › Da un File di Copia con quel file: nell'app installata si trova in Documenti/SmollSpenda e puoi condividerlo. Poi collega i due in Collegare un Dispositivo perché si sincronizzino.
 
 ## Entrate e Uscite
 
@@ -198,8 +198,11 @@ Tutto ciò che fa viene salvato sul suo telefono e sincronizzato come per qualsi
 **La sincronizzazione consuma molti dati o batteria?**
 Molto poco. Ogni sincronizzazione invia solo un piccolo file con ciò che è cambiato dalla precedente (una voce, un movimento, un'impostazione); il registro completo viene riscritto solo ogni tanto, per riordinarlo, preferibilmente in Wi-Fi. Durante il controllo si scarica solo ciò che è nuovo: se non è cambiato niente, non si scarica niente. Tra due sincronizzazioni automatiche passano almeno 2 minuti (10 con dati mobili) e, se tutte le destinazioni sono in attesa dopo un errore, non parte nulla. In Impostazioni › Sincronizzazione › «Con Dati Mobili» scegli Solo Invii Piccoli (predefinito), Tutto, Come in Wi-Fi, o Aspettare il Wi-Fi. I controlli avvengono solo con l'app aperta e online, e si diradano quando non ci sono novità. «Sincronizza Ora» legge sempre tutto.
 
+**Vedo movimenti o prodotti duplicati. Come li rimuovo?**
+In Impostazioni › Sincronizzazione tocca «Rimuovi Duplicati». L’app mostra i gruppi di elementi identici; deseleziona ciò che è ripetuto di proposito e conferma. Resta una copia di ciascuno e le altre spariscono su tutti i dispositivi alla prossima sincronizzazione. «Rimetti i Rimossi» annulla.
+
 **Posso salvare in più di un posto e scegliere l’ordine?**
-Sì. In Impostazioni → Sincronizzazione e Dispositivi → Destinazioni di Sincronizzazione, ogni posizione (1ª, 2ª…) ha un elenco in cui scegli il tipo; sceglierne uno apre la sua configurazione, con “Salva” e “Prova”. Usa le frecce per cambiare l’ordine. L’app scrive su tutte, una dopo l’altra.
+Sì. In Impostazioni → Sincronizzazione e Dispositivi → Sincronizzazione → Destinazioni di Sincronizzazione, ogni posizione (1ª, 2ª…) ha un elenco in cui scegli il tipo; sceglierne uno apre la sua configurazione, con “Salva” e “Prova”. Usa le frecce per cambiare l’ordine. L’app scrive su tutte, una dopo l’altra.
 
 **Cosa succede se una destinazione non funziona?**
 L’app non si ferma: scrive sulle altre, registra quella come in sospeso e riprova da sola (di default dopo 2 min, poi 4, 8… fino al massimo che scegli). Quando torna, riceve tutto ciò che ha perso. Se nessuna risponde, vedi un avviso e i dati restano al sicuro sul telefono.
@@ -216,31 +219,37 @@ Scegli pCloud in una posizione, la regione (Europa o USA, quella del tuo account
 **Come uso il mio VPS o server come destinazione?**
 Scegli VPS / Server Proprio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatibile S3 (MinIO). Inserisci indirizzo, cartella, utente e password (o chiave), salva e prova. SFTP/SSH non è supportato: le app non possono usarlo senza un server intermedio.
 
+**Perché dice che gli orologi differiscono se i dispositivi sono in fusi orari diversi?**
+Il fuso orario non conta: l'app confronta l'istante reale (lo stesso in tutto il mondo), quindi un telefono in Spagna e uno in Portogallo concordano se ognuno ha il proprio fuso giusto. L'avviso compare solo quando l'istante di un dispositivo è sbagliato, e una differenza di esattamente 1 ora è quasi sempre un fuso orario scelto male o un'ora impostata a mano. Su entrambi i dispositivi, in Impostazioni › Data e ora, attiva data e ora automatiche e fuso orario automatico, poi mostra un codice nuovo.
+
 **Come aggiungo un dispositivo o una persona con un codice QR?**
-Con i due dispositivi uno accanto all’altro. Sul nuovo (telefono, tablet o versione online): Impostazioni › Entra in una Casa con il QR › Mostra il Mio Codice. Sul telefono dell’amministratore o del gestore: Impostazioni › Invita › Aggiungi con il QR, punta la fotocamera, scegli il ruolo e approva; poi il nuovo dispositivo legge il codice di benvenuto che appare (può cambiare da solo, in più parti). Il nuovo dispositivo riceve la chiave della casa, l’elenco dei membri e le destinazioni di sincronizzazione della casa (WebDAV/Nextcloud e S3), e la sincronizzazione parte da sola. Servono due codici perché uno solo, con la chiave della casa, permetterebbe a chi lo fotografasse di leggere i tuoi dati; il codice di benvenuto si apre solo sul dispositivo che ha mostrato il suo codice. Per chi è lontano, usa l’invito con codice e password.
+Con i due dispositivi uno accanto all'altro, su entrambi lo stesso posto: Impostazioni › Collegare un Dispositivo. Il dispositivo nuovo (telefono, tablet o la versione online) mostra il suo codice; quello dell'amministratore o del gestore apre la fotocamera, lo legge, verifica che il numero sia lo stesso sui due schermi e sceglie chi è (Un Altro Mio Dispositivo, Una Persona della Casa o Sostituisce un Telefono); poi il dispositivo nuovo legge il codice di benvenuto (può cambiare da solo, in più parti). Il dispositivo nuovo riceve la chiave della casa, l'elenco dei membri e le destinazioni di sincronizzazione, e la sincronizzazione parte da sola. Servono due codici perché uno solo, con la chiave della casa, permetterebbe a chi lo fotografa di leggere i tuoi dati. Per chi è lontano: Altri Modi › La Persona È Lontana: Invia un Invito.
 
 **Cosa fa «Un Altro Mio Dispositivo»?**
 Aggiunge un tablet, un secondo telefono o la versione online come se fossi tu: ciò che registra conta come tuo, con il tuo ruolo (un amministratore che non è il proprietario gli dà gestore; un gestore gli dà membro). Il tuo accesso a Google Drive, OneDrive o Dropbox non viaggia; l’app ti ricorda di accedere sul nuovo dispositivo se li usi.
 
 **Posso salvare o ripristinare solo una parte dei dati?**
-Sì. In Impostazioni › Dati, «Backup per Sezione» esporta le sezioni scelte (liste, dispensa, spese, conti, piani, pasti, agenda, veicoli, persone…) in un solo file, o un file per sezione. Per ripristinare scegli un qualsiasi file di backup o di sezione: l’amministratore può ripristinare Tutto o spuntare solo le sezioni che servono; il gestore ripristina le sezioni della casa; chi ha il ruolo Liste non può ripristinare. Se il file contiene più membri, puoi recuperare solo i movimenti di quelli che spunti (nulla viene eliminato). Ruoli, permessi, link di condivisione e approvazioni non vengono mai ripristinati da un file. Un file di un’altra casa, o un ripristino in una casa sincronizzata, chiede la tua conferma e puoi aprirlo come casa separata. Prima di ogni ripristino viene conservata una copia di sicurezza.
+Sì. In Impostazioni › Copie e Recupero, «Backup per Sezione» esporta le sezioni scelte (liste, dispensa, spese, conti, piani, pasti, agenda, veicoli, persone…) in un solo file, o un file per sezione. Per ripristinare scegli un qualsiasi file di backup o di sezione: l’amministratore può ripristinare Tutto o spuntare solo le sezioni che servono; il gestore ripristina le sezioni della casa; chi ha il ruolo Liste non può ripristinare. Se il file contiene più membri, puoi recuperare solo i movimenti di quelli che spunti (nulla viene eliminato). Ruoli, permessi, link di condivisione e approvazioni non vengono mai ripristinati da un file. Un file di un’altra casa, o un ripristino in una casa sincronizzata, chiede la tua conferma e puoi aprirlo come casa separata. Prima di ogni ripristino viene conservata una copia di sicurezza.
 
 **Come sono protetti i miei dati dalla perdita?**
 Ogni modifica viene salvata prima sul telefono, quindi nulla dipende dalla rete. Un file danneggiato viene ripristinato dalle copie giornaliere (3) o dalla copia fatta prima di ogni aggiornamento. La sincronizzazione unisce soltanto, non sovrascrive mai, e «Annulla l’Ultima Unione» annulla l'ultima; con due o più destinazioni, ognuna conserva la casa completa. Inoltre l'app Android salva una volta al giorno un file di backup verificato (7 file a rotazione in Documenti/SmollSpenda/auto, conservati anche se disinstalli l'app), e Impostazioni → Dati mostra cosa è protetto e avvisa quando non lo è. Per essere al sicuro dalla perdita del telefono, tieni attiva la sincronizzazione o copia ogni tanto quei file altrove.
 
 **Come uso l’app al 100 % offline?**
-In Impostazioni → Sincronizzazione e Dispositivi → Modalità Offline, attiva la modalità (finché non la disattivi, oppure per 1 ora, 1 giorno o 1 settimana). Sincronizzazione, account collegati, IA online e lettori scaricati vengono disattivati. Scegli tu se l’app può avvisarti delle nuove versioni, aggiornarsi da sola o restare completamente in silenzio. Backup e scambio tramite file continuano a funzionare.
+In Impostazioni → Sincronizzazione e Dispositivi → Sincronizzazione → Modalità Offline, attiva la modalità (finché non la disattivi, oppure per 1 ora, 1 giorno o 1 settimana). Sincronizzazione, account collegati, IA online e lettori scaricati vengono disattivati. Scegli tu se l’app può avvisarti delle nuove versioni, aggiornarsi da sola o restare completamente in silenzio. Backup e scambio tramite file continuano a funzionare.
 
 **Come unisco i dati di più telefoni senza internet?**
 In Modalità Offline → Scambio Dati tramite File: ognuno tocca “Crea File di Scambio”, passa il file agli altri (cavo, scheda, messaggio) e tutti toccano “Unisci Ora”. Tutto è cifrato e i permessi continuano a valere.
 
 **Posso usare l’app su un computer con i dati del mio telefono?**
-Sì, come il vecchio WhatsApp Web e senza server. Sul computer apri la versione online: Usa con il Telefono. Sul telefono: Impostazioni › Collega a un Computer › Leggi il Codice del Computer; poi avvicina il codice del telefono alla fotocamera del computer (o incolla il suo testo). L’app completa si apre sul computer con i dati del telefono; ciò che cambi si salva sul telefono e si sincronizza da lì (o resta solo lì, se il telefono è solo offline). I due devono stare sulla stessa rete e l’app aperta sul telefono con lo schermo acceso; durante il collegamento il telefono mostra una schermata di collegamento, così nessuno modifica da entrambe le parti. La sessione termina dopo 20 minuti senza uso, dopo 12 ore o quando una delle parti la chiude; per tornare, un nuovo codice.
+Sì, come il vecchio WhatsApp Web e senza server. Sul computer apri la versione online: Usa con il Telefono. Sul telefono: Impostazioni › Collegare un Dispositivo › Altri Modi › Collega a un Computer › Leggi il Codice del Computer; poi avvicina il codice del telefono alla fotocamera del computer (o incolla il suo testo). L’app completa si apre sul computer con i dati del telefono; ciò che cambi si salva sul telefono e si sincronizza da lì (o resta solo lì, se il telefono è solo offline). I due devono stare sulla stessa rete e l’app aperta sul telefono con lo schermo acceso; durante il collegamento il telefono mostra una schermata di collegamento, così nessuno modifica da entrambe le parti. La sessione termina dopo 20 minuti senza uso, dopo 12 ore o quando una delle parti la chiude; per tornare, un nuovo codice.
 
 ## Sicurezza
 
 **Dove altro posso usare i codici QR?**
 Autenticatore: in Impostazioni › Sicurezza, Usa Autenticatore › Mostra in QR, e la tua app di autenticazione aggiunge l’account scansionandolo. Lista condivisa con un’altra casa: l’invito e ogni aggiornamento hanno Mostra in QR, e l’altro telefono usa Leggi QR invece di copiare e incollare. Anche un codice di benvenuto di un invito a distanza si può mostrare come QR e leggere con la fotocamera.
+
+**Cosa faccio se dimentico il PIN o la biometria si guasta?**
+Con la biometria, Android accetta anche il PIN o la sequenza del telefono, quindi non serve un altro. Quando attivi il blocco, l'app mostra un codice di recupero (una sola volta): conservalo fuori dal telefono. Nella schermata di blocco, «Non Riesco a Sbloccare» accetta quel codice (o quello dell'autenticatore, il PIN di amministrazione o un codice di riserva) e disattiva il blocco senza cancellare nulla. Puoi creare un nuovo codice in Impostazioni › Blocco dell'App. Solo senza nessuno di questi resta da cancellare i dati di questo telefono: l'app ti dice prima se c'è una copia per ripristinarli.
 
 **Come sblocco l’app? E se ripristino un backup?**
 Biometria o PIN, solo su questo telefono. Quando ripristini un backup o un pacchetto, il blocco viene reimpostato, così nessuno resta chiuso fuori dalla propria app. Il PIN dell’autenticatore (amministratore) è un’altra cosa: conferma le azioni sensibili.
@@ -249,10 +258,10 @@ Biometria o PIN, solo su questo telefono. Quando ripristini un backup o un pacch
 In Impostazioni → “Ho Perso un Telefono”. Se era il tuo (e sei amministratore): ripristina la tua identità sul nuovo telefono con la cassaforte e la chiave di recupero, poi tocca “Invalida il Telefono Perso”. Se era di un altro membro: rimuovilo subito (le chiavi ruotano) e, quando ha il telefono nuovo, invitalo e approvando scegli «Sostituire il Telefono di …»: mantiene la sua cronologia. Se era del proprietario e non c’è una cassaforte, l’erede usa la chiave di successione. Non serve alcun cloud: i passaggi viaggiano nel registro firmato della casa e raggiungono gli altri telefoni alla sincronizzazione successiva o con lo scambio di file.
 
 **Come entra qualcuno nella casa, e perché è sicuro?**
-1) Un amministratore (o un gestore, per i ruoli inferiori) genera un invito in Impostazioni → Sincronizzazione: un codice e una password, da inviare con due canali diversi. Vale 48 ore e per una sola persona, e non contiene la chiave della casa. 2) Sul telefono nuovo incolla entrambi: l'app mostra una richiesta e un codice di sicurezza. 3) L'amministratore incolla la richiesta, chiede alla persona di leggere il codice di sicurezza con una chiamata o di persona, conferma che corrisponde e sceglie il ruolo, oppure «Sostituire il Telefono di …» se sostituisce un telefono perso. 4) L'amministratore rimanda il codice di benvenuto: solo quel telefono può aprirlo. Chi intercetta il codice e la password non ottiene nulla di leggibile e non può entrare senza che l'amministratore confermi il codice di sicurezza. Il codice di benvenuto dà anche accesso alla cartella della casa: l'invito da solo non lo dà mai.
+1) Un amministratore (o un gestore, per i ruoli inferiori) genera un invito in Impostazioni → Collegare un Dispositivo → Altri Modi → La Persona È Lontana: Invia un Invito: un codice e una password, da inviare con due canali diversi. Vale 48 ore e per una sola persona, e non contiene la chiave della casa. 2) Sul telefono nuovo incolla entrambi: l'app mostra una richiesta e un codice di sicurezza. 3) L'amministratore incolla la richiesta, chiede alla persona di leggere il codice di sicurezza con una chiamata o di persona, conferma che corrisponde e sceglie il ruolo, oppure «Sostituire il Telefono di …» se sostituisce un telefono perso. 4) L'amministratore rimanda il codice di benvenuto: solo quel telefono può aprirlo. Chi intercetta il codice e la password non ottiene nulla di leggibile e non può entrare senza che l'amministratore confermi il codice di sicurezza. Il codice di benvenuto dà anche accesso alla cartella della casa: l'invito da solo non lo dà mai.
 
 **Posso usare l’app su due telefoni o su un tablet con lo stesso account?**
-Sì, con lo stesso ruolo e senza conflitti: ogni tuo dispositivo unisce ciò che hanno scritto gli altri prima di inviare. Su quello che usi già: Impostazioni → 📱 Questo Telefono e Recupero → Invia la Cassaforte alla Mia Email. Sul nuovo: Impostazioni → 📱 Questo Telefono e Recupero → Recupera con la Cassaforte, scegli il file e scrivi la tua chiave di recupero. Non usare “Questo Telefono Sostituisce il Mio Telefono Perso” per questo: disattiva il telefono vecchio.
+Sì, con lo stesso ruolo e senza conflitti: ogni tuo dispositivo unisce ciò che hanno scritto gli altri prima di inviare. Il modo più semplice: su entrambi, Impostazioni › Collegare un Dispositivo; il nuovo mostra il codice, quello che usi già lo legge e sceglie Un Altro Mio Dispositivo. Senza l'altro dispositivo vicino: su quello che usi, Invia la Cassaforte alla Mia Email (in Copie e Recupero); sul nuovo, Copie e Recupero › Ripristina una Copia › Recupera con la Cassaforte, con la tua chiave di recupero. Non usare “Sostituisce un Telefono” per questo: spegne il telefono vecchio.
 
 **Come attivo l’IA (scontrini, coach del risparmio, ricette)?**
 Impostazioni → Funzioni Intelligenti → Aggiungi Conto. Scegli il servizio (Google Gemini è gratuito e il più facile), tocca Apri la Pagina delle Chiavi, crea lì una chiave, torna e tocca Incolla, poi Prova e Salva. L’app salva l’account solo se il servizio risponde, e dice cosa correggere altrimenti. Nome, modello e indirizzo sono già compilati (Opzioni Avanzate è solo per esperti).
@@ -267,7 +276,7 @@ Direttamente no: l'abbonamento copre solo claude.ai, mentre una chiave API per u
 Sovraccarico (503): l'app riprova già una volta; aspetta un minuto e riprova. Limite gratuito raggiunto: aspetta qualche minuto o aggiungi un altro account. Chiave rifiutata: copiala di nuovo, senza spazi. Modello sconosciuto: in Opzioni Avanzate svuota il campo Modello. Se Incolla è bloccato, tieni premuto il campo della chiave e scegli Incolla; non serve nessun permesso.
 
 **Come leggo gli scontrini con il mio abbonamento Claude?**
-Movimenti → Nuovo Movimento → Importa. Tocca Nuova Chiave e Salva File di Contesto. Nel Lettore di Scontrini (un artefatto in claude.ai, sorgente nella cartella tools del progetto) scrivi la chiave, carica il file di contesto, invia gli scontrini, controllali ed esporta. Tornato nell'app, tocca Scegli File e importa: i movimenti appaiono divisi per categoria. La chiave vale una volta e viene dimenticata dopo l'importazione; il lettore dimentica tutto dopo l'esportazione.
+Movimenti → Nuovo Movimento → Importa. Tocca Nuova Chiave e Salva File di Contesto. Nel Lettore di Scontrini (un artefatto in claude.ai, sorgente nella cartella tools del progetto) scrivi la chiave, carica il file di contesto, invia gli scontrini, controllali ed esporta. Tornato nell'app, tocca Scegli File e importa: i movimenti appaiono divisi per categoria. La chiave vale una volta e viene dimenticata dopo l'importazione; il lettore dimentica tutto dopo l'esportazione. Se uno scontrino va sistemato, tocca Correggi Scontrino: si apre nel modulo normale, correggi righe, categorie o totale e salvando torni all'elenco. Le differenze di pochi centesimi entrano da sole come riga di Rettifica.
 
 **Come il Lettore di Scontrini riempie la Dispensa?**
 Ogni riga di cibo, bevande, igiene o pulizia è segnata come Dispensa, con unità e quantità o peso. Nel lettore puoi spuntare o togliere la casella Dispensa e correggere i numeri. Gli articoli venduti a peso ma che sono pezzi (hamburger, orate, salsicce) contano in unità e conservano il peso approssimativo di ciascuno. All'importazione gli articoli entrano in Dispensa insieme al movimento. Le bollette di acqua, luce, gas o internet mostrano solo il totale, senza Dispensa.
@@ -302,7 +311,7 @@ No. Il blocco dell’app (biometria o PIN) e il codice per le azioni di amminist
 ## Impostazioni
 
 **Dove si trova ogni impostazione?**
-Le impostazioni sono raggruppate per ciò che vuole fare, e i pulsanti in alto saltano a ogni gruppo. Casa e Persone: nome della casa, persone, membri, inviti, proprietà della casa, veicoli e condivisioni. Aspetto e Avvisi: lingua, tema, dimensione del testo e avvisi con l’app chiusa. Categorie e Regole: categorie, etichette, decima, IRS, risparmi e automatismi. Funzioni Intelligenti: IA, ricevute e foto. Sicurezza e Accesso: blocco dell’app, conferma delle azioni di amministratore e chi vede le finanze. Sincronizzazione e Dispositivi: destinazioni, sincronizza ora, modalità offline e scambio di dati tramite file. Questo Telefono e Recupero: creare o unirsi a una casa, cassaforte di recupero e telefono perso. Dati e Copie: stato delle copie, ripristino, esportazione e copia per sezione. Avanzate: aggiornamenti, cronologia e cancellazione dei dati.
+Le Impostazioni sono raggruppate per ciò che vuoi fare, e i pulsanti in alto saltano a ogni gruppo; ogni funzione ha un solo posto. Casa e Persone: la casa e gli orari dei pasti, persone, membri, proprietà, veicoli, altre case e condivisione. Aspetto e Avvisi: lingua, tema, dimensione del testo e avvisi. Categorie e Regole: voci, etichette, decima e IRS. Funzioni Intelligenti: IA e scontrini. Sicurezza e Accesso: blocco dell'app, conferma delle azioni da amministratore e chi vede le finanze. Sincronizzazione e Dispositivi: Collegare un Dispositivo (aggiungere un telefono, tablet o computer) e Sincronizzazione (destinazioni, modalità offline e scambio tramite file). Copie e Recupero: se i tuoi dati sono protetti, Esegui Backup Ora, Ripristina una Copia e Ho Perso un Telefono. Aggiornamenti dell’App: versione e aggiornamenti. Avanzate: eliminare dati.
 
 ## Spesa
 
@@ -326,7 +335,7 @@ Sì. In Piani → Agenda, tocca Promemoria (una visita medica, un giorno di spes
 ## Elimina e Reimposta
 
 **Posso eliminare solo una parte dei dati?**
-Sì. In Impostazioni → Avanzate scegli la sezione (per esempio solo la Dispensa, solo i Piani Alimentari, solo Spese). Ogni sezione è indipendente e mostra cosa cessa di esistere e dove possono ancora esistere copie.
+Sì. In Impostazioni → Avanzate → Reimposta ed Elimina i Dati scegli dove (Solo su Questo Telefono (Locale) o Dati della Casa (Ogni Sezione a Sé)) e poi la sezione (ad esempio solo la Dispensa o solo le Spese). Prima di eliminare, l'app conserva una copia; ogni sezione mostra cosa smette di esistere e dove possono esserci ancora copie.
 
 **Qual è la differenza tra eliminare in locale ed eliminare la casa?**
 Locale tocca solo questo telefono (utile se un aggiornamento va storto). I dati della casa vengono eliminati per tutti i membri, entro ciò che ogni ruolo consente. Solo l’amministratore può eliminare l’intera casa. _(nell’app c’è uno schema)_
@@ -360,7 +369,7 @@ Banca + contanti (quelli in altre valute solo dopo aver indicato il cambio) + ci
 ## Backup e Ripristino
 
 **Dove sono i backup e il ripristino?**
-In Impostazioni → Dati e Copie: backup, copie automatiche, esportazione e pacchetto di recupero, tutto in un posto. Eliminare i dati non elimina i backup già esportati.
+In Impostazioni → Copie e Recupero, tutto nello stesso posto: lo stato della protezione con Esegui Backup Ora (file e destinazioni insieme), Ripristina una Copia (copie automatiche, un file, la cassaforte o la copia di un altro membro) e Ho Perso un Telefono. Eliminare dati non elimina le copie già fatte.
 
 ## Risparmi
 
@@ -441,7 +450,7 @@ In Impostazioni → Aspetto, in fondo all’elenco dei temi, trovi “Icona dell
 Sì. Il lettore integrato riconosce scontrini in portoghese, inglese, spagnolo, francese, tedesco, italiano, olandese, ucraino e russo, qualunque sia la lingua dell’app. Per un’altra lingua (cinese, hindi, arabo, polacco, turco…) l’app la rileva dal testo, ti avvisa e ti lascia confermare la lingua; con l’IA attiva, legge lo scontrino in qualsiasi lingua. Una foto senza IA non viene letta come testo: solo PDF o testo incollato.
 
 **Come insegno parole di un’altra lingua?**
-Mentre leggi uno scontrino, scegli la categoria di una riga: l’app conserva la parola più significativa di quella riga per la lingua dello scontrino e la riconosce la volta successiva. In Impostazioni → Funzioni Intelligenti → “Parole degli Scontrini” puoi vedere, aggiungere o rimuovere parole per lingua. Le tue parole hanno la priorità su quelle integrate e sono condivise con la casa.
+Mentre leggi uno scontrino, scegli la categoria di una riga: l’app conserva la parola più significativa di quella riga per la lingua dello scontrino e la riconosce la volta successiva. In Impostazioni → Funzioni Intelligenti → Scontrini → “Parole degli Scontrini” puoi vedere, aggiungere o rimuovere parole per lingua. Le tue parole hanno la priorità su quelle integrate e sono condivise con la casa.
 
 **In quali lingue è l’app e come la cambio?**
 Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский e Nederlands. Al primo avvio l’app usa la lingua del telefono; se non è una di queste, usa l’inglese. Per cambiare: Aspetto → Lingua. L’app si ricarica e i dati restano. I nomi che hai già salvato (categorie, liste, articoli) non vengono tradotti: sono tuoi.

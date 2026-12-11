@@ -8,7 +8,7 @@
 <p align="center"><b>English</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.82.7-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.83.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -68,7 +68,7 @@ Every family owns its data: it stays on the phone, encrypted, and only goes wher
 | 🛒 **Lists and pantry** | Shared lists, expiry dates, minimums, prices and essential items. |
 | 💶 **Spending and income** | Categories, cards, statements, receipts (photo, PDF or text), debts, plans and agenda. Family reminders (appointments, shopping days, sales) can show on the Home alerts days before. Receipts can also be read with your own Claude subscription in the Receipt Reader (claude.ai) and imported already split by category. |
 | 💡 **Savings that explain themselves** | Built-in rules, no AI: unusual increases, subscriptions, prices worth comparing, cheaper protein, goals. AI is optional and only sees what you allow. |
-| 👨‍👩‍👧 **Family with roles** | Everyone sees what is theirs and what belongs to those below them (pyramid); juniors only see lists. Invitations last 48 h, for one person, confirmed with a safety code read aloud; a lost phone is replaced and cut off. Side by side, two QR codes add a person or another device of yours (the online version too), sync destinations included. The online version can also work on a computer with your phone's data, linked directly over the home network with two QR codes and no server. |
+| 👨‍👩‍👧 **Family with roles** | Everyone sees what is theirs and what belongs to those below them (pyramid); juniors only see lists. Invitations last 48 h, for one person, confirmed with a safety code read aloud; a lost phone is replaced and cut off. Side by side, two QR codes add a person or another device of yours (the online version too), sync destinations included. The online version can also work on a computer with your phone's data, linked directly over the home network with two QR codes and no server. Both phones use the same place: Settings › Link a Device. |
 | 🔐 **Real privacy** | End-to-end encryption, signed member chain, recovery without a server. |
 | 🛟 **Never silent** | Errors warn you and stay in the log; a value that would break the app goes back to the last good value. |
 | 🌍 **Your language, your currency** | Portuguese, English, Spanish, French, German, Italian, Ukrainian, Russian and Dutch; 20 regions (recipes, shops, receipts) and 14 currencies (€, $, £, ¥, ₴, ₽, R$, Kz, CA$, A$, CHF, MX$, AR$, ₲). The system language is detected on first run, and you can change both any time in Settings. |

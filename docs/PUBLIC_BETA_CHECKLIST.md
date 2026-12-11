@@ -154,7 +154,7 @@ Sources: <https://android-developers.googleblog.com/2026/03/android-developer-ve
 4. Two phones: invitation, safety code, welcome code; then «This Phone Replaces My Lost Phone».
 5. Offline mode: nothing leaves the phone.
 6. Tablet: the screen uses a centred column and tiles in several columns.
-7. QR (two phones side by side): on the new one Settings › Sync › Join a Household by QR › Show My Code; on yours Invite › Add by QR, approve, and let the new one read the welcome. Allow the camera when Android asks. Then try Import › Show QR for the Reader with the Receipt Reader.
+7. QR (two phones side by side): on both phones Settings › Link a Device: the new one shows its code, yours reads it (Read the New Device's Code), check the number matches, pick Another Device of Mine, and let the new one read the welcome. Allow the camera when Android asks. Then try Import › Show QR for the Reader with the Receipt Reader.
 8. Web linked to the phone: on a computer at home open the online version › Use With the Phone; on the phone Settings › Link to a Computer; add an entry on the computer and check it appears on the phone (and syncs).
 9. If something fails: **Settings → Data → export the error log** and send it.
 

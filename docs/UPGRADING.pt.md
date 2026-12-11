@@ -11,7 +11,7 @@
 | qualquer | salto de várias versões principais, ou voltar atrás | **Backup e restauro** (mais seguro). |
 
 “Sobrepor” é instalar a versão nova por cima da antiga (no Android, o mesmo APK assinado com a mesma chave; os dados ficam no telemóvel).
-“Cópia e restauro” é *Configurações → Dados e Cópias → Cópia em Ficheiro → Exportar Cópia*, instalar a versão nova e *Restaurar* o ficheiro.
+“Cópia e restauro” é *Configurações → Cópias e Recuperação → Os Teus Dados Estão Protegidos? → Exportar Cópia (JSON)*, instalar a versão nova e *Restaurar uma Cópia → De um Ficheiro de Cópia*.
 
 A app mostra esta tabela em *Configurações → Dados → Notas de Compatibilidade* e, ao escolher um ficheiro novo em
 *Atualizar a App Manualmente*, diz-te qual dos dois caminhos serve para a tua versão.

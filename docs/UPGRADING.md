@@ -13,7 +13,7 @@ Portuguese variant: [`UPGRADING.pt.md`](UPGRADING.pt.md).
 | any | a jump of several major versions, or going back | **Backup and restore** (safest). |
 
 "Install over" means installing the new version on top of the old one (on Android, the same APK signed with the same key; the data stays on the phone).
-"Backup and restore" means *Settings → Data and Backups → Backup File → Export Backup*, installing the new version and *Restoring* the file.
+"Backup and restore" means *Settings → Copies and Recovery → Is Your Data Protected? → Export Backup (JSON)*, installing the new version and *Restore a Copy → From a Copy File*.
 
 The app shows this table in *Settings → Data → Compatibility Notes* and, when you pick a new file in *Update the App Manually*, tells you which of the two paths fits your version.
 

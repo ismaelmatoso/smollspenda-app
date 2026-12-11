@@ -10,6 +10,9 @@ Em Mov., carrega em Gasto, preenche dia, descrição, valor e rubrica. O resto (
 **Para que servem os botões opcionais?**
 Cada um abre uma secção só quando precisas: dividir por rubricas, forma de pagamento, artigos da dispensa, etiquetas, crédito, compra conjunta, IRS, garantia, veículo e talão.
 
+**Como encontro uma rubrica depressa?**
+Ao registar uma despesa, começa a escrever no campo de pesquisa junto à rubrica: a lista salta para a primeira rubrica que corresponde, sem acentos nem maiúsculas.
+
 ## Rubricas
 
 **Porque não vejo todas as rubricas?**
@@ -57,7 +60,7 @@ Cada produto tem um stock mínimo. Quando fica abaixo, aparece nos alertas e sug
 ## Listas
 
 **Como partilho uma lista?**
-Em Configurações → Partilhar com outra casa. Podes dar só leitura ou também marcar e acrescentar, com código e prazo.
+Em Configurações → Outras Casas e Partilhas → Partilhar com outra casa. Podes dar só leitura ou também marcar e acrescentar, com código e prazo.
 
 **O que acontece ao riscar um artigo da lista?**
 Riscar marca como comprado. O stock entra na dispensa quando lançares o talão (os artigos do talão riscam a lista sozinhos); sem talão, usa “→ dispensa”.
@@ -102,7 +105,7 @@ A app junta as alterações. Gastos diferentes intercalam-se por data e hora; um
 ## Dados
 
 **Como faço uma cópia de segurança?**
-Em Configurações → Dados e Cópias: exportar um ficheiro assinado ou guardar uma cópia nos destinos. Antes de restaurar, a app confirma que o ficheiro é da mesma casa.
+Em Configurações → Cópias e Recuperação: Fazer Cópia Agora guarda um ficheiro assinado e, se houver destinos, envia para eles. Antes de restaurar, a app confirma que o ficheiro é da mesma casa.
 
 **Os meus dados saem do telemóvel?**
 Só vão para o destino que escolheres (o teu servidor ou a tua nuvem). A IA só é chamada se a ligares, com as tuas contas.
@@ -114,7 +117,7 @@ No primeiro arranque a app cria dados de exemplo do país do teu idioma (Portuga
 A app nunca falha em silêncio: avisa no fundo do ecrã e regista o erro em Ajuda → Erros Registados. Se escreveres um valor que não é número, volta ao último valor aceite. Se um ecrã der erro, volta ao Início; se a última alteração impedir a app de abrir, é desfeita. Se os dados do dispositivo estiverem danificados, restaura a cópia automática do dia (são guardadas 3) e guarda o original à parte.
 
 **Como passo os meus dados para outro telemóvel ou para a app instalada?**
-Em Configurações → Dados e Cópias, “Exportar Cópia (JSON)” guarda tudo (com o histórico do Excel). No outro aparelho, “Restaurar Cópia” com esse ficheiro: na app instalada fica em Documentos/SmollSpenda e podes partilhá-lo. Depois liga a sincronização e convida a família.
+Em Configurações → Cópias e Recuperação, “Exportar Cópia (JSON)” guarda tudo (com o histórico do Excel). No outro aparelho, Restaurar uma Cópia › De um Ficheiro de Cópia com esse ficheiro: na app instalada fica em Documentos/SmollSpenda e podes partilhá-lo. Depois liga os dois em Ligar um Aparelho para sincronizarem.
 
 ## Entradas & Saídas
 
@@ -195,8 +198,11 @@ Tudo o que faz fica guardado no telemóvel dela e é sincronizado como o de qual
 **A sincronização gasta muitos dados ou bateria?**
 Pouco. Cada sincronização envia só um pequeno ficheiro com o que mudou desde a anterior (uma entrada, um movimento, uma definição); o registo completo só é reescrito de vez em quando, para arrumar, e de preferência em Wi-Fi. Ao verificar, só se descarrega o que é novo: se nada mudou, não se descarrega nada. Entre duas sincronizações automáticas há pelo menos 2 minutos (10 com dados móveis) e, se os destinos estiverem todos à espera depois de uma falha, nada corre. Em Configurações › Sincronização › «Com Dados Móveis» escolhes Só Envios Pequenos (por defeito), Tudo, Como em Wi-Fi, ou Esperar pelo Wi-Fi. A verificação só corre com a app aberta e online e espaça-se quando não há novidades. «Sincronizar Agora» lê sempre tudo.
 
+**Vejo movimentos ou produtos repetidos. Como os removo?**
+Em Configurações › Sincronização, toca em “Remover Repetidos”. A app mostra os grupos de itens iguais; desmarca o que for repetido de propósito e confirma. Fica uma cópia de cada e as outras saem em todos os aparelhos na próxima sincronização. “Repor os Removidos” desfaz.
+
 **Posso guardar em mais do que um sítio e escolher a ordem?**
-Sim. Em Configurações → Sincronização e Aparelhos → Destinos de Sincronização, cada posição (1.º, 2.º…) tem uma lista onde escolhes o tipo; ao escolher abre-se a configuração, com “Guardar” e “Testar”. Usa as setas para mudar a ordem. A app grava em todos, um a seguir ao outro.
+Sim. Em Configurações → Sincronização e Aparelhos → Sincronização → Destinos de Sincronização, cada posição (1.º, 2.º…) tem uma lista onde escolhes o tipo; ao escolher abre-se a configuração, com “Guardar” e “Testar”. Usa as setas para mudar a ordem. A app grava em todos, um a seguir ao outro.
 
 **O que acontece se um destino estiver em baixo?**
 A app não pára: grava nos outros, regista que aquele ficou pendente e tenta de novo sozinha (por defeito aos 2 min, depois 4, 8… até ao teto que escolheres). Quando ele volta, recebe tudo o que lhe faltava. Se nenhum responder, vês um aviso e os dados ficam seguros no telemóvel.
@@ -213,31 +219,37 @@ Escolhe pCloud numa posição, a região (Europa ou EUA, a da tua conta), a past
 **Como uso o meu VPS ou servidor como destino?**
 Escolhe VPS / Servidor Próprio (WebDAV com HTTPS: Caddy, nginx, Apache, rclone serve webdav) ou S3 Compatível (MinIO). Indica endereço, pasta, utilizador e palavra-passe (ou chave), guarda e testa. O SFTP/SSH não é suportado: as apps não o conseguem usar sem um servidor intermédio.
 
+**Porque diz que os relógios dos aparelhos diferem, se estão em fusos diferentes?**
+O fuso horário não conta: a app compara o instante real (o mesmo em todo o mundo), por isso um telemóvel em Espanha e outro em Portugal estão de acordo se cada um tiver o seu fuso certo. O aviso só aparece quando o instante de um aparelho está errado, e uma diferença de exatamente 1 hora quase sempre é o fuso horário mal escolhido ou a hora posta à mão. Nos dois aparelhos, em Definições › Data e hora, liga «Data e hora automáticas» e «Fuso horário automático», e mostra um código novo.
+
 **Como adiciono um aparelho ou uma pessoa com um código QR?**
-Com os dois aparelhos lado a lado. No novo (telemóvel, tablet ou a versão online): Configurações › Entrar numa Casa por QR › Mostrar o Meu Código. No telemóvel do administrador ou gestor: Configurações › Convidar › Adicionar por QR, aponta a câmara, escolhe o papel e aprova; depois o aparelho novo lê o código de boas-vindas que aparece (pode mudar sozinho, em várias partes). O aparelho novo recebe a chave da casa, a lista de membros e os locais de sincronização da casa (WebDAV/Nextcloud e S3), e a sincronização começa sozinha. São precisos dois códigos porque um só, com a chave da casa, deixaria ler os teus dados a quem o fotografasse; o código de boas-vindas só abre no aparelho que mostrou o seu código. Para quem está longe, usa o convite com código e palavra-passe.
+Com os dois aparelhos lado a lado, nos dois o mesmo sítio: Configurações › Ligar um Aparelho. O aparelho novo (telemóvel, tablet ou a versão online) mostra o seu código; o do administrador ou gestor abre a câmara, lê-o, confirma que o número é o mesmo nos dois ecrãs e escolhe quem é (Outro Aparelho Meu, Uma Pessoa da Casa ou Substitui um Telemóvel); depois o aparelho novo lê o código de boas-vindas (pode mudar sozinho, em várias partes). O aparelho novo recebe a chave da casa, a lista de membros e os locais de sincronização, e a sincronização começa sozinha. São precisos dois códigos porque um só, com a chave da casa, deixaria ler os teus dados a quem o fotografasse. Para quem está longe: Outras Formas › A Pessoa Está Longe: Enviar Convite.
 
 **O que faz «Outro Aparelho Meu»?**
 Junta um tablet, um segundo telemóvel ou a versão online como sendo tu: o que registar conta como teu, com o teu papel (um administrador que não é o dono dá-lhe gestor; um gestor dá-lhe membro). O teu início de sessão no Google Drive, OneDrive ou Dropbox não viaja; a app lembra-te de iniciar sessão no aparelho novo se os usares.
 
 **Posso guardar ou restaurar só uma parte dos dados?**
-Sim. Em Configurações › Dados e Cópias, “Cópia por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de cópia ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
+Sim. Em Configurações › Cópias e Recuperação, “Cópia por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de cópia ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
 
 **Como estão os meus dados protegidos contra perdas?**
 Cada alteração é guardada primeiro no telemóvel, por isso nada depende da rede. Um ficheiro danificado é recuperado das cópias diárias (3) ou da cópia feita antes de cada atualização. A sincronização só junta, nunca substitui, e «Desfazer a Última Fusão» anula a última; com dois ou mais destinos, cada um guarda a casa completa. Além disso, a app Android grava uma vez por dia um ficheiro de cópia verificado (7 ficheiros rotativos em Documentos/SmollSpenda/auto, que se mantêm mesmo que desinstales a app), e Configurações → Dados mostra o que está protegido e avisa quando não está. Para estares a salvo da perda do telemóvel, mantém a sincronização ligada ou copia esses ficheiros para outro sítio de vez em quando.
 
 **Como uso a app 100 % offline?**
-Em Configurações → Sincronização e Aparelhos → Modo Offline liga o modo (até desligares, ou por 1 hora, 1 dia ou 1 semana). A sincronização, as contas ligadas, a IA online e os leitores descarregados ficam desligados. Escolhes se a app pode avisar de versões novas, atualizar-se sozinha ou ficar mesmo muda. As cópias e a troca por ficheiro continuam a funcionar.
+Em Configurações → Sincronização e Aparelhos → Sincronização → Modo Offline liga o modo (até desligares, ou por 1 hora, 1 dia ou 1 semana). A sincronização, as contas ligadas, a IA online e os leitores descarregados ficam desligados. Escolhes se a app pode avisar de versões novas, atualizar-se sozinha ou ficar mesmo muda. As cópias e a troca por ficheiro continuam a funcionar.
 
 **Como junto os dados de vários telemóveis sem internet?**
 Em Modo Offline → Troca de Dados por Ficheiro: cada um toca em “Criar Ficheiro de Troca”, passa o ficheiro aos outros (cabo, cartão, mensagem) e todos tocam em “Fundir Agora”. Vai tudo cifrado e as permissões continuam a valer.
 
 **Posso usar a app num computador com os dados do meu telemóvel?**
-Sim, como o antigo WhatsApp Web e sem servidor. No computador, abre a versão online: Usar Com o Telemóvel. No telemóvel: Configurações › Ligar a um Computador › Ler o Código do Computador; depois aproxima o código do telemóvel da câmara do computador (ou cola o texto dele). A app completa abre no computador com os dados do telemóvel; o que mudares fica guardado no telemóvel e é sincronizado a partir dele (ou só fica lá, se o telemóvel estiver só offline). Os dois têm de estar na mesma rede e a app aberta no telemóvel com o ecrã ligado; enquanto estiverem ligados, o telemóvel mostra um ecrã de ligação para ninguém editar dos dois lados. A sessão termina após 20 minutos sem uso, ao fim de 12 horas ou quando um dos lados a termina; para voltar, um código novo.
+Sim, como o antigo WhatsApp Web e sem servidor. No computador, abre a versão online: Usar Com o Telemóvel. No telemóvel: Configurações › Ligar um Aparelho › Outras Formas › Ligar a um Computador › Ler o Código do Computador; depois aproxima o código do telemóvel da câmara do computador (ou cola o texto dele). A app completa abre no computador com os dados do telemóvel; o que mudares fica guardado no telemóvel e é sincronizado a partir dele (ou só fica lá, se o telemóvel estiver só offline). Os dois têm de estar na mesma rede e a app aberta no telemóvel com o ecrã ligado; enquanto estiverem ligados, o telemóvel mostra um ecrã de ligação para ninguém editar dos dois lados. A sessão termina após 20 minutos sem uso, ao fim de 12 horas ou quando um dos lados a termina; para voltar, um código novo.
 
 ## Segurança
 
 **Onde mais posso usar códigos QR?**
 Autenticador: em Configurações › Segurança, Usar Autenticador › Mostrar em QR, e a tua app autenticadora junta a conta ao ler o código. Lista partilhada com outra casa: o convite e cada atualização têm Mostrar em QR, e o outro telemóvel usa Ler QR em vez de copiar e colar. Um código de boas-vindas de um convite à distância também pode ser mostrado em QR e lido pela câmara.
+
+**O que faço se me esquecer do PIN ou a biometria avariar?**
+Na biometria, o Android aceita também o PIN ou padrão do telemóvel, por isso não precisas de outro. Ao ligar o bloqueio, a app mostra um código de recuperação (uma só vez): guarda-o fora do telemóvel. No ecrã de bloqueio, «Não Consigo Desbloquear» aceita esse código (ou o código do autenticador, o PIN de administração ou um código de reserva) e desliga o bloqueio sem apagar nada. Podes criar um código novo em Configurações › Bloqueio da App. Só se não tiveres nenhum é que resta apagar os dados deste telemóvel: a app diz-te antes se há cópia para os repor.
 
 **Como desbloqueio a app? E se restaurar uma cópia?**
 Biometria ou PIN, só neste telemóvel. Ao restaurar uma cópia ou pacote, o bloqueio recomeça, para ninguém ficar fora da própria app. O PIN do autenticador (administrador) é outra coisa: confirma ações sensíveis.
@@ -246,10 +258,10 @@ Biometria ou PIN, só neste telemóvel. Ao restaurar uma cópia ou pacote, o blo
 Em Configurações → «Perdi um Telemóvel». Se o perdido foi o teu (e és administrador): restaura a identidade no telemóvel novo com o cofre e a chave de recuperação e carrega em «Invalidar o Telemóvel Perdido». Se foi de outro membro: remove-o já (as chaves rodam) e, quando tiver telemóvel novo, convida-o e ao aprovar escolhe «Substituir o Telemóvel de …»: mantém o histórico. Se foi o do proprietário e não há cofre, usa a chave de sucessão do herdeiro. Não precisa de nuvem: os passos vão no registo assinado da casa e chegam aos outros telemóveis na próxima sincronização ou ficheiro de troca.
 
 **Como é que alguém entra na casa, e porque é seguro?**
-1) Um administrador (ou um gestor, para papéis abaixo) gera um convite em Configurações → Sincronização: um código e uma palavra-passe, para enviar por dois canais diferentes. É válido 48 horas e para uma só pessoa, e não contém a chave da casa. 2) No telemóvel novo, cola os dois: a app mostra um pedido e um código de segurança. 3) O administrador cola o pedido, pede à pessoa que leia o código de segurança por chamada ou em pessoa, confirma que coincide e escolhe o papel, ou «Substituir o Telemóvel de …» se substitui um telemóvel perdido. 4) O administrador envia de volta o código de boas-vindas: só aquele telemóvel o consegue abrir. Quem intercetar o código e a palavra-passe não obtém nada legível nem consegue entrar sem o administrador confirmar o código de segurança. O código de boas-vindas também dá acesso à pasta da casa: o convite, por si só, nunca dá.
+1) Um administrador (ou um gestor, para papéis abaixo) gera um convite em Configurações → Ligar um Aparelho → Outras Formas → A Pessoa Está Longe: Enviar Convite: um código e uma palavra-passe, para enviar por dois canais diferentes. É válido 48 horas e para uma só pessoa, e não contém a chave da casa. 2) No telemóvel novo, cola os dois: a app mostra um pedido e um código de segurança. 3) O administrador cola o pedido, pede à pessoa que leia o código de segurança por chamada ou em pessoa, confirma que coincide e escolhe o papel, ou «Substituir o Telemóvel de …» se substitui um telemóvel perdido. 4) O administrador envia de volta o código de boas-vindas: só aquele telemóvel o consegue abrir. Quem intercetar o código e a palavra-passe não obtém nada legível nem consegue entrar sem o administrador confirmar o código de segurança. O código de boas-vindas também dá acesso à pasta da casa: o convite, por si só, nunca dá.
 
 **Posso usar a app em dois telemóveis ou num tablet com a mesma conta?**
-Sim, com o mesmo papel e sem conflitos: cada dispositivo teu junta o que os outros escreveram antes de enviar. No que já usas: Configurações → 📱 Este Telemóvel e Recuperação → Enviar o Cofre para o Meu Email. No novo: Configurações → 📱 Este Telemóvel e Recuperação → Recuperar com o Cofre, escolhe o ficheiro do cofre e escreve a tua chave de recuperação. Não uses “Este Telemóvel Substitui o Meu Telemóvel Perdido” para isto: esse desliga o telemóvel antigo.
+Sim, com o mesmo papel e sem conflitos: cada aparelho teu junta o que os outros escreveram antes de enviar. O mais simples: nos dois, Configurações › Ligar um Aparelho; o novo mostra o código, o que já usas lê-o e escolhe Outro Aparelho Meu. Sem o outro aparelho por perto: no que já usas, Enviar o Cofre para o Meu Email (em Cópias e Recuperação); no novo, Cópias e Recuperação › Restaurar uma Cópia › Recuperar com o Cofre, com a tua chave de recuperação. Não uses “Substitui um Telemóvel” para isto: esse desliga o telemóvel antigo.
 
 **Como ligo a IA (talões, treinador de poupança, receitas)?**
 Configurações → Funções Inteligentes → Adicionar Conta. Escolhe o serviço (o Google Gemini é grátis e o mais fácil), toca em Abrir a Página das Chaves, cria lá uma chave, volta e toca em Colar, depois em Testar e Guardar. A app só guarda a conta se o serviço responder, e diz o que corrigir se não responder. Nome, modelo e endereço vêm preenchidos (as Opções Avançadas são só para quem sabe).
@@ -264,7 +276,7 @@ Diretamente não: a subscrição cobre só o claude.ai, e uma chave de API para 
 Sobrecarregado (503): a app já tenta uma segunda vez; espera um minuto e tenta de novo. Limite grátis atingido: espera uns minutos ou junta outra conta. Chave recusada: copia-a outra vez, sem espaços. Modelo desconhecido: em Opções Avançadas esvazia o campo Modelo. Se o Colar estiver bloqueado, mantém premido o campo da chave e escolhe Colar; não é preciso nenhuma permissão.
 
 **Como leio talões com a minha subscrição Claude?**
-Movimentos → Novo Movimento → Importar. Toca em Nova Chave e Guardar Ficheiro de Contexto. No Leitor de Talões (um artefacto no claude.ai, código na pasta tools do projeto) escreve a chave, carrega o ficheiro de contexto, envia os talões, revê-os e exporta. De volta à app, toca em Escolher Ficheiro e importa: os movimentos aparecem já divididos por rubricas. A chave serve uma vez e é esquecida depois da importação; o leitor esquece tudo depois de exportar.
+Movimentos → Novo Movimento → Importar. Toca em Nova Chave e Guardar Ficheiro de Contexto. No Leitor de Talões (um artefacto no claude.ai, código na pasta tools do projeto) escreve a chave, carrega o ficheiro de contexto, envia os talões, revê-os e exporta. De volta à app, toca em Escolher Ficheiro e importa: os movimentos aparecem já divididos por rubricas. A chave serve uma vez e é esquecida depois da importação; o leitor esquece tudo depois de exportar. Se um talão precisar de acerto, toca em Corrigir Talão: abre no formulário normal, corriges linhas, categorias ou total e, ao guardar, volta à lista. Diferenças de cêntimos entram sozinhas como uma linha de Ajuste.
 
 **Como o Leitor de Talões preenche a Dispensa?**
 Cada linha de comida, bebida, higiene ou limpeza vem marcada como Dispensa, com unidades e quantidade ou peso. No leitor podes marcar ou desmarcar a caixa Dispensa e corrigir os números. Artigos vendidos ao peso mas que são peças (hambúrgueres, douradas, salsichas) contam em unidades e guardam o peso aproximado de cada uma. Ao importar, os artigos entram na Dispensa juntamente com o movimento. Contas de água, luz, gás ou internet mostram só o total, sem Dispensa.
@@ -299,7 +311,7 @@ Não. O bloqueio da app (biometria ou PIN) e o código para ações de administr
 ## Configurações
 
 **Onde está cada definição?**
-As Configurações estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo. Casa e Pessoas: nome da casa, pessoas, membros, convites, propriedade da casa, veículos e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos com a app fechada. Categorias e Regras: categorias, etiquetas, dízimo, IRS, poupanças e automatismos. Funções Inteligentes: IA, recibos e fotos. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: destinos, sincronizar agora, modo offline e troca de dados por ficheiro. Este Telemóvel e Recuperação: criar ou juntar-se a uma casa, cofre de recuperação e telemóvel perdido. Dados e Cópias: estado das cópias, restauro, exportação e cópia por secção. Avançado: atualizações, histórico e apagar dados.
+As Configurações estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo; cada função tem um só sítio. Casa e Pessoas: a casa e o horário de refeições, pessoas, membros, propriedade, veículos, outras casas e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos. Categorias e Regras: rubricas, etiquetas, dízimo e IRS. Funções Inteligentes: IA e talões. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: Ligar um Aparelho (juntar um telemóvel, tablet ou computador) e Sincronização (destinos, modo offline e troca por ficheiro). Cópias e Recuperação: se os dados estão protegidos, Fazer Cópia Agora, Restaurar uma Cópia e Perdi um Telemóvel. Atualizações da App: versão e atualizações. Avançado: apagar dados.
 
 ## Gasto
 
@@ -323,7 +335,7 @@ Sim. Em Planeamentos → Agenda, toca em Lembrete (uma consulta médica, um dia 
 ## Apagar e Repor
 
 **Posso apagar só uma parte dos dados?**
-Sim. Em Configurações → Avançado escolhes a secção (por exemplo só a Dispensa, só os Planos de Dieta, só os Gastos). Cada secção é independente e mostra o que deixa de existir e onde ainda pode haver cópias.
+Sim. Em Configurações → Avançado → Repor e Apagar Dados escolhes onde (Só Neste Telemóvel (Local) ou Dados da Casa (Cada Secção Por Si)) e depois a secção (por exemplo só a Dispensa ou só os Gastos). Antes de apagar, a app guarda uma cópia; cada secção mostra o que deixa de existir e onde ainda pode haver cópias.
 
 **Qual a diferença entre apagar local e apagar a casa?**
 Local mexe só neste telemóvel (útil se uma atualização correr mal). Os dados da casa apagam-se para todos os membros, dentro do que o papel de cada um permite. Só o administrador pode apagar a casa inteira. _(na app há um esquema)_
@@ -357,7 +369,7 @@ Banco + dinheiro físico (o de outras moedas só depois de indicares a taxa) + o
 ## Cópias e Recuperação
 
 **Onde estão as cópias e a recuperação?**
-Em Configurações → Dados e Cópias: cópias em ficheiro, cópias automáticas, cópias nos destinos e cópia por secção, tudo no mesmo sítio. O pacote de recuperação está em Sincronização e Aparelhos. Apagar dados não apaga cópias já exportadas.
+Em Configurações → Cópias e Recuperação, tudo no mesmo sítio: o estado da proteção com Fazer Cópia Agora (ficheiro e destinos de uma vez), Restaurar uma Cópia (cópias automáticas, um ficheiro, o cofre ou a cópia de outro membro) e Perdi um Telemóvel. Apagar dados não apaga cópias já feitas.
 
 ## Poupança
 
@@ -438,7 +450,7 @@ Em Configurações → Aparência, no fim da lista de temas, está “Ícone da 
 Sim. A leitura local reconhece talões em português, inglês, espanhol, francês, alemão, italiano, neerlandês, ucraniano e russo, seja qual for o idioma da app. Noutro idioma (chinês, hindi, árabe, polaco, turco…) a app deteta-o pelo texto, avisa e deixa-te confirmar o idioma; com a IA ligada, ela lê o talão em qualquer idioma. Numa fotografia sem IA o texto não é lido: só PDF ou texto colado.
 
 **Como ensino palavras de outro idioma?**
-Ao ler um talão, escolhe a rubrica de uma linha: a app guarda a palavra mais característica dessa linha para o idioma do talão e reconhece-a da próxima vez. Em Configurações → Funções Inteligentes → «Palavras dos Talões» vês, juntas ou removes palavras por idioma. As tuas palavras passam à frente das de origem e são partilhadas com a casa.
+Ao ler um talão, escolhe a rubrica de uma linha: a app guarda a palavra mais característica dessa linha para o idioma do talão e reconhece-a da próxima vez. Em Configurações → Funções Inteligentes → Talões → «Palavras dos Talões» vês, juntas ou removes palavras por idioma. As tuas palavras passam à frente das de origem e são partilhadas com a casa.
 
 **Em que idiomas está a app e como mudo?**
 Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский e Nederlands. Na primeira abertura a app usa o idioma do telemóvel; se não for um destes, usa inglês. Para mudar: Aparência → Idioma. A app recarrega e os dados mantêm-se. Os nomes que já guardaste (rubricas, listas, itens) não são traduzidos: são teus.
@@ -471,8 +483,3 @@ Planeado, depois da versão 1: receber versões de teste apenas se quiseres.
 
 **🛠 Revisão das Traduções por Falantes Nativos**
 Planeado: falantes nativos vão rever as 9 línguas antes da versão 1. Se encontrares um erro de tradução, diz-nos.
-
-## Mov.
-
-**Como encontro uma rubrica depressa?**
-Ao registar uma despesa, começa a escrever no campo de pesquisa junto à rubrica: a lista salta para a primeira rubrica que corresponde, sem acentos nem maiúsculas.

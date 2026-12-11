@@ -10,6 +10,9 @@ En Mov., pulsa Gasto y rellena día, descripción, importe y categoría. Lo dem�
 **¿Para qué sirven los botones opcionales?**
 Cada uno abre una sección solo cuando la necesitas: dividir entre categorías, forma de pago, artículos de la despensa, etiquetas, crédito, compra conjunta, IRS, garantía, vehículo y ticket.
 
+**¿Cómo encuentro una categoría rápido?**
+Al registrar un gasto, empieza a escribir en el cuadro de búsqueda junto a la categoría: la lista salta a la primera coincidencia, sin distinguir acentos ni mayúsculas.
+
 ## Categorías
 
 **¿Por qué no veo todas las categorías?**
@@ -57,7 +60,7 @@ Cada producto tiene un stock mínimo. Cuando baja de él, aparece en las alertas
 ## Listas
 
 **¿Cómo comparto una lista?**
-En Ajustes → Compartir con Otra Casa. Puedes dar solo lectura o también marcar y añadir, con código y plazo.
+En Ajustes → Otras Casas y Compartir → Compartir con Otra Casa. Puedes dar solo lectura o también marcar y añadir, con código y plazo.
 
 **¿Qué pasa al tachar un artículo de la lista?**
 Tachar marca como comprado. El stock entra en la despensa cuando registras el ticket (los artículos del ticket tachan la lista solos); sin ticket, usa «→ Despensa».
@@ -102,7 +105,7 @@ La app une los cambios. Los gastos distintos se intercalan por fecha y hora; un 
 ## Datos
 
 **¿Cómo hago una copia de seguridad?**
-En Ajustes → Datos: exportar un archivo firmado o guardar una instantánea. Antes de restaurar, la app confirma que el archivo es de la misma casa.
+En Ajustes → Copias y Recuperación: Hacer Copia Ahora guarda un archivo firmado y, si hay destinos, lo envía a ellos. Antes de restaurar, la app confirma que el archivo es de la misma casa.
 
 **¿Mis datos salen del móvil?**
 Solo van al destino que elijas (tu propio servidor o tu nube). La IA solo se llama si la activas, con tus cuentas.
@@ -114,7 +117,7 @@ En el primer arranque la app crea datos de ejemplo del país de tu idioma (Portu
 La app nunca falla en silencio: avisa en la parte inferior de la pantalla y registra el error en Ayuda → Errores registrados. Si escribes un valor que no es un número, vuelve al último valor aceptado. Si una pantalla da error, vuelve al Inicio; si el último cambio impide que la app se abra, se deshace. Si los datos del dispositivo están dañados, restaura la copia automática del día (se guardan 3) y guarda el original aparte.
 
 **¿Cómo paso mis datos a otro móvil o a la app instalada?**
-En Ajustes → Datos y Copias, «Exportar copia (JSON)» guarda todo (con el historial de Excel). En el otro dispositivo, «Restaurar Copia» con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después activa la sincronización e invita a la familia.
+En Ajustes → Copias y Recuperación, “Exportar copia (JSON)” guarda todo (con el historial de Excel). En el otro aparato, Restaurar una Copia › De un Archivo de Copia con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después conecta los dos en Conectar un Aparato para que se sincronicen.
 
 ## Entradas y Salidas
 
@@ -195,8 +198,11 @@ Todo lo que hace se guarda en su propio teléfono y se sincroniza como el de cua
 **¿La sincronización gasta muchos datos o batería?**
 Muy poco. Cada sincronización envía solo un pequeño archivo con lo que cambió desde la anterior (una entrada, un movimiento, un ajuste); el registro completo solo se reescribe de vez en cuando, para ordenarlo, preferiblemente en Wi-Fi. Al comprobar, solo se descarga lo nuevo: si nada cambió, no se descarga nada. Entre dos sincronizaciones automáticas pasan al menos 2 minutos (10 con datos móviles) y, si todos los destinos están esperando tras un fallo, no se ejecuta nada. En Ajustes › Sincronización › «Con Datos Móviles» eliges Solo Envíos Pequeños (por defecto), Todo, Como en Wi-Fi, o Esperar al Wi-Fi. Las comprobaciones solo se hacen con la app abierta y en línea, y se espacian cuando no hay novedades. «Sincronizar ahora» lo lee siempre todo.
 
+**Veo movimientos o productos repetidos. ¿Cómo los quito?**
+En Ajustes › Sincronización, toca «Quitar Repetidos». La app muestra los grupos de elementos iguales; desmarca lo que se repita a propósito y confirma. Queda una copia de cada uno y las demás se quitan en todos los dispositivos en la próxima sincronización. «Reponer los Quitados» lo deshace.
+
 **¿Puedo guardar en más de un sitio y elegir el orden?**
-Sí. En Ajustes → Sincronización y Dispositivos → Destinos de sincronización, cada posición (1.º, 2.º…) tiene una lista donde eliges el tipo; al elegir se abre la configuración, con «Guardar» y «Probar». Usa las flechas para cambiar el orden. La app graba en todos, uno tras otro.
+Sí. En Ajustes → Sincronización y Dispositivos → Sincronización → Destinos de sincronización, cada posición (1.º, 2.º…) tiene una lista donde eliges el tipo; al elegir se abre la configuración, con «Guardar» y «Probar». Usa las flechas para cambiar el orden. La app graba en todos, uno tras otro.
 
 **¿Qué pasa si un destino está caído?**
 La app no se detiene: graba en los demás, registra que ese quedó pendiente y reintenta sola (por defecto a los 2 min, luego 4, 8… hasta el tope que elijas). Cuando vuelve, recibe todo lo que le faltaba. Si ninguno responde, ves un aviso y los datos quedan seguros en el móvil.
@@ -213,31 +219,37 @@ Elige pCloud en una posición, la región (Europa o EE. UU., la de tu cuenta), l
 **¿Cómo uso mi VPS o servidor como destino?**
 Elige VPS / Servidor propio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatible con S3 (MinIO). Indica dirección, carpeta, usuario y contraseña (o clave), guarda y prueba. SFTP/SSH no está soportado: las apps no pueden usarlo sin un servidor intermedio.
 
+**¿Por qué dice que los relojes difieren si los dispositivos están en zonas horarias distintas?**
+La zona horaria no cuenta: la app compara el instante real (el mismo en todo el mundo), así que un móvil en España y otro en Portugal coinciden si cada uno tiene bien su zona horaria. El aviso solo aparece cuando el instante de un dispositivo es erróneo, y una diferencia de exactamente 1 hora casi siempre es una zona horaria mal elegida o la hora puesta a mano. En los dos dispositivos, en Ajustes › Fecha y hora, activa la fecha y hora automáticas y la zona horaria automática, y muestra un código nuevo.
+
 **¿Cómo añado un dispositivo o una persona con un código QR?**
-Con los dos dispositivos uno al lado del otro. En el nuevo (teléfono, tableta o la versión online): Ajustes › Entrar en una Casa por QR › Mostrar Mi Código. En el teléfono del administrador o gestor: Ajustes › Invitar › Añadir por QR, apunta la cámara, elige el papel y aprueba; después el dispositivo nuevo lee el código de bienvenida que aparece (puede cambiar solo, en varias partes). El dispositivo nuevo recibe la clave de la casa, la lista de miembros y los destinos de sincronización de la casa (WebDAV/Nextcloud y S3), y la sincronización empieza sola. Hacen falta dos códigos porque uno solo, con la clave de la casa, dejaría leer tus datos a quien lo fotografiara; el código de bienvenida solo se abre en el dispositivo que mostró su código. Para alguien lejos, usa la invitación con código y contraseña.
+Con los dos aparatos uno al lado del otro, en los dos el mismo sitio: Ajustes › Conectar un Aparato. El aparato nuevo (teléfono, tableta o la versión online) muestra su código; el del administrador o gestor abre la cámara, lo lee, comprueba que el número es el mismo en las dos pantallas y elige quién es (Otro Aparato Mío, Una Persona de la Casa o Sustituye un Teléfono); después el aparato nuevo lee el código de bienvenida (puede cambiar solo, en varias partes). El aparato nuevo recibe la clave de la casa, la lista de miembros y los destinos de sincronización, y la sincronización empieza sola. Hacen falta dos códigos porque uno solo, con la clave de la casa, dejaría leer tus datos a quien lo fotografiara. Para quien está lejos: Otras Formas › La Persona Está Lejos: Enviar Invitación.
 
 **¿Qué hace «Otro Dispositivo Mío»?**
 Añade una tableta, un segundo teléfono o la versión online como si fueras tú: lo que registre cuenta como tuyo, con tu papel (un administrador que no es el dueño le da gestor; un gestor le da miembro). Tu inicio de sesión en Google Drive, OneDrive o Dropbox no viaja; la app te recuerda iniciar sesión en el dispositivo nuevo si los usas.
 
 **¿Puedo guardar o restaurar solo una parte de los datos?**
-Sí. En Ajustes › Datos, «Copia por Sección» exporta las secciones que elijas (listas, despensa, gastos, cuentas, planes, comidas, agenda, vehículos, personas…) en un solo archivo, o un archivo por sección. Para restaurar, elige cualquier archivo de copia o de sección: el administrador puede restaurar Todo o marcar solo las secciones que necesita; el gestor restaura las secciones del hogar; quien tiene el rol Listas no puede restaurar. Si el archivo tiene varios miembros, puedes recuperar solo los apuntes de los que marques (no se borra nada). Los roles, permisos, enlaces compartidos y aprobaciones nunca se restauran desde un archivo. Un archivo de otro hogar, o restaurar en un hogar sincronizado, pide tu confirmación, y puedes abrirlo como hogar aparte. Antes de cada restauración se guarda una copia de seguridad.
+Sí. En Ajustes › Copias y Recuperación, «Copia por Sección» exporta las secciones que elijas (listas, despensa, gastos, cuentas, planes, comidas, agenda, vehículos, personas…) en un solo archivo, o un archivo por sección. Para restaurar, elige cualquier archivo de copia o de sección: el administrador puede restaurar Todo o marcar solo las secciones que necesita; el gestor restaura las secciones del hogar; quien tiene el rol Listas no puede restaurar. Si el archivo tiene varios miembros, puedes recuperar solo los apuntes de los que marques (no se borra nada). Los roles, permisos, enlaces compartidos y aprobaciones nunca se restauran desde un archivo. Un archivo de otro hogar, o restaurar en un hogar sincronizado, pide tu confirmación, y puedes abrirlo como hogar aparte. Antes de cada restauración se guarda una copia de seguridad.
 
 **¿Cómo se protegen mis datos contra pérdidas?**
 Cada cambio se guarda primero en el teléfono, así que nada depende de la red. Un archivo dañado se recupera de las copias diarias (3) o de la copia hecha antes de cada actualización. La sincronización solo combina, nunca sobrescribe, y «Deshacer la Última Fusión» revierte la última; con dos o más destinos, cada uno guarda el hogar completo. Además, la app de Android guarda una vez al día un archivo de copia verificado (7 archivos rotativos en Documentos/SmollSpenda/auto, que se conservan aunque desinstales la app), y Ajustes → Datos muestra qué está protegido y avisa cuando no lo está. Para estar a salvo si pierdes el teléfono, mantén la sincronización activa o copia esos archivos a otro sitio de vez en cuando.
 
 **¿Cómo uso la app 100 % sin conexión?**
-En Ajustes → Sincronización y Dispositivos → Modo sin Conexión activa el modo (hasta que lo desactives, o durante 1 hora, 1 día o 1 semana). La sincronización, las cuentas vinculadas, la IA en línea y los lectores descargados quedan desactivados. Tú eliges si la app puede avisar de versiones nuevas, actualizarse sola o quedarse totalmente callada. Las copias y el intercambio por archivo siguen funcionando.
+En Ajustes → Sincronización y Dispositivos → Sincronización → Modo sin Conexión activa el modo (hasta que lo desactives, o durante 1 hora, 1 día o 1 semana). La sincronización, las cuentas vinculadas, la IA en línea y los lectores descargados quedan desactivados. Tú eliges si la app puede avisar de versiones nuevas, actualizarse sola o quedarse totalmente callada. Las copias y el intercambio por archivo siguen funcionando.
 
 **¿Cómo junto los datos de varios teléfonos sin internet?**
 En Modo sin Conexión → Intercambio de Datos por Archivo: cada uno toca “Crear Archivo de Intercambio”, pasa el archivo a los demás (cable, tarjeta, mensaje) y todos tocan “Fusionar Ahora”. Todo va cifrado y los permisos siguen valiendo.
 
 **¿Puedo usar la app en un ordenador con los datos de mi teléfono?**
-Sí, como el antiguo WhatsApp Web y sin servidor. En el ordenador, abre la versión online: Usar con el Teléfono. En el teléfono: Ajustes › Vincular a un Ordenador › Leer el Código del Ordenador; después acerca el código del teléfono a la cámara del ordenador (o pega su texto). La app completa se abre en el ordenador con los datos del teléfono; lo que cambies se guarda en el teléfono y se sincroniza desde él (o solo queda allí, si el teléfono está solo sin conexión). Los dos deben estar en la misma red y la app abierta en el teléfono con la pantalla encendida; mientras están vinculados, el teléfono muestra una pantalla de vínculo para que nadie edite en los dos lados. La sesión termina tras 20 minutos sin uso, a las 12 horas o cuando uno de los lados la termina; para volver, un código nuevo.
+Sí, como el antiguo WhatsApp Web y sin servidor. En el ordenador, abre la versión online: Usar con el Teléfono. En el teléfono: Ajustes › Conectar un Aparato › Otras Formas › Vincular a un Ordenador › Leer el Código del Ordenador; después acerca el código del teléfono a la cámara del ordenador (o pega su texto). La app completa se abre en el ordenador con los datos del teléfono; lo que cambies se guarda en el teléfono y se sincroniza desde él (o solo queda allí, si el teléfono está solo sin conexión). Los dos deben estar en la misma red y la app abierta en el teléfono con la pantalla encendida; mientras están vinculados, el teléfono muestra una pantalla de vínculo para que nadie edite en los dos lados. La sesión termina tras 20 minutos sin uso, a las 12 horas o cuando uno de los lados la termina; para volver, un código nuevo.
 
 ## Seguridad
 
 **¿Dónde más puedo usar códigos QR?**
 Autenticador: en Ajustes › Seguridad, Usar Autenticador › Mostrar en QR, y tu app de autenticación añade la cuenta al escanearlo. Lista compartida con otra casa: la invitación y cada actualización tienen Mostrar en QR, y el otro teléfono usa Leer QR en vez de copiar y pegar. Un código de bienvenida de una invitación a distancia también puede mostrarse en QR y leerse con la cámara.
+
+**¿Qué hago si olvido el PIN o la biometría se estropea?**
+Con la biometría, Android también acepta el PIN o patrón del móvil, así que no necesitas otro. Al activar el bloqueo, la app muestra un código de recuperación (una sola vez): guárdalo fuera del móvil. En la pantalla de bloqueo, «No Puedo Desbloquear» acepta ese código (o el del autenticador, el PIN de administración o un código de reserva) y desactiva el bloqueo sin borrar nada. Puedes crear un código nuevo en Ajustes › Bloqueo de la App. Solo si no tienes ninguno queda borrar los datos de este móvil: la app te dice antes si hay copia para restaurarlos.
 
 **¿Cómo desbloqueo la app? ¿Y si restauro una copia?**
 Biometría o PIN, solo en este teléfono. Al restaurar una copia o paquete el bloqueo se restablece, para que nadie se quede fuera de su propia app. El PIN del autenticador (administrador) es otra cosa: confirma acciones sensibles.
@@ -246,10 +258,10 @@ Biometría o PIN, solo en este teléfono. Al restaurar una copia o paquete el bl
 En Ajustes → «Perdí un Móvil». Si era el tuyo (y eres administrador): restaura tu identidad en el móvil nuevo con la caja fuerte y la clave de recuperación y pulsa «Invalidar el Móvil Perdido». Si era de otro miembro: elimínalo ya (las claves rotan) y, cuando tenga móvil nuevo, invítalo y al aprobar elige «Sustituir el Teléfono de …»: conserva su historial. Si era el del propietario y no hay caja fuerte, el heredero usa la clave de sucesión. No hace falta nube: los pasos viajan en el registro firmado del hogar y llegan a los demás móviles en la próxima sincronización o archivo de intercambio.
 
 **¿Cómo entra alguien en la casa y por qué es seguro?**
-1) Un administrador (o un gestor, para roles inferiores) genera una invitación en Ajustes → Sincronización: un código y una contraseña, para enviar por dos canales distintos. Es válida 48 horas y para una sola persona, y no contiene la clave de la casa. 2) En el teléfono nuevo, pega ambos: la app muestra una solicitud y un código de seguridad. 3) El administrador pega la solicitud, pide a la persona que lea el código de seguridad por llamada o en persona, confirma que coincide y elige el rol, o «Sustituir el Teléfono de …» si sustituye a un teléfono perdido. 4) El administrador devuelve el código de bienvenida: solo ese teléfono puede abrirlo. Quien intercepte el código y la contraseña no obtiene nada legible ni puede entrar sin que el administrador confirme el código de seguridad. El código de bienvenida también da acceso a la carpeta de la casa: la invitación, por sí sola, nunca lo da.
+1) Un administrador (o un gestor, para roles inferiores) genera una invitación en Ajustes → Conectar un Aparato → Otras Formas → La Persona Está Lejos: Enviar Invitación: un código y una contraseña, para enviar por dos canales distintos. Es válida 48 horas y para una sola persona, y no contiene la clave de la casa. 2) En el teléfono nuevo, pega ambos: la app muestra una solicitud y un código de seguridad. 3) El administrador pega la solicitud, pide a la persona que lea el código de seguridad por llamada o en persona, confirma que coincide y elige el rol, o «Sustituir el Teléfono de …» si sustituye a un teléfono perdido. 4) El administrador devuelve el código de bienvenida: solo ese teléfono puede abrirlo. Quien intercepte el código y la contraseña no obtiene nada legible ni puede entrar sin que el administrador confirme el código de seguridad. El código de bienvenida también da acceso a la carpeta de la casa: la invitación, por sí sola, nunca lo da.
 
 **¿Puedo usar la app en dos teléfonos o en una tableta con la misma cuenta?**
-Sí, con el mismo papel y sin conflictos: cada dispositivo tuyo une lo que escribieron los otros antes de enviar. En el que ya usas: Ajustes → 📱 Este Teléfono y Recuperación → Enviar la Caja Fuerte a mi Correo. En el nuevo: Ajustes → 📱 Este Teléfono y Recuperación → Recuperar con la Caja Fuerte, elige el archivo y escribe tu clave de recuperación. No uses “Este Teléfono Sustituye a Mi Teléfono Perdido” para esto: ese apaga el teléfono antiguo.
+Sí, con el mismo papel y sin conflictos: cada aparato tuyo junta lo que escribieron los otros antes de enviar. Lo más sencillo: en los dos, Ajustes › Conectar un Aparato; el nuevo muestra el código, el que ya usas lo lee y elige Otro Aparato Mío. Sin el otro aparato cerca: en el que ya usas, Enviar la Caja Fuerte a mi Correo (en Copias y Recuperación); en el nuevo, Copias y Recuperación › Restaurar una Copia › Recuperar con la Caja Fuerte, con tu clave de recuperación. No uses “Sustituye un Teléfono” para esto: ese apaga el teléfono antiguo.
 
 **¿Cómo activo la IA (tickets, entrenador de ahorro, recetas)?**
 Ajustes → Funciones Inteligentes → Añadir Cuenta. Elige el servicio (Google Gemini es gratis y el más fácil), toca Abrir la Página de Claves, crea allí una clave, vuelve y toca Pegar, luego Probar y Guardar. La app solo guarda la cuenta si el servicio responde, y dice qué corregir si no. Nombre, modelo y dirección vienen rellenados (Opciones Avanzadas es solo para expertos).
@@ -264,7 +276,7 @@ Directamente no: la suscripción cubre solo claude.ai, y una clave de API para o
 Sobrecargado (503): la app ya reintenta una vez; espera un minuto e inténtalo de nuevo. Límite gratis alcanzado: espera unos minutos o añade otra cuenta. Clave rechazada: cópiala otra vez, sin espacios. Modelo desconocido: en Opciones Avanzadas vacía el campo Modelo. Si Pegar está bloqueado, mantén pulsado el campo de la clave y elige Pegar; no hace falta ningún permiso.
 
 **¿Cómo leo tickets con mi suscripción de Claude?**
-Movimientos → Nuevo Movimiento → Importar. Toca Nueva Clave y Guardar Archivo de Contexto. En el Lector de Tickets (un artefacto en claude.ai, código en la carpeta tools del proyecto) escribe la clave, carga el archivo de contexto, envía tus tickets, revísalos y exporta. De vuelta en la app, toca Elegir Archivo e importa: los movimientos aparecen divididos por categorías. La clave sirve una vez y se olvida tras la importación; el lector olvida todo al exportar.
+Movimientos → Nuevo Movimiento → Importar. Toca Nueva Clave y Guardar Archivo de Contexto. En el Lector de Tickets (un artefacto en claude.ai, código en la carpeta tools del proyecto) escribe la clave, carga el archivo de contexto, envía tus tickets, revísalos y exporta. De vuelta en la app, toca Elegir Archivo e importa: los movimientos aparecen divididos por categorías. La clave sirve una vez y se olvida tras la importación; el lector olvida todo al exportar. Si un ticket necesita arreglo, toca Corregir Ticket: se abre en el formulario normal, corriges líneas, categorías o total y al guardar vuelves a la lista. Las diferencias de céntimos entran solas como una línea de Ajuste.
 
 **¿Cómo llena el Lector de Tickets la Despensa?**
 Cada línea de comida, bebida, higiene o limpieza viene marcada como Despensa, con unidades y cantidad o peso. En el lector puedes marcar o desmarcar la casilla Despensa y corregir los números. Los artículos vendidos al peso que en realidad son piezas (hamburguesas, doradas, salchichas) cuentan en unidades y guardan el peso aproximado de cada una. Al importar, los artículos entran en la Despensa junto con el movimiento. Las facturas de agua, luz, gas o internet muestran solo el total, sin Despensa.
@@ -299,7 +311,7 @@ Es una conexión directa y cifrada de extremo a extremo (WebRTC con DTLS); cada 
 ## Ajustes
 
 **¿Dónde está cada ajuste?**
-Los ajustes están agrupados por lo que quiere hacer, y los botones de arriba saltan a cada grupo. Casa y Personas: nombre de la casa, personas, miembros, invitaciones, propiedad de la casa, vehículos y compartir. Aspecto y Avisos: idioma, tema, tamaño del texto y avisos con la app cerrada. Categorías y Reglas: categorías, etiquetas, diezmo, IRS, ahorros y automatismos. Funciones Inteligentes: IA, recibos y fotos. Seguridad y Acceso: bloqueo de la app, confirmación de acciones de administrador y quién ve las finanzas. Sincronización y Dispositivos: destinos, sincronizar ahora, modo sin conexión e intercambio de datos por archivo. Este Teléfono y Recuperación: crear o unirse a una casa, caja fuerte de recuperación y teléfono perdido. Datos y Copias: estado de las copias, restauración, exportación y copia por sección. Avanzado: actualizaciones, historial y borrar datos.
+Los Ajustes están agrupados por lo que quieres hacer, y los botones de arriba saltan a cada grupo; cada función tiene un solo sitio. Casa y Personas: la casa y el horario de comidas, personas, miembros, propiedad, vehículos, otras casas y compartir. Aspecto y Avisos: idioma, tema, tamaño del texto y avisos. Categorías y Reglas: rúbricas, etiquetas, diezmo e IRS. Funciones Inteligentes: IA y tickets. Seguridad y Acceso: bloqueo de la app, confirmación de acciones de administrador y quién ve las finanzas. Sincronización y Dispositivos: Conectar un Aparato (añadir un teléfono, tableta u ordenador) y Sincronización (destinos, modo sin conexión e intercambio por archivo). Copias y Recuperación: si tus datos están protegidos, Hacer Copia Ahora, Restaurar una Copia y Perdí un Móvil. Actualizaciones de la App: versión y actualizaciones. Avanzado: borrar datos.
 
 ## Gasto
 
@@ -323,7 +335,7 @@ Sí. En Planes → Agenda, toca Recordatorio (una cita médica, un día de compr
 ## Borrar y Restablecer
 
 **¿Puedo borrar solo una parte de los datos?**
-Sí. En Ajustes → Avanzado eliges la sección (por ejemplo solo la Despensa, solo los Planes de Dieta, solo los Gastos). Cada sección es independiente y muestra lo que deja de existir y dónde aún puede haber copias.
+Sí. En Ajustes → Avanzado → Restablecer y Borrar Datos eliges dónde (Solo en este móvil (local) o Datos de la casa (cada sección por separado)) y después la sección (por ejemplo solo la Despensa o solo los Gastos). Antes de borrar, la app guarda una copia; cada sección muestra lo que deja de existir y dónde aún puede haber copias.
 
 **¿Cuál es la diferencia entre borrar en local y borrar la casa?**
 Local solo afecta a este teléfono (útil si una actualización sale mal). Los datos de la casa se borran para todos los miembros, dentro de lo que permite el rol de cada uno. Solo el administrador puede borrar la casa entera. _(en la app hay un esquema)_
@@ -357,7 +369,7 @@ Banco + efectivo (el de otras monedas solo cuando indiques el cambio) + lo que f
 ## Copias y Recuperación
 
 **¿Dónde están las copias y la recuperación?**
-En Ajustes → Datos y Copias: copias, copias automáticas, exportar y paquete de recuperación, todo en el mismo sitio. Borrar datos no borra copias ya exportadas.
+En Ajustes → Copias y Recuperación, todo en el mismo sitio: el estado de la protección con Hacer Copia Ahora (archivo y destinos a la vez), Restaurar una Copia (copias automáticas, un archivo, la caja fuerte o la copia de otro miembro) y Perdí un Móvil. Borrar datos no borra copias ya hechas.
 
 ## Ahorro
 
@@ -438,7 +450,7 @@ En Ajustes → Apariencia, al final de la lista de temas, está “Icono de la A
 Sí. La lectura local reconoce tickets en portugués, inglés, español, francés, alemán, italiano, neerlandés, ucraniano y ruso, sea cual sea el idioma de la app. En otro idioma (chino, hindi, árabe, polaco, turco…) la app lo detecta por el texto, avisa y te deja confirmar el idioma; con la IA activada, lee el ticket en cualquier idioma. Una foto sin IA no se lee como texto: solo PDF o texto pegado.
 
 **¿Cómo enseño palabras de otro idioma?**
-Al leer un ticket, elige la categoría de una línea: la app guarda la palabra más característica de esa línea para el idioma del ticket y la reconoce la próxima vez. En Ajustes → Funciones Inteligentes → «Palabras de los Tickets» ves, añades o quitas palabras por idioma. Tus palabras van por delante de las de origen y se comparten con el hogar.
+Al leer un ticket, elige la categoría de una línea: la app guarda la palabra más característica de esa línea para el idioma del ticket y la reconoce la próxima vez. En Ajustes → Funciones Inteligentes → Tickets → «Palabras de los Tickets» ves, añades o quitas palabras por idioma. Tus palabras van por delante de las de origen y se comparten con el hogar.
 
 **¿En qué idiomas está la app y cómo lo cambio?**
 Português (Portugal), English (US), Español (España), Français, Deutsch, Italiano, Українська, Русский y Nederlands. En el primer arranque la app usa el idioma del teléfono; si no es uno de estos, usa inglés. Para cambiarlo: Apariencia → Idioma. La app se recarga y tus datos se mantienen. Los nombres que ya guardaste (categorías, listas, artículos) no se traducen: son tuyos.
@@ -471,8 +483,3 @@ Planeado, después de la versión 1: recibir versiones de prueba solo si quieres
 
 **🛠 Revisión de las Traducciones por Hablantes Nativos**
 Planeado: hablantes nativos revisarán los 9 idiomas antes de la versión 1. Si encuentras un error de traducción, avísanos.
-
-## Mov.
-
-**¿Cómo encuentro una categoría rápido?**
-Al registrar un gasto, empieza a escribir en el cuadro de búsqueda junto a la categoría: la lista salta a la primera coincidencia, sin distinguir acentos ni mayúsculas.
