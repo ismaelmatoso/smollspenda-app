@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 0/15
+## Antes da v1.0 — 1/15
 
 ### ⬜ V06 · 👤 Verificação de programador Android (necessária para instalar fora da Google Play) (A: antes de a fase acabar)
 
@@ -181,6 +181,7 @@ Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-ver
 5. **Audience → Publicar app** (de Teste para Em produção). Em Teste só até 100 utilizadores de teste e cada sessão expira ao fim de 7 dias; em produção qualquer pessoa usa.
 6. Opcional e grátis: **verificação da marca** para o ecrã de consentimento mostrar o nome e o logótipo. Precisa de página inicial e política de privacidade num domínio que proves ser teu no Google Search Console (um site do GitHub Pages pode servir; um domínio próprio serve sempre). Ver V08.
 7. Envia os IDs dos clientes (não são segredos): o desenvolvimento põe-nos no `www/config.js` e testa no telemóvel.
+8. Progresso (dono, 8–11 dez 2026): Branding preenchido (página inicial, privacidade, termos, e-mail de suporte), utilizador de teste adicionado, cliente Android criado. Falta: enviar o ID do cliente Android, o cliente web mais tarde e depois Publicar a app.
 
 Fontes: <https://developers.google.com/workspace/drive/api/guides/api-specific-auth> · <https://support.google.com/cloud/answer/15549945> · <https://support.google.com/cloud/answer/7454865> · <https://developers.googleblog.com/improving-user-safety-in-oauth-flows-through-new-oauth-custom-uri-scheme-restrictions/>
 
@@ -188,7 +189,9 @@ Fontes: <https://developers.google.com/workspace/drive/api/guides/api-specific-a
 
 1. Contorno ativo desde a v0.80.2: o cliente Android tem «Ativar esquema de URI personalizado» ligado, por isso o início de sessão pelo navegador funciona. O Google pode retirar essa opção; a solução duradoura é a API de autorização Android (Google Identity Services) com um plugin nativo.
 
-### ⬜ V03 · 👤 OneDrive: registar a app (contas Microsoft pessoais) (A: antes de a fase acabar)
+### ✅ V03 · 👤 OneDrive: registar a app (contas Microsoft pessoais)
+
+_Feito: 2026-12-12_
 
 1. entra.microsoft.com → **Registos de aplicações → Novo registo**, nome SmollSpenda, tipo de conta **Só contas Microsoft pessoais** (a app só usa estas).
 2. Redirecionamento: plataforma **Móvel e ambiente de trabalho** com `app.smollspenda.family://oauth`; para a versão web, plataforma **Aplicação de página única** com o endereço do site.

@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 0/15
+## Before v1.0 — 1/15
 
 ### ⬜ V06 · 👤 Android developer verification (needed for installs outside Google Play) (A: before the phase ends)
 
@@ -181,6 +181,7 @@ Sources: <https://android-developers.googleblog.com/2026/03/android-developer-ve
 5. **Audience → Publish app** (from Testing to In production). In Testing only up to 100 test users and every sign-in expires after 7 days; in production anyone can use it.
 6. Optional, free: **brand verification** so the consent screen shows the name and logo. Needs a home page and a privacy policy on a domain you prove you own in Google Search Console (a GitHub Pages site can work; a custom domain always does). See V08.
 7. Send the client IDs (they are not secrets): development puts them in `www/config.js` and tests on the phone.
+8. Progress (owner, 8–11 Dec 2026): Branding filled (home page, privacy, terms, support e-mail), test user added, Android client created. Left: send the Android Client ID, web client later, then Publish app.
 
 Sources: <https://developers.google.com/workspace/drive/api/guides/api-specific-auth> · <https://support.google.com/cloud/answer/15549945> · <https://support.google.com/cloud/answer/7454865> · <https://developers.googleblog.com/improving-user-safety-in-oauth-flows-through-new-oauth-custom-uri-scheme-restrictions/>
 
@@ -188,7 +189,9 @@ Sources: <https://developers.google.com/workspace/drive/api/guides/api-specific-
 
 1. Workaround in place since v0.80.2: the Android client has "Enable custom URI scheme" on, so the browser sign-in works. Google may remove that switch; the lasting fix is the Android authorization API (Google Identity Services) with a native plugin.
 
-### ⬜ V03 · 👤 OneDrive: register the app (personal Microsoft accounts) (A: before the phase ends)
+### ✅ V03 · 👤 OneDrive: register the app (personal Microsoft accounts)
+
+_Done: 2026-12-12_
 
 1. entra.microsoft.com → **App registrations → New registration**, name SmollSpenda, account type **Personal Microsoft accounts only** (the app uses only these).
 2. Redirect: platform **Mobile and desktop** with `app.smollspenda.family://oauth`; for the web version, platform **Single-page application** with the site address.
