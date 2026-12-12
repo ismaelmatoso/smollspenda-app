@@ -242,3 +242,5 @@ O `USER_ACTION_NOT_REQUIRED` (v0.82.6) tirou também o ecrã "Concluído / Abrir
 ## v0.84.3: Só o Instalador Clássico do Sistema
 
 A sessão de instalação da v0.82.6 nunca mostrou o ecrã "Concluído / Abrir" depois de uma auto-atualização, com ou sem `USER_ACTION_NOT_REQUIRED`. O código da sessão foi removido: a atualização usa `ACTION_INSTALL_PACKAGE`, apontado ao instalador do sistema (`setPackage`), que mostra o seu próprio ecrã de resultado. O `RelaunchReceiver` fica como extra.
+
+**Nota v0.84.4:** o `setPackage` da v0.84.3 só é aplicado quando exatamente um instalador do sistema responde ao intent. No Xiaomi (HyperOS) e no Oppo (ColorOS) respondem vários, e forçar o primeiro não mostrava nada depois da atualização; com o intent intacto usa-se a escolha (memorizada) do próprio telemóvel, como antes da v0.82.6. O aviso de nova versão no Início passou para cima da barra do olho (`alUpd()` antes de `hmBar()`).

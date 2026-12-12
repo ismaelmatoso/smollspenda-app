@@ -243,3 +243,5 @@ Android closes an app while it replaces itself, so after an in-app update the us
 ## v0.84.3: Classic System Installer Only
 
 The installer session of v0.82.6 never showed the "Done / Open" screen after a self-update, with or without `USER_ACTION_NOT_REQUIRED`. The session code is removed: the update goes through `ACTION_INSTALL_PACKAGE`, aimed at the phone's system installer (`setPackage`), which shows its own result screen. `RelaunchReceiver` stays as an extra.
+
+**v0.84.4 note:** `setPackage` in v0.84.3 is applied only when exactly one system installer answers the intent. On Xiaomi (HyperOS) and Oppo (ColorOS) several do, and forcing the first one showed nothing after the update; with the intent left alone the phone's own (remembered) choice is used, as before v0.82.6. The new-version notice on Home moved above the eye bar (`alUpd()` before `hmBar()`).
