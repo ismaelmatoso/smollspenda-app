@@ -234,3 +234,7 @@ Os talões guardam agora, por fonte de proteína, o gasto e (se a linha tem peso
 ## v0.84.1: Reabrir Depois de Atualizar
 
 O Android fecha a app enquanto ela se substitui, por isso depois de uma atualização dentro da app era preciso procurá-la e abri-la. O `ApkInstallerPlugin` deixa agora uma marca de tempo (`RelaunchReceiver.mark`) mesmo antes de o instalador começar; o `RelaunchReceiver` (declarado para `MY_PACKAGE_REPLACED` em `scripts/prepare-android.mjs`) só age se a marca tiver menos de 15 minutos, por isso uma instalação feita de outro lado nunca o ativa. Tenta abrir a app e publica sempre um aviso "toca para abrir", porque o Android 10+ pode recusar abrir um ecrã a partir do fundo; o `MainActivity.onStart` remove o aviso. Não dá para forçar mais: sem permissão de notificações fica o botão Abrir do próprio instalador.
+
+## v0.84.2: De Volta ao Ecrã de Resultado do Sistema
+
+O `USER_ACTION_NOT_REQUIRED` (v0.82.6) tirou também o ecrã "Concluído / Abrir" do instalador, e uma sessão falhada caía num intent que os gestores de ficheiros podiam responder. A sessão é agora normal (com ação do utilizador, como o Telegram ou o PipePipe) e o intent de reserva aponta direto ao instalador do sistema (`setPackage`), por isso não pode aparecer nenhuma lista "abrir com".

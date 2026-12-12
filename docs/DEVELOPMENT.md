@@ -235,3 +235,7 @@ Receipts now store, per protein source, the spend and (if the line has weight) e
 ## v0.84.1: Reopen After an Update
 
 Android closes an app while it replaces itself, so after an in-app update the user had to find and open it again. `ApkInstallerPlugin` now leaves a time mark (`RelaunchReceiver.mark`) just before the installer starts; `RelaunchReceiver` (declared for `MY_PACKAGE_REPLACED` by `scripts/prepare-android.mjs`) acts only when that mark is under 15 minutes old, so a sideload from elsewhere never triggers it. It tries to start the app and always posts a "tap to open" notification, because Android 10+ may refuse an activity started from the background; `MainActivity.onStart` removes the notification. Nothing can be forced further: without the notification permission the installer's own Open button remains.
+
+## v0.84.2: Back to the System Result Screen
+
+`USER_ACTION_NOT_REQUIRED` (v0.82.6) also removed the installer's "Done / Open" screen, and a failed session fell back to an intent that file managers could answer. The session is now plain (user action required, like Telegram or PipePipe) and the fallback intent is aimed at the phone's own system installer (`setPackage`), so no "open with" list can appear.
