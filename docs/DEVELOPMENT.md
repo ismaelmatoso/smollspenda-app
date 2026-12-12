@@ -239,3 +239,7 @@ Android closes an app while it replaces itself, so after an in-app update the us
 ## v0.84.2: Back to the System Result Screen
 
 `USER_ACTION_NOT_REQUIRED` (v0.82.6) also removed the installer's "Done / Open" screen, and a failed session fell back to an intent that file managers could answer. The session is now plain (user action required, like Telegram or PipePipe) and the fallback intent is aimed at the phone's own system installer (`setPackage`), so no "open with" list can appear.
+
+## v0.84.3: Classic System Installer Only
+
+The installer session of v0.82.6 never showed the "Done / Open" screen after a self-update, with or without `USER_ACTION_NOT_REQUIRED`. The session code is removed: the update goes through `ACTION_INSTALL_PACKAGE`, aimed at the phone's system installer (`setPackage`), which shows its own result screen. `RelaunchReceiver` stays as an extra.

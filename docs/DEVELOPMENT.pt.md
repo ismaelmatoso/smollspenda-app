@@ -238,3 +238,7 @@ O Android fecha a app enquanto ela se substitui, por isso depois de uma atualiza
 ## v0.84.2: De Volta ao Ecrã de Resultado do Sistema
 
 O `USER_ACTION_NOT_REQUIRED` (v0.82.6) tirou também o ecrã "Concluído / Abrir" do instalador, e uma sessão falhada caía num intent que os gestores de ficheiros podiam responder. A sessão é agora normal (com ação do utilizador, como o Telegram ou o PipePipe) e o intent de reserva aponta direto ao instalador do sistema (`setPackage`), por isso não pode aparecer nenhuma lista "abrir com".
+
+## v0.84.3: Só o Instalador Clássico do Sistema
+
+A sessão de instalação da v0.82.6 nunca mostrou o ecrã "Concluído / Abrir" depois de uma auto-atualização, com ou sem `USER_ACTION_NOT_REQUIRED`. O código da sessão foi removido: a atualização usa `ACTION_INSTALL_PACKAGE`, apontado ao instalador do sistema (`setPackage`), que mostra o seu próprio ecrã de resultado. O `RelaunchReceiver` fica como extra.
