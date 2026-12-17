@@ -63,7 +63,13 @@ Cada producto tiene un stock mínimo. Cuando baja de él, aparece en las alertas
 En Ajustes → Otras Casas y Compartir → Compartir con Otra Casa. Puedes dar solo lectura o también marcar y añadir, con código y plazo.
 
 **¿Qué pasa al tachar un artículo de la lista?**
-Tachar marca como comprado. El stock entra en la despensa cuando registras el ticket (los artículos del ticket tachan la lista solos); sin ticket, usa «→ Despensa».
+Tachar lo marca como comprado y el artículo baja al final de su sección. El stock entra en la Despensa cuando registras el tique (los artículos del tique se tachan solos en la lista); sin tique, usa “→ Despensa” en los que dicen “Va a la Despensa”. “Quitar Comprados” saca de la lista todo lo tachado, con Deshacer durante unos segundos.
+
+**¿Cómo cambio, creo u ordeno las secciones de la lista?**
+Cada sección tiene un icono y un número con lo que falta comprar; tocar el título la pliega o la abre. El ✎ cambia el nombre y el icono (“Restaurar Original” vuelve al de origen). “＋ Nueva Sección”, al final de la lista o al elegir la sección de un artículo, crea otra. “↕ Ordenar Secciones” las pone en el orden de los pasillos de tu tienda. Los cambios valen para todo el hogar, en las listas y en la Despensa; los adultos del hogar pueden hacerlos. Al escribir un artículo, la app sugiere la sección por el nombre (de la Despensa o de compras anteriores); toca el botón de la sección para elegir otra.
+
+**Me equivoqué en un artículo o lo borré sin querer. ¿Y ahora?**
+Toca el nombre del artículo: se abre un panel para cambiar el nombre, la cantidad, la sección y si va a la Despensa. La ✕ borra, pero aparece “Deshacer” arriba de la lista durante unos segundos; lo mismo tras “Quitar Comprados”.
 
 **¿Qué es la estrella ★ en los artículos de la lista?**
 Marca un artículo como imprescindible. Mientras no esté comprado, aparece en los avisos, en rojo, para quien tiene acceso a las listas.
@@ -72,7 +78,7 @@ Marca un artículo como imprescindible. Mientras no esté comprado, aparece en l
 Los esenciales del día a día (agua, leche, pan, huevos, arroz, pasta, aceite de oliva, papel higiénico, pañales, detergentes, higiene, medicamentos, café, mantequilla…) ya vienen con ★ sin que tengas que marcarlos. Toca la ★ para quitarla o ponerla en otro artículo. Mientras falten por comprar, generan un aviso.
 
 **¿Cómo funcionan varias listas de la compra?**
-Con una sola lista, la pantalla Listas la abre directamente. Con varias, primero aparece un selector: eliges una y queda abierta. Para cambiar, usa “Cambiar de Lista”. La flecha atrás va siempre directo al menú principal, sin pasar por el selector.
+La pantalla Listas abre siempre la última lista que usaste en este móvil. Para cambiar de lista, toca su nombre arriba (con ▾); “+ Lista” crea otra y el botón ⋯ cambia el nombre, muestra el tipo o borra la lista. La flecha de volver cierra primero el panel abierto y luego te lleva al menú principal.
 
 **¿Qué tipos de lista hay?**
 Compras (las que alimentan avisos y despensa), Futuro (ideas para después), Checklist (tareas o cosas que llevar: nunca toca la despensa ni los avisos) y Donación (marcar un elemento de la despensa lo quita del stock sin contar como desperdicio; lo que aún debes comprar solo se marca).
@@ -227,6 +233,9 @@ Con los dos aparatos uno al lado del otro, en los dos el mismo sitio: Ajustes �
 
 **¿Qué hace «Otro Dispositivo Mío»?**
 Añade una tableta, un segundo teléfono o la versión online como si fueras tú: lo que registre cuenta como tuyo, con tu papel (un administrador que no es el dueño le da gestor; un gestor le da miembro). Tu inicio de sesión en Google Drive, OneDrive o Dropbox no viaja; la app te recuerda iniciar sesión en el dispositivo nuevo si los usas. El aparato nuevo toma también tu idioma, tema, icono y tamaño de texto, se salta los Primeros Pasos y, si usas bloqueo, propone activarlo allí con un toque (nunca solo).
+
+**El móvil dice que no puede leer las claves del hogar. ¿Qué hago?**
+Ocurre cuando Android invalida el almacén de claves del móvil (por ejemplo, tras cambiar el bloqueo de pantalla o restaurar el móvil). En Ajustes › Sincronización, toca primero “Intentar de Nuevo”. Si sigue, “Volver a Unir Este Móvil” borra solo las claves ilegibles; después un administrador muestra el código QR en “Conectar un Aparato” y el móvil vuelve a entrar. Los datos del móvil y de la nube no se pierden.
 
 **¿Puedo guardar o restaurar solo una parte de los datos?**
 Sí. En Ajustes › Copias y Recuperación, «Copia por Sección» exporta las secciones que elijas (listas, despensa, gastos, cuentas, planes, comidas, agenda, vehículos, personas…) en un solo archivo, o un archivo por sección. Para restaurar, elige cualquier archivo de copia o de sección: el administrador puede restaurar Todo o marcar solo las secciones que necesita; el gestor restaura las secciones del hogar; quien tiene el rol Listas no puede restaurar. Si el archivo tiene varios miembros, puedes recuperar solo los apuntes de los que marques (no se borra nada). Los roles, permisos, enlaces compartidos y aprobaciones nunca se restauran desde un archivo. Un archivo de otro hogar, o restaurar en un hogar sincronizado, pide tu confirmación, y puedes abrirlo como hogar aparte. Antes de cada restauración se guarda una copia de seguridad.

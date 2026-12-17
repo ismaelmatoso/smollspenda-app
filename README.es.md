@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <b>Español</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.84.5-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.85.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -65,7 +65,7 @@ Cada familia es dueña de sus datos: se quedan en el móvil, cifrados, y solo va
 
 | | |
 |---|---|
-| 🛒 **Listas y despensa** | Listas compartidas, caducidades, mínimos, precios y artículos esenciales. |
+| 🛒 **Listas y despensa** | Listas compartidas por secciones de la tienda (iconos, orden de los pasillos, secciones propias, sección sugerida por el nombre), caducidades, mínimos, precios y artículos esenciales. |
 | 💶 **Gastos e ingresos** | Rúbricas, tarjetas, extractos, recibos (foto, PDF o texto), deudas, planes y agenda. Los recordatorios familiares (citas, días de compras, ofertas) pueden aparecer en los avisos de Inicio con días de antelación. Los tickets también se pueden leer con tu suscripción de Claude en el Lector de Tickets (claude.ai) e importar ya divididos por rúbricas. |
 | 💡 **Ahorro que se explica** | Reglas integradas, sin IA: subidas fuera de lo normal, suscripciones, precios por comparar, proteína más barata, objetivos. La IA es opcional y solo ve lo que le permitas. |
 | 👨‍👩‍👧 **Familia con roles** | Cada uno ve lo suyo y lo de quienes están por debajo (pirámide); los júnior solo ven listas. Invitaciones válidas 48 h, para una persona, confirmadas con un código de seguridad leído en voz alta; un teléfono perdido se sustituye y se corta. Uno al lado del otro, dos códigos QR añaden a una persona u otro dispositivo tuyo (también la versión online), con los destinos de sincronización incluidos. La versión online también puede trabajar en un ordenador con los datos de tu teléfono, vinculada directamente por la red de casa con dos códigos QR y sin servidor. Los dos teléfonos usan el mismo sitio: Ajustes › Conectar un Aparato. Otro aparato tuyo toma también tu idioma y aspecto, y propone tu bloqueo. |

@@ -63,7 +63,13 @@ Elk product heeft een minimumvoorraad. Zakt het eronder, dan verschijnt het in d
 Via Instellingen → Andere Huishoudens en Delen → Delen met een Ander Huishouden. Je kunt alleen-lezentoegang geven of ook afvinken en toevoegen toestaan, met een code en een einddatum.
 
 **Wat gebeurt er als ik een artikel afvink?**
-Afstrepen markeert als gekocht. De voorraad komt in de voorraadkast wanneer je de bon boekt (bonartikelen worden vanzelf van de lijst afgestreept); zonder bon gebruik je “→ Voorraadkast”.
+Doorstrepen markeert het als gekocht en het artikel zakt naar het eind van zijn afdeling. De voorraad komt in de voorraadkast als je de kassabon invoert (de artikelen ervan strepen zichzelf door); zonder bon gebruik je “→ Voorraadkast” bij die met “Gaat naar de Voorraadkast”. “Gekochte Wissen” haalt alles wat doorgestreept is van de lijst, met Ongedaan Maken gedurende enkele seconden.
+
+**Hoe wijzig, maak of orden ik de afdelingen van de lijst?**
+Elke afdeling heeft een pictogram en een getal met wat er nog te kopen is; tik op de titel om haar in of uit te klappen. Het ✎ wijzigt naam en pictogram (“Origineel Herstellen” zet ze terug). “＋ Nieuwe Afdeling”, onderaan de lijst of bij het kiezen van de afdeling van een artikel, maakt er een. “↕ Afdelingen Ordenen” zet ze in de volgorde van de gangpaden van je winkel. Wijzigingen gelden voor het hele huishouden, in lijsten en in de voorraadkast; de volwassenen van het huishouden kunnen ze maken. Terwijl je een artikel typt, stelt de app de afdeling voor op basis van de naam (uit de voorraadkast of eerdere aankopen); tik op de afdelingsknop om een andere te kiezen.
+
+**Ik heb een artikel fout ingevoerd of per ongeluk verwijderd. Wat nu?**
+Tik op de naam van het artikel: er opent een venster om naam, hoeveelheid, afdeling en “Gaat naar de Voorraadkast” te wijzigen. Het ✕ verwijdert, maar bovenaan de lijst verschijnt enkele seconden “Ongedaan Maken”; hetzelfde na “Gekochte Wissen”.
 
 **Wat is de ster ★ bij artikelen op lijsten?**
 Markeert een artikel als onmisbaar. Zolang het niet is gekocht, staat het in rood in de meldingen voor wie toegang heeft tot de lijsten.
@@ -72,7 +78,7 @@ Markeert een artikel als onmisbaar. Zolang het niet is gekocht, staat het in roo
 De dagelijkse basisproducten (water, melk, brood, eieren, rijst, pasta, olijfolie, toiletpapier, luiers, wasmiddelen, hygiëne, medicijnen, koffie, boter…) hebben al ★ zonder dat je ze hoeft te markeren. Tik op ★ om het voor een ander artikel uit of aan te zetten. Zolang ze ontbreken, geven ze een melding.
 
 **Hoe werken meerdere boodschappenlijsten?**
-Met één lijst opent het scherm Lijsten die meteen. Met meerdere verschijnt eerst een keuzelijst: kies er een en die blijft open. Om te wisselen gebruik je “Andere Lijst”. De terugpijl gaat altijd rechtstreeks naar het hoofdmenu, zonder langs de keuzelijst.
+Het scherm Lijsten opent altijd de laatste lijst die je op deze telefoon gebruikte. Tik bovenaan op de naam (met ▾) om van lijst te wisselen; “+ Lijst” maakt een nieuwe en de knop ⋯ hernoemt, toont de soort of verwijdert de lijst. De terugpijl sluit eerst het open venster en brengt je dan naar het hoofdmenu.
 
 **Welke soorten lijsten zijn er?**
 Boodschappen (voeden meldingen en voorraad), Later (ideeën), Checklist (taken of mee te nemen: raakt nooit voorraad of meldingen) en Donatie (een voorraadartikel afvinken boekt het zonder verspilling af; wat je nog moet kopen wordt alleen afgevinkt).
@@ -227,6 +233,9 @@ Met beide apparaten naast elkaar, op beide dezelfde plek: Instellingen › Appar
 
 **Wat doet „Een Ander Apparaat van Mij”?**
 Het voegt een tablet, een tweede telefoon of de online versie toe als jou: wat het vastlegt telt als het jouwe, met jouw rol (een beheerder die niet de eigenaar is geeft het manager; een manager geeft het lid). Je aanmelding bij Google Drive, OneDrive of Dropbox gaat niet mee; de app herinnert je eraan je op het nieuwe apparaat aan te melden als je ze gebruikt. Het nieuwe toestel neemt ook je taal, thema, pictogram en tekstgrootte over, slaat de Eerste Stappen over en biedt, als je een vergrendeling gebruikt, aan die daar met één tik aan te zetten (nooit vanzelf).
+
+**De telefoon zegt dat hij de huishoudsleutels niet kan lezen. Wat moet ik doen?**
+Dat gebeurt als Android de sleutelopslag van de telefoon ongeldig maakt (bijvoorbeeld na het wijzigen van de schermvergrendeling of het herstellen van de telefoon). Tik in Instellingen › Synchronisatie eerst op “Opnieuw Proberen”. Blijft het, dan wist “Deze Telefoon Opnieuw Koppelen” alleen de onleesbare sleutels; daarna toont een beheerder de QR-code bij “Apparaat Koppelen” en komt de telefoon er weer bij. De gegevens op de telefoon en in de cloud gaan niet verloren.
 
 **Kan ik maar een deel van mijn gegevens bewaren of herstellen?**
 Ja. Onder Instellingen › Kopieën en Herstel exporteert “Back-up per Sectie” de gekozen secties (lijsten, voorraad, uitgaven, rekeningen, plannen, maaltijden, agenda, voertuigen, personen…) in één bestand, of één bestand per sectie. Kies om te herstellen een willekeurig back-up- of sectiebestand: beheerders kunnen Alles herstellen of alleen de nodige secties aanvinken; managers herstellen huishoudsecties; leden met de rol Lijsten kunnen niet herstellen. Bevat het bestand meerdere leden, dan kun je alleen de boekingen van de aangevinkte leden terughalen (er wordt niets verwijderd). Rollen, rechten, deellinks en goedkeuringen worden nooit uit een bestand hersteld. Een bestand van een ander huishouden, of herstel in een gesynchroniseerd huishouden, vraagt om je bevestiging; je kunt het ook als apart huishouden openen. Vóór elk herstel wordt een veiligheidskopie bewaard.

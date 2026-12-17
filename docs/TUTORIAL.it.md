@@ -63,7 +63,13 @@ Ogni prodotto ha una scorta minima. Quando scende sotto, compare negli avvisi e 
 In Impostazioni → Altre Case e Condivisione → Condividi con un’Altra Casa. Puoi dare accesso in sola lettura o permettere anche di spuntare e aggiungere, con un codice e una scadenza.
 
 **Cosa succede quando spunto un articolo?**
-Spuntare segna come comprato. La scorta entra in dispensa quando registri lo scontrino (gli articoli dello scontrino si spuntano da soli dalla lista); senza scontrino, usa “→ Dispensa”.
+Barrare segna l’articolo come comprato e lo sposta in fondo al suo reparto. Le scorte entrano in Dispensa quando registri lo scontrino (i suoi articoli si barrano da soli nella lista); senza scontrino usa “→ Dispensa” su quelli con “Va in Dispensa”. “Togli i Comprati” toglie dalla lista tutto ciò che è barrato, con Annulla per qualche secondo.
+
+**Come modifico, creo o ordino i reparti della lista?**
+Ogni reparto ha un’icona e un numero con ciò che resta da comprare; toccando il titolo si chiude o si apre. Il ✎ cambia nome e icona (“Ripristina Originale” torna a quelli di partenza). “＋ Nuovo Reparto”, in fondo alla lista o scegliendo il reparto di un articolo, ne crea uno. “↕ Ordina i Reparti” li mette nell’ordine delle corsie del tuo negozio. Le modifiche valgono per tutta la casa, nelle liste e in Dispensa; possono farle gli adulti della casa. Mentre scrivi un articolo, l’app suggerisce il reparto dal nome (dalla Dispensa o da acquisti precedenti); tocca il pulsante del reparto per sceglierne un altro.
+
+**Ho sbagliato un articolo o l’ho cancellato per errore. E ora?**
+Tocca il nome dell’articolo: si apre un pannello per cambiare nome, quantità, reparto e se va in Dispensa. La ✕ cancella, ma in cima alla lista compare “Annulla” per qualche secondo; lo stesso dopo “Togli i Comprati”.
 
 **Cos’è la stella ★ sugli articoli delle liste?**
 Segna un articolo come indispensabile. Finché non viene comprato, compare negli avvisi, in rosso, per chi ha accesso alle liste.
@@ -72,7 +78,7 @@ Segna un articolo come indispensabile. Finché non viene comprato, compare negli
 I prodotti essenziali di ogni giorno (acqua, latte, pane, uova, riso, pasta, olio d’oliva, carta igienica, pannolini, detersivi, igiene, medicinali, caffè, burro…) hanno già ★ senza che tu debba segnarli. Tocca ★ per disattivarlo o attivarlo su un altro articolo. Finché mancano, generano un avviso.
 
 **Come funzionano più liste della spesa?**
-Con una sola lista, la schermata Liste la apre subito. Con più liste compare prima un selettore: ne scegli una e resta aperta. Per cambiare usa “Cambia Lista”. La freccia indietro porta sempre direttamente al menu principale, senza passare dal selettore.
+La schermata Liste apre sempre l’ultima lista usata su questo telefono. Per cambiare lista, tocca il suo nome in alto (con ▾); “+ Lista” ne crea un’altra e il pulsante ⋯ la rinomina, ne mostra il tipo o la elimina. La freccia indietro chiude prima il pannello aperto e poi porta al menu principale.
 
 **Che tipi di lista esistono?**
 Spesa (alimenta avvisi e dispensa), Futuro (idee per dopo), Checklist (attività o cose da portare: non tocca mai dispensa né avvisi) e Donazione (spuntare un articolo in dispensa lo toglie senza spreco; ciò che resta da comprare è solo spuntato).
@@ -227,6 +233,9 @@ Con i due dispositivi uno accanto all'altro, su entrambi lo stesso posto: Impost
 
 **Cosa fa «Un Altro Mio Dispositivo»?**
 Aggiunge un tablet, un secondo telefono o la versione online come se fossi tu: ciò che registra conta come tuo, con il tuo ruolo (un amministratore che non è il proprietario gli dà gestore; un gestore gli dà membro). Il tuo accesso a Google Drive, OneDrive o Dropbox non viaggia; l’app ti ricorda di accedere sul nuovo dispositivo se li usi. Il nuovo dispositivo prende anche la tua lingua, il tema, l’icona e la dimensione del testo, salta i Primi Passi e, se usi un blocco, propone di attivarlo lì con un tocco (mai da solo).
+
+**Il telefono dice che non riesce a leggere le chiavi della casa. Cosa faccio?**
+Succede quando Android invalida l’archivio chiavi del telefono (per esempio dopo aver cambiato il blocco schermo o ripristinato il telefono). In Impostazioni › Sincronizzazione tocca prima “Riprova”. Se continua, “Ricollega Questo Telefono” cancella solo le chiavi illeggibili; poi un amministratore mostra il codice QR in “Collegare un Dispositivo” e il telefono rientra. I dati sul telefono e nel cloud non si perdono.
 
 **Posso salvare o ripristinare solo una parte dei dati?**
 Sì. In Impostazioni › Copie e Recupero, «Backup per Sezione» esporta le sezioni scelte (liste, dispensa, spese, conti, piani, pasti, agenda, veicoli, persone…) in un solo file, o un file per sezione. Per ripristinare scegli un qualsiasi file di backup o di sezione: l’amministratore può ripristinare Tutto o spuntare solo le sezioni che servono; il gestore ripristina le sezioni della casa; chi ha il ruolo Liste non può ripristinare. Se il file contiene più membri, puoi recuperare solo i movimenti di quelli che spunti (nulla viene eliminato). Ruoli, permessi, link di condivisione e approvazioni non vengono mai ripristinati da un file. Un file di un’altra casa, o un ripristino in una casa sincronizzata, chiede la tua conferma e puoi aprirlo come casa separata. Prima di ogni ripristino viene conservata una copia di sicurezza.

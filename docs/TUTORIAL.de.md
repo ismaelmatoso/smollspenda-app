@@ -63,7 +63,13 @@ Jedes Produkt hat einen Mindestbestand. Fällt er darunter, erscheint er in den 
 Unter Einstellungen → Andere Haushalte und Teilen → Mit Anderem Haushalt Teilen. Du kannst nur Lesezugriff geben oder auch Abhaken und Hinzufügen erlauben, mit Code und Frist.
 
 **Was passiert beim Abhaken eines Listeneintrags?**
-Abhaken markiert als gekauft. Der Bestand kommt in den Vorrat, wenn du den Beleg buchst (Belegartikel haken die Liste von selbst ab); ohne Beleg nutze „→ Vorrat“.
+Abhaken markiert den Artikel als gekauft, und er rutscht ans Ende seiner Abteilung. Der Bestand kommt in den Vorrat, wenn du den Kassenbon erfasst (dessen Artikel haken sich in der Liste selbst ab); ohne Bon nutzt du „→ Vorrat“ bei denen mit „Kommt in den Vorrat“. „Gekauftes Entfernen“ nimmt alles Abgehakte aus der Liste, mit Rückgängig für einige Sekunden.
+
+**Wie ändere, erstelle oder ordne ich die Abteilungen der Liste?**
+Jede Abteilung hat ein Symbol und eine Zahl mit dem, was noch zu kaufen ist; Tippen auf den Titel klappt sie zu oder auf. Das ✎ ändert Namen und Symbol („Original Wiederherstellen“ setzt sie zurück). „＋ Neue Abteilung“, am Ende der Liste oder beim Wählen der Abteilung eines Artikels, legt eine an. „↕ Abteilungen Ordnen“ sortiert sie wie die Gänge deines Ladens. Änderungen gelten für den ganzen Haushalt, in den Listen und im Vorrat; die Erwachsenen des Haushalts können sie vornehmen. Beim Eintippen eines Artikels schlägt die App die Abteilung nach dem Namen vor (aus dem Vorrat oder früheren Einkäufen); tippe auf die Abteilungstaste, um eine andere zu wählen.
+
+**Ich habe einen Artikel falsch eingetragen oder versehentlich gelöscht. Was nun?**
+Tippe auf den Namen des Artikels: Ein Fenster öffnet sich, um Namen, Menge, Abteilung und „Kommt in den Vorrat“ zu ändern. Das ✕ löscht, aber oben in der Liste erscheint für einige Sekunden „Rückgängig“; ebenso nach „Gekauftes Entfernen“.
 
 **Was bedeutet der Stern ★ bei Listenartikeln?**
 Markiert einen Artikel als unverzichtbar. Solange er nicht gekauft ist, erscheint er in den Hinweisen, in Rot, für alle mit Zugriff auf die Listen.
@@ -72,7 +78,7 @@ Markiert einen Artikel als unverzichtbar. Solange er nicht gekauft ist, erschein
 Die Alltagsartikel (Wasser, Milch, Brot, Eier, Reis, Nudeln, Olivenöl, Toilettenpapier, Windeln, Reinigungsmittel, Hygiene, Medikamente, Kaffee, Butter…) haben schon ★, ohne dass du sie markieren musst. Tippe auf ★, um sie bei einem anderen Artikel aus- oder einzuschalten. Solange sie noch zu kaufen sind, lösen sie einen Hinweis aus.
 
 **Wie funktionieren mehrere Einkaufslisten?**
-Bei nur einer Liste öffnet der Bildschirm Listen sie sofort. Bei mehreren erscheint zuerst eine Auswahl: Wähle eine, sie bleibt geöffnet. Zum Wechseln nutze „Liste Wechseln“. Der Zurück-Pfeil führt immer direkt ins Hauptmenü, ohne über die Auswahl.
+Der Bildschirm Listen öffnet immer die Liste, die du zuletzt auf diesem Handy benutzt hast. Zum Wechseln tippst du oben auf ihren Namen (mit ▾); „+ Liste“ legt eine neue an und die Taste ⋯ benennt sie um, zeigt die Art oder löscht die Liste. Der Zurück-Pfeil schließt zuerst das offene Fenster und führt dann zum Hauptmenü.
 
 **Welche Listenarten gibt es?**
 Einkauf (speist Hinweise und Vorrat), Später (Ideen), Checkliste (Aufgaben oder Reisegepäck: berührt nie Vorrat oder Hinweise) und Spende (ein Vorratsartikel wird beim Abhaken ohne Verderb ausgebucht; Noch-zu-Kaufendes wird nur abgehakt).
@@ -227,6 +233,9 @@ Beide Geräte nebeneinander, auf beiden derselbe Ort: Einstellungen › Gerät V
 
 **Was bewirkt „Ein Weiteres Gerät von Mir“?**
 Es fügt ein Tablet, ein zweites Handy oder die Online-Version als dich hinzu: Was es erfasst, zählt als deins, mit deiner Rolle (ein Administrator, der nicht der Eigentümer ist, gibt ihm Verwalter; ein Verwalter gibt ihm Mitglied). Deine Anmeldung bei Google Drive, OneDrive oder Dropbox wird nicht übertragen; die App erinnert dich, dich auf dem neuen Gerät anzumelden, wenn du sie nutzt. Das neue Gerät übernimmt auch deine Sprache, dein Design, dein Symbol und deine Textgröße, überspringt die Ersten Schritte und bietet, wenn du eine Sperre nutzt, an, sie dort mit einem Tippen einzuschalten (nie von selbst).
+
+**Das Handy meldet, dass es die Haushaltsschlüssel nicht lesen kann. Was tun?**
+Das passiert, wenn Android den Schlüsselspeicher des Handys ungültig macht (etwa nach dem Ändern der Bildschirmsperre oder einer Wiederherstellung). Tippe in Einstellungen › Synchronisierung zuerst auf „Erneut Versuchen“. Bleibt es so, löscht „Dieses Handy Neu Verbinden“ nur die unlesbaren Schlüssel; dann zeigt ein Administrator unter „Gerät Verbinden“ den QR-Code und das Handy kommt wieder dazu. Die Daten auf dem Handy und in der Cloud gehen nicht verloren.
 
 **Kann ich nur einen Teil der Daten sichern oder wiederherstellen?**
 Ja. Unter Einstellungen › Kopien und Wiederherstellung exportiert „Sicherung nach Abschnitt“ die gewählten Abschnitte (Listen, Vorrat, Ausgaben, Konten, Pläne, Mahlzeiten, Agenda, Fahrzeuge, Personen …) in eine Datei oder je Abschnitt eine Datei. Zum Wiederherstellen wählen Sie eine beliebige Sicherungs- oder Abschnittsdatei: Administratoren können Alles wiederherstellen oder nur die benötigten Abschnitte ankreuzen; Manager stellen Haushaltsabschnitte wieder her; Mitglieder mit der Rolle Listen können nicht wiederherstellen. Enthält die Datei mehrere Mitglieder, können Sie nur die Buchungen der angekreuzten zurückholen (nichts wird gelöscht). Rollen, Berechtigungen, Freigabelinks und Genehmigungen werden nie aus einer Datei wiederhergestellt. Eine Datei aus einem anderen Haushalt oder eine Wiederherstellung in einem synchronisierten Haushalt braucht Ihre Bestätigung; Sie können sie auch als getrennten Haushalt öffnen. Vor jeder Wiederherstellung bleibt eine Sicherheitskopie.

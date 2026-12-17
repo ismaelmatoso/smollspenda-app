@@ -63,7 +63,13 @@ Chaque produit a un stock minimum. Quand il passe en dessous, il apparaît dans 
 Dans Réglages → Autres Foyers et Partage → Partager avec une Autre Maison. Vous pouvez donner un accès en lecture seule ou aussi permettre de cocher et d’ajouter, avec un code et une échéance.
 
 **Que se passe-t-il quand je coche un article ?**
-Barrer marque comme acheté. Le stock entre dans le garde-manger quand tu saisis le ticket (les articles du ticket barrent la liste seuls) ; sans ticket, utilise « → Garde-manger ».
+Barrer marque l’article comme acheté et il descend à la fin de son rayon. Le stock entre au garde-manger quand vous enregistrez le ticket (ses articles se barrent seuls dans la liste) ; sans ticket, utilisez « → Garde-manger » sur ceux marqués « Va au Garde-manger ». « Retirer les Achetés » enlève de la liste tout ce qui est barré, avec Annuler pendant quelques secondes.
+
+**Comment modifier, créer ou ordonner les rayons de la liste ?**
+Chaque rayon a une icône et un nombre de ce qu’il reste à acheter ; toucher son titre le replie ou l’ouvre. Le ✎ change le nom et l’icône (« Rétablir l’Original » revient à l’origine). « ＋ Nouveau Rayon », en bas de la liste ou en choisissant le rayon d’un article, en crée un. « ↕ Ordonner les Rayons » les range dans l’ordre des allées de votre magasin. Les changements valent pour tout le foyer, dans les listes et le garde-manger ; les adultes du foyer peuvent les faire. Quand vous saisissez un article, l’appli suggère le rayon d’après son nom (garde-manger ou achats précédents) ; touchez le bouton du rayon pour en choisir un autre.
+
+**Je me suis trompé sur un article ou je l’ai supprimé par erreur. Que faire ?**
+Touchez le nom de l’article : un panneau s’ouvre pour changer le nom, la quantité, le rayon et s’il va au garde-manger. Le ✕ supprime, mais « Annuler » apparaît en haut de la liste pendant quelques secondes ; de même après « Retirer les Achetés ».
 
 **À quoi sert l'étoile ★ sur les articles de la liste ?**
 Marque un article comme indispensable. Tant qu'il n'est pas acheté, il apparaît dans les alertes, en rouge, pour ceux qui ont accès aux listes.
@@ -72,7 +78,7 @@ Marque un article comme indispensable. Tant qu'il n'est pas acheté, il apparaî
 Les essentiels du quotidien (eau, lait, pain, œufs, riz, pâtes, huile d'olive, papier toilette, couches, détergents, hygiène, médicaments, café, beurre…) viennent déjà avec ★ sans qu'il faille les marquer. Appuyez sur ★ pour la retirer ou la mettre sur un autre article. Tant qu'ils restent à acheter, ils génèrent une alerte.
 
 **Comment fonctionnent plusieurs listes de courses ?**
-Avec une seule liste, l’écran Listes l’ouvre directement. Avec plusieurs, un sélecteur s’ouvre d’abord : tu en choisis une et elle reste ouverte. Pour changer, utilise « Changer de Liste ». La flèche retour va toujours directement au menu principal, sans repasser par le sélecteur.
+L’écran Listes ouvre toujours la dernière liste utilisée sur ce téléphone. Pour changer de liste, touchez son nom en haut (avec ▾) ; « + Liste » en crée une autre et le bouton ⋯ la renomme, montre son type ou la supprime. La flèche retour ferme d’abord le panneau ouvert, puis ramène au menu principal.
 
 **Quels types de liste existe-t-il ?**
 Courses (celles qui alimentent alertes et garde-manger), Futur (idées pour plus tard), Checklist (tâches ou choses à emporter : ne touche jamais au garde-manger ni aux alertes) et Don (cocher un article du garde-manger le retire du stock sans gaspillage ; ce qu’il reste à acheter est seulement coché).
@@ -227,6 +233,9 @@ Avec les deux appareils côte à côte, au même endroit sur les deux : Réglage
 
 **Que fait « Un Autre de Mes Appareils » ?**
 Il ajoute une tablette, un deuxième téléphone ou la version en ligne en tant que toi : ce qu’il enregistre compte comme le tien, avec ton rôle (un administrateur qui n’est pas le propriétaire lui donne gestionnaire ; un gestionnaire lui donne membre). Ta connexion Google Drive, OneDrive ou Dropbox ne voyage pas ; l’appli te rappelle de te connecter sur le nouvel appareil si tu les utilises. Le nouvel appareil prend aussi votre langue, votre thème, votre icône et la taille du texte, saute les Premiers Pas et, si vous utilisez un verrouillage, propose de l’activer d’un toucher (jamais tout seul).
+
+**Le téléphone dit qu’il ne peut pas lire les clés du foyer. Que faire ?**
+Cela arrive quand Android invalide le coffre de clés du téléphone (par exemple après un changement de verrouillage d’écran ou une restauration). Dans Réglages › Synchronisation, touchez d’abord « Réessayer ». Si cela persiste, « Rattacher à Nouveau Ce Téléphone » efface seulement les clés illisibles ; ensuite un administrateur affiche le code QR dans « Relier un Appareil » et le téléphone revient. Les données du téléphone et du cloud ne sont pas perdues.
 
 **Puis-je enregistrer ou restaurer seulement une partie des données ?**
 Oui. Dans Réglages › Copies et Récupération, « Sauvegarde par Section » exporte les sections choisies (listes, garde-manger, dépenses, comptes, plans, repas, agenda, véhicules, personnes…) dans un seul fichier, ou un fichier par section. Pour restaurer, choisissez n’importe quel fichier de sauvegarde ou de section : l’administrateur peut tout restaurer ou cocher seulement les sections voulues ; le gestionnaire restaure les sections du foyer ; avec le rôle Listes on ne peut pas restaurer. Si le fichier contient plusieurs membres, vous pouvez ne récupérer que les écritures de ceux que vous cochez (rien n’est supprimé). Les rôles, autorisations, liens de partage et approbations ne sont jamais restaurés depuis un fichier. Un fichier d’un autre foyer, ou une restauration dans un foyer synchronisé, demande votre confirmation, et vous pouvez l’ouvrir comme foyer séparé. Une copie de sécurité est conservée avant chaque restauration.

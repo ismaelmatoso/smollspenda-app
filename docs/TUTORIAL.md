@@ -63,7 +63,13 @@ Each product has a minimum stock. When it drops below, it shows up in alerts and
 In Settings → Other Households and Sharing → Share with Another Household. You can give read-only access or also allow ticking and adding, with a code and a deadline.
 
 **What happens when I tick off a list item?**
-Crossing off marks as bought. Stock enters the pantry when you post the receipt (receipt items cross off the list by themselves); without a receipt, use “→ pantry”.
+Crossing off marks it as bought and the item moves to the end of its section. Stock enters the Pantry when you log the receipt (the receipt’s items cross themselves off the list); without a receipt, use “→ Pantry” on those set to “Goes to the Pantry”. “Clear Bought” removes everything crossed off from the list, with Undo for a few seconds.
+
+**How do I change, create or order the list sections?**
+Each section has an icon and a number with what is left to buy; tapping its title folds or opens it. The ✎ changes the name and icon (“Restore Original” goes back to the original). “＋ New Section”, at the end of the list or when picking an item’s section, creates one. “↕ Order Sections” puts them in the order of your shop’s aisles. Changes apply to the whole household, in lists and in the Pantry; the adults of the household can make them. As you type an item, the app suggests the section from its name (from the Pantry or earlier purchases); tap the section button to pick another.
+
+**I got an item wrong or deleted it by mistake. What now?**
+Tap the item’s name: a panel opens to change the name, quantity, section and whether it goes to the Pantry. The ✕ deletes, but “Undo” shows at the top of the list for a few seconds; the same after “Clear Bought”.
 
 **What is the star ★ on list items?**
 Marks an item as a must-have. As long as it isn't bought, it shows up in the alerts, in red, for whoever has access to the lists.
@@ -72,7 +78,7 @@ Marks an item as a must-have. As long as it isn't bought, it shows up in the ale
 Everyday essentials (water, milk, bread, eggs, rice, pasta, olive oil, toilet paper, diapers, detergents, hygiene, medicines, coffee, butter…) already come with ★ without you having to mark them. Tap ★ to turn it off or on for another item. While they are still missing, they raise an alert.
 
 **How do multiple shopping lists work?**
-With a single list, the Lists screen opens it straight away. With several, a picker opens first: choose one and it stays open. To change, use “Switch List”. The back arrow always goes straight to the main menu, without passing through the picker.
+The Lists screen always opens the last list you used on this phone. To change list, tap its name at the top (with ▾); “+ List” creates another and the ⋯ button renames, shows the kind or deletes the list. The back arrow first closes the open panel, then takes you to the main menu.
 
 **What kinds of list are there?**
 Shopping (the ones that feed alerts and the pantry), Future (ideas for later), Checklist (tasks or things to pack: never touches the pantry or alerts) and Donation (ticking a pantry item takes it out of stock without counting as waste; things you still need to buy are just ticked).
@@ -227,6 +233,9 @@ With both devices side by side, the same place on both: Settings › Link a Devi
 
 **What does “Another Device of Mine” do?**
 It adds a tablet, a second phone or the online version as you: what it records counts as yours, with your role (an administrator who is not the owner gives it manager; a manager gives it member). Your Google Drive, OneDrive or Dropbox sign-in does not travel; the app reminds you to sign in on the new device if you use them. The new device also takes your language, theme, icon and text size, skips the First Steps and, if you use a lock, offers to turn it on there with one tap (never by itself).
+
+**The phone says it cannot read the household keys. What do I do?**
+It happens when Android invalidates the phone’s key store (for example after changing the screen lock or restoring the phone). In Settings › Sync, first tap “Try Again”. If it stays, “Rejoin This Phone” deletes only the unreadable keys; then an administrator shows the QR code in “Link a Device” and the phone joins again. The data on the phone and in the cloud is not lost.
 
 **Can I save or restore only part of my data?**
 Yes. In Settings › Copies and Recovery, “Backup by Section” exports the sections you choose (lists, pantry, expenses, accounts, plans, meals, agenda, vehicles, people…) into one file, or one file per section. To restore, pick any backup or section file: administrators can restore Everything or tick only the sections they need; managers restore household sections; members with the Lists role cannot restore. If the file has several members you can bring back only the entries of the ones you tick (nothing is deleted). Roles, permissions, share links and approvals are never restored from a file. A file from another household, or a restore into a synced household, needs your confirmation, and you can open it as a separate household instead. A safety copy is kept before every restore.

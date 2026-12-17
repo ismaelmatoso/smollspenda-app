@@ -63,7 +63,13 @@ Cada produto tem um stock mínimo. Quando fica abaixo, aparece nos alertas e sug
 Em Configurações → Outras Casas e Partilhas → Partilhar com outra casa. Podes dar só leitura ou também marcar e acrescentar, com código e prazo.
 
 **O que acontece ao riscar um artigo da lista?**
-Riscar marca como comprado. O stock entra na dispensa quando lançares o talão (os artigos do talão riscam a lista sozinhos); sem talão, usa “→ dispensa”.
+Riscar marca como comprado e o artigo desce para o fim da secção. O stock entra na Dispensa quando lançares o talão (os artigos do talão riscam a lista sozinhos); sem talão, usa “→ Dispensa” nos que dizem “Vai para a Dispensa”. “Limpar Comprados” tira da lista tudo o que está riscado, com Desfazer durante uns segundos.
+
+**Como mudo, crio ou ordeno as secções da lista?**
+Cada secção tem um ícone e um número com o que falta comprar; tocar no título dobra ou abre a secção. O ✎ muda o nome e o ícone (“Repor Original” volta ao de origem). “＋ Nova Secção”, no fim da lista ou ao escolher a secção de um artigo, cria outra. “↕ Ordenar Secções” põe-nas pela ordem dos corredores da tua loja. As mudanças valem para toda a casa, nas listas e na Dispensa; os adultos da casa podem fazê-las. Ao escrever um artigo, a app sugere a secção pelo nome (da Dispensa ou de compras anteriores); toca no botão da secção para escolher outra.
+
+**Enganei-me num artigo ou apaguei-o sem querer. E agora?**
+Toca no nome do artigo: abre uma janela para mudar o nome, a quantidade, a secção e se vai para a Dispensa. O ✕ apaga, mas aparece logo “Desfazer” no topo da lista durante uns segundos; o mesmo depois de “Limpar Comprados”.
 
 **O que é a estrela ★ nos itens da lista?**
 Marca um item como imprescindível. Enquanto não estiver comprado, aparece nos alertas, em vermelho, para quem tem acesso às listas.
@@ -72,7 +78,7 @@ Marca um item como imprescindível. Enquanto não estiver comprado, aparece nos 
 Os essenciais do dia a dia (água, leite, pão, ovos, arroz, massa, azeite, papel higiénico, fraldas, detergentes, higiene, medicamentos, café, manteiga…) já vêm com ★ sem ser preciso marcar. Toca na ★ para desligar ou ligar noutro artigo. Enquanto faltarem por comprar, geram um alerta.
 
 **Como funcionam as várias listas de compras?**
-Se só tens uma lista, o ecrã Listas abre-a logo. Com várias, abre primeiro um seletor: escolhes uma e ela fica aberta. Para ir para outra, usa “Trocar de Lista”. A seta de voltar leva-te sempre direto ao menu principal, sem passar pelo seletor.
+O ecrã Listas abre sempre a última lista que usaste neste telemóvel. Para mudar de lista, toca no nome dela no topo (com ▾); “+ Lista” cria outra e o botão ⋯ muda o nome, mostra o tipo ou apaga a lista. A seta de voltar fecha primeiro a janela aberta e depois leva-te ao menu principal.
 
 **Que tipos de lista existem?**
 Compras (as que contam para avisos e dispensa), Futuro (ideias para mais tarde), Checklist (tarefas ou a levar numa viagem: nunca mexe na dispensa nem nos avisos) e Doação (marcar um item da dispensa retira-o do stock sem contar como desperdício; o que ainda tens de comprar fica só marcado).
@@ -227,6 +233,9 @@ Com os dois aparelhos lado a lado, nos dois o mesmo sítio: Configurações › 
 
 **O que faz «Outro Aparelho Meu»?**
 Junta um tablet, um segundo telemóvel ou a versão online como sendo tu: o que registar conta como teu, com o teu papel (um administrador que não é o dono dá-lhe gestor; um gestor dá-lhe membro). O teu início de sessão no Google Drive, OneDrive ou Dropbox não viaja; a app lembra-te de iniciar sessão no aparelho novo se os usares. O aparelho novo fica também com o teu idioma, tema, ícone e tamanho do texto, salta os Primeiros Passos e, se usas bloqueio, propõe ligá-lo lá com um toque (nunca sozinho).
+
+**O telemóvel diz que não consegue ler as chaves da casa. O que faço?**
+Acontece quando o Android invalida o cofre de chaves do telemóvel (por exemplo, depois de mudar o bloqueio do ecrã ou de restaurar o telemóvel). Em Configurações › Sincronização, toca primeiro em “Tentar de Novo”. Se continuar, “Voltar a Juntar Este Telemóvel” apaga só as chaves ilegíveis; depois um administrador mostra o código QR em “Ligar um Aparelho” e o telemóvel volta a entrar. Os dados no telemóvel e na nuvem não se perdem.
 
 **Posso guardar ou restaurar só uma parte dos dados?**
 Sim. Em Configurações › Cópias e Recuperação, “Cópia por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de cópia ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
