@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.87.2-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.88.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="Plattformen" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -65,7 +65,7 @@ Jede Familie besitzt ihre Daten: Sie bleiben verschlüsselt auf dem Handy und ge
 
 | | |
 |---|---|
-| 🛒 **Listen und Vorrat** | Geteilte Listen nach Abteilungen (Symbole, Reihenfolge der Gänge, eigene Abteilungen, Abteilung aus dem Namen erraten), Ablaufdaten, Mindestmengen, Preise und unverzichtbare Artikel. |
+| 🛒 **Listen und Vorrat** | Geteilte Listen nach Abteilungen (Symbole, Reihenfolge der Gänge, eigene Abteilungen, Abteilung aus dem Namen erraten), Ablaufdaten, Mindestmengen, Preise und unverzichtbare Artikel. Den Vorrat per Regalfotos zählen (BETA: die KI zählt, du bestätigst). |
 | 💶 **Ausgaben und Einnahmen** | Rubriken, Karten, Kontoauszüge, Belege (Foto, PDF oder Text), Schulden, Pläne und Agenda. Familienerinnerungen (Termine, Einkaufstage, Angebote) können Tage vorher bei den Hinweisen auf der Startseite erscheinen. Belege lassen sich auch mit deinem Claude-Abo im Beleg-Leser (claude.ai) lesen und schon nach Kategorien aufgeteilt importieren. |
 | 💡 **Sparen, das sich erklärt** | Eingebaute Regeln, ohne KI: ungewöhnliche Anstiege, Abos, Preise zum Vergleichen, günstigeres Eiweiß, Ziele. KI ist optional und sieht nur, was du erlaubst. |
 | 👨‍👩‍👧 **Familie mit Rollen** | Administratoren und Manager sehen alles; jedes Mitglied sieht, was ihm gehört und was denen darunter gehört (Pyramide); Junioren sehen nur Listen. Einladungen gelten 48 h für eine Person und werden mit einem laut vorgelesenen Sicherheitscode bestätigt; ein verlorenes Handy wird ersetzt und ausgesperrt. Nebeneinander fügen zwei QR-Codes eine Person oder ein weiteres eigenes Gerät hinzu (auch die Online-Version), Sync-Ziele inklusive. Die Online-Version kann auch am Computer mit den Daten deines Handys arbeiten, direkt über das Heimnetz verbunden, mit zwei QR-Codes und ohne Server. Beide Handys nutzen denselben Ort: Einstellungen › Gerät Verbinden. Ein weiteres Gerät von dir übernimmt auch deine Sprache und dein Aussehen und bietet deine Sperre an. |

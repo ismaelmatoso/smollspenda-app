@@ -60,6 +60,12 @@ Each product has a minimum stock. When it drops below, it shows up in alerts and
 **Can I use ounces, pounds and fl oz instead of grams and millilitres?**
 Yes. Pick the system in the wizard, in Settings › Language or with the Pantry’s “Show in”: Metric (g, kg, ml, cl, L), US Customary (oz, lb, fl oz, cup, gal), UK Imperial (oz, lb, fl oz, pt, gal; the British fl oz and gallon differ from the American ones) or Mixed (shows metric and lets you type in both). Each phone chooses: the app always stores grams, millilitres or units and converts when showing and typing, so two people in the same household can see different systems without changing the data. Products counted by the unit stay by the unit; you can say what each one weighs or holds (Each one ≈) for recipes to use.
 
+**How does Count by Photo work?**
+In the Pantry, tap Count by Photo (BETA). Pick Check Stock (sets only what appears in the photos) or Add Stock (adds). Take one photo per shelf, straight on, labels facing you, up to about 15 items. The AI gets your product list, first points at every object and then counts; you review everything (doubts in yellow, unknown items in blue) and the stock only changes when you tap Apply, with Undo. Without AI in the app, use the Receipt Reader on claude.ai. It is a tool in testing: always check the counts.
+
+**Does the app learn? How do I pass it to another AI?**
+The AI is not trained: the app keeps your corrections. When you type an entry, it suggests the category most used for that name (worked out from the history); a receipt line or photo label you linked to a product goes into the Reading Notebook and is recognised by itself; receipt words you correct take priority over the built-in ones. On the next reading the app applies this before the AI and sends it only the relevant examples. In Settings › Reading Notebook you see and delete what was learned, and Export Skill makes a SKILL.md (Agent Skills) for Claude or other AIs.
+
 ## Lists
 
 **How do I share a list?**

@@ -60,6 +60,12 @@ Cada producto tiene un stock mínimo. Cuando baja de él, aparece en las alertas
 **¿Puedo usar onzas, libras y fl oz en lugar de gramos y mililitros?**
 Sí. Elige el sistema en el asistente, en Ajustes › Idioma o con el «Mostrar en» de la Despensa: Métrico (gr, kg, ml, cl, L), Imperial de EE. UU. (oz, lb, fl oz, cup, gal), Imperial del Reino Unido (oz, lb, fl oz, pt, gal; la fl oz y el galón británicos son distintos de los americanos) o Mixto (muestra en métrico y deja escribir en ambos). Cada móvil elige: la app guarda siempre en gr, ml o unidades y convierte al mostrar y al escribir, así que dos personas de la misma casa pueden ver sistemas distintos sin cambiar los datos. Los productos por unidad siguen por unidad; puedes indicar cuánto pesa o contiene cada una (Cada unidad ≈) para las recetas.
 
+**¿Cómo funciona Contar por Foto?**
+En la Despensa, toca Contar por Foto (BETA). Elige Revisar Stock (ajusta solo lo que aparece en las fotos) o Dar Entrada (suma). Haz una foto por estante, de frente, con las etiquetas hacia ti y hasta unos 15 artículos. La IA recibe tu lista de productos, primero señala cada objeto y luego cuenta; tú lo revisas todo (dudas en amarillo, desconocidos en azul) y el stock solo cambia al tocar Aplicar, con Deshacer. Sin IA en la app, usa el Lector de Tickets en claude.ai. Es una herramienta en pruebas: revisa siempre los recuentos.
+
+**¿La app aprende? ¿Cómo lo paso a otra IA?**
+La IA no se entrena: la app guarda tus correcciones. Al escribir un movimiento, propone el rubro más usado para ese nombre (calculado del historial); una línea de ticket o etiqueta de foto que vinculaste a un producto queda en el Cuaderno de Lectura y se reconoce sola; las palabras de tickets que corriges pasan por delante de las de origen. En la próxima lectura, la app aplica esto antes de la IA y le manda solo los ejemplos útiles. En Ajustes › Cuaderno de Lectura ves y borras lo aprendido, y Exportar Skill genera un SKILL.md (Agent Skills) para Claude u otras IAs.
+
 ## Listas
 
 **¿Cómo comparto una lista?**

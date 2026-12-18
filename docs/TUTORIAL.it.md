@@ -60,6 +60,12 @@ Ogni prodotto ha una scorta minima. Quando scende sotto, compare negli avvisi e 
 **Posso usare once, libbre e fl oz invece di grammi e millilitri?**
 Sì. Scegli il sistema nell’assistente, in Impostazioni › Lingua o con «Mostra in» della Dispensa: Metrico (gr, kg, ml, cl, L), Imperiale USA (oz, lb, fl oz, cup, gal), Imperiale Regno Unito (oz, lb, fl oz, pt, gal; fl oz e gallone britannici sono diversi da quelli americani) o Misto (mostra in metrico e lascia scrivere in entrambi). Ogni telefono sceglie: l’app salva sempre in gr, ml o unità e converte quando mostra e quando scrivi, quindi due persone della stessa casa possono vedere sistemi diversi senza cambiare i dati. I prodotti a unità restano a unità; puoi indicare quanto pesa o contiene ognuna (Ogni unità ≈) per le ricette.
 
+**Come funziona Conta con Foto?**
+Nella Dispensa tocca Conta con Foto (BETA). Scegli Verifica Stock (corregge solo ciò che appare) o Aggiungi allo Stock. Scatta una foto per scaffale, di fronte, etichette verso di te, fino a circa 15 articoli. L’IA riceve l’elenco dei tuoi prodotti, prima indica ogni oggetto e poi conta; tu verifichi tutto (dubbi in giallo, sconosciuti in blu) e lo stock cambia solo toccando Applica, con Annulla. Senza IA nell’app, usa il Lettore di Scontrini su claude.ai. Strumento in prova: controlla sempre i conteggi.
+
+**L’app impara? Come lo passo a un’altra IA?**
+L’IA non viene addestrata: l’app conserva le tue correzioni. Quando scrivi un movimento, propone la voce più usata per quel nome (calcolata dallo storico); una riga di scontrino o un’etichetta di foto collegata a un prodotto va nel Quaderno di Lettura ed è riconosciuta da sola; le parole degli scontrini che correggi hanno la precedenza su quelle di base. Alla lettura successiva l’app applica tutto ciò prima dell’IA e le manda solo gli esempi utili. In Impostazioni › Quaderno di Lettura vedi e cancelli ciò che ha imparato, ed Esporta Skill crea uno SKILL.md (Agent Skills) per Claude o altre IA.
+
 ## Liste
 
 **Come condivido una lista?**

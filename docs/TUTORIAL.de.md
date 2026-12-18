@@ -60,6 +60,12 @@ Jedes Produkt hat einen Mindestbestand. Fällt er darunter, erscheint er in den 
 **Kann ich Unzen, Pfund und fl oz statt Gramm und Milliliter verwenden?**
 Ja. Wähle das System im Assistenten, unter Einstellungen › Sprache oder mit „Anzeigen in“ im Vorrat: Metrisch (gr, kg, ml, cl, L), Imperial USA (oz, lb, fl oz, cup, gal), Imperial Vereinigtes Königreich (oz, lb, fl oz, pt, gal; britische fl oz und Gallone weichen von den amerikanischen ab) oder Gemischt (zeigt metrisch, Eingabe in beiden). Jedes Handy wählt selbst: Die App speichert immer in gr, ml oder Stück und rechnet beim Anzeigen und Eingeben um, so können zwei Personen im selben Haushalt verschiedene Systeme sehen, ohne die Daten zu ändern. Stückprodukte bleiben Stück; du kannst angeben, was eins wiegt oder fasst (Jedes Stück ≈), damit Rezepte es nutzen.
 
+**Wie funktioniert Per Foto Zählen?**
+Im Vorrat auf Per Foto Zählen (BETA) tippen. Bestand Prüfen (passt nur an, was auf den Fotos ist) oder Zugang Buchen wählen. Ein Foto pro Regal, von vorn, Etiketten zu dir, bis etwa 15 Artikel. Die KI bekommt deine Produktliste, zeigt erst auf jedes Objekt und zählt dann; du prüfst alles (Zweifel gelb, Unbekanntes blau), und der Bestand ändert sich erst mit Übernehmen, mit Rückgängig. Ohne KI in der App den Belegleser auf claude.ai nutzen. Werkzeug im Test: Zählungen immer prüfen.
+
+**Lernt die App? Wie gebe ich das an eine andere KI weiter?**
+Die KI wird nicht trainiert: Die App behält deine Korrekturen. Beim Erfassen schlägt sie die für diesen Namen meistgenutzte Rubrik vor (aus dem Verlauf berechnet); eine Belegzeile oder Fotobeschriftung, die du einem Produkt zugeordnet hast, kommt ins Lese-Notizbuch und wird selbst erkannt; korrigierte Belegwörter haben Vorrang vor den eingebauten. Beim nächsten Lesen wendet die App das vor der KI an und schickt ihr nur passende Beispiele. Unter Einstellungen › Lese-Notizbuch siehst und löschst du Gelerntes, und Skill Exportieren erzeugt eine SKILL.md (Agent Skills) für Claude oder andere KIs.
+
 ## Listen
 
 **Wie teile ich eine Liste?**

@@ -60,6 +60,12 @@ Cada produto tem um stock mínimo. Quando fica abaixo, aparece nos alertas e sug
 **Posso usar onças, libras e fl oz em vez de gramas e mililitros?**
 Sim. Escolhe o sistema no assistente, em Configurações › Idioma ou no «Mostrar em» da Dispensa: Métrico (gr, kg, ml, cl, L), Imperial dos EUA (oz, lb, fl oz, cup, gal), Imperial do Reino Unido (oz, lb, fl oz, pt, gal; o fl oz e o galão britânicos são diferentes dos americanos) ou Misto (mostra em métrico e deixa escrever nos dois). A escolha é de cada telemóvel: a app guarda sempre em gr, ml ou unidades e converte ao mostrar e ao escrever, por isso duas pessoas da mesma casa podem ver em sistemas diferentes sem mudar nada aos dados. Produtos contados à unidade continuam à unidade; podes dizer quanto pesa ou leva cada unidade (Cada unidade ≈) para as receitas usarem.
 
+**Como funciona o Contar por Foto?**
+Na Dispensa, toca em Contar por Foto (BETA). Escolhe Conferir Stock (acerta só o que aparece nas fotos) ou Dar Entrada (soma). Tira uma foto por prateleira, de frente, com os rótulos para ti e até cerca de 15 artigos. A IA recebe a lista dos teus produtos, primeiro aponta cada objeto e depois conta; tu revês tudo (as dúvidas aparecem a amarelo, os desconhecidos a azul) e só ao tocar em Aplicar o stock muda, com Desfazer. Sem IA na app, usa o Leitor de Talões no claude.ai. É uma ferramenta em teste: confere sempre as contagens.
+
+**A app aprende? Como passo isso para outra IA?**
+A IA não é treinada: a app guarda as tuas correções. Ao escrever um lançamento, propõe a rubrica mais usada para esse nome (calculada do histórico); uma linha de talão ou um rótulo de foto que ligaste a um produto fica no Caderno de Leitura e é reconhecido sozinho; as palavras dos talões que corriges passam à frente das de origem. Na próxima leitura, a app aplica isto antes da IA e manda-lhe só os exemplos que interessam. Em Configurações › Caderno de Leitura vês e apagas o que foi aprendido, e Exportar Skill gera um SKILL.md (Agent Skills) para usares no Claude ou noutras IAs.
+
 ## Listas
 
 **Como partilho uma lista?**

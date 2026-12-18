@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.87.2-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.88.0-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="piattaforme" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -65,7 +65,7 @@ Ogni famiglia è proprietaria dei suoi dati: restano sul telefono, cifrati, e va
 
 | | |
 |---|---|
-| 🛒 **Liste e dispensa** | Liste condivise per reparti (icone, ordine delle corsie, reparti tuoi, reparto suggerito dal nome), scadenze, minimi, prezzi e articoli essenziali. |
+| 🛒 **Liste e dispensa** | Liste condivise per reparti (icone, ordine delle corsie, reparti tuoi, reparto suggerito dal nome), scadenze, minimi, prezzi e articoli essenziali. Contare la dispensa con foto degli scaffali (BETA: l’IA conta, tu confermi). |
 | 💶 **Spese ed entrate** | Categorie, carte, estratti conto, scontrini (foto, PDF o testo), debiti, piani e agenda. I promemoria di famiglia (visite, giorni di spesa, offerte) possono comparire negli avvisi della Home con giorni di anticipo. Gli scontrini si possono leggere anche con il tuo abbonamento Claude nel Lettore di Scontrini (claude.ai) e importare già divisi per categoria. |
 | 💡 **Risparmi che si spiegano da soli** | Regole integrate, senza IA: aumenti insoliti, abbonamenti, prezzi da confrontare, proteine più economiche, obiettivi. L’IA è facoltativa e vede solo ciò che consenti. |
 | 👨‍👩‍👧 **Famiglia con ruoli** | Amministratori e gestori vedono tutto; ogni membro vede ciò che è suo e ciò che appartiene a chi sta sotto (piramide); gli junior vedono solo le liste. Inviti validi 48 h, per una persona, confermati con un codice di sicurezza letto ad alta voce; un telefono perso viene sostituito e tagliato fuori. Uno accanto all’altro, due codici QR aggiungono una persona o un altro tuo dispositivo (anche la versione online), destinazioni di sincronizzazione comprese. La versione online può anche lavorare su un computer con i dati del tuo telefono, collegata direttamente attraverso la rete di casa con due codici QR e senza server. Entrambi i telefoni usano lo stesso posto: Impostazioni › Collegare un Dispositivo. Un altro tuo dispositivo prende anche la tua lingua e il tuo aspetto, e propone il tuo blocco. |

@@ -60,6 +60,12 @@ Chaque produit a un stock minimum. Quand il passe en dessous, il apparaît dans 
 **Puis-je utiliser des onces, des livres et des fl oz au lieu des grammes et millilitres ?**
 Oui. Choisis le système dans l’assistant, dans Réglages › Langue ou avec « Afficher en » du garde-manger : Métrique (gr, kg, ml, cl, L), Impérial des États-Unis (oz, lb, fl oz, cup, gal), Impérial du Royaume-Uni (oz, lb, fl oz, pt, gal ; la fl oz et le gallon britanniques diffèrent des américains) ou Mixte (affiche en métrique et permet de saisir dans les deux). Chaque téléphone choisit : l’app enregistre toujours en gr, ml ou unités et convertit à l’affichage et à la saisie, donc deux personnes du même foyer peuvent voir des systèmes différents sans changer les données. Les produits à l’unité restent à l’unité ; tu peux indiquer ce que pèse ou contient chacun (Chaque unité ≈) pour les recettes.
 
+**Comment fonctionne Compter par Photo ?**
+Dans le garde-manger, touche Compter par Photo (BETA). Choisis Vérifier le Stock (ajuste seulement ce qui apparaît) ou Ajouter au Stock. Prends une photo par étagère, de face, étiquettes vers toi, jusqu’à environ 15 articles. L’IA reçoit ta liste de produits, désigne d’abord chaque objet puis compte ; tu vérifies tout (doutes en jaune, inconnus en bleu) et le stock ne change qu’en touchant Appliquer, avec Annuler. Sans IA dans l’app, utilise le Lecteur de Tickets sur claude.ai. Outil en test : vérifie toujours les comptes.
+
+**L’app apprend-elle ? Comment le transmettre à une autre IA ?**
+L’IA n’est pas entraînée : l’app garde tes corrections. Quand tu saisis une opération, elle propose la rubrique la plus utilisée pour ce nom (calculée sur l’historique) ; une ligne de ticket ou une étiquette de photo liée à un produit va dans le Carnet de Lecture et est reconnue seule ; les mots de tickets corrigés passent avant ceux d’origine. À la lecture suivante, l’app applique cela avant l’IA et ne lui envoie que les exemples utiles. Dans Réglages › Carnet de Lecture tu vois et supprimes ce qui a été appris, et Exporter la Skill crée un SKILL.md (Agent Skills) pour Claude ou d’autres IA.
+
 ## Listes
 
 **Comment partager une liste ?**

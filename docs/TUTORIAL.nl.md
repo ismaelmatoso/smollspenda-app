@@ -60,6 +60,12 @@ Elk product heeft een minimumvoorraad. Zakt het eronder, dan verschijnt het in d
 **Kan ik ons, pond en fl oz gebruiken in plaats van gram en milliliter?**
 Ja. Kies het systeem in de wizard, in Instellingen › Taal of met „Tonen in” van de voorraad: Metrisch (gr, kg, ml, cl, L), Imperiaal VS (oz, lb, fl oz, cup, gal), Imperiaal VK (oz, lb, fl oz, pt, gal; de Britse fl oz en gallon verschillen van de Amerikaanse) of Gemengd (toont metrisch, je typt in beide). Elke telefoon kiest zelf: de app bewaart altijd in gr, ml of stuks en rekent om bij tonen en typen, dus twee mensen in hetzelfde huishouden kunnen verschillende systemen zien zonder de gegevens te veranderen. Producten per stuk blijven per stuk; je kunt opgeven wat één stuk weegt of bevat (Elk stuk ≈) zodat recepten het gebruiken.
 
+**Hoe werkt Tellen met Foto?**
+Tik in de voorraad op Tellen met Foto (BETA). Kies Voorraad Controleren (past alleen aan wat op de foto’s staat) of Voorraad Toevoegen. Eén foto per plank, recht ervoor, etiketten naar je toe, tot ongeveer 15 artikelen. De AI krijgt je productlijst, wijst eerst elk object aan en telt dan; jij controleert alles (twijfels geel, onbekend blauw) en de voorraad verandert pas bij Toepassen, met Ongedaan Maken. Zonder AI in de app de Bonlezer op claude.ai gebruiken. Hulpmiddel in test: controleer altijd de tellingen.
+
+**Leert de app? Hoe geef ik dat aan een andere AI?**
+De AI wordt niet getraind: de app bewaart je correcties. Bij het invoeren stelt hij de rubriek voor die het meest voor die naam gebruikt is (berekend uit de geschiedenis); een bonregel of fotolabel die je aan een product koppelde gaat naar de Leesschrift en wordt zelf herkend; gecorrigeerde bonwoorden gaan voor de ingebouwde. Bij de volgende lezing past de app dit toe vóór de AI en stuurt hem alleen de nuttige voorbeelden. In Instellingen › Leesschrift zie en wis je wat geleerd is, en Skill Exporteren maakt een SKILL.md (Agent Skills) voor Claude of andere AI’s.
+
 ## Lijsten
 
 **Hoe deel ik een lijst?**
