@@ -168,7 +168,7 @@ In Rekeningen → Cadeaubonnen en Vervaldatum → “Nieuwe Cadeaubon”: winkel
 Zolang een maand niet gecontroleerd is, gebruiken de categorieën de Excel-totalen. Zodra je hem als gecontroleerd markeert, komen ze alleen uit de regels: het vervangt, het telt niet op, dus niets wordt dubbel geteld.
 
 **Waar dient de ⚠-teller in de bovenhoek voor?**
-Toont hoeveel meldingen je hebt. Tik erop om Controle en Meldingen te openen: aflopende saldi, voorraadkast onder het minimum, controleverzoeken en onmisbare artikelen die nog niet gekocht zijn. Elke melding kan een tijdje verborgen worden.
+Toont hoeveel meldingen je hebt. Tik erop om Controle en Meldingen te openen: aflopende saldi, voorraadkast onder het minimum, controleverzoeken en onmisbare artikelen die nog niet gekocht zijn. Elke melding kan een tijdje verborgen worden. Tik op een melding om te openen waar hij over gaat (de boeking, de lijst, het product…).
 
 **Hoe vraag ik iemand een boeking na te kijken?**
 Open bij de boeking “Meer” en kies “Controle Aanvragen”, en schrijf waar je niet zeker van bent (bijvoorbeeld “Ik weet de categorie niet”). Wie toegang heeft tot de financiën ziet het verzoek in de meldingen en bij Controle, opent het, corrigeert het en markeert “Opgelost”.

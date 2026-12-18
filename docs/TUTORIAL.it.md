@@ -168,7 +168,7 @@ In Conti → Buoni Regalo e Scadenza → “Nuovo Buono Regalo”: negozio, impo
 Finché un mese non è rivisto, le categorie usano i totali di Excel. Quando lo segni come rivisto, vengono solo dalle righe: sostituisce, non somma, quindi niente viene duplicato.
 
 **A cosa serve il contatore ⚠ nell’angolo in alto?**
-Mostra quanti avvisi hai. Toccalo per aprire Revisione e Avvisi: saldi in scadenza, dispensa sotto il minimo, richieste di revisione e articoli indispensabili non ancora comprati. Ogni avviso può essere nascosto per un po’.
+Mostra quanti avvisi hai. Toccalo per aprire Revisione e Avvisi: saldi in scadenza, dispensa sotto il minimo, richieste di revisione e articoli indispensabili non ancora comprati. Ogni avviso può essere nascosto per un po’. Tocca un avviso per aprire ciò che indica (il movimento, la lista, il prodotto…).
 
 **Come chiedo a qualcuno di rivedere una voce?**
 Nella voce, apri “Altro” e scegli “Richiedi Revisione”, poi scrivi di cosa non sei sicuro (per esempio “Non so la categoria”). Chi ha accesso alle finanze vede la richiesta negli avvisi e in Revisione, la apre, la corregge e segna “Risolto”.

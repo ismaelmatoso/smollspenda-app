@@ -168,7 +168,7 @@ In Konten → Geschenkkarten und Ablauf → „Neue Geschenkkarte“: Geschäft,
 Solange ein Monat nicht geprüft ist, nutzen die Rubriken die Excel-Summen. Sobald du ihn als geprüft markierst, stammen sie nur noch aus den Zeilen: Das ersetzt, es addiert nicht, also wird nichts doppelt gezählt.
 
 **Was macht der ⚠-Zähler in der oberen Ecke?**
-Er zeigt, wie viele Hinweise du hast. Ein Tipp öffnet Prüfung und Hinweise: verfallende Guthaben, Vorrat unter dem Minimum, Prüfanfragen und noch nicht gekaufte unverzichtbare Artikel. Jeden Hinweis kannst du eine Weile ausblenden.
+Er zeigt, wie viele Hinweise du hast. Ein Tipp öffnet Prüfung und Hinweise: verfallende Guthaben, Vorrat unter dem Minimum, Prüfanfragen und noch nicht gekaufte unverzichtbare Artikel. Jeden Hinweis kannst du eine Weile ausblenden. Tippe auf einen Hinweis, um zu öffnen, worum es geht (Buchung, Liste, Produkt…).
 
 **Wie bitte ich jemanden, einen Eintrag zu prüfen?**
 Öffne im Eintrag „Mehr“ und wähle „Prüfung Anfragen“, dann schreibe, was du nicht weißt (zum Beispiel „Ich kenne die Rubrik nicht“). Wer Zugriff auf die Finanzen hat, sieht die Anfrage in den Hinweisen und unter Prüfung, öffnet sie, korrigiert und markiert „Erledigt“.

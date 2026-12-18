@@ -168,7 +168,7 @@ Dans Comptes → Cartes cadeaux et validité → « Nouvelle carte cadeau » : m
 Tant qu’un mois n’est pas révisé, les rubriques utilisent les totaux d’Excel. Quand tu le marques comme révisé, elles viennent uniquement des lignes : cela remplace, n’ajoute pas, donc rien n’est dupliqué.
 
 **À quoi sert le compteur ⚠ dans le coin supérieur ?**
-Il indique combien d'alertes vous avez. Un appui ouvre Révision et Alertes : soldes sur le point d'expirer, garde-manger sous le minimum, demandes de révision et articles indispensables pas encore achetés. Chaque alerte peut être masquée un moment.
+Il indique combien d'alertes vous avez. Un appui ouvre Révision et Alertes : soldes sur le point d'expirer, garde-manger sous le minimum, demandes de révision et articles indispensables pas encore achetés. Chaque alerte peut être masquée un moment. Touche une alerte pour ouvrir ce qu’elle indique (l’opération, la liste, le produit…).
 
 **Comment demander à quelqu'un de revoir une écriture ?**
 Dans l'écriture, ouvrez « Plus » et choisissez « Demander une Révision », puis écrivez ce que vous ignorez (par exemple « je ne connais pas la rubrique »). Celui qui a accès aux finances voit la demande dans les alertes et dans Révision, l'ouvre, la corrige et marque « Résolu ».

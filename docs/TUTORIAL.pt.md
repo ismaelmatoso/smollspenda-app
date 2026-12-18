@@ -168,7 +168,7 @@ Em Contas → Giftcards e Validade → “Novo Giftcard”: loja, valor, data li
 Enquanto um mês não está revisto, as rubricas usam os totais do Excel. Ao marcá-lo como revisto, passam a vir só das linhas: substitui, não soma, por isso nada fica duplicado.
 
 **O que faz o contador ⚠ no canto superior?**
-Mostra quantos alertas tens. Ao tocar, abre Revisão e Alertas: saldos a expirar, dispensa abaixo do mínimo, pedidos de revisão e itens imprescindíveis por comprar. Cada alerta pode ser ocultado por algum tempo.
+Mostra quantos alertas tens. Ao tocar, abre Revisão e Alertas: saldos a expirar, dispensa abaixo do mínimo, pedidos de revisão e itens imprescindíveis por comprar. Cada alerta pode ser ocultado por algum tempo. Toca num alerta para abrir o que ele indica (o movimento, a lista, o produto…).
 
 **Como peço a alguém para rever um lançamento?**
 No lançamento, abre “Mais” e escolhe “Pedir Revisão”, escreve o que não sabes (por exemplo “não sei a rubrica”). Quem tem acesso às finanças vê o pedido nos alertas e em Revisão, abre-o, corrige e marca “Resolvido”.

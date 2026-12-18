@@ -168,7 +168,7 @@ In Accounts → Gift Cards and Expiry → “New Gift Card”: store, amount, de
 While a month isn’t reviewed, the categories use the Excel totals. Once you mark it reviewed, they come only from the lines: it replaces, it doesn’t add, so nothing gets duplicated.
 
 **What does the ⚠ counter in the top corner do?**
-It shows how many alerts you have. Tap it to open Review and Alerts: expiring balances, pantry below minimum, review requests and must-buy items not yet bought. Each alert can be hidden for a while.
+It shows how many alerts you have. Tap it to open Review and Alerts: expiring balances, pantry below minimum, review requests and must-buy items not yet bought. Each alert can be hidden for a while. Tap an alert to open what it is about (the entry, the list, the product…).
 
 **How do I ask someone to review an entry?**
 In the entry, open “More” and choose “Request Review”, then write what you're unsure about (for example “I don't know the category”). Whoever has access to finances sees the request in the alerts and in Review, opens it, fixes it and marks “Resolved”.

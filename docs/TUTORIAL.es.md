@@ -168,7 +168,7 @@ En Cuentas → Tarjetas regalo y caducidad → «Nueva tarjeta regalo»: tienda,
 Mientras un mes no está revisado, las rúbricas usan los totales de Excel. Al marcarlo como revisado, pasan a venir solo de las líneas: sustituye, no suma, así que nada se duplica.
 
 **¿Qué hace el contador ⚠ de la esquina superior?**
-Muestra cuántos avisos tienes. Al tocarlo se abre Revisión y Avisos: saldos por caducar, despensa por debajo del mínimo, solicitudes de revisión y artículos imprescindibles sin comprar. Cada aviso se puede ocultar durante un tiempo.
+Muestra cuántos avisos tienes. Al tocarlo se abre Revisión y Avisos: saldos por caducar, despensa por debajo del mínimo, solicitudes de revisión y artículos imprescindibles sin comprar. Cada aviso se puede ocultar durante un tiempo. Toca una alerta para abrir lo que indica (el movimiento, la lista, el producto…).
 
 **¿Cómo le pido a alguien que revise un registro?**
 En el registro, abre “Más” y elige “Pedir Revisión”, escribe lo que no sabes (por ejemplo “no sé la categoría”). Quien tiene acceso a las finanzas ve la solicitud en los avisos y en Revisión, la abre, la corrige y marca “Resuelto”.
