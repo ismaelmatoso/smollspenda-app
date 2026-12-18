@@ -66,6 +66,9 @@ Na Dispensa, toca em Contar por Foto (BETA). Escolhe Conferir Stock (acerta só 
 **A app aprende? Como passo isso para outra IA?**
 A IA não é treinada: a app guarda as tuas correções. Ao escrever um lançamento, propõe a rubrica mais usada para esse nome (calculada do histórico); uma linha de talão ou um rótulo de foto que ligaste a um produto fica no Caderno de Leitura e é reconhecido sozinho; as palavras dos talões que corriges passam à frente das de origem. Na próxima leitura, a app aplica isto antes da IA e manda-lhe só os exemplos que interessam. Em Configurações › Caderno de Leitura vês e apagas o que foi aprendido, e Exportar Skill gera um SKILL.md (Agent Skills) para usares no Claude ou noutras IAs.
 
+**Criei produtos a mais ou registei uma entrada por engano. Como corrijo sem «consumir»?**
+Na Dispensa, abre o produto (⋯). Na Atividade, o ✕ de cada linha apaga essa entrada, compra ou consumo como se nunca tivesse existido. Em Produto e Formas de Compra, «Juntar a» passa tudo para outro produto e «Apagar Produto» tira-o com as suas linhas. Se o mesmo nome aparece várias vezes, o cartão Produtos Repetidos junta-os de uma vez. Há sempre Desfazer no topo da Dispensa.
+
 ## Listas
 
 **Como partilho uma lista?**

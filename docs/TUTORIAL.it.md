@@ -66,6 +66,9 @@ Nella Dispensa tocca Conta con Foto (BETA). Scegli Verifica Stock (corregge solo
 **L’app impara? Come lo passo a un’altra IA?**
 L’IA non viene addestrata: l’app conserva le tue correzioni. Quando scrivi un movimento, propone la voce più usata per quel nome (calcolata dallo storico); una riga di scontrino o un’etichetta di foto collegata a un prodotto va nel Quaderno di Lettura ed è riconosciuta da sola; le parole degli scontrini che correggi hanno la precedenza su quelle di base. Alla lettura successiva l’app applica tutto ciò prima dell’IA e le manda solo gli esempi utili. In Impostazioni › Quaderno di Lettura vedi e cancelli ciò che ha imparato, ed Esporta Skill crea uno SKILL.md (Agent Skills) per Claude o altre IA.
 
+**Ho creato prodotti in più o registrato un’entrata per errore. Come correggo senza «consumare»?**
+Nella Dispensa, apri il prodotto (⋯). In Attività, la ✕ di ogni riga elimina quell’entrata, acquisto o consumo come se non fosse mai esistito. In Prodotto e Formati d’Acquisto, «Unisci a» passa tutto a un altro prodotto ed «Elimina Prodotto» lo toglie con le sue righe. Se lo stesso nome compare più volte, la scheda Prodotti Ripetuti li unisce in una volta. In cima alla Dispensa c’è sempre Annulla.
+
 ## Liste
 
 **Come condivido una lista?**

@@ -66,6 +66,9 @@ Dans le garde-manger, touche Compter par Photo (BETA). Choisis Vérifier le Stoc
 **L’app apprend-elle ? Comment le transmettre à une autre IA ?**
 L’IA n’est pas entraînée : l’app garde tes corrections. Quand tu saisis une opération, elle propose la rubrique la plus utilisée pour ce nom (calculée sur l’historique) ; une ligne de ticket ou une étiquette de photo liée à un produit va dans le Carnet de Lecture et est reconnue seule ; les mots de tickets corrigés passent avant ceux d’origine. À la lecture suivante, l’app applique cela avant l’IA et ne lui envoie que les exemples utiles. Dans Réglages › Carnet de Lecture tu vois et supprimes ce qui a été appris, et Exporter la Skill crée un SKILL.md (Agent Skills) pour Claude ou d’autres IA.
 
+**J’ai créé trop de produits ou saisi une entrée par erreur. Comment corriger sans « consommer » ?**
+Dans le garde-manger, ouvre le produit (⋯). Sous Activité, le ✕ de chaque ligne supprime cette entrée, cet achat ou cette consommation comme s’il n’avait jamais existé. Dans Produit et Formats d’Achat, « Fusionner dans » passe tout à un autre produit et « Supprimer le Produit » le retire avec ses lignes. Si le même nom apparaît plusieurs fois, la carte Produits en Double les réunit d’un coup. Il y a toujours Annuler en haut du garde-manger.
+
 ## Listes
 
 **Comment partager une liste ?**

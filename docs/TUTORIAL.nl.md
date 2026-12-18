@@ -66,6 +66,9 @@ Tik in de voorraad op Tellen met Foto (BETA). Kies Voorraad Controleren (past al
 **Leert de app? Hoe geef ik dat aan een andere AI?**
 De AI wordt niet getraind: de app bewaart je correcties. Bij het invoeren stelt hij de rubriek voor die het meest voor die naam gebruikt is (berekend uit de geschiedenis); een bonregel of fotolabel die je aan een product koppelde gaat naar de Leesschrift en wordt zelf herkend; gecorrigeerde bonwoorden gaan voor de ingebouwde. Bij de volgende lezing past de app dit toe vóór de AI en stuurt hem alleen de nuttige voorbeelden. In Instellingen › Leesschrift zie en wis je wat geleerd is, en Skill Exporteren maakt een SKILL.md (Agent Skills) voor Claude of andere AI’s.
 
+**Ik heb te veel producten aangemaakt of per ongeluk iets ingevoerd. Hoe herstel ik dat zonder „verbruik”?**
+Open in de voorraad het product (⋯). Onder Activiteit wist het ✕ van elke regel die invoer, aankoop of dat verbruik alsof het nooit bestond. In Product en Aankoopvormen zet „Samenvoegen met” alles bij een ander product en haalt „Product Wissen” het weg met zijn regels. Komt dezelfde naam meermaals voor, dan voegt de kaart Dubbele Producten ze in één keer samen. Bovenaan de voorraad staat altijd Ongedaan Maken.
+
 ## Lijsten
 
 **Hoe deel ik een lijst?**

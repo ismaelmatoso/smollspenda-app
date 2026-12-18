@@ -66,6 +66,9 @@ In the Pantry, tap Count by Photo (BETA). Pick Check Stock (sets only what appea
 **Does the app learn? How do I pass it to another AI?**
 The AI is not trained: the app keeps your corrections. When you type an entry, it suggests the category most used for that name (worked out from the history); a receipt line or photo label you linked to a product goes into the Reading Notebook and is recognised by itself; receipt words you correct take priority over the built-in ones. On the next reading the app applies this before the AI and sends it only the relevant examples. In Settings › Reading Notebook you see and delete what was learned, and Export Skill makes a SKILL.md (Agent Skills) for Claude or other AIs.
 
+**I created too many products or logged an entry by mistake. How do I fix it without “using” it?**
+In the Pantry, open the product (⋯). Under Activity, the ✕ on each line deletes that entry, purchase or use as if it never existed. In Product and Purchase Forms, “Merge into” moves everything to another product and “Delete Product” removes it with its lines. If the same name appears several times, the Repeated Products card joins them at once. There is always Undo at the top of the Pantry.
+
 ## Lists
 
 **How do I share a list?**

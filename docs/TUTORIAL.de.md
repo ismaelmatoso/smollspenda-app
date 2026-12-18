@@ -66,6 +66,9 @@ Im Vorrat auf Per Foto Zählen (BETA) tippen. Bestand Prüfen (passt nur an, was
 **Lernt die App? Wie gebe ich das an eine andere KI weiter?**
 Die KI wird nicht trainiert: Die App behält deine Korrekturen. Beim Erfassen schlägt sie die für diesen Namen meistgenutzte Rubrik vor (aus dem Verlauf berechnet); eine Belegzeile oder Fotobeschriftung, die du einem Produkt zugeordnet hast, kommt ins Lese-Notizbuch und wird selbst erkannt; korrigierte Belegwörter haben Vorrang vor den eingebauten. Beim nächsten Lesen wendet die App das vor der KI an und schickt ihr nur passende Beispiele. Unter Einstellungen › Lese-Notizbuch siehst und löschst du Gelerntes, und Skill Exportieren erzeugt eine SKILL.md (Agent Skills) für Claude oder andere KIs.
 
+**Ich habe zu viele Produkte angelegt oder einen Zugang versehentlich erfasst. Wie korrigiere ich das ohne „Verbrauch“?**
+Öffne im Vorrat das Produkt (⋯). Unter Aktivität löscht das ✕ jeder Zeile diesen Zugang, Einkauf oder Verbrauch, als hätte es ihn nie gegeben. Unter Produkt und Kaufformen verschiebt „Zusammenführen mit“ alles zu einem anderen Produkt und „Produkt Löschen“ entfernt es mit seinen Zeilen. Kommt derselbe Name mehrmals vor, führt die Karte Doppelte Produkte sie auf einmal zusammen. Oben im Vorrat gibt es immer Rückgängig.
+
 ## Listen
 
 **Wie teile ich eine Liste?**

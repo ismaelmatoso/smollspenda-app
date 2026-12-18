@@ -66,6 +66,9 @@ En la Despensa, toca Contar por Foto (BETA). Elige Revisar Stock (ajusta solo lo
 **¿La app aprende? ¿Cómo lo paso a otra IA?**
 La IA no se entrena: la app guarda tus correcciones. Al escribir un movimiento, propone el rubro más usado para ese nombre (calculado del historial); una línea de ticket o etiqueta de foto que vinculaste a un producto queda en el Cuaderno de Lectura y se reconoce sola; las palabras de tickets que corriges pasan por delante de las de origen. En la próxima lectura, la app aplica esto antes de la IA y le manda solo los ejemplos útiles. En Ajustes › Cuaderno de Lectura ves y borras lo aprendido, y Exportar Skill genera un SKILL.md (Agent Skills) para Claude u otras IAs.
 
+**Creé productos de más o registré una entrada por error. ¿Cómo lo corrijo sin «consumir»?**
+En la Despensa, abre el producto (⋯). En Actividad, la ✕ de cada línea borra esa entrada, compra o consumo como si nunca hubiera existido. En Producto y Formas de Compra, «Unir a» pasa todo a otro producto y «Borrar Producto» lo quita con sus líneas. Si el mismo nombre aparece varias veces, la tarjeta Productos Repetidos los une de una vez. Siempre hay Deshacer arriba en la Despensa.
+
 ## Listas
 
 **¿Cómo comparto una lista?**
