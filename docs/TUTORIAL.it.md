@@ -354,17 +354,10 @@ In Risparmi → Obiettivi imposti quanto vuoi risparmiare al mese e/o il budget 
 **Quali dati rendono migliori i suggerimenti?**
 Più mesi di attività (con 12, confronta con lo stesso periodo dell’anno scorso), scontrini del supermercato con gli articoli letti, litri nei rifornimenti, abbonamenti seguiti in Contratti, un obiettivo impostato e categorie ben classificate. La sezione “Per Suggerimenti Più Completi” dice cosa manca in ogni momento.
 
-## Impostazioni
-
-**Dove si trova ogni impostazione?**
-Le Impostazioni sono raggruppate per ciò che vuoi fare, e i pulsanti in alto saltano a ogni gruppo; ogni funzione ha un solo posto. Casa e Persone: la casa e gli orari dei pasti, persone, membri, proprietà, veicoli, altre case e condivisione. Aspetto e Avvisi: lingua, tema, dimensione del testo e avvisi. Categorie e Regole: voci, etichette, decima e IRS. Funzioni Intelligenti: IA e scontrini. Sicurezza e Accesso: blocco dell'app, conferma delle azioni da amministratore e chi vede le finanze. Sincronizzazione e Dispositivi: Collegare un Dispositivo (aggiungere un telefono, tablet o computer) e Sincronizzazione (destinazioni, modalità offline e scambio tramite file). Copie e Recupero: se i tuoi dati sono protetti, Esegui Backup Ora, Ripristina una Copia e Ho Perso un Telefono. Aggiornamenti dell’App: versione e aggiornamenti. Avanzate: eliminare dati.
-
-## Spesa
-
-**Come registro una mancia?**
-In una spesa di ristorante, parrucchiere o barbiere, benessere, officina o taxi, tocchi Mancia e inserisca l’importo dato (già incluso nel totale pagato). Quell’importo conta in Generosità e il resto resta nella categoria della spesa.
-
 ## Piani
+
+**I piani di dieta sono consulenza medica o nutrizionale?**
+No. I piani dei pasti e di dieta combinano ricette della libreria dell’app secondo le date, le persone e l’obiettivo che scegli; non conoscono la tua salute e non calcolano calorie o nutrienti per persona. Sono suggerimenti generali e automatici, non consulenza medica, nutrizionale o dietetica. In caso di malattia, allergie o intolleranze, gravidanza, bambini e adolescenti o obiettivi di peso, rivolgiti a un medico o a un nutrizionista prima di seguire un piano.
 
 **A cosa serve l’Agenda?**
 L’Agenda è il calendario dei pasti della casa: mostra, giorno per giorno e pasto per pasto (colazione, pranzo, merenda, cena), cosa è previsto cucinare, da 7 giorni prima a 21 dopo. È alimentata da piani pasto, piani alimentari e ricette programmate a mano nella Dispensa. Quando programmi, gli ingredienti mancanti vanno nella lista della spesa; “Cucinato” scala dalla dispensa.
@@ -377,6 +370,16 @@ Nell’Agenda, in “Esporta e Sincronizza con i Calendari”: scegli i tipi e s
 
 **Un promemoria di famiglia può comparire negli avvisi della Home?**
 Sì. In Piani → Agenda, tocca Promemoria (una visita medica, un giorno di spesa, un'offerta…), scegli la data, facoltativamente l'ora e la ripetizione, e in «Avviso nella Home» con quanti giorni di anticipo deve comparire (il giorno stesso, 1, 2, 3, 7, 14 o 30 giorni). Da quel momento fino al giorno compare negli avvisi della Home, con ✕ per nasconderlo per un po'; ogni persona può disattivare gli avvisi dei Promemoria nelle proprie impostazioni degli avvisi. I promemoria si sincronizzano con la casa come le altre voci e, con le notifiche attive, il telefono ti avvisa nel giorno scelto.
+
+## Impostazioni
+
+**Dove si trova ogni impostazione?**
+Le Impostazioni sono raggruppate per ciò che vuoi fare, e i pulsanti in alto saltano a ogni gruppo; ogni funzione ha un solo posto. Casa e Persone: la casa e gli orari dei pasti, persone, membri, proprietà, veicoli, altre case e condivisione. Aspetto e Avvisi: lingua, tema, dimensione del testo e avvisi. Categorie e Regole: voci, etichette, decima e IRS. Funzioni Intelligenti: IA e scontrini. Sicurezza e Accesso: blocco dell'app, conferma delle azioni da amministratore e chi vede le finanze. Sincronizzazione e Dispositivi: Collegare un Dispositivo (aggiungere un telefono, tablet o computer) e Sincronizzazione (destinazioni, modalità offline e scambio tramite file). Copie e Recupero: se i tuoi dati sono protetti, Esegui Backup Ora, Ripristina una Copia e Ho Perso un Telefono. Aggiornamenti dell’App: versione e aggiornamenti. Avanzate: eliminare dati.
+
+## Spesa
+
+**Come registro una mancia?**
+In una spesa di ristorante, parrucchiere o barbiere, benessere, officina o taxi, tocchi Mancia e inserisca l’importo dato (già incluso nel totale pagato). Quell’importo conta in Generosità e il resto resta nella categoria della spesa.
 
 ## Elimina e Reimposta
 

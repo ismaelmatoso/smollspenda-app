@@ -354,17 +354,10 @@ It is optional and starts off. An administrator enables it in Settings → Artif
 **What data makes the suggestions better?**
 More months of activity (with 12, it compares with the same period last year), supermarket receipts with the items read, liters in fill-ups, subscriptions tracked in Contracts, a goal set and categories well classified. The “For More Complete Suggestions” section says what is missing at any moment.
 
-## Settings
-
-**Where is each setting?**
-Settings are grouped by what you want to do, and the buttons at the top jump to each group; every function has one place. Household and People: the household and meal times, people, members, ownership, vehicles, other households and sharing. Look and Alerts: language, theme, text size and alerts. Categories and Rules: categories, tags, tithe and IRS. Smart Features: AI and receipts. Security and Access: app lock, confirmation of admin actions and who sees the finances. Sync and Devices: Link a Device (add a phone, tablet or computer) and Sync (destinations, offline mode and exchange by file). Copies and Recovery: whether your data is protected, Back Up Now, Restore a Copy and Lost a Phone. App Updates: version and updates. Advanced: deleting data.
-
-## Expense
-
-**How do I record a tip?**
-On a restaurant, hairdresser or barber, wellness, garage or taxi expense, tap Tip and enter the amount you gave (already included in the total paid). That amount counts under Generosity and the rest stays in the expense’s category.
-
 ## Plans
+
+**Are diet plans medical or nutrition advice?**
+No. Meal and diet plans put together recipes from the app’s library for the dates, people and goal you choose; they do not know your health and do not calculate calories or nutrients per person. They are general, automatic suggestions, not medical, nutrition or dietetic advice. With an illness, allergies or intolerances, pregnancy, children and teenagers, or weight goals, talk to a doctor or dietitian before following a plan.
 
 **What is the Agenda for?**
 The Agenda is the household meal calendar: it shows, day by day and meal by meal (breakfast, lunch, snack, dinner), what is planned to cook, from 7 days back to 21 ahead. It is fed by meal plans, diet plans and recipes scheduled by hand in the Pantry. When you schedule, missing ingredients go to the Shopping list; “Cooked” deducts from the pantry.
@@ -377,6 +370,16 @@ In the Agenda, under “Export and Sync With Calendars”: choose the types and 
 
 **Can a family reminder show up in the Home alerts?**
 Yes. In Plans → Agenda, tap Reminder (a doctor's appointment, a shopping day, a sale…), choose the date, optionally the time and the repetition, and in «Alert on Home» how many days before it should appear (on the day, 1, 2, 3, 7, 14 or 30 days). From then until the day it shows in the Home alerts, with ✕ to hide it for a while; each person can turn the Reminders alerts off in their alert settings. Reminders sync with the household like the other entries, and with notifications on the phone warns you on the same day you chose.
+
+## Settings
+
+**Where is each setting?**
+Settings are grouped by what you want to do, and the buttons at the top jump to each group; every function has one place. Household and People: the household and meal times, people, members, ownership, vehicles, other households and sharing. Look and Alerts: language, theme, text size and alerts. Categories and Rules: categories, tags, tithe and IRS. Smart Features: AI and receipts. Security and Access: app lock, confirmation of admin actions and who sees the finances. Sync and Devices: Link a Device (add a phone, tablet or computer) and Sync (destinations, offline mode and exchange by file). Copies and Recovery: whether your data is protected, Back Up Now, Restore a Copy and Lost a Phone. App Updates: version and updates. Advanced: deleting data.
+
+## Expense
+
+**How do I record a tip?**
+On a restaurant, hairdresser or barber, wellness, garage or taxi expense, tap Tip and enter the amount you gave (already included in the total paid). That amount counts under Generosity and the rest stays in the expense’s category.
 
 ## Delete and Reset
 

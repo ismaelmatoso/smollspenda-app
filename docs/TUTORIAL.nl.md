@@ -354,17 +354,10 @@ Het is optioneel en staat standaard uit. Een beheerder zet het aan in Instelling
 **Welke gegevens maken de suggesties beter?**
 Meer maanden activiteit (met 12 wordt vergeleken met dezelfde periode van vorig jaar), supermarktbonnen met gelezen artikelen, liters bij tankbeurten, abonnementen die in Contracten worden gevolgd, een ingesteld doel en goed ingedeelde categorieën. In het onderdeel “Voor Completere Suggesties” staat wat er op elk moment ontbreekt.
 
-## Instellingen
-
-**Waar vind ik welke instelling?**
-De Instellingen zijn gegroepeerd naar wat je wilt doen, en de knoppen bovenaan springen naar elke groep; elke functie heeft één plek. Huishouden en Personen: het huishouden en de etenstijden, mensen, leden, eigendom, voertuigen, andere huishoudens en delen. Uiterlijk en Meldingen: taal, thema, tekstgrootte en meldingen. Categorieën en Regels: rubrieken, labels, tiende en IRS. Slimme Functies: AI en bonnen. Beveiliging en Toegang: app-vergrendeling, bevestiging van beheerdersacties en wie de financiën ziet. Synchronisatie en Apparaten: Apparaat Koppelen (een telefoon, tablet of computer toevoegen) en Synchronisatie (bestemmingen, offlinemodus en uitwisseling per bestand). Kopieën en Herstel: of je gegevens beschermd zijn, Nu Back-up Maken, Een Kopie Terugzetten en Ik Ben Een Telefoon Kwijt. App-updates: versie en updates. Geavanceerd: gegevens verwijderen.
-
-## Uitgave
-
-**Hoe leg ik een fooi vast?**
-Tik bij een uitgave voor restaurant, kapper of barbier, wellness, garage of taxi op Fooi en voer het gegeven bedrag in (al inbegrepen in het totaal betaalde). Dat bedrag telt mee onder Vrijgevigheid en de rest blijft in de categorie van de uitgave.
-
 ## Plannen
+
+**Zijn dieetplannen medisch of voedingsadvies?**
+Nee. Maaltijd- en dieetplannen stellen recepten uit de bibliotheek van de app samen voor de data, personen en het doel die je kiest; ze kennen je gezondheid niet en rekenen geen calorieën of voedingsstoffen per persoon uit. Het zijn algemene, automatische suggesties, geen medisch, voedings- of dieetadvies. Bij ziekte, allergieën of intoleranties, zwangerschap, kinderen en tieners of gewichtsdoelen: praat met een arts of diëtist voordat je een plan volgt.
 
 **Waar dient de Agenda voor?**
 De Agenda is de maaltijdkalender van het huishouden: ze toont, dag voor dag en maaltijd voor maaltijd (ontbijt, lunch, tussendoortje, diner), wat er gekookt gaat worden, van 7 dagen terug tot 21 vooruit. Ze wordt gevoed door maaltijdplannen, dieetplannen en recepten die je handmatig in de Voorraadkast plant. Wanneer je plant, komen ontbrekende ingrediënten op de boodschappenlijst; “Gekookt” boekt af van de voorraad.
@@ -377,6 +370,16 @@ In de Agenda, onder “Exporteren en Synchroniseren met Agenda’s”: kies de t
 
 **Kan een gezinsherinnering bij de meldingen op Start verschijnen?**
 Ja. Tik in Plannen → Agenda op Herinnering (een doktersafspraak, een boodschappendag, een aanbieding…), kies de datum, eventueel tijd en herhaling, en bij «Melding op Start» hoeveel dagen vooraf die moet verschijnen (op de dag zelf, 1, 2, 3, 7, 14 of 30 dagen). Vanaf dan tot de dag zelf staat ze bij de meldingen op Start, met ✕ om ze even te verbergen; iedereen kan de meldingen van Herinneringen uitzetten in de eigen meldingsinstellingen. Herinneringen synchroniseren met het huishouden zoals andere invoer, en met meldingen aan waarschuwt de telefoon je op de gekozen dag.
+
+## Instellingen
+
+**Waar vind ik welke instelling?**
+De Instellingen zijn gegroepeerd naar wat je wilt doen, en de knoppen bovenaan springen naar elke groep; elke functie heeft één plek. Huishouden en Personen: het huishouden en de etenstijden, mensen, leden, eigendom, voertuigen, andere huishoudens en delen. Uiterlijk en Meldingen: taal, thema, tekstgrootte en meldingen. Categorieën en Regels: rubrieken, labels, tiende en IRS. Slimme Functies: AI en bonnen. Beveiliging en Toegang: app-vergrendeling, bevestiging van beheerdersacties en wie de financiën ziet. Synchronisatie en Apparaten: Apparaat Koppelen (een telefoon, tablet of computer toevoegen) en Synchronisatie (bestemmingen, offlinemodus en uitwisseling per bestand). Kopieën en Herstel: of je gegevens beschermd zijn, Nu Back-up Maken, Een Kopie Terugzetten en Ik Ben Een Telefoon Kwijt. App-updates: versie en updates. Geavanceerd: gegevens verwijderen.
+
+## Uitgave
+
+**Hoe leg ik een fooi vast?**
+Tik bij een uitgave voor restaurant, kapper of barbier, wellness, garage of taxi op Fooi en voer het gegeven bedrag in (al inbegrepen in het totaal betaalde). Dat bedrag telt mee onder Vrijgevigheid en de rest blijft in de categorie van de uitgave.
 
 ## Verwijderen en Resetten
 

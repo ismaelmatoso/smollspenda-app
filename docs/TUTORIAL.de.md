@@ -354,17 +354,10 @@ Sie ist optional und startet ausgeschaltet. Ein Administrator aktiviert sie unte
 **Welche Daten verbessern die Vorschläge?**
 Mehr Monate an Umsätzen (mit 12 vergleicht sie mit demselben Zeitraum im Vorjahr), Supermarkt-Kassenbons mit gelesenen Artikeln, Liter bei den Tankungen, in Verträgen verfolgte Abos, ein festgelegtes Ziel und gut eingestufte Kategorien. Der Abschnitt „Für Vollständigere Vorschläge“ sagt, was jeweils fehlt.
 
-## Einstellungen
-
-**Wo finde ich welche Einstellung?**
-Die Einstellungen sind danach gruppiert, was du tun willst, und die Buttons oben springen zu jeder Gruppe; jede Funktion hat genau einen Ort. Haushalt und Personen: der Haushalt und die Essenszeiten, Personen, Mitglieder, Eigentum, Fahrzeuge, andere Haushalte und Teilen. Darstellung und Hinweise: Sprache, Design, Textgröße und Hinweise. Kategorien und Regeln: Kategorien, Etiketten, Zehnter und IRS. Intelligente Funktionen: KI und Belege. Sicherheit und Zugriff: App-Sperre, Bestätigung von Admin-Aktionen und wer die Finanzen sieht. Synchronisierung und Geräte: Gerät Verbinden (ein Handy, Tablet oder einen Computer hinzufügen) und Synchronisierung (Ziele, Offline-Modus und Austausch per Datei). Kopien und Wiederherstellung: ob deine Daten geschützt sind, Jetzt Sichern, Eine Kopie Wiederherstellen und Handy Verloren. App-Updates: Version und Updates. Erweitert: Daten löschen.
-
-## Ausgabe
-
-**Wie erfasse ich ein Trinkgeld?**
-Tippen Sie bei einer Ausgabe für Restaurant, Friseur oder Barbier, Wellness, Werkstatt oder Taxi auf Trinkgeld und geben Sie den gegebenen Betrag ein (bereits im gezahlten Gesamtbetrag enthalten). Dieser Betrag zählt zu Großzügigkeit, der Rest bleibt in der Kategorie der Ausgabe.
-
 ## Pläne
+
+**Sind Diätpläne ärztliche oder Ernährungsberatung?**
+Nein. Essens- und Diätpläne stellen Rezepte aus der App-Bibliothek nach den gewählten Tagen, Personen und Zielen zusammen; sie kennen deine Gesundheit nicht und berechnen keine Kalorien oder Nährstoffe pro Person. Es sind allgemeine, automatische Vorschläge, keine ärztliche, Ernährungs- oder Diätberatung. Bei Krankheit, Allergien oder Unverträglichkeiten, Schwangerschaft, Kindern und Jugendlichen oder Gewichtszielen sprich vor einem Plan mit einer Ärztin, einem Arzt oder einer Ernährungsfachkraft.
 
 **Wofür ist die Agenda da?**
 Die Agenda ist der Mahlzeitenkalender des Haushalts: Sie zeigt Tag für Tag und Mahlzeit für Mahlzeit (Frühstück, Mittagessen, Snack, Abendessen), was zum Kochen geplant ist, von 7 Tagen zurück bis 21 voraus. Sie speist sich aus Essensplänen, Diätplänen und von Hand im Vorrat eingeplanten Rezepten. Beim Einplanen landen fehlende Zutaten auf der Einkaufsliste; „Gekocht“ bucht vom Vorrat ab.
@@ -377,6 +370,16 @@ Im Kalender unter „Exportieren und mit Kalendern Synchronisieren“: Wähle di
 
 **Kann eine Familienerinnerung bei den Hinweisen auf der Startseite erscheinen?**
 Ja. Tippe unter Planungen → Agenda auf Erinnerung (ein Arzttermin, ein Einkaufstag, ein Angebot…), wähle das Datum, optional Uhrzeit und Wiederholung, und unter «Hinweis auf der Startseite», wie viele Tage vorher er erscheinen soll (am Tag selbst, 1, 2, 3, 7, 14 oder 30 Tage). Ab dann bis zum Tag erscheint er bei den Hinweisen auf der Startseite, mit ✕ zum zeitweisen Ausblenden; jede Person kann die Erinnerungshinweise in ihren Hinweis-Einstellungen ausschalten. Erinnerungen werden wie andere Einträge mit dem Haushalt synchronisiert, und mit eingeschalteten Benachrichtigungen warnt dich das Handy am gewählten Tag.
+
+## Einstellungen
+
+**Wo finde ich welche Einstellung?**
+Die Einstellungen sind danach gruppiert, was du tun willst, und die Buttons oben springen zu jeder Gruppe; jede Funktion hat genau einen Ort. Haushalt und Personen: der Haushalt und die Essenszeiten, Personen, Mitglieder, Eigentum, Fahrzeuge, andere Haushalte und Teilen. Darstellung und Hinweise: Sprache, Design, Textgröße und Hinweise. Kategorien und Regeln: Kategorien, Etiketten, Zehnter und IRS. Intelligente Funktionen: KI und Belege. Sicherheit und Zugriff: App-Sperre, Bestätigung von Admin-Aktionen und wer die Finanzen sieht. Synchronisierung und Geräte: Gerät Verbinden (ein Handy, Tablet oder einen Computer hinzufügen) und Synchronisierung (Ziele, Offline-Modus und Austausch per Datei). Kopien und Wiederherstellung: ob deine Daten geschützt sind, Jetzt Sichern, Eine Kopie Wiederherstellen und Handy Verloren. App-Updates: Version und Updates. Erweitert: Daten löschen.
+
+## Ausgabe
+
+**Wie erfasse ich ein Trinkgeld?**
+Tippen Sie bei einer Ausgabe für Restaurant, Friseur oder Barbier, Wellness, Werkstatt oder Taxi auf Trinkgeld und geben Sie den gegebenen Betrag ein (bereits im gezahlten Gesamtbetrag enthalten). Dieser Betrag zählt zu Großzügigkeit, der Rest bleibt in der Kategorie der Ausgabe.
 
 ## Löschen und Zurücksetzen
 

@@ -354,17 +354,10 @@ Es opcional y empieza desactivada. Un administrador la activa en Ajustes → Int
 **¿Qué datos mejoran las sugerencias?**
 Más meses de movimientos (con 12, compara con el mismo período del año pasado), tickets del supermercado con los artículos leídos, litros en los repostajes, suscripciones seguidas en Contratos, un objetivo definido y las categorías bien clasificadas. La sección «Para Sugerencias Más Completas» dice qué falta en cada momento.
 
-## Ajustes
-
-**¿Dónde está cada ajuste?**
-Los Ajustes están agrupados por lo que quieres hacer, y los botones de arriba saltan a cada grupo; cada función tiene un solo sitio. Casa y Personas: la casa y el horario de comidas, personas, miembros, propiedad, vehículos, otras casas y compartir. Aspecto y Avisos: idioma, tema, tamaño del texto y avisos. Categorías y Reglas: rúbricas, etiquetas, diezmo e IRS. Funciones Inteligentes: IA y tickets. Seguridad y Acceso: bloqueo de la app, confirmación de acciones de administrador y quién ve las finanzas. Sincronización y Dispositivos: Conectar un Aparato (añadir un teléfono, tableta u ordenador) y Sincronización (destinos, modo sin conexión e intercambio por archivo). Copias y Recuperación: si tus datos están protegidos, Hacer Copia Ahora, Restaurar una Copia y Perdí un Móvil. Actualizaciones de la App: versión y actualizaciones. Avanzado: borrar datos.
-
-## Gasto
-
-**¿Cómo registro una propina?**
-En un gasto de restaurante, peluquería o barbería, bienestar, taller o taxi, toque Propina e introduzca el valor que dio (ya incluido en el total pagado). Ese valor cuenta en Generosidad y el resto queda en la categoría del gasto.
-
 ## Planes
+
+**¿Los planes de dieta son asesoramiento médico o nutricional?**
+No. Los planes de comidas y de dieta combinan recetas de la biblioteca de la app según las fechas, las personas y el objetivo que eliges; no conocen tu salud ni calculan calorías o nutrientes por persona. Son sugerencias generales y automáticas, no asesoramiento médico, nutricional ni dietético. Con enfermedad, alergias o intolerancias, embarazo, niños y adolescentes u objetivos de peso, consulta a un médico o nutricionista antes de seguir un plan.
 
 **¿Para qué sirve la Agenda?**
 La Agenda es el calendario de comidas de la casa: muestra, día a día y por comida (desayuno, almuerzo, merienda, cena), lo que está planeado cocinar, de 7 días atrás a 21 por delante. Se alimenta de planes de comidas, planes de dieta y recetas agendadas a mano en la Despensa. Al agendar, los ingredientes que faltan van a la lista de la Compra; “Cociné” da de baja en la despensa.
@@ -377,6 +370,16 @@ En la Agenda, en «Exportar y Sincronizar con Calendarios»: elige los tipos y d
 
 **¿Puede un recordatorio familiar aparecer en los avisos de Inicio?**
 Sí. En Planes → Agenda, toca Recordatorio (una cita médica, un día de compras, una oferta…), elige la fecha, opcionalmente la hora y la repetición, y en «Aviso en Inicio» con cuántos días de antelación debe aparecer (el mismo día, 1, 2, 3, 7, 14 o 30 días). Desde entonces y hasta el día aparece en los avisos de Inicio, con ✕ para ocultarlo un tiempo; cada persona puede desactivar los avisos de Recordatorios en sus ajustes de avisos. Los recordatorios se sincronizan con la casa como los demás registros y, con las notificaciones activadas, el teléfono te avisa el mismo día que elegiste.
+
+## Ajustes
+
+**¿Dónde está cada ajuste?**
+Los Ajustes están agrupados por lo que quieres hacer, y los botones de arriba saltan a cada grupo; cada función tiene un solo sitio. Casa y Personas: la casa y el horario de comidas, personas, miembros, propiedad, vehículos, otras casas y compartir. Aspecto y Avisos: idioma, tema, tamaño del texto y avisos. Categorías y Reglas: rúbricas, etiquetas, diezmo e IRS. Funciones Inteligentes: IA y tickets. Seguridad y Acceso: bloqueo de la app, confirmación de acciones de administrador y quién ve las finanzas. Sincronización y Dispositivos: Conectar un Aparato (añadir un teléfono, tableta u ordenador) y Sincronización (destinos, modo sin conexión e intercambio por archivo). Copias y Recuperación: si tus datos están protegidos, Hacer Copia Ahora, Restaurar una Copia y Perdí un Móvil. Actualizaciones de la App: versión y actualizaciones. Avanzado: borrar datos.
+
+## Gasto
+
+**¿Cómo registro una propina?**
+En un gasto de restaurante, peluquería o barbería, bienestar, taller o taxi, toque Propina e introduzca el valor que dio (ya incluido en el total pagado). Ese valor cuenta en Generosidad y el resto queda en la categoría del gasto.
 
 ## Borrar y Restablecer
 

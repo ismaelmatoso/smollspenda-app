@@ -276,3 +276,4 @@ The Movements list sorted by day only, so entries of the same day kept their ent
 - **Alerts with the app closed** (`ntEvX`): the day's planned meals (on by default when alerts are on, `nm` turns them off) and a Shopping Day per phone (`sd`, weekday) with what is on the shopping lists and below the minimum. One-tap entry points: 🔔 on a meal plan (`ntAskB`) and the shopping list's ⋯ sheet (`ntSdSel`); Android only.
 - `tests/t_restyle_086.cjs`.
 - **v0.86.1**: the same reminder twice on one day shows once with ×2 (`ntPlan`); `tests/t_qr_ui.cjs` waits for the ledger to settle after the sync that approval now starts.
+- **v0.86.2**: meal and diet plans carry a not-medical-or-nutrition-advice note (`faDiet`), FAQ and Terms (9 languages); pantry quantities can be typed in kg, cl and L (`UX`, `uxM`, `uOpts`): stock stays in un/g/ml, so there is no migration. "g" stays the symbol (SI and EU labelling; "gr" is the grain, about 0.065 g).

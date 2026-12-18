@@ -354,17 +354,10 @@ Em Poupança → Objetivos defines quanto queres poupar por mês e/ou o orçamen
 **Que dados tornam as sugestões melhores?**
 Mais meses de movimentos (com 12, compara com o mesmo período do ano passado), talões do supermercado com os artigos lidos, litros nos abastecimentos, assinaturas acompanhadas em Contratos, um objetivo definido e as rubricas bem classificadas. A secção “Para Sugestões Mais Completas” diz o que falta em cada momento.
 
-## Configurações
-
-**Onde está cada definição?**
-As Configurações estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo; cada função tem um só sítio. Casa e Pessoas: a casa e o horário de refeições, pessoas, membros, propriedade, veículos, outras casas e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos. Categorias e Regras: rubricas, etiquetas, dízimo e IRS. Funções Inteligentes: IA e talões. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: Ligar um Aparelho (juntar um telemóvel, tablet ou computador) e Sincronização (destinos, modo offline e troca por ficheiro). Cópias e Recuperação: se os dados estão protegidos, Fazer Cópia Agora, Restaurar uma Cópia e Perdi um Telemóvel. Atualizações da App: versão e atualizações. Avançado: apagar dados.
-
-## Gasto
-
-**Como registo uma gorjeta?**
-Numa despesa de restaurante, cabeleireiro ou barbeiro, bem-estar, oficina ou táxi, toca em Gorjeta e escreve o valor que deste (já incluído no total pago). Esse valor conta em Generosidade e o resto fica na rubrica da despesa.
-
 ## Planos
+
+**Os planos de dieta são aconselhamento médico ou de nutrição?**
+Não. Os planos de refeições e de dieta juntam receitas da biblioteca da app conforme as datas, as pessoas e o objetivo que escolhes; não conhecem a tua saúde nem fazem contas de calorias ou nutrientes por pessoa. São sugestões gerais e automáticas, não aconselhamento médico, de nutrição ou dietético. Com doença, alergias ou intolerâncias, gravidez, crianças e adolescentes, ou objetivos de peso, fala com um médico ou nutricionista antes de seguir um plano.
 
 **Para que serve a Agenda?**
 A Agenda é o calendário de refeições da casa: mostra, dia a dia e por refeição (pequeno-almoço, almoço, lanche, jantar), o que está planeado cozinhar, de 7 dias atrás a 21 à frente. Alimenta-se de planos de refeições, de planos de dieta e de receitas agendadas à mão na Dispensa. Ao agendar, os ingredientes em falta vão para a lista Compras; “Cozinhei” dá baixa na dispensa.
@@ -377,6 +370,16 @@ Na Agenda, em “Exportar e Sincronizar com Calendários”: escolhe os tipos e 
 
 **Um lembrete da família pode aparecer nos alertas do Início?**
 Sim. Em Planeamentos → Agenda, toca em Lembrete (uma consulta médica, um dia de compras, uma promoção…), escolhe a data, opcionalmente a hora e a repetição, e em «Alerta no Início» com quantos dias de antecedência deve aparecer (no próprio dia, 1, 2, 3, 7, 14 ou 30 dias). A partir daí e até ao dia aparece nos alertas do Início, com ✕ para o ocultar durante algum tempo; cada pessoa pode desligar os alertas de Lembretes nas suas definições de alertas. Os lembretes sincronizam com a casa como os outros registos e, com as notificações ligadas, o telemóvel avisa-te no mesmo dia que escolheste.
+
+## Configurações
+
+**Onde está cada definição?**
+As Configurações estão agrupadas pelo que quer fazer, e os botões no topo saltam para cada grupo; cada função tem um só sítio. Casa e Pessoas: a casa e o horário de refeições, pessoas, membros, propriedade, veículos, outras casas e partilhas. Aspeto e Avisos: idioma, tema, tamanho do texto e avisos. Categorias e Regras: rubricas, etiquetas, dízimo e IRS. Funções Inteligentes: IA e talões. Segurança e Acesso: bloqueio da app, confirmação de ações de administrador e quem vê as finanças. Sincronização e Aparelhos: Ligar um Aparelho (juntar um telemóvel, tablet ou computador) e Sincronização (destinos, modo offline e troca por ficheiro). Cópias e Recuperação: se os dados estão protegidos, Fazer Cópia Agora, Restaurar uma Cópia e Perdi um Telemóvel. Atualizações da App: versão e atualizações. Avançado: apagar dados.
+
+## Gasto
+
+**Como registo uma gorjeta?**
+Numa despesa de restaurante, cabeleireiro ou barbeiro, bem-estar, oficina ou táxi, toca em Gorjeta e escreve o valor que deste (já incluído no total pago). Esse valor conta em Generosidade e o resto fica na rubrica da despesa.
 
 ## Apagar e Repor
 

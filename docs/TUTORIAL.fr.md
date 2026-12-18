@@ -354,17 +354,10 @@ Elle est facultative et démarre désactivée. Un administrateur l’active dans
 **Quelles données améliorent les suggestions ?**
 Plus de mois de mouvements (avec 12, elle compare avec la même période de l’an dernier), tickets de supermarché avec les articles lus, litres aux pleins, abonnements suivis dans Contrats, un objectif défini et des rubriques bien classées. La section « Pour des Suggestions Plus Complètes » indique ce qui manque à chaque moment.
 
-## Réglages
-
-**Où se trouve chaque réglage ?**
-Les Réglages sont groupés selon ce que tu veux faire, et les boutons en haut sautent à chaque groupe ; chaque fonction a un seul endroit. Foyer et Personnes : le foyer et les horaires des repas, personnes, membres, propriété, véhicules, autres foyers et partage. Apparence et Alertes : langue, thème, taille du texte et alertes. Catégories et Règles : rubriques, étiquettes, dîme et IRS. Fonctions Intelligentes : IA et tickets. Sécurité et Accès : verrouillage de l'app, confirmation des actions d'administrateur et qui voit les finances. Synchronisation et Appareils : Relier un Appareil (ajouter un téléphone, une tablette ou un ordinateur) et Synchronisation (destinations, mode hors ligne et échange par fichier). Copies et Récupération : si tes données sont protégées, Sauvegarder Maintenant, Restaurer une Copie et J'ai Perdu un Téléphone. Mises à Jour de l’App : version et mises à jour. Avancé : supprimer des données.
-
-## Dépense
-
-**Comment enregistrer un pourboire ?**
-Sur une dépense de restaurant, coiffeur ou barbier, bien-être, garage ou taxi, touchez Pourboire et saisissez le montant donné (déjà inclus dans le total payé). Ce montant compte dans Générosité et le reste reste dans la catégorie de la dépense.
-
 ## Plans
+
+**Les plans de régime sont-ils un avis médical ou nutritionnel ?**
+Non. Les plans de repas et de régime assemblent des recettes de la bibliothèque de l’app selon les dates, les personnes et l’objectif que tu choisis ; ils ne connaissent pas ta santé et ne calculent ni calories ni nutriments par personne. Ce sont des suggestions générales et automatiques, pas un avis médical, nutritionnel ou diététique. En cas de maladie, d’allergies ou d’intolérances, de grossesse, pour les enfants et adolescents ou des objectifs de poids, parle à un médecin ou à un diététicien avant de suivre un plan.
 
 **À quoi sert l'Agenda ?**
 L'Agenda est le calendrier des repas du foyer : il montre, jour par jour et repas par repas (petit-déjeuner, déjeuner, goûter, dîner), ce qui est prévu de cuisiner, de 7 jours en arrière à 21 jours devant. Il est alimenté par les plans de repas, les plans de régime et les recettes programmées à la main dans le Garde-manger. En programmant, les ingrédients manquants vont dans la liste Courses ; « J'ai cuisiné » déduit du garde-manger.
@@ -377,6 +370,16 @@ Dans l’Agenda, sous « Exporter et Synchroniser avec les Calendriers » : choi
 
 **Un rappel familial peut-il apparaître dans les alertes de l'Accueil ?**
 Oui. Dans Plans → Agenda, touche Rappel (un rendez-vous médical, un jour de courses, une promotion…), choisis la date, éventuellement l'heure et la répétition, et dans « Alerte sur l'Accueil » combien de jours avant elle doit apparaître (le jour même, 1, 2, 3, 7, 14 ou 30 jours). Dès lors et jusqu'au jour, elle s'affiche dans les alertes de l'Accueil, avec ✕ pour la masquer un moment ; chaque personne peut désactiver les alertes Rappels dans ses réglages d'alertes. Les rappels se synchronisent avec le foyer comme les autres saisies et, avec les notifications activées, le téléphone te prévient le jour choisi.
+
+## Réglages
+
+**Où se trouve chaque réglage ?**
+Les Réglages sont groupés selon ce que tu veux faire, et les boutons en haut sautent à chaque groupe ; chaque fonction a un seul endroit. Foyer et Personnes : le foyer et les horaires des repas, personnes, membres, propriété, véhicules, autres foyers et partage. Apparence et Alertes : langue, thème, taille du texte et alertes. Catégories et Règles : rubriques, étiquettes, dîme et IRS. Fonctions Intelligentes : IA et tickets. Sécurité et Accès : verrouillage de l'app, confirmation des actions d'administrateur et qui voit les finances. Synchronisation et Appareils : Relier un Appareil (ajouter un téléphone, une tablette ou un ordinateur) et Synchronisation (destinations, mode hors ligne et échange par fichier). Copies et Récupération : si tes données sont protégées, Sauvegarder Maintenant, Restaurer une Copie et J'ai Perdu un Téléphone. Mises à Jour de l’App : version et mises à jour. Avancé : supprimer des données.
+
+## Dépense
+
+**Comment enregistrer un pourboire ?**
+Sur une dépense de restaurant, coiffeur ou barbier, bien-être, garage ou taxi, touchez Pourboire et saisissez le montant donné (déjà inclus dans le total payé). Ce montant compte dans Générosité et le reste reste dans la catégorie de la dépense.
 
 ## Supprimer et Réinitialiser
 
