@@ -284,3 +284,5 @@ A lista de Movimentos ordenava só por dia, por isso os movimentos do mesmo dia 
 - Os gramas escrevem-se «gr» (`u.g`), exceto em inglês, onde «gr» é o grão.
 - Um produto contado à unidade pode dizer quanto pesa ou leva cada uma (`p.w`, só guardado se preenchido); as receitas em g ou ml usam-no em vez da estimativa de 100 g.
 - `tests/t_units.cjs`.
+- **v0.87.1**: os gestores abrem as Configurações (`PRESET.manager` ganha `cfg`; um padrão antigo nunca alterado é atualizado em `nv2Bind`), limitadas às suas preferências e à sua sincronização (`SETM`, `syMine`); os painéis da casa toda e destrutivos (pessoas, rubricas, repor, restaurar cópias, cópias automáticas) ficam com os administradores. Quem não abre as Configurações tem `syMine` no topo da Ajuda, por isso Sincronizar Agora, Tentar de Novo e Voltar a Juntar estão sempre ao alcance. `tests/t_manager_cfg.cjs`.
+- **v0.87.2**: `syUpd` (versão, Procurar Atualização, Atualizar Agora, Novidades) junta-se a `syMine`, por isso qualquer pessoa pode atualizar a app.

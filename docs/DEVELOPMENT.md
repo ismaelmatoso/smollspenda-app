@@ -285,3 +285,5 @@ The Movements list sorted by day only, so entries of the same day kept their ent
 - Grams are written "gr" (`u.g`), except in English, where "gr" is the grain.
 - A product counted by the unit can say what one weighs or holds (`p.w`, only stored when set); recipes in g or ml use it instead of the 100 g guess.
 - `tests/t_units.cjs`.
+- **v0.87.1**: managers open Settings (`PRESET.manager` gains `cfg`; an untouched old default is upgraded in `nv2Bind`), limited to their own preferences and sync (`SETM`, `syMine`); household-wide and destructive panels (people, rubrics, reset, restoring copies, automatic copies) stay with administrators. Anyone without Settings gets `syMine` at the top of Help, so Sync Now, Try Again and Rejoin are always reachable. `tests/t_manager_cfg.cjs`.
+- **v0.87.2**: `syUpd` (version, Check for Update, Update Now, What's New) joins `syMine`, so every person can update the app.
