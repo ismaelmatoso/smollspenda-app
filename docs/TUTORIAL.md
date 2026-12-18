@@ -237,6 +237,9 @@ It adds a tablet, a second phone or the online version as you: what it records c
 **The phone says it cannot read the household keys. What do I do?**
 It happens when Android invalidates the phone’s key store (for example after changing the screen lock or restoring the phone). In Settings › Sync, first tap “Try Again”. If it stays, “Rejoin This Phone” deletes only the unreadable keys; then an administrator shows the QR code in “Link a Device” and the phone joins again. The data on the phone and in the cloud is not lost.
 
+**I added a household member and they don’t see the movements. Why?**
+For two possible reasons. Right after joining, their phone only gets the household keys once an adult’s phone syncs (their Home says “Waiting for the household keys” and retries by itself). After that, what they see depends on the role: only an Administrator sees everything, like you. To change it, in Settings › Sync, in the list of people, pick Administrator next to their name; or in “Who Sees the Finances” choose “Shared”, and members and managers then see all the finances, past ones too.
+
 **Can I save or restore only part of my data?**
 Yes. In Settings › Copies and Recovery, “Backup by Section” exports the sections you choose (lists, pantry, expenses, accounts, plans, meals, agenda, vehicles, people…) into one file, or one file per section. To restore, pick any backup or section file: administrators can restore Everything or tick only the sections they need; managers restore household sections; members with the Lists role cannot restore. If the file has several members you can bring back only the entries of the ones you tick (nothing is deleted). Roles, permissions, share links and approvals are never restored from a file. A file from another household, or a restore into a synced household, needs your confirmation, and you can open it as a separate household instead. A safety copy is kept before every restore.
 
