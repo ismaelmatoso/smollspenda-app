@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <b>Español</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.85.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.86.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -32,7 +32,7 @@ Cada familia es dueña de sus datos: se quedan en el móvil, cifrados, y solo va
 <table>
 <tr>
 <td align="center"><img src="docs/screens/es/02-inicio.png" width="230"><br><sub><b>Inicio</b><br>alertas y ahorro posible</sub></td>
-<td align="center"><img src="docs/screens/es/04-poupanca.png" width="230"><br><sub><b>Asesor de ahorro</b><br>sin IA; con IA, si quieres</sub></td>
+<td align="center"><img src="docs/screens/es/04-poupanca.png" width="230"><br><sub><b>Ahorro y Salud Presupuestaria</b><br>nota de 0 a 100; sin IA</sub></td>
 <td align="center"><img src="docs/screens/es/05-medias-12-meses.png" width="230"><br><sub><b>Medias de 12 meses</b><br>y comparación con el año pasado</sub></td>
 </tr>
 <tr>
@@ -174,6 +174,8 @@ docs/          tutorial, actualizaciones, idiomas, nombres, marca e imágenes
 <p align="center"><sub>Hecha para familias que quieren saber adónde va el dinero, sin entregar sus datos a nadie.</sub></p>
 
 <p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license. Home card pictures: <a href="docs/THIRD_PARTY.md">Phosphor Icons (MIT)</a>.</sub></p>
+
+<p align="center"><sub>No es asesoramiento financiero: SmollSpenda te ayuda a organizar el dinero, pero no es asesor financiero, fiscal ni jurídico; sus notas, estimaciones y sugerencias son solo informativas. Consulta los <a href="https://ismaelmatoso.github.io/smollspenda-app/terms.html#es">Términos de Uso</a>.</sub></p>
 
 ## Apoya el Proyecto
 

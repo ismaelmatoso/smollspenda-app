@@ -320,6 +320,40 @@ Nein. Die App-Sperre (Biometrie oder PIN) und der Code für Admin-Aktionen sind 
 **Ist die Verbindung zwischen Computer und Handy sicher?**
 Es ist eine direkte, Ende-zu-Ende verschlüsselte Verbindung (WebRTC mit DTLS); jede Seite akzeptiert nur das Zertifikat, dessen Fingerabdruck in den Codes kam, und beide Bildschirme zeigen denselben Prüfcode. Nichts läuft über einen Server, und auf dem Computer wird nichts gespeichert. Der Computer erhält nie den Haushaltsschlüssel, die Cloud-Passwörter oder die Identität, kann also keine Mitglieder genehmigen und die Synchronisierung nicht ändern. Grenzen: Wer während der Sitzung am Computer sitzt, sieht, was deine Rolle sieht, also beende die Sitzung, wenn du gehst; und die Seite kommt von der Adresse der Online-Version, nutze die offizielle. Während der Verbindung pausiert die App-Sperre auf dem Handy (das Handy zeigt nur den Verbindungsbildschirm mit “Sitzung Beenden”), und die App sperrt sich, sobald die Sitzung endet, auf welcher Seite und aus welchem Grund auch immer.
 
+## Benachrichtigungen
+
+**Welche Hinweise gibt die App, wenn sie geschlossen ist?**
+Fristen von Verträgen, Garantien und Fahrzeugen sowie Ablaufdaten im Vorrat; die geplanten Mahlzeiten des Tages; und, wenn du einen Einkaufstag wählst, eine Erinnerung an die Listen und an das, was nachzukaufen ist. Einschalten unter Einstellungen › Hinweise bei Geschlossener App, mit der 🔔-Taste eines Essensplans oder im ⋯ einer Einkaufsliste. Jedes Handy wählt selbst, und der Sperrbildschirm zeigt standardmäßig keine Details. Nur auf dem Handy (Android), nicht in der Online-Version.
+
+## Sparen
+
+**Gibt SmollSpenda Finanzberatung?**
+Nein. SmollSpenda ist weder Finanz-, Anlage- oder Steuerberatung noch Buchhaltung oder Anwalt. Die Budget-Gesundheit, die Möglichen Einsparungen, die Vorschläge und die KI-Tipps sind automatische, informative Berechnungen nur aus deinen Eingaben: Sie können falsch oder unvollständig sein und kennen nicht deine ganze Lage. Du entscheidest; bei wichtigen Entscheidungen (Kredite, Anlagen, Steuern, Verträge) frag eine qualifizierte Fachperson. Die Nutzungsbedingungen erklären das im Detail.
+
+**Ich habe schon Erspartes. Wie verknüpfe ich es mit einem Plan mit Ziel?**
+Tippe unter Konten & Karten bei der Spardose auf „Plan Erstellen“. Der Plan öffnet sich bereits mit diesem Konto verknüpft: Du gibst Ziel und Frist an (der Monatsbetrag ist optional). Was schon dort liegt, zählt sofort für das Ziel.
+
+**Kann ich einen Plan anhalten, ohne das Gesparte zu verlieren?**
+Ja: „Anhalten“ stoppt die monatliche Überweisung, aber Konto und Betrag bleiben, wie sie sind. „Fortsetzen“ macht ab dem aktuellen Betrag weiter, ohne die angehaltenen Monate als Rückstand zu zählen. „Plan Abbrechen“ schließt den Plan und fragt, wohin das Geld geht.
+
+**Wie schlägt die App ohne KI vor, wo gespart werden kann?**
+Unter Einsparungen (Startbildschirm → 💡-Karte) nutzt die App nur Berechnungen auf deinem Handy, über die letzten 12 vollständigen Monate: gestiegene Kategorien (verglichen mit demselben Zeitraum im Vorjahr oder dem früheren Durchschnitt), Obergrenzen für die größten flexiblen Ausgaben, Verträge, die sich zu vergleichen lohnen (Energie, Telekommunikation, Versicherungen, Bank), Abos und Doppelungen, günstigste Tankstelle, Verschwendung im Vorrat, Ernährungsziel und Protein-Tausch. Jede Maßnahme zeigt die geschätzte Einsparung pro Monat und pro Jahr.
+
+**Was sind notwendige, flexible und geschützte Kategorien?**
+Die App stuft jede Kategorie nach Stichwörtern ein, und du kannst das unter Einsparungen → Notwendig, Flexibel oder Geschützt korrigieren. Nur flexible erhalten Kürzungsvorschläge; notwendige (Miete, Wasser, Strom, Gesundheit, Supermarkt…) erhalten nur Vorschläge zum Preis- oder Anbietervergleich; geschützte (Zehnten, Opfergaben, Missionen) werden nie angetastet. Wir speichern nur deine Korrekturen.
+
+**Wie funktioniert der Protein-Tausch?**
+Anhand der Artikel von Kassenbons (die App liest sie oder du fügst den Text ein) berechnet sie, wie viel du pro Monat für rotes Fleisch, Schwein, Geflügel, Wurst, Fisch, Fischkonserven, Eier und Hülsenfrüchte ausgibst und was 100 g Protein jeweils kosten. Sie schlägt vor, einen Teil (25 %, oder 35 %, wenn du „Mehr Sparen“ wählst) durch eine günstigere Quelle mit demselben Protein zu ersetzen, und zeigt Kilo und Euro. Sie kann die Artikel auf die Einkaufsliste setzen. Sie berücksichtigt deine Ernährungspriorität und aktive Diäten. Ohne gelesene Kassenbons nutzt sie ungefähre Referenzpreise, gekennzeichnet als „Ref.“.
+
+**Wie lege ich Ziele fest und sehe das Ergebnis der Maßnahmen?**
+Unter Einsparungen → Ziele legst du fest, wie viel du pro Monat sparen willst und/oder das Lebensmittelbudget sowie die Ernährungspriorität (ausgleichen, mehr sparen oder gesünder essen). Wenn du auf „Ich Setze Es Um“ (oder „Obergrenze Festlegen“) tippst, speichert die App den Durchschnitt dieses Monats und zeigt in den Folgemonaten, wie viel du wirklich sparst, unter Umgesetzte Maßnahmen.
+
+**Wie nutze ich KI für Spartipps und was wird an sie gesendet?**
+Sie ist optional und startet ausgeschaltet. Ein Administrator aktiviert sie unter Einstellungen → Künstliche Intelligenz → Was SmollSpenda Erlaubt (Spar-Coach), die Person braucht die Berechtigungen „KI verwenden“ und „Umsätze und Finanzen“, und das Gerät braucht ein KI-Konto (Stufe Lite oder KI+). Du wählst die Genauigkeit (Basis, Detailliert, Maximum nur bei KI+) und kannst vor der Anfrage genau sehen, was gesendet wird: nur aggregierte Zahlen und Namen von Kategorien, Abos und Artikeln, nie Namen von Personen, Steuernummern, IBANs oder Notizen. Die KI kann um weitere Daten bitten: Du antwortest, und die Antwort fließt in die nächste Analyse ein.
+
+**Welche Daten verbessern die Vorschläge?**
+Mehr Monate an Umsätzen (mit 12 vergleicht sie mit demselben Zeitraum im Vorjahr), Supermarkt-Kassenbons mit gelesenen Artikeln, Liter bei den Tankungen, in Verträgen verfolgte Abos, ein festgelegtes Ziel und gut eingestufte Kategorien. Der Abschnitt „Für Vollständigere Vorschläge“ sagt, was jeweils fehlt.
+
 ## Einstellungen
 
 **Wo finde ich welche Einstellung?**
@@ -382,32 +416,6 @@ Bank + Bargeld (Bargeld in anderen Währungen erst, wenn du den Kurs angibst) + 
 
 **Wo sind Backups und Wiederherstellung?**
 Unter Einstellungen → Kopien und Wiederherstellung, alles an einem Ort: der Schutzstatus mit Jetzt Sichern (Datei und Ziele auf einmal), Eine Kopie Wiederherstellen (automatische Kopien, eine Datei, der Tresor oder die Kopie eines anderen Mitglieds) und Handy Verloren. Daten zu löschen löscht keine bereits gemachten Kopien.
-
-## Sparen
-
-**Ich habe schon Erspartes. Wie verknüpfe ich es mit einem Plan mit Ziel?**
-Tippe unter Konten & Karten bei der Spardose auf „Plan Erstellen“. Der Plan öffnet sich bereits mit diesem Konto verknüpft: Du gibst Ziel und Frist an (der Monatsbetrag ist optional). Was schon dort liegt, zählt sofort für das Ziel.
-
-**Kann ich einen Plan anhalten, ohne das Gesparte zu verlieren?**
-Ja: „Anhalten“ stoppt die monatliche Überweisung, aber Konto und Betrag bleiben, wie sie sind. „Fortsetzen“ macht ab dem aktuellen Betrag weiter, ohne die angehaltenen Monate als Rückstand zu zählen. „Plan Abbrechen“ schließt den Plan und fragt, wohin das Geld geht.
-
-**Wie schlägt die App ohne KI vor, wo gespart werden kann?**
-Unter Einsparungen (Startbildschirm → 💡-Karte) nutzt die App nur Berechnungen auf deinem Handy, über die letzten 12 vollständigen Monate: gestiegene Kategorien (verglichen mit demselben Zeitraum im Vorjahr oder dem früheren Durchschnitt), Obergrenzen für die größten flexiblen Ausgaben, Verträge, die sich zu vergleichen lohnen (Energie, Telekommunikation, Versicherungen, Bank), Abos und Doppelungen, günstigste Tankstelle, Verschwendung im Vorrat, Ernährungsziel und Protein-Tausch. Jede Maßnahme zeigt die geschätzte Einsparung pro Monat und pro Jahr.
-
-**Was sind notwendige, flexible und geschützte Kategorien?**
-Die App stuft jede Kategorie nach Stichwörtern ein, und du kannst das unter Einsparungen → Notwendig, Flexibel oder Geschützt korrigieren. Nur flexible erhalten Kürzungsvorschläge; notwendige (Miete, Wasser, Strom, Gesundheit, Supermarkt…) erhalten nur Vorschläge zum Preis- oder Anbietervergleich; geschützte (Zehnten, Opfergaben, Missionen) werden nie angetastet. Wir speichern nur deine Korrekturen.
-
-**Wie funktioniert der Protein-Tausch?**
-Anhand der Artikel von Kassenbons (die App liest sie oder du fügst den Text ein) berechnet sie, wie viel du pro Monat für rotes Fleisch, Schwein, Geflügel, Wurst, Fisch, Fischkonserven, Eier und Hülsenfrüchte ausgibst und was 100 g Protein jeweils kosten. Sie schlägt vor, einen Teil (25 %, oder 35 %, wenn du „Mehr Sparen“ wählst) durch eine günstigere Quelle mit demselben Protein zu ersetzen, und zeigt Kilo und Euro. Sie kann die Artikel auf die Einkaufsliste setzen. Sie berücksichtigt deine Ernährungspriorität und aktive Diäten. Ohne gelesene Kassenbons nutzt sie ungefähre Referenzpreise, gekennzeichnet als „Ref.“.
-
-**Wie lege ich Ziele fest und sehe das Ergebnis der Maßnahmen?**
-Unter Einsparungen → Ziele legst du fest, wie viel du pro Monat sparen willst und/oder das Lebensmittelbudget sowie die Ernährungspriorität (ausgleichen, mehr sparen oder gesünder essen). Wenn du auf „Ich Setze Es Um“ (oder „Obergrenze Festlegen“) tippst, speichert die App den Durchschnitt dieses Monats und zeigt in den Folgemonaten, wie viel du wirklich sparst, unter Umgesetzte Maßnahmen.
-
-**Wie nutze ich KI für Spartipps und was wird an sie gesendet?**
-Sie ist optional und startet ausgeschaltet. Ein Administrator aktiviert sie unter Einstellungen → Künstliche Intelligenz → Was SmollSpenda Erlaubt (Spar-Coach), die Person braucht die Berechtigungen „KI verwenden“ und „Umsätze und Finanzen“, und das Gerät braucht ein KI-Konto (Stufe Lite oder KI+). Du wählst die Genauigkeit (Basis, Detailliert, Maximum nur bei KI+) und kannst vor der Anfrage genau sehen, was gesendet wird: nur aggregierte Zahlen und Namen von Kategorien, Abos und Artikeln, nie Namen von Personen, Steuernummern, IBANs oder Notizen. Die KI kann um weitere Daten bitten: Du antwortest, und die Antwort fließt in die nächste Analyse ein.
-
-**Welche Daten verbessern die Vorschläge?**
-Mehr Monate an Umsätzen (mit 12 vergleicht sie mit demselben Zeitraum im Vorjahr), Supermarkt-Kassenbons mit gelesenen Artikeln, Liter bei den Tankungen, in Verträgen verfolgte Abos, ein festgelegtes Ziel und gut eingestufte Kategorien. Der Abschnitt „Für Vollständigere Vorschläge“ sagt, was jeweils fehlt.
 
 ## Updates
 

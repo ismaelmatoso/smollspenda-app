@@ -262,3 +262,16 @@ A lista de Movimentos ordenava só por dia, por isso os movimentos do mesmo dia 
 - **Chaves logo**: aprovar uma pessoa ou mudar um papel sincroniza logo este telemóvel (`N2.leave`, sem a pausa entre sincronizações), porque é essa sincronização que embrulha as chaves de nível para ela (`CN.kr.maintain`).
 - **Telemóvel à espera**: `CN.m2.run` devolve `nokeys` (um membro sem nenhuma chave de nível) e avisa `no.wait-keys`; o telemóvel tenta de novo a cada 20 s durante 10 minutos e o Início mostra o aviso.
 - **Finanças partilhadas cobrem o passado**: a fusão lembra a visibilidade com que cada aparelho selou o seu registo (`M.vis`); quando «Quem Vê as Finanças» muda, o aparelho larga os níveis guardados das suas operações e reescreve a base uma vez (`why: visibility`). `tests/t_vis_share.mjs`.
+
+## v0.86: Novo Visual em Finanças, Planeamentos, Poupança e Produto; Sem Aconselhamento Financeiro; Avisos de Refeições e Dia de Compras
+
+- **Mosaicos** (`src/modules/tiles.js`): `tile(nome)` desenha um ícone Phosphor duotone (MIT) no mosaico das secções (`.sci`); `UIC` tem os ícones novos, `SECI` os das secções. Vazio no modo de ícones só texto, por isso cada chamada mantém o texto.
+- **Finanças, vista de barras**: rubricas agrupadas pelo grupo (ícone de `GIC`, total do grupo), grupos e rubricas por valor (`finGrp`). A tarte não muda.
+- **Planeamentos**: mosaicos nos separadores (`PLI`); o cartão do plano de refeições mostra o progresso e a semana do plano (`mpWeek`, um dia abre na Agenda); a dieta mostra o cumprimento numa barra.
+- **Poupança & Avaliação**: a Saúde Orçamental (`HEALTH()`, fórmula igual) no topo, como anel de 0 a 100 com os cinco fatores (`hlTop`); sugestões com mosaicos (`COT`, prazos de contratos com o calendário).
+- **Produto da Dispensa**: uma barra de ações (Usar, Quebra, Contar, Entrada: `pxForm`, `PXM`) com um só formulário, por isso Contar já não sai do ecrã a 390 px; histórico em linha do tempo com ícone por movimento.
+- **Maiúsculas**: uma unidade logo a seguir a um número fica como está (`TCU`: "≈150 g"); o seletor de unidade do produto não é alterado (`data-tc="0"`).
+- **Sem aconselhamento financeiro**: `faNote()` em Poupança & Avaliação e na Saúde Orçamental (Créditos), e no cartão Sobre; `faWz()` no ecrã inicial da versão online e no primeiro passo do assistente (ligações aos termos e à privacidade, com a âncora da língua); entrada nas FAQ; os Termos (9 línguas, `tools/legal_text*.py`) dizem que não se cria relação de aconselhamento nem fiduciária e que agir é decisão e risco de quem usa; os READMEs têm uma linha.
+- **Avisos com a app fechada** (`ntEvX`): as refeições planeadas do dia (ligadas por defeito com os avisos, `nm` desliga-as) e um Dia de Compras por telemóvel (`sd`, dia da semana) com o que está nas listas e abaixo do mínimo. Entradas de um toque: 🔔 num plano de refeições (`ntAskB`) e o ⋯ de uma lista de compras (`ntSdSel`); só Android.
+- `tests/t_restyle_086.cjs`.
+- **v0.86.1**: o mesmo aviso duas vezes no mesmo dia aparece uma vez com ×2 (`ntPlan`); `tests/t_qr_ui.cjs` espera que o registo de membros assente depois da sincronização que a aprovação agora inicia.

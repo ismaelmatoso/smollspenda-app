@@ -263,3 +263,16 @@ The Movements list sorted by day only, so entries of the same day kept their ent
 - **Keys right away**: approving a person or changing a role syncs this phone at once (`N2.leave`, past the pause between syncs), since that sync wraps the level keys for them (`CN.kr.maintain`).
 - **Waiting phone**: `CN.m2.run` returns `nokeys` (a member holding no level key at all) and warns `no.wait-keys`; the phone retries every 20 s for 10 minutes and Home shows the notice.
 - **Shared finances cover the past**: the merge remembers the visibility each device sealed its log with (`M.vis`); when "Who Sees the Finances" changes, the device drops the cached tiers of its operations and rewrites its base once (`why: visibility`). `tests/t_vis_share.mjs`.
+
+## v0.86: Finances, Plans, Savings and Product Restyle; Not Financial Advice; Meal and Shopping-Day Alerts
+
+- **Tiles** (`src/modules/tiles.js`): `tile(name)` draws a Phosphor duotone icon (MIT) in the list-section tile (`.sci`); `UIC` holds the extra icons, `SECI` the section ones. Empty in text-only icon mode, so every caller keeps a text fallback.
+- **Finances, bars view**: rubrics grouped under their group (icon from `GIC`, group total), groups and rubrics by value (`finGrp`). The pie view is unchanged.
+- **Plans**: icon tiles on the tabs (`PLI`); the meal plan card shows progress and the plan's week (`mpWeek`, a day opens in the Agenda); the diet card shows adherence as a bar.
+- **Savings & Assessments**: Budget Health (`HEALTH()`, unchanged formula) on top as a 0-100 ring with its five factors (`hlTop`); suggestions with icon tiles (`COT`, contract dates get the calendar).
+- **Pantry product**: one action bar (Use, Waste, Count, Add: `pxForm`, `PXM`) with one form, so Count no longer overflows at 390 px; history as a timeline with an icon per move.
+- **Title case**: a unit right after a number stays as written (`TCU`: "≈150 g"); the unit select of a product opts out (`data-tc="0"`).
+- **Not financial advice**: `faNote()` under Savings & Assessments and Budget Health (Loans), plus the About card; `faWz()` on the web start screen and the first wizard step (terms and privacy links, per language anchor); FAQ entry; the Terms (9 languages, `tools/legal_text*.py`) add that no advisory or fiduciary relationship is created and that acting is the user's decision and risk; READMEs carry one line.
+- **Alerts with the app closed** (`ntEvX`): the day's planned meals (on by default when alerts are on, `nm` turns them off) and a Shopping Day per phone (`sd`, weekday) with what is on the shopping lists and below the minimum. One-tap entry points: 🔔 on a meal plan (`ntAskB`) and the shopping list's ⋯ sheet (`ntSdSel`); Android only.
+- `tests/t_restyle_086.cjs`.
+- **v0.86.1**: the same reminder twice on one day shows once with ×2 (`ntPlan`); `tests/t_qr_ui.cjs` waits for the ledger to settle after the sync that approval now starts.

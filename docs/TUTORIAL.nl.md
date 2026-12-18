@@ -320,6 +320,40 @@ Nee. De appvergrendeling (biometrie of pincode) en de code voor beheeracties zij
 **Is de koppeling tussen computer en telefoon veilig?**
 Het is een directe, end-to-end versleutelde koppeling (WebRTC met DTLS); elke kant accepteert alleen het certificaat waarvan de vingerafdruk in de codes zat, en beide schermen tonen dezelfde controlecode. Niets gaat via een server en niets wordt op de computer bewaard. De computer krijgt nooit de huishoudsleutel, de cloudwachtwoorden of de identiteit, dus kan geen leden goedkeuren of de synchronisatie wijzigen. Grenzen: wie tijdens de sessie achter de computer zit, ziet wat jouw rol ziet, dus beëindig de sessie als je weggaat; en de pagina komt van het adres van de online versie, gebruik het officiële. Zolang de koppeling loopt, staat de app-vergrendeling op de telefoon op pauze (de telefoon toont alleen het koppelscherm, met “Sessie Beëindigen”) en vergrendelt de app zodra de sessie eindigt, aan welke kant en om welke reden ook.
 
+## Meldingen
+
+**Welke meldingen kan de app geven als hij gesloten is?**
+Termijnen van contracten, garanties en voertuigen en houdbaarheidsdata in de voorraad; de geplande maaltijden van de dag; en, als je een Boodschappendag kiest, een herinnering aan wat op de lijsten staat en wat aangevuld moet worden. Zet ze aan in Instellingen › Meldingen met Gesloten App, met de 🔔-knop van een maaltijdplan of in het ⋯ van een boodschappenlijst. Elke telefoon kiest zelf, en standaard toont het vergrendelscherm geen details. Alleen op de telefoon (Android), niet in de online versie.
+
+## Spaargeld
+
+**Geeft SmollSpenda financieel advies?**
+Nee. SmollSpenda is geen financieel, beleggings- of belastingadviseur, boekhouder of advocaat. Budgetgezondheid, Mogelijke Besparingen, de suggesties en het AI-advies zijn automatische, informatieve berekeningen op basis van alleen wat je invoert: ze kunnen fout of onvolledig zijn en kennen je hele situatie niet. Jij beslist; vraag voor belangrijke beslissingen (leningen, beleggingen, belastingen, contracten) een gekwalificeerde deskundige. De Gebruiksvoorwaarden leggen dit uitgebreid uit.
+
+**Ik heb al spaargeld. Hoe koppel ik het aan een plan met een doel?**
+Druk bij Rekeningen en Kaarten op de spaarpot op “Plan Aanmaken”. Het plan opent al gekoppeld aan die rekening: je stelt het doel en de einddatum in (het maandbedrag is optioneel). Wat er al is telt meteen mee voor het doel.
+
+**Kan ik een plan stoppen zonder te verliezen wat ik heb gespaard?**
+Ja: “Stoppen” zet de maandelijkse overboeking stil, maar de rekening en het bedrag blijven zoals ze zijn. “Hervatten” gaat verder vanaf het huidige bedrag, zonder de gestopte maanden als achterstallig te tellen. “Plan Annuleren” sluit het plan en vraagt waar het geld heen gaat.
+
+**Hoe suggereert de app waar ik kan besparen, zonder AI?**
+Bij Besparen (startscherm → 💡-kaart) gebruikt de app alleen berekeningen op je telefoon, over de laatste 12 volledige maanden: categorieën die zijn gestegen (vergeleken met dezelfde periode van vorig jaar of met het eerdere gemiddelde), plafonds voor de grootste flexibele uitgaven, contracten om te vergelijken (energie, telecom, verzekeringen, bank), abonnementen en dubbelingen, goedkoopste tankstation, verspilling in de voorraadkast, voedingsdoel en eiwitvervangingen. Elke maatregel toont de geschatte besparing per maand en per jaar.
+
+**Wat zijn essentiële, flexibele en beschermde categorieën?**
+De app deelt elke categorie in op trefwoorden en je kunt dat corrigeren bij Besparen → Essentieel, Flexibel of Beschermd. Alleen flexibele krijgen bezuinigingssuggesties; essentiële (huur, water, elektriciteit, gezondheid, supermarkt…) krijgen alleen suggesties om prijzen of aanbieders te vergelijken; beschermde (tienden, giften, missies) worden nooit aangeraakt. Alleen je correcties worden opgeslagen.
+
+**Hoe werkt de eiwitvervanging?**
+Met de artikelen van bonnen (de app leest ze of je plakt de tekst) berekent ze hoeveel je per maand uitgeeft aan rood vlees, varkensvlees, gevogelte, vleeswaren, vis, ingeblikte vis, eieren en peulvruchten, en wat 100 g eiwit van elk kost. Ze stelt voor een deel (25%, of 35% als je “Meer Besparen” kiest) te vervangen door een goedkopere bron met hetzelfde eiwit en toont kilo’s en euro’s. Ze kan de artikelen op de boodschappenlijst zetten. Ze houdt rekening met je voedingsprioriteit en actieve diëten. Zonder gescande bonnen gebruikt ze benaderende referentieprijzen, gemarkeerd met “ref.”.
+
+**Hoe stel ik doelen in en zie ik het resultaat van de maatregelen?**
+Bij Besparen → Doelen stel je in hoeveel je per maand wilt sparen en/of het voedingsbudget, en de voedingsprioriteit (balans, meer besparen of gezonder eten). Als je op “Ik Pas Het Toe” (of “Plafond Instellen”) tikt, slaat de app het gemiddelde van die maand op en toont ze in de volgende maanden hoeveel je echt bespaart onder Toegepaste Maatregelen.
+
+**Hoe gebruik ik AI voor spaaradvies en wat wordt eraan verstuurd?**
+Het is optioneel en staat standaard uit. Een beheerder zet het aan in Instellingen → Kunstmatige Intelligentie → Wat SmollSpenda Toestaat (Spaarcoach), de persoon heeft de rechten “AI Gebruiken” en “Activiteit en financiën” nodig, en het apparaat heeft een AI-account nodig (niveau Lite of AI+). Je kiest de strengheid (Basis, Gedetailleerd, Maximaal alleen met AI+) en kunt precies zien wat er wordt verstuurd voordat je erom vraagt: alleen geaggregeerde getallen en namen van categorieën, abonnementen en artikelen, nooit namen van personen, belastingnummers, IBAN’s of notities. De AI kan om meer gegevens vragen: jij antwoordt en het antwoord gaat mee in de volgende analyse.
+
+**Welke gegevens maken de suggesties beter?**
+Meer maanden activiteit (met 12 wordt vergeleken met dezelfde periode van vorig jaar), supermarktbonnen met gelezen artikelen, liters bij tankbeurten, abonnementen die in Contracten worden gevolgd, een ingesteld doel en goed ingedeelde categorieën. In het onderdeel “Voor Completere Suggesties” staat wat er op elk moment ontbreekt.
+
 ## Instellingen
 
 **Waar vind ik welke instelling?**
@@ -382,32 +416,6 @@ Bank + contant geld (in andere valuta pas als je de koers invult) + wat deze maa
 
 **Waar staan de back-ups en het herstel?**
 In Instellingen → Kopieën en Herstel, alles op één plek: de beschermingsstatus met Nu Back-up Maken (bestand en bestemmingen in één keer), Een Kopie Terugzetten (automatische kopieën, een bestand, de kluis of de kopie van een ander lid) en Ik Ben Een Telefoon Kwijt. Gegevens verwijderen verwijdert geen kopieën die al gemaakt zijn.
-
-## Spaargeld
-
-**Ik heb al spaargeld. Hoe koppel ik het aan een plan met een doel?**
-Druk bij Rekeningen en Kaarten op de spaarpot op “Plan Aanmaken”. Het plan opent al gekoppeld aan die rekening: je stelt het doel en de einddatum in (het maandbedrag is optioneel). Wat er al is telt meteen mee voor het doel.
-
-**Kan ik een plan stoppen zonder te verliezen wat ik heb gespaard?**
-Ja: “Stoppen” zet de maandelijkse overboeking stil, maar de rekening en het bedrag blijven zoals ze zijn. “Hervatten” gaat verder vanaf het huidige bedrag, zonder de gestopte maanden als achterstallig te tellen. “Plan Annuleren” sluit het plan en vraagt waar het geld heen gaat.
-
-**Hoe suggereert de app waar ik kan besparen, zonder AI?**
-Bij Besparen (startscherm → 💡-kaart) gebruikt de app alleen berekeningen op je telefoon, over de laatste 12 volledige maanden: categorieën die zijn gestegen (vergeleken met dezelfde periode van vorig jaar of met het eerdere gemiddelde), plafonds voor de grootste flexibele uitgaven, contracten om te vergelijken (energie, telecom, verzekeringen, bank), abonnementen en dubbelingen, goedkoopste tankstation, verspilling in de voorraadkast, voedingsdoel en eiwitvervangingen. Elke maatregel toont de geschatte besparing per maand en per jaar.
-
-**Wat zijn essentiële, flexibele en beschermde categorieën?**
-De app deelt elke categorie in op trefwoorden en je kunt dat corrigeren bij Besparen → Essentieel, Flexibel of Beschermd. Alleen flexibele krijgen bezuinigingssuggesties; essentiële (huur, water, elektriciteit, gezondheid, supermarkt…) krijgen alleen suggesties om prijzen of aanbieders te vergelijken; beschermde (tienden, giften, missies) worden nooit aangeraakt. Alleen je correcties worden opgeslagen.
-
-**Hoe werkt de eiwitvervanging?**
-Met de artikelen van bonnen (de app leest ze of je plakt de tekst) berekent ze hoeveel je per maand uitgeeft aan rood vlees, varkensvlees, gevogelte, vleeswaren, vis, ingeblikte vis, eieren en peulvruchten, en wat 100 g eiwit van elk kost. Ze stelt voor een deel (25%, of 35% als je “Meer Besparen” kiest) te vervangen door een goedkopere bron met hetzelfde eiwit en toont kilo’s en euro’s. Ze kan de artikelen op de boodschappenlijst zetten. Ze houdt rekening met je voedingsprioriteit en actieve diëten. Zonder gescande bonnen gebruikt ze benaderende referentieprijzen, gemarkeerd met “ref.”.
-
-**Hoe stel ik doelen in en zie ik het resultaat van de maatregelen?**
-Bij Besparen → Doelen stel je in hoeveel je per maand wilt sparen en/of het voedingsbudget, en de voedingsprioriteit (balans, meer besparen of gezonder eten). Als je op “Ik Pas Het Toe” (of “Plafond Instellen”) tikt, slaat de app het gemiddelde van die maand op en toont ze in de volgende maanden hoeveel je echt bespaart onder Toegepaste Maatregelen.
-
-**Hoe gebruik ik AI voor spaaradvies en wat wordt eraan verstuurd?**
-Het is optioneel en staat standaard uit. Een beheerder zet het aan in Instellingen → Kunstmatige Intelligentie → Wat SmollSpenda Toestaat (Spaarcoach), de persoon heeft de rechten “AI Gebruiken” en “Activiteit en financiën” nodig, en het apparaat heeft een AI-account nodig (niveau Lite of AI+). Je kiest de strengheid (Basis, Gedetailleerd, Maximaal alleen met AI+) en kunt precies zien wat er wordt verstuurd voordat je erom vraagt: alleen geaggregeerde getallen en namen van categorieën, abonnementen en artikelen, nooit namen van personen, belastingnummers, IBAN’s of notities. De AI kan om meer gegevens vragen: jij antwoordt en het antwoord gaat mee in de volgende analyse.
-
-**Welke gegevens maken de suggesties beter?**
-Meer maanden activiteit (met 12 wordt vergeleken met dezelfde periode van vorig jaar), supermarktbonnen met gelezen artikelen, liters bij tankbeurten, abonnementen die in Contracten worden gevolgd, een ingesteld doel en goed ingedeelde categorieën. In het onderdeel “Voor Completere Suggesties” staat wat er op elk moment ontbreekt.
 
 ## Updates
 

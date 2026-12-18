@@ -320,6 +320,40 @@ No. Il blocco dell’app (biometria o PIN) e il codice per le azioni di amminist
 **Il collegamento tra computer e telefono è sicuro?**
 È un collegamento diretto e cifrato da un capo all’altro (WebRTC con DTLS); ogni parte accetta solo il certificato la cui impronta è arrivata nei codici, e i due schermi mostrano lo stesso codice di verifica. Niente passa da un server e niente si scrive sul computer. Il computer non riceve mai la chiave della casa, le password del cloud né l’identità, quindi non può approvare membri né cambiare la sincronizzazione. Limiti: chi siede al computer durante la sessione vede ciò che vede il tuo ruolo, quindi chiudi la sessione quando te ne vai; e la pagina arriva dall’indirizzo della versione online, usa quello ufficiale. Mentre è collegata, il blocco dell’app sul telefono è in pausa (il telefono mostra solo la schermata di collegamento, con «Termina Sessione») e l’app si blocca appena la sessione finisce, da qualunque lato e per qualunque motivo.
 
+## Notifiche
+
+**Quali avvisi può dare l’app quando è chiusa?**
+Scadenze di contratti, garanzie, veicoli e date di scadenza della dispensa; i pasti pianificati del giorno; e, se scegli un Giorno della Spesa, un promemoria con ciò che c’è nelle liste e ciò che va ricomprato. Attivali in Impostazioni › Avvisi con l’App Chiusa, con il pulsante 🔔 di un piano dei pasti o nel ⋯ di una lista della spesa. Ogni telefono sceglie i propri e, per impostazione predefinita, la schermata di blocco non mostra dettagli. Solo sul telefono (Android), non nella versione online.
+
+## Risparmi
+
+**SmollSpenda fornisce consulenza finanziaria?**
+No. SmollSpenda non è un consulente finanziario, d’investimento o fiscale, né un commercialista né un avvocato. La Salute del Budget, i Risparmi Possibili, i suggerimenti e i consigli dell’IA sono calcoli automatici e informativi, fatti solo con ciò che registri: possono essere errati o incompleti e non conoscono tutta la tua situazione. Decidi tu cosa fare; per le decisioni importanti (prestiti, investimenti, tasse, contratti), rivolgiti a un professionista qualificato. I Termini di Servizio lo spiegano nel dettaglio.
+
+**Ho già dei risparmi. Come li collego a un piano con un obiettivo?**
+In Conti e Carte, sul salvadanaio, premi “Crea Piano”. Il piano si apre già collegato a quel conto: imposti l’obiettivo e la scadenza (l’importo mensile è facoltativo). Quanto c’è già conta subito per l’obiettivo.
+
+**Posso fermare un piano senza perdere ciò che ho risparmiato?**
+Sì: “Ferma” blocca il trasferimento mensile, ma il conto e l’importo restano come sono. “Riprendi” continua dall’importo attuale, senza contare i mesi fermi come in ritardo. “Annulla Piano” è ciò che chiude il piano e chiede dove va il denaro.
+
+**Come suggerisce l’app dove risparmiare, senza IA?**
+In Risparmi (schermata Home → scheda 💡) l’app usa solo calcoli fatti sul tuo telefono, sugli ultimi 12 mesi completi: categorie aumentate (rispetto allo stesso periodo dell’anno scorso o alla media precedente), tetti per le spese flessibili più grandi, contratti da confrontare (energia, telecomunicazioni, assicurazioni, banca), abbonamenti e duplicati, distributore di carburante più economico, sprechi in dispensa, obiettivo alimentare e sostituzioni di proteine. Ogni misura mostra il risparmio stimato al mese e all’anno.
+
+**Cosa sono le categorie essenziali, flessibili e protette?**
+L’app classifica ogni categoria per parole chiave e puoi correggerla in Risparmi → Essenziale, Flessibile o Protetta. Solo quelle flessibili ricevono suggerimenti di taglio; quelle essenziali (affitto, acqua, elettricità, salute, supermercato…) ricevono solo suggerimenti di confronto di prezzo o fornitore; quelle protette (decime, offerte, missioni) non vengono mai toccate. Vengono memorizzate solo le tue correzioni.
+
+**Come funziona la sostituzione delle proteine?**
+Usando gli articoli degli scontrini (l’app li legge o incolli il testo) calcola quanto spendi al mese in carne rossa, maiale, pollame, salumi, pesce, pesce in scatola, uova e legumi, e quanto costano 100 g di proteine di ciascuno. Propone di sostituirne una parte (25%, o 35% se scegli “Risparmia di Più”) con una fonte più economica con la stessa proteina e mostra chili ed euro. Può mettere gli articoli nella lista della spesa. Rispetta la tua priorità alimentare e le diete attive. Senza scontrini scansionati usa prezzi di riferimento approssimativi, contrassegnati “rif.”.
+
+**Come imposto gli obiettivi e vedo il risultato delle misure?**
+In Risparmi → Obiettivi imposti quanto vuoi risparmiare al mese e/o il budget alimentare, e la priorità alimentare (equilibrio, risparmiare di più o mangiare più sano). Quando tocchi “Lo Applico” (o “Imposta Tetto”) l’app memorizza la media di quel mese e, nei mesi successivi, mostra quanto risparmi davvero in Misure Applicate.
+
+**Come uso l’IA per i consigli di risparmio e cosa le viene inviato?**
+È facoltativa e parte disattivata. Un amministratore la attiva in Impostazioni → Intelligenza Artificiale → Cosa Permette la Casa (Coach del Risparmio), la persona ha bisogno dei permessi “Usa IA” e “Attività e finanze”, e il dispositivo ha bisogno di un account IA (livello Lite o IA+). Scegli il rigore (Base, Dettagliato, Massimo solo con IA+) e puoi vedere esattamente cosa verrà inviato prima di chiedere: solo numeri aggregati e nomi di categorie, abbonamenti e articoli, mai nomi di persone, codici fiscali, IBAN o note. L’IA può chiedere più dati: rispondi e la risposta entra nella prossima analisi.
+
+**Quali dati rendono migliori i suggerimenti?**
+Più mesi di attività (con 12, confronta con lo stesso periodo dell’anno scorso), scontrini del supermercato con gli articoli letti, litri nei rifornimenti, abbonamenti seguiti in Contratti, un obiettivo impostato e categorie ben classificate. La sezione “Per Suggerimenti Più Completi” dice cosa manca in ogni momento.
+
 ## Impostazioni
 
 **Dove si trova ogni impostazione?**
@@ -382,32 +416,6 @@ Banca + contanti (quelli in altre valute solo dopo aver indicato il cambio) + ci
 
 **Dove sono i backup e il ripristino?**
 In Impostazioni → Copie e Recupero, tutto nello stesso posto: lo stato della protezione con Esegui Backup Ora (file e destinazioni insieme), Ripristina una Copia (copie automatiche, un file, la cassaforte o la copia di un altro membro) e Ho Perso un Telefono. Eliminare dati non elimina le copie già fatte.
-
-## Risparmi
-
-**Ho già dei risparmi. Come li collego a un piano con un obiettivo?**
-In Conti e Carte, sul salvadanaio, premi “Crea Piano”. Il piano si apre già collegato a quel conto: imposti l’obiettivo e la scadenza (l’importo mensile è facoltativo). Quanto c’è già conta subito per l’obiettivo.
-
-**Posso fermare un piano senza perdere ciò che ho risparmiato?**
-Sì: “Ferma” blocca il trasferimento mensile, ma il conto e l’importo restano come sono. “Riprendi” continua dall’importo attuale, senza contare i mesi fermi come in ritardo. “Annulla Piano” è ciò che chiude il piano e chiede dove va il denaro.
-
-**Come suggerisce l’app dove risparmiare, senza IA?**
-In Risparmi (schermata Home → scheda 💡) l’app usa solo calcoli fatti sul tuo telefono, sugli ultimi 12 mesi completi: categorie aumentate (rispetto allo stesso periodo dell’anno scorso o alla media precedente), tetti per le spese flessibili più grandi, contratti da confrontare (energia, telecomunicazioni, assicurazioni, banca), abbonamenti e duplicati, distributore di carburante più economico, sprechi in dispensa, obiettivo alimentare e sostituzioni di proteine. Ogni misura mostra il risparmio stimato al mese e all’anno.
-
-**Cosa sono le categorie essenziali, flessibili e protette?**
-L’app classifica ogni categoria per parole chiave e puoi correggerla in Risparmi → Essenziale, Flessibile o Protetta. Solo quelle flessibili ricevono suggerimenti di taglio; quelle essenziali (affitto, acqua, elettricità, salute, supermercato…) ricevono solo suggerimenti di confronto di prezzo o fornitore; quelle protette (decime, offerte, missioni) non vengono mai toccate. Vengono memorizzate solo le tue correzioni.
-
-**Come funziona la sostituzione delle proteine?**
-Usando gli articoli degli scontrini (l’app li legge o incolli il testo) calcola quanto spendi al mese in carne rossa, maiale, pollame, salumi, pesce, pesce in scatola, uova e legumi, e quanto costano 100 g di proteine di ciascuno. Propone di sostituirne una parte (25%, o 35% se scegli “Risparmia di Più”) con una fonte più economica con la stessa proteina e mostra chili ed euro. Può mettere gli articoli nella lista della spesa. Rispetta la tua priorità alimentare e le diete attive. Senza scontrini scansionati usa prezzi di riferimento approssimativi, contrassegnati “rif.”.
-
-**Come imposto gli obiettivi e vedo il risultato delle misure?**
-In Risparmi → Obiettivi imposti quanto vuoi risparmiare al mese e/o il budget alimentare, e la priorità alimentare (equilibrio, risparmiare di più o mangiare più sano). Quando tocchi “Lo Applico” (o “Imposta Tetto”) l’app memorizza la media di quel mese e, nei mesi successivi, mostra quanto risparmi davvero in Misure Applicate.
-
-**Come uso l’IA per i consigli di risparmio e cosa le viene inviato?**
-È facoltativa e parte disattivata. Un amministratore la attiva in Impostazioni → Intelligenza Artificiale → Cosa Permette la Casa (Coach del Risparmio), la persona ha bisogno dei permessi “Usa IA” e “Attività e finanze”, e il dispositivo ha bisogno di un account IA (livello Lite o IA+). Scegli il rigore (Base, Dettagliato, Massimo solo con IA+) e puoi vedere esattamente cosa verrà inviato prima di chiedere: solo numeri aggregati e nomi di categorie, abbonamenti e articoli, mai nomi di persone, codici fiscali, IBAN o note. L’IA può chiedere più dati: rispondi e la risposta entra nella prossima analisi.
-
-**Quali dati rendono migliori i suggerimenti?**
-Più mesi di attività (con 12, confronta con lo stesso periodo dell’anno scorso), scontrini del supermercato con gli articoli letti, litri nei rifornimenti, abbonamenti seguiti in Contratti, un obiettivo impostato e categorie ben classificate. La sezione “Per Suggerimenti Più Completi” dice cosa manca in ogni momento.
 
 ## Aggiornamenti
 

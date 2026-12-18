@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <b>Русский</b> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.85.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v0.86.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="платформы" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="офлайн" src="https://img.shields.io/badge/100%20%25-%D0%BE%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-0f766e?style=flat-square">
@@ -32,7 +32,7 @@
 <table>
 <tr>
 <td align="center"><img src="docs/screens/ru/02-inicio.png" width="230"><br><sub><b>Главная</b><br>уведомления и возможная экономия</sub></td>
-<td align="center"><img src="docs/screens/ru/04-poupanca.png" width="230"><br><sub><b>Советник по сбережениям</b><br>без ИИ; с ИИ, если хотите</sub></td>
+<td align="center"><img src="docs/screens/ru/04-poupanca.png" width="230"><br><sub><b>Экономия и Здоровье Бюджета</b><br>оценка от 0 до 100; без ИИ</sub></td>
 <td align="center"><img src="docs/screens/ru/05-medias-12-meses.png" width="230"><br><sub><b>Средние за 12 месяцев</b><br>и сравнение с прошлым годом</sub></td>
 </tr>
 <tr>
@@ -174,6 +174,8 @@ docs/          руководство, обновления, языки, наз�
 <p align="center"><sub>Создано для семей, которые хотят знать, куда уходят деньги, не отдавая свои данные никому.</sub></p>
 
 <p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license. Home card pictures: <a href="docs/THIRD_PARTY.md">Phosphor Icons (MIT)</a>.</sub></p>
+
+<p align="center"><sub>Не финансовая консультация: SmollSpenda помогает упорядочить деньги, но не является финансовым, налоговым или юридическим консультантом; оценки, прогнозы и советы носят лишь справочный характер. См. <a href="https://ismaelmatoso.github.io/smollspenda-app/terms.html#ru">Условия Использования</a>.</sub></p>
 
 ## Поддержать Проект
 

@@ -320,6 +320,40 @@ No. The app lock (biometrics or PIN) and the code for admin actions are optional
 **Is the link between the computer and the phone safe?**
 It is a direct, end-to-end encrypted link (WebRTC with DTLS); each side only accepts the certificate whose fingerprint came in the codes, and both screens show the same check code. Nothing passes through a server and nothing is written on the computer. The computer never gets the household key, the cloud passwords or the identity, so it cannot approve members or change sync. Limits: whoever sits at the computer during the session sees what your role sees, so end the session when you leave; and the page comes from the online version's address, so use the official one. While linked, the app lock on the phone is paused (the phone only shows the link screen, with “End Session”) and the app locks as soon as the session ends, on either side and for any reason.
 
+## Notifications
+
+**Which alerts can the app give while it is closed?**
+Contract, warranty and vehicle deadlines and pantry expiry dates; the day’s planned meals; and, if you pick a Shopping Day, a reminder of what is on the lists and what needs restocking. Turn them on in Settings › Alerts with the App Closed, with the 🔔 button of a meal plan, or in the ⋯ of a shopping list. Each phone chooses its own, and by default the lock screen shows no details. Phone (Android) only, not the online version.
+
+## Savings
+
+**Does SmollSpenda give financial advice?**
+No. SmollSpenda is not a financial, investment or tax advisor, an accountant or a lawyer. Budget Health, Possible Savings, the suggestions and the AI advice are automatic, informational calculations made only from what you enter: they can be wrong or incomplete and do not know your whole situation. You decide what to do; for important decisions (loans, investments, taxes, contracts), talk to a qualified professional. The Terms of Service explain this in detail.
+
+**I already have savings. How do I link them to a plan with a target?**
+In Accounts & Cards, on the piggy bank, press “Create Plan”. The plan opens already linked to that account: you set the target and the deadline (the monthly amount is optional). What is already there counts toward the target right away.
+
+**Can I stop a plan without losing what I've saved?**
+Yes: “Stop” halts the monthly transfer, but the account and the amount stay as they are. “Resume” continues from the current amount, without counting the stopped months as late. “Cancel Plan” is what closes the plan and asks where the money goes.
+
+**How does the app suggest where to save, without AI?**
+In Savings (home screen → 💡 card) the app uses only calculations made on your phone, over the last 12 full months: categories that went up (compared with the same period last year or with the earlier average), caps for the biggest flexible expenses, contracts worth comparing (energy, telecoms, insurance, bank), subscriptions and duplicates, cheapest fuel station, pantry waste, food goal and protein swaps. Each measure shows the estimated saving per month and per year.
+
+**What are essential, flexible and protected categories?**
+The app classifies each category by keywords and you can correct it in Savings → Essential, Flexible or Protected. Only flexible ones get cut suggestions; essential ones (rent, water, electricity, health, supermarket…) only get price or provider comparison suggestions; protected ones (tithes, offerings, missions) are never touched. Only your corrections are stored.
+
+**How does the protein swap work?**
+Using the items from receipts (the app reads them or you paste the text) it calculates how much you spend per month on red meat, pork, poultry, deli meats, fish, canned fish, eggs and legumes, and what 100 g of protein from each costs. It proposes swapping a part (25%, or 35% if you pick “Save More”) for a cheaper source with the same protein and shows kilos and euros. It can put the items on the Shopping list. It respects your food priority and active diets. Without scanned receipts, it uses approximate reference prices, marked “ref.”.
+
+**How do I set goals and see the result of the measures?**
+In Savings → Goals you set how much you want to save per month and/or the food budget, and the food priority (balance, save more or eat healthier). When you tap “I’ll Apply It” (or “Set Cap”) the app stores that month’s average and, in the following months, shows how much you really save under Applied Measures.
+
+**How do I use AI for savings advice and what is sent to it?**
+It is optional and starts off. An administrator enables it in Settings → Artificial Intelligence → What SmollSpenda Allows (Savings Coach), the person needs the “Use AI” and “Activity and finances” permissions, and the device needs an AI account (Lite or AI+ level). You choose the rigor (Basic, Detailed, Maximum only on AI+) and can see exactly what will be sent before asking: only aggregated numbers and names of categories, subscriptions and items, never people’s names, tax IDs, IBANs or notes. The AI may ask for more data: you answer and the answer goes into the next analysis.
+
+**What data makes the suggestions better?**
+More months of activity (with 12, it compares with the same period last year), supermarket receipts with the items read, liters in fill-ups, subscriptions tracked in Contracts, a goal set and categories well classified. The “For More Complete Suggestions” section says what is missing at any moment.
+
 ## Settings
 
 **Where is each setting?**
@@ -382,32 +416,6 @@ Bank + physical cash (cash in other currencies only once you give the rate) + wh
 
 **Where are the backups and recovery?**
 In Settings → Copies and Recovery, all in one place: the protection status with Back Up Now (file and destinations at once), Restore a Copy (automatic copies, a file, the vault or another member's copy) and Lost a Phone. Deleting data does not delete copies already made.
-
-## Savings
-
-**I already have savings. How do I link them to a plan with a target?**
-In Accounts & Cards, on the piggy bank, press “Create Plan”. The plan opens already linked to that account: you set the target and the deadline (the monthly amount is optional). What is already there counts toward the target right away.
-
-**Can I stop a plan without losing what I've saved?**
-Yes: “Stop” halts the monthly transfer, but the account and the amount stay as they are. “Resume” continues from the current amount, without counting the stopped months as late. “Cancel Plan” is what closes the plan and asks where the money goes.
-
-**How does the app suggest where to save, without AI?**
-In Savings (home screen → 💡 card) the app uses only calculations made on your phone, over the last 12 full months: categories that went up (compared with the same period last year or with the earlier average), caps for the biggest flexible expenses, contracts worth comparing (energy, telecoms, insurance, bank), subscriptions and duplicates, cheapest fuel station, pantry waste, food goal and protein swaps. Each measure shows the estimated saving per month and per year.
-
-**What are essential, flexible and protected categories?**
-The app classifies each category by keywords and you can correct it in Savings → Essential, Flexible or Protected. Only flexible ones get cut suggestions; essential ones (rent, water, electricity, health, supermarket…) only get price or provider comparison suggestions; protected ones (tithes, offerings, missions) are never touched. Only your corrections are stored.
-
-**How does the protein swap work?**
-Using the items from receipts (the app reads them or you paste the text) it calculates how much you spend per month on red meat, pork, poultry, deli meats, fish, canned fish, eggs and legumes, and what 100 g of protein from each costs. It proposes swapping a part (25%, or 35% if you pick “Save More”) for a cheaper source with the same protein and shows kilos and euros. It can put the items on the Shopping list. It respects your food priority and active diets. Without scanned receipts, it uses approximate reference prices, marked “ref.”.
-
-**How do I set goals and see the result of the measures?**
-In Savings → Goals you set how much you want to save per month and/or the food budget, and the food priority (balance, save more or eat healthier). When you tap “I’ll Apply It” (or “Set Cap”) the app stores that month’s average and, in the following months, shows how much you really save under Applied Measures.
-
-**How do I use AI for savings advice and what is sent to it?**
-It is optional and starts off. An administrator enables it in Settings → Artificial Intelligence → What SmollSpenda Allows (Savings Coach), the person needs the “Use AI” and “Activity and finances” permissions, and the device needs an AI account (Lite or AI+ level). You choose the rigor (Basic, Detailed, Maximum only on AI+) and can see exactly what will be sent before asking: only aggregated numbers and names of categories, subscriptions and items, never people’s names, tax IDs, IBANs or notes. The AI may ask for more data: you answer and the answer goes into the next analysis.
-
-**What data makes the suggestions better?**
-More months of activity (with 12, it compares with the same period last year), supermarket receipts with the items read, liters in fill-ups, subscriptions tracked in Contracts, a goal set and categories well classified. The “For More Complete Suggestions” section says what is missing at any moment.
 
 ## Updates
 

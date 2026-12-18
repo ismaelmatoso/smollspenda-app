@@ -320,6 +320,40 @@ Non. Le verrouillage de l'appli (biométrie ou PIN) et le code pour les actions 
 **La liaison entre l’ordinateur et le téléphone est-elle sûre ?**
 C’est une liaison directe chiffrée de bout en bout (WebRTC avec DTLS) ; chaque côté n’accepte que le certificat dont l’empreinte est venue dans les codes, et les deux écrans affichent le même code de vérification. Rien ne passe par un serveur et rien n’est écrit sur l’ordinateur. L’ordinateur ne reçoit jamais la clé de la maison, les mots de passe du cloud ni l’identité : il ne peut ni approuver des membres ni changer la synchronisation. Limites : qui est devant l’ordinateur pendant la session voit ce que voit ton rôle, alors termine la session en partant ; et la page vient de l’adresse de la version en ligne, utilise l’officielle. Pendant la liaison, le verrouillage de l’appli sur le téléphone est en pause (le téléphone n’affiche que l’écran de liaison, avec «Terminer la Session») et l’appli se verrouille dès la fin de la session, d’un côté ou de l’autre et pour toute raison.
 
+## Notifications
+
+**Quelles alertes l’app peut-elle donner quand elle est fermée ?**
+Échéances des contrats, garanties, véhicules et dates de péremption du garde-manger ; les repas prévus du jour ; et, si tu choisis un Jour des Courses, un rappel de ce qui est sur les listes et de ce qu’il faut racheter. Active-les dans Réglages › Alertes avec l’App Fermée, avec le bouton 🔔 d’un plan de repas ou dans le ⋯ d’une liste de courses. Chaque téléphone choisit les siennes et, par défaut, l’écran verrouillé n’affiche aucun détail. Sur le téléphone (Android) seulement, pas dans la version en ligne.
+
+## Épargne
+
+**SmollSpenda donne-t-il des conseils financiers ?**
+Non. SmollSpenda n’est ni conseiller financier, en investissement ou fiscal, ni comptable, ni avocat. La Santé Budgétaire, les Économies Possibles, les suggestions et les conseils de l’IA sont des calculs automatiques et informatifs, faits uniquement à partir de ce que tu saisis : ils peuvent être faux ou incomplets et ne connaissent pas toute ta situation. C’est toi qui décides ; pour les décisions importantes (crédits, placements, impôts, contrats), consulte un professionnel qualifié. Les Conditions d'Utilisation l’expliquent en détail.
+
+**J'ai déjà une épargne. Comment la lier à un plan avec un objectif ?**
+Dans Comptes et Cartes, sur la tirelire, appuyez sur « Créer un Plan ». Le plan s'ouvre déjà lié à ce compte : vous indiquez l'objectif et l'échéance (le montant mensuel est facultatif). Ce qui s'y trouve déjà compte tout de suite pour l'objectif.
+
+**Puis-je arrêter un plan sans perdre ce que j'ai mis de côté ?**
+Oui : « Interrompre » arrête le virement mensuel, mais le compte et le montant restent tels quels. « Reprendre » continue à partir du montant actuel, sans compter les mois arrêtés comme du retard. « Annuler le Plan » est ce qui clôt le plan et demande où va l'argent.
+
+**Comment l’app suggère-t-elle où économiser, sans IA ?**
+Dans Économies (écran d’accueil → carte 💡), l’app utilise uniquement des calculs faits sur votre téléphone, sur les 12 derniers mois complets : rubriques en hausse (par rapport à la même période de l’an dernier ou à la moyenne précédente), plafonds pour les plus grosses dépenses flexibles, contrats à comparer (énergie, télécoms, assurances, banque), abonnements et doublons, station-service la moins chère, gaspillage du garde-manger, objectif alimentation et remplacements de protéines. Chaque mesure indique l’économie estimée par mois et par an.
+
+**Que sont les rubriques essentielles, flexibles et protégées ?**
+L’app classe chaque rubrique par mots-clés et vous pouvez corriger dans Économies → Essentielle, Flexible ou Protégée. Seules les flexibles reçoivent des suggestions de réduction ; les essentielles (loyer, eau, électricité, santé, supermarché…) ne reçoivent que des suggestions de comparaison de prix ou de fournisseur ; les protégées (dîmes, offrandes, missions) ne sont jamais touchées. Nous ne conservons que vos corrections.
+
+**Comment fonctionne le remplacement de protéines ?**
+À partir des articles des tickets (l’app les lit ou vous collez le texte), elle calcule combien vous dépensez par mois en viande rouge, porc, volaille, charcuterie, poisson, conserves, œufs et légumineuses, et combien coûtent 100 g de protéines de chacun. Elle propose de remplacer une partie (25 %, ou 35 % si vous choisissez « Économiser Plus ») par une source moins chère avec les mêmes protéines et montre kilos et euros. Elle peut mettre les articles sur la liste de courses. Elle respecte votre priorité alimentaire et les régimes actifs. Sans tickets lus, elle utilise des prix de référence approximatifs, marqués « réf. ».
+
+**Comment définir des objectifs et voir le résultat des mesures ?**
+Dans Économies → Objectifs, vous définissez combien vous voulez épargner par mois et/ou le budget alimentation, ainsi que la priorité alimentaire (équilibrer, économiser plus ou manger plus sainement). En appuyant sur « Je Vais l’Appliquer » (ou « Fixer un Plafond »), l’app enregistre la moyenne de ce mois et, les mois suivants, montre combien vous économisez réellement dans Mesures appliquées.
+
+**Comment utiliser l’IA pour des conseils d’économies et que lui envoie-t-on ?**
+Elle est facultative et démarre désactivée. Un administrateur l’active dans Réglages → Intelligence artificielle → Ce que SmollSpenda Autorise (Conseiller d’Épargne), la personne a besoin des autorisations « Utiliser l’IA » et « Mouvements et finances », et l’appareil a besoin d’un compte IA (niveau Lite ou IA+). Vous choisissez la rigueur (Basique, Détaillé, Maximum uniquement en IA+) et pouvez voir exactement ce qui sera envoyé avant de demander : uniquement des chiffres agrégés et des noms de rubriques, d’abonnements et d’articles, jamais de noms de personnes, de NIF, d’IBAN ni de notes. L’IA peut demander plus de données : vous répondez et la réponse entre dans l’analyse suivante.
+
+**Quelles données améliorent les suggestions ?**
+Plus de mois de mouvements (avec 12, elle compare avec la même période de l’an dernier), tickets de supermarché avec les articles lus, litres aux pleins, abonnements suivis dans Contrats, un objectif défini et des rubriques bien classées. La section « Pour des Suggestions Plus Complètes » indique ce qui manque à chaque moment.
+
 ## Réglages
 
 **Où se trouve chaque réglage ?**
@@ -382,32 +416,6 @@ Banque + espèces (celles d’autres devises seulement une fois le taux indiqué
 
 **Où sont les sauvegardes et la récupération ?**
 Dans Réglages → Copies et Récupération, tout au même endroit : l'état de la protection avec Sauvegarder Maintenant (fichier et destinations en une fois), Restaurer une Copie (copies automatiques, un fichier, le coffre ou la copie d'un autre membre) et J'ai Perdu un Téléphone. Supprimer des données ne supprime pas les copies déjà faites.
-
-## Épargne
-
-**J'ai déjà une épargne. Comment la lier à un plan avec un objectif ?**
-Dans Comptes et Cartes, sur la tirelire, appuyez sur « Créer un Plan ». Le plan s'ouvre déjà lié à ce compte : vous indiquez l'objectif et l'échéance (le montant mensuel est facultatif). Ce qui s'y trouve déjà compte tout de suite pour l'objectif.
-
-**Puis-je arrêter un plan sans perdre ce que j'ai mis de côté ?**
-Oui : « Interrompre » arrête le virement mensuel, mais le compte et le montant restent tels quels. « Reprendre » continue à partir du montant actuel, sans compter les mois arrêtés comme du retard. « Annuler le Plan » est ce qui clôt le plan et demande où va l'argent.
-
-**Comment l’app suggère-t-elle où économiser, sans IA ?**
-Dans Économies (écran d’accueil → carte 💡), l’app utilise uniquement des calculs faits sur votre téléphone, sur les 12 derniers mois complets : rubriques en hausse (par rapport à la même période de l’an dernier ou à la moyenne précédente), plafonds pour les plus grosses dépenses flexibles, contrats à comparer (énergie, télécoms, assurances, banque), abonnements et doublons, station-service la moins chère, gaspillage du garde-manger, objectif alimentation et remplacements de protéines. Chaque mesure indique l’économie estimée par mois et par an.
-
-**Que sont les rubriques essentielles, flexibles et protégées ?**
-L’app classe chaque rubrique par mots-clés et vous pouvez corriger dans Économies → Essentielle, Flexible ou Protégée. Seules les flexibles reçoivent des suggestions de réduction ; les essentielles (loyer, eau, électricité, santé, supermarché…) ne reçoivent que des suggestions de comparaison de prix ou de fournisseur ; les protégées (dîmes, offrandes, missions) ne sont jamais touchées. Nous ne conservons que vos corrections.
-
-**Comment fonctionne le remplacement de protéines ?**
-À partir des articles des tickets (l’app les lit ou vous collez le texte), elle calcule combien vous dépensez par mois en viande rouge, porc, volaille, charcuterie, poisson, conserves, œufs et légumineuses, et combien coûtent 100 g de protéines de chacun. Elle propose de remplacer une partie (25 %, ou 35 % si vous choisissez « Économiser Plus ») par une source moins chère avec les mêmes protéines et montre kilos et euros. Elle peut mettre les articles sur la liste de courses. Elle respecte votre priorité alimentaire et les régimes actifs. Sans tickets lus, elle utilise des prix de référence approximatifs, marqués « réf. ».
-
-**Comment définir des objectifs et voir le résultat des mesures ?**
-Dans Économies → Objectifs, vous définissez combien vous voulez épargner par mois et/ou le budget alimentation, ainsi que la priorité alimentaire (équilibrer, économiser plus ou manger plus sainement). En appuyant sur « Je Vais l’Appliquer » (ou « Fixer un Plafond »), l’app enregistre la moyenne de ce mois et, les mois suivants, montre combien vous économisez réellement dans Mesures appliquées.
-
-**Comment utiliser l’IA pour des conseils d’économies et que lui envoie-t-on ?**
-Elle est facultative et démarre désactivée. Un administrateur l’active dans Réglages → Intelligence artificielle → Ce que SmollSpenda Autorise (Conseiller d’Épargne), la personne a besoin des autorisations « Utiliser l’IA » et « Mouvements et finances », et l’appareil a besoin d’un compte IA (niveau Lite ou IA+). Vous choisissez la rigueur (Basique, Détaillé, Maximum uniquement en IA+) et pouvez voir exactement ce qui sera envoyé avant de demander : uniquement des chiffres agrégés et des noms de rubriques, d’abonnements et d’articles, jamais de noms de personnes, de NIF, d’IBAN ni de notes. L’IA peut demander plus de données : vous répondez et la réponse entre dans l’analyse suivante.
-
-**Quelles données améliorent les suggestions ?**
-Plus de mois de mouvements (avec 12, elle compare avec la même période de l’an dernier), tickets de supermarché avec les articles lus, litres aux pleins, abonnements suivis dans Contrats, un objectif défini et des rubriques bien classées. La section « Pour des Suggestions Plus Complètes » indique ce qui manque à chaque moment.
 
 ## Mises à Jour
 

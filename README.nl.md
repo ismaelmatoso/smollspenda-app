@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <b>Nederlands</b></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.85.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.86.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -32,7 +32,7 @@ Elk gezin is eigenaar van zijn gegevens: ze blijven versleuteld op de telefoon e
 <table>
 <tr>
 <td align="center"><img src="docs/screens/nl/02-inicio.png" width="230"><br><sub><b>Start</b><br>meldingen en mogelijke besparingen</sub></td>
-<td align="center"><img src="docs/screens/nl/04-poupanca.png" width="230"><br><sub><b>Spaaradviseur</b><br>zonder AI; met AI, als je wilt</sub></td>
+<td align="center"><img src="docs/screens/nl/04-poupanca.png" width="230"><br><sub><b>Sparen en Budgetgezondheid</b><br>score van 0 tot 100; zonder AI</sub></td>
 <td align="center"><img src="docs/screens/nl/05-medias-12-meses.png" width="230"><br><sub><b>12-maandsgemiddelden</b><br>en vergelijking met vorig jaar</sub></td>
 </tr>
 <tr>
@@ -174,6 +174,8 @@ docs/          tutorial, updates, talen, namen, merk en afbeeldingen
 <p align="center"><sub>Gemaakt voor gezinnen die willen weten waar het geld blijft, zonder hun gegevens aan iemand uit te leveren.</sub></p>
 
 <p align="center"><sub>License: <a href="LICENSE">AGPL-3.0</a>. Free to use, study and share; modified versions, including those offered over a network, must stay open under the same license. Home card pictures: <a href="docs/THIRD_PARTY.md">Phosphor Icons (MIT)</a>.</sub></p>
+
+<p align="center"><sub>Geen financieel advies: SmollSpenda helpt je je geld te ordenen, maar is geen financieel, fiscaal of juridisch adviseur; scores, schattingen en suggesties zijn alleen informatief. Zie de <a href="https://ismaelmatoso.github.io/smollspenda-app/terms.html#nl">Gebruiksvoorwaarden</a>.</sub></p>
 
 ## Steun het Project
 

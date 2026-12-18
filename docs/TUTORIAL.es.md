@@ -320,6 +320,40 @@ No. El bloqueo de la app (biometría o PIN) y el código para acciones de admini
 **¿Es segura la conexión entre el ordenador y el teléfono?**
 Es una conexión directa y cifrada de extremo a extremo (WebRTC con DTLS); cada lado solo acepta el certificado cuya huella llegó en los códigos, y las dos pantallas muestran el mismo código de verificación. Nada pasa por un servidor y nada se guarda en el ordenador. El ordenador nunca recibe la clave de la casa, las contraseñas de la nube ni la identidad, así que no puede aprobar miembros ni cambiar la sincronización. Límites: quien esté en el ordenador durante la sesión ve lo que ve tu papel, así que termina la sesión al irte; y la página viene de la dirección de la versión online, usa la oficial. Mientras esté conectado, el bloqueo de la app en el móvil queda en pausa (el móvil solo muestra la pantalla de conexión, con «Terminar Sesión») y la app se bloquea en cuanto termina la sesión, desde cualquier lado y por cualquier motivo.
 
+## Notificaciones
+
+**¿Qué avisos puede dar la app cerrada?**
+Plazos de contratos, garantías, vehículos y caducidades de la despensa; las comidas planificadas del día; y, si eliges un Día de Compras, un recordatorio con lo que hay en las listas y lo que falta reponer. Actívalos en Ajustes › Avisos con la App Cerrada, en el botón 🔔 de un plan de comidas o en el ⋯ de una lista de la compra. Cada móvil elige los suyos y, por defecto, la pantalla bloqueada no muestra detalles. Solo en el móvil (Android), no en la versión online.
+
+## Ahorro
+
+**¿SmollSpenda da asesoramiento financiero?**
+No. SmollSpenda no es asesor financiero, de inversiones ni fiscal, ni contable ni abogado. La Salud Presupuestaria, el Ahorro Posible, las sugerencias y los consejos de la IA son cálculos automáticos e informativos, hechos solo con lo que registras: pueden estar equivocados o incompletos y no conocen toda tu situación. Tú decides qué hacer; para decisiones importantes (créditos, inversiones, impuestos, contratos), consulta a un profesional cualificado. Los Términos de Uso lo explican en detalle.
+
+**Ya tengo un ahorro. ¿Cómo lo vinculo a un plan con objetivo?**
+En Cuentas y Tarjetas, en la hucha, pulsa “Crear Plan”. El plan se abre ya vinculado a esa cuenta: indicas el objetivo y el plazo (el importe mensual es opcional). Lo que ya hay cuenta enseguida para el objetivo.
+
+**¿Puedo parar un plan sin perder lo que he juntado?**
+Sí: “Interrumpir” detiene la transferencia mensual, pero la cuenta y el importe quedan como están. “Retomar” continúa desde el importe actual, sin contar los meses parados como retraso. “Cancelar Plan” es lo que cierra el plan y pregunta adónde va el dinero.
+
+**¿Cómo sugiere la app dónde ahorrar, sin IA?**
+En Ahorro (pantalla de inicio → tarjeta 💡) la app usa solo cálculos hechos en tu móvil, sobre los últimos 12 meses completos: categorías que subieron (frente al mismo período del año pasado o a la media anterior), topes para los mayores gastos flexibles, contratos que conviene comparar (energía, comunicaciones, seguros, banco), suscripciones y duplicados, gasolinera más barata, desperdicio de la despensa, objetivo de alimentación y cambios de proteína. Cada medida muestra el ahorro estimado por mes y por año.
+
+**¿Qué son las categorías esenciales, flexibles y protegidas?**
+La app clasifica cada categoría por palabras y puedes corregirlo en Ahorro → Esencial, Flexible o Protegida. Solo las flexibles reciben sugerencias de recorte; las esenciales (alquiler, agua, luz, salud, supermercado…) solo reciben sugerencias de comparación de precio o proveedor; las protegidas (diezmos, ofrendas, misiones) nunca se tocan. Solo guardamos tus correcciones.
+
+**¿Cómo funciona el cambio de proteína?**
+Con los artículos de los tickets (la app los lee o pegas el texto) calcula cuánto gastas al mes en carne roja, cerdo, aves, charcutería, pescado, conservas, huevos y legumbres y cuánto cuestan 100 g de proteína de cada uno. Propone cambiar una parte (25 %, o 35 % si eliges «Ahorrar Más») por una fuente más barata con la misma proteína y muestra kilos y euros. Puede poner los artículos en la lista de la compra. Respeta tu prioridad alimentaria y las dietas activas. Sin tickets leídos, usa precios de referencia aproximados, marcados como «ref.».
+
+**¿Cómo defino objetivos y veo el resultado de las medidas?**
+En Ahorro → Objetivos defines cuánto quieres ahorrar al mes y/o el presupuesto de alimentación, y la prioridad alimentaria (equilibrar, ahorrar más o comer más sano). Al pulsar «Lo Aplicaré» (o «Fijar Tope») la app guarda la media de ese mes y, en los meses siguientes, muestra cuánto ahorras realmente en Medidas aplicadas.
+
+**¿Cómo uso la IA para consejos de ahorro y qué se le envía?**
+Es opcional y empieza desactivada. Un administrador la activa en Ajustes → Inteligencia artificial → Lo que SmollSpenda Permite (Asesor de Ahorro), la persona necesita los permisos «Usar IA» y «Movimientos y finanzas», y el dispositivo necesita una cuenta de IA (nivel Lite o IA+). Eliges el rigor (Básico, Detallado, Máximo solo en IA+) y puedes ver exactamente lo que se enviará antes de pedir: solo números agregados y nombres de categorías, suscripciones y artículos, nunca nombres de personas, NIF, IBAN ni notas. La IA puede pedir más datos: respondes y la respuesta entra en el análisis siguiente.
+
+**¿Qué datos mejoran las sugerencias?**
+Más meses de movimientos (con 12, compara con el mismo período del año pasado), tickets del supermercado con los artículos leídos, litros en los repostajes, suscripciones seguidas en Contratos, un objetivo definido y las categorías bien clasificadas. La sección «Para Sugerencias Más Completas» dice qué falta en cada momento.
+
 ## Ajustes
 
 **¿Dónde está cada ajuste?**
@@ -382,32 +416,6 @@ Banco + efectivo (el de otras monedas solo cuando indiques el cambio) + lo que f
 
 **¿Dónde están las copias y la recuperación?**
 En Ajustes → Copias y Recuperación, todo en el mismo sitio: el estado de la protección con Hacer Copia Ahora (archivo y destinos a la vez), Restaurar una Copia (copias automáticas, un archivo, la caja fuerte o la copia de otro miembro) y Perdí un Móvil. Borrar datos no borra copias ya hechas.
-
-## Ahorro
-
-**Ya tengo un ahorro. ¿Cómo lo vinculo a un plan con objetivo?**
-En Cuentas y Tarjetas, en la hucha, pulsa “Crear Plan”. El plan se abre ya vinculado a esa cuenta: indicas el objetivo y el plazo (el importe mensual es opcional). Lo que ya hay cuenta enseguida para el objetivo.
-
-**¿Puedo parar un plan sin perder lo que he juntado?**
-Sí: “Interrumpir” detiene la transferencia mensual, pero la cuenta y el importe quedan como están. “Retomar” continúa desde el importe actual, sin contar los meses parados como retraso. “Cancelar Plan” es lo que cierra el plan y pregunta adónde va el dinero.
-
-**¿Cómo sugiere la app dónde ahorrar, sin IA?**
-En Ahorro (pantalla de inicio → tarjeta 💡) la app usa solo cálculos hechos en tu móvil, sobre los últimos 12 meses completos: categorías que subieron (frente al mismo período del año pasado o a la media anterior), topes para los mayores gastos flexibles, contratos que conviene comparar (energía, comunicaciones, seguros, banco), suscripciones y duplicados, gasolinera más barata, desperdicio de la despensa, objetivo de alimentación y cambios de proteína. Cada medida muestra el ahorro estimado por mes y por año.
-
-**¿Qué son las categorías esenciales, flexibles y protegidas?**
-La app clasifica cada categoría por palabras y puedes corregirlo en Ahorro → Esencial, Flexible o Protegida. Solo las flexibles reciben sugerencias de recorte; las esenciales (alquiler, agua, luz, salud, supermercado…) solo reciben sugerencias de comparación de precio o proveedor; las protegidas (diezmos, ofrendas, misiones) nunca se tocan. Solo guardamos tus correcciones.
-
-**¿Cómo funciona el cambio de proteína?**
-Con los artículos de los tickets (la app los lee o pegas el texto) calcula cuánto gastas al mes en carne roja, cerdo, aves, charcutería, pescado, conservas, huevos y legumbres y cuánto cuestan 100 g de proteína de cada uno. Propone cambiar una parte (25 %, o 35 % si eliges «Ahorrar Más») por una fuente más barata con la misma proteína y muestra kilos y euros. Puede poner los artículos en la lista de la compra. Respeta tu prioridad alimentaria y las dietas activas. Sin tickets leídos, usa precios de referencia aproximados, marcados como «ref.».
-
-**¿Cómo defino objetivos y veo el resultado de las medidas?**
-En Ahorro → Objetivos defines cuánto quieres ahorrar al mes y/o el presupuesto de alimentación, y la prioridad alimentaria (equilibrar, ahorrar más o comer más sano). Al pulsar «Lo Aplicaré» (o «Fijar Tope») la app guarda la media de ese mes y, en los meses siguientes, muestra cuánto ahorras realmente en Medidas aplicadas.
-
-**¿Cómo uso la IA para consejos de ahorro y qué se le envía?**
-Es opcional y empieza desactivada. Un administrador la activa en Ajustes → Inteligencia artificial → Lo que SmollSpenda Permite (Asesor de Ahorro), la persona necesita los permisos «Usar IA» y «Movimientos y finanzas», y el dispositivo necesita una cuenta de IA (nivel Lite o IA+). Eliges el rigor (Básico, Detallado, Máximo solo en IA+) y puedes ver exactamente lo que se enviará antes de pedir: solo números agregados y nombres de categorías, suscripciones y artículos, nunca nombres de personas, NIF, IBAN ni notas. La IA puede pedir más datos: respondes y la respuesta entra en el análisis siguiente.
-
-**¿Qué datos mejoran las sugerencias?**
-Más meses de movimientos (con 12, compara con el mismo período del año pasado), tickets del supermercado con los artículos leídos, litros en los repostajes, suscripciones seguidas en Contratos, un objetivo definido y las categorías bien clasificadas. La sección «Para Sugerencias Más Completas» dice qué falta en cada momento.
 
 ## Actualizaciones
 

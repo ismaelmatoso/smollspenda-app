@@ -320,6 +320,40 @@ Não. O bloqueio da app (biometria ou PIN) e o código para ações de administr
 **A ligação entre o computador e o telemóvel é segura?**
 É uma ligação direta e cifrada de ponta a ponta (WebRTC com DTLS); cada lado só aceita o certificado cuja impressão digital veio nos códigos, e os dois ecrãs mostram o mesmo código de verificação. Nada passa por um servidor e nada é gravado no computador. O computador nunca recebe a chave da casa, as palavras-passe da nuvem nem a identidade, por isso não pode aprovar membros nem mudar a sincronização. Limites: quem estiver ao computador durante a sessão vê o que o teu papel vê, por isso termina a sessão quando saíres; e a página vem do endereço da versão online, por isso usa o oficial. Enquanto estiver ligado, o bloqueio da app no telemóvel fica em pausa (o telemóvel só mostra o ecrã de ligação, com «Terminar Sessão») e a app bloqueia assim que a sessão termina, de qualquer lado e por qualquer motivo.
 
+## Notificações
+
+**Que avisos a app pode dar com ela fechada?**
+Prazos de contratos, garantias, veículos e validades da dispensa; as refeições planeadas do dia; e, se escolheres um Dia de Compras, um lembrete com o que está nas listas e o que falta repor. Liga em Configurações › Avisos com a App Fechada, no botão 🔔 de um plano de refeições ou no ⋯ de uma lista de compras. Cada telemóvel escolhe os seus, e por defeito o ecrã bloqueado não mostra detalhes. Só no telemóvel (Android), não na versão online.
+
+## Poupança
+
+**O SmollSpenda dá aconselhamento financeiro?**
+Não. O SmollSpenda não é consultor financeiro, de investimentos, fiscal, contabilista nem advogado. A Saúde Orçamental, a Poupança Possível, as sugestões e os conselhos da IA são cálculos automáticos e informativos, feitos só com o que registas: podem estar errados ou incompletos e não conhecem toda a tua situação. Tu decides o que fazer; para decisões importantes (créditos, investimentos, impostos, contratos), fala com um profissional qualificado. Os Termos de Utilização explicam isto em detalhe.
+
+**Já tenho uma poupança. Como a ligo a um plano com alvo?**
+Em Contas & Cartões, no mealheiro, carrega em “Criar Plano”. O plano abre já ligado a essa conta: indicas o alvo e o prazo (o valor mensal é opcional). O que já lá está conta logo para o alvo.
+
+**Posso parar um plano sem perder o que juntei?**
+Sim: “Interromper” pára a transferência mensal, mas a conta e o valor ficam como estão. “Retomar” continua a partir do valor atual, sem contar os meses parados como atraso. “Cancelar Plano” é que fecha o plano e pergunta para onde vai o dinheiro.
+
+**Como sugere a app onde poupar, sem IA?**
+Em Poupança (ecrã inicial → cartão 💡) a app usa só contas feitas no teu telemóvel, sobre os últimos 12 meses completos: rubricas que subiram (face ao mesmo período do ano passado ou à média anterior), tetos para as maiores despesas flexíveis, contratos que vale a pena comparar (energia, comunicações, seguros, banco), assinaturas e duplicados, posto de combustível mais barato, desperdício da dispensa, objetivo de alimentação e trocas de proteína. Cada medida mostra a poupança estimada por mês e por ano.
+
+**O que são rubricas essenciais, flexíveis e protegidas?**
+A app classifica cada rubrica por palavras e podes corrigir em Poupança → Essencial, Flexível ou Protegida. Só as flexíveis recebem sugestões de corte; as essenciais (renda, água, luz, saúde, supermercado…) só recebem sugestões de comparação de preço ou fornecedor; as protegidas (dízimos, ofertas, missões) nunca são tocadas. Só guardamos as tuas correções.
+
+**Como funciona a troca de proteína?**
+Com os artigos dos talões (a app lê-os ou colas o texto) calcula quanto gastas por mês em carne vermelha, porco, aves, charcutaria, peixe, conservas, ovos e leguminosas e quanto custa 100 g de proteína de cada. Propõe trocar uma parte (25 %, ou 35 % se escolheres “Poupar Mais”) por uma fonte mais barata com a mesma proteína e mostra quilos e euros. Pode pôr os artigos na lista de Compras. Respeita a tua prioridade alimentar e as dietas ativas. Sem talões lidos, usa preços de referência aproximados, assinalados como “ref.”.
+
+**Como defino objetivos e vejo o resultado das medidas?**
+Em Poupança → Objetivos defines quanto queres poupar por mês e/ou o orçamento de alimentação, e a prioridade alimentar (equilibrar, poupar mais ou comer mais saudável). Ao tocar em “Vou Aplicar” (ou “Definir Teto”) a app guarda a média desse mês e, nos meses seguintes, mostra quanto realmente poupas em Medidas Aplicadas.
+
+**Como uso a IA para conselhos de poupança e o que lhe é enviado?**
+É opcional e começa desligada. Um administrador ativa-a em Configurações → Inteligência Artificial → O que o SmollSpenda Permite (Conselheiro de Poupança), a pessoa precisa das permissões “Usar IA” e “Movimentos e finanças”, e o dispositivo precisa de uma conta de IA (nível Lite ou IA+). Escolhes o rigor (Básico, Detalhado, Máximo só em IA+) e podes ver exatamente o que será enviado antes de pedir: só números agregados e nomes de rubricas, assinaturas e artigos, nunca nomes de pessoas, NIF, IBAN ou notas. A IA pode pedir mais dados: respondes e a resposta entra na análise seguinte.
+
+**Que dados tornam as sugestões melhores?**
+Mais meses de movimentos (com 12, compara com o mesmo período do ano passado), talões do supermercado com os artigos lidos, litros nos abastecimentos, assinaturas acompanhadas em Contratos, um objetivo definido e as rubricas bem classificadas. A secção “Para Sugestões Mais Completas” diz o que falta em cada momento.
+
 ## Configurações
 
 **Onde está cada definição?**
@@ -382,32 +416,6 @@ Banco + dinheiro físico (o de outras moedas só depois de indicares a taxa) + o
 
 **Onde estão as cópias e a recuperação?**
 Em Configurações → Cópias e Recuperação, tudo no mesmo sítio: o estado da proteção com Fazer Cópia Agora (ficheiro e destinos de uma vez), Restaurar uma Cópia (cópias automáticas, um ficheiro, o cofre ou a cópia de outro membro) e Perdi um Telemóvel. Apagar dados não apaga cópias já feitas.
-
-## Poupança
-
-**Já tenho uma poupança. Como a ligo a um plano com alvo?**
-Em Contas & Cartões, no mealheiro, carrega em “Criar Plano”. O plano abre já ligado a essa conta: indicas o alvo e o prazo (o valor mensal é opcional). O que já lá está conta logo para o alvo.
-
-**Posso parar um plano sem perder o que juntei?**
-Sim: “Interromper” pára a transferência mensal, mas a conta e o valor ficam como estão. “Retomar” continua a partir do valor atual, sem contar os meses parados como atraso. “Cancelar Plano” é que fecha o plano e pergunta para onde vai o dinheiro.
-
-**Como sugere a app onde poupar, sem IA?**
-Em Poupança (ecrã inicial → cartão 💡) a app usa só contas feitas no teu telemóvel, sobre os últimos 12 meses completos: rubricas que subiram (face ao mesmo período do ano passado ou à média anterior), tetos para as maiores despesas flexíveis, contratos que vale a pena comparar (energia, comunicações, seguros, banco), assinaturas e duplicados, posto de combustível mais barato, desperdício da dispensa, objetivo de alimentação e trocas de proteína. Cada medida mostra a poupança estimada por mês e por ano.
-
-**O que são rubricas essenciais, flexíveis e protegidas?**
-A app classifica cada rubrica por palavras e podes corrigir em Poupança → Essencial, Flexível ou Protegida. Só as flexíveis recebem sugestões de corte; as essenciais (renda, água, luz, saúde, supermercado…) só recebem sugestões de comparação de preço ou fornecedor; as protegidas (dízimos, ofertas, missões) nunca são tocadas. Só guardamos as tuas correções.
-
-**Como funciona a troca de proteína?**
-Com os artigos dos talões (a app lê-os ou colas o texto) calcula quanto gastas por mês em carne vermelha, porco, aves, charcutaria, peixe, conservas, ovos e leguminosas e quanto custa 100 g de proteína de cada. Propõe trocar uma parte (25 %, ou 35 % se escolheres “Poupar Mais”) por uma fonte mais barata com a mesma proteína e mostra quilos e euros. Pode pôr os artigos na lista de Compras. Respeita a tua prioridade alimentar e as dietas ativas. Sem talões lidos, usa preços de referência aproximados, assinalados como “ref.”.
-
-**Como defino objetivos e vejo o resultado das medidas?**
-Em Poupança → Objetivos defines quanto queres poupar por mês e/ou o orçamento de alimentação, e a prioridade alimentar (equilibrar, poupar mais ou comer mais saudável). Ao tocar em “Vou Aplicar” (ou “Definir Teto”) a app guarda a média desse mês e, nos meses seguintes, mostra quanto realmente poupas em Medidas Aplicadas.
-
-**Como uso a IA para conselhos de poupança e o que lhe é enviado?**
-É opcional e começa desligada. Um administrador ativa-a em Configurações → Inteligência Artificial → O que o SmollSpenda Permite (Conselheiro de Poupança), a pessoa precisa das permissões “Usar IA” e “Movimentos e finanças”, e o dispositivo precisa de uma conta de IA (nível Lite ou IA+). Escolhes o rigor (Básico, Detalhado, Máximo só em IA+) e podes ver exatamente o que será enviado antes de pedir: só números agregados e nomes de rubricas, assinaturas e artigos, nunca nomes de pessoas, NIF, IBAN ou notas. A IA pode pedir mais dados: respondes e a resposta entra na análise seguinte.
-
-**Que dados tornam as sugestões melhores?**
-Mais meses de movimentos (com 12, compara com o mesmo período do ano passado), talões do supermercado com os artigos lidos, litros nos abastecimentos, assinaturas acompanhadas em Contratos, um objetivo definido e as rubricas bem classificadas. A secção “Para Sugestões Mais Completas” diz o que falta em cada momento.
 
 ## Atualizações
 
