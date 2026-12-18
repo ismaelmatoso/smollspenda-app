@@ -57,6 +57,9 @@ No crédito (Planeamentos → Créditos) e nos cartões e plataformas de crédit
 **Como funcionam os mínimos?**
 Cada produto tem um stock mínimo. Quando fica abaixo, aparece nos alertas e sugere-se na lista de compras.
 
+**Posso usar onças, libras e fl oz em vez de gramas e mililitros?**
+Sim. Escolhe o sistema no assistente, em Configurações › Idioma ou no «Mostrar em» da Dispensa: Métrico (gr, kg, ml, cl, L), Imperial dos EUA (oz, lb, fl oz, cup, gal), Imperial do Reino Unido (oz, lb, fl oz, pt, gal; o fl oz e o galão britânicos são diferentes dos americanos) ou Misto (mostra em métrico e deixa escrever nos dois). A escolha é de cada telemóvel: a app guarda sempre em gr, ml ou unidades e converte ao mostrar e ao escrever, por isso duas pessoas da mesma casa podem ver em sistemas diferentes sem mudar nada aos dados. Produtos contados à unidade continuam à unidade; podes dizer quanto pesa ou leva cada unidade (Cada unidade ≈) para as receitas usarem.
+
 ## Listas
 
 **Como partilho uma lista?**
@@ -238,7 +241,7 @@ Junta um tablet, um segundo telemóvel ou a versão online como sendo tu: o que 
 Acontece quando o Android invalida o cofre de chaves do telemóvel (por exemplo, depois de mudar o bloqueio do ecrã ou de restaurar o telemóvel). Em Configurações › Sincronização, toca primeiro em “Tentar de Novo”. Se continuar, “Voltar a Juntar Este Telemóvel” apaga só as chaves ilegíveis; depois um administrador mostra o código QR em “Ligar um Aparelho” e o telemóvel volta a entrar. Os dados no telemóvel e na nuvem não se perdem.
 
 **Juntei uma pessoa da casa e ela não vê os movimentos. Porquê?**
-Por duas razões possíveis. Logo a seguir a entrar, o telemóvel dela só recebe as chaves da casa quando o telemóvel de um adulto sincroniza uma vez (o Início dela diz «À espera das chaves da casa» e tenta de novo sozinho). Depois, o que vê depende do papel: só o Administrador vê tudo, como tu. Para mudar, em Configurações › Sincronização, na lista de pessoas, escolhe Administrador ao lado do nome dela; ou, em «Quem Vê as Finanças», escolhe «Partilhadas», e os membros e gestores passam a ver todas as finanças, também as antigas.
+Por duas razões possíveis. Logo a seguir a entrar, o telemóvel dela só recebe as chaves da casa quando o telemóvel de um adulto sincroniza uma vez (o Início dela diz «À espera das chaves da casa» e tenta de novo sozinho). Depois, o que vê depende do papel: administradores e gestores veem todas as finanças; membros veem as suas e as de quem está abaixo. Para mudar, em Configurações › Sincronização, na lista de pessoas, escolhe Gestor ou Administrador ao lado do nome dela; ou, em «Quem Vê as Finanças», escolhe «Partilhadas», e os membros também passam a ver todas as finanças, também as antigas.
 
 **Posso guardar ou restaurar só uma parte dos dados?**
 Sim. Em Configurações › Cópias e Recuperação, “Cópia por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de cópia ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.

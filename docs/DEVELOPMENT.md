@@ -277,3 +277,11 @@ The Movements list sorted by day only, so entries of the same day kept their ent
 - `tests/t_restyle_086.cjs`.
 - **v0.86.1**: the same reminder twice on one day shows once with ×2 (`ntPlan`); `tests/t_qr_ui.cjs` waits for the ledger to settle after the sync that approval now starts.
 - **v0.86.2**: meal and diet plans carry a not-medical-or-nutrition-advice note (`faDiet`), FAQ and Terms (9 languages); pantry quantities can be typed in kg, cl and L (`UX`, `uxM`, `uOpts`): stock stays in un/g/ml, so there is no migration. "g" stays the symbol (SI and EU labelling; "gr" is the grain, about 0.065 g).
+
+## v0.87: Managers See the Finances; Units of Measure
+
+- **Pyramid, managers**: nothing is sealed above level 3 any more (`tierOf` caps at 3, or 2 when finances are Shared), so managers read what administrators record; members and below are unchanged. The visibility marker of the merge became `p3`, so a household that sealed at level 4 rewrites its base once on each phone's next sync and the past opens too (`tests/t_vis_p3.mjs` rebuilds the old rule to prove the migration).
+- **Units** (`src/modules/units.js`): stock stays in un, g or ml (no migration, the same numbers on every phone). Each device picks Metric, US Customary, UK Imperial or Mixed (`usys`, default from the region; wizard step 1, Settings › Language, the Pantry's "Show in"). `uShow` writes a quantity with the unit that reads best, `fsel`/`qin` offer the system's units when typing, `uTo`/`uFrom` convert edit fields (forms, portion), `conv` accepts any written unit (`uNorm`: gr, lb, fl oz…) for recipes and receipts. Exact legal factors (`UT`); the British fl oz, pint and gallon differ from the American ones.
+- Grams are written "gr" (`u.g`), except in English, where "gr" is the grain.
+- A product counted by the unit can say what one weighs or holds (`p.w`, only stored when set); recipes in g or ml use it instead of the 100 g guess.
+- `tests/t_units.cjs`.

@@ -57,6 +57,9 @@ It is what you accumulate from purchases. It can be perpetual or have an expiry;
 **How do minimums work?**
 Each product has a minimum stock. When it drops below, it shows up in alerts and is suggested for the shopping list.
 
+**Can I use ounces, pounds and fl oz instead of grams and millilitres?**
+Yes. Pick the system in the wizard, in Settings › Language or with the Pantry’s “Show in”: Metric (g, kg, ml, cl, L), US Customary (oz, lb, fl oz, cup, gal), UK Imperial (oz, lb, fl oz, pt, gal; the British fl oz and gallon differ from the American ones) or Mixed (shows metric and lets you type in both). Each phone chooses: the app always stores grams, millilitres or units and converts when showing and typing, so two people in the same household can see different systems without changing the data. Products counted by the unit stay by the unit; you can say what each one weighs or holds (Each one ≈) for recipes to use.
+
 ## Lists
 
 **How do I share a list?**
@@ -238,7 +241,7 @@ It adds a tablet, a second phone or the online version as you: what it records c
 It happens when Android invalidates the phone’s key store (for example after changing the screen lock or restoring the phone). In Settings › Sync, first tap “Try Again”. If it stays, “Rejoin This Phone” deletes only the unreadable keys; then an administrator shows the QR code in “Link a Device” and the phone joins again. The data on the phone and in the cloud is not lost.
 
 **I added a household member and they don’t see the movements. Why?**
-For two possible reasons. Right after joining, their phone only gets the household keys once an adult’s phone syncs (their Home says “Waiting for the household keys” and retries by itself). After that, what they see depends on the role: only an Administrator sees everything, like you. To change it, in Settings › Sync, in the list of people, pick Administrator next to their name; or in “Who Sees the Finances” choose “Shared”, and members and managers then see all the finances, past ones too.
+For two possible reasons. Right after joining, their phone only gets the household keys once an adult’s phone syncs (their Home says “Waiting for the household keys” and retries by itself). After that, what they see depends on the role: administrators and managers see all the finances; members see their own and those below them. To change it, in Settings › Sync, in the list of people, pick Manager or Administrator next to their name; or in “Who Sees the Finances” choose “Shared”, and members then see all the finances too, past ones included.
 
 **Can I save or restore only part of my data?**
 Yes. In Settings › Copies and Recovery, “Backup by Section” exports the sections you choose (lists, pantry, expenses, accounts, plans, meals, agenda, vehicles, people…) into one file, or one file per section. To restore, pick any backup or section file: administrators can restore Everything or tick only the sections they need; managers restore household sections; members with the Lists role cannot restore. If the file has several members you can bring back only the entries of the ones you tick (nothing is deleted). Roles, permissions, share links and approvals are never restored from a file. A file from another household, or a restore into a synced household, needs your confirmation, and you can open it as a separate household instead. A safety copy is kept before every restore.

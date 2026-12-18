@@ -57,6 +57,9 @@ Het is wat je met aankopen opbouwt. Het kan eeuwig geldig zijn of een vervaldatu
 **Hoe werken minimumvoorraden?**
 Elk product heeft een minimumvoorraad. Zakt het eronder, dan verschijnt het in de meldingen en wordt het voorgesteld voor de boodschappenlijst.
 
+**Kan ik ons, pond en fl oz gebruiken in plaats van gram en milliliter?**
+Ja. Kies het systeem in de wizard, in Instellingen › Taal of met „Tonen in” van de voorraad: Metrisch (gr, kg, ml, cl, L), Imperiaal VS (oz, lb, fl oz, cup, gal), Imperiaal VK (oz, lb, fl oz, pt, gal; de Britse fl oz en gallon verschillen van de Amerikaanse) of Gemengd (toont metrisch, je typt in beide). Elke telefoon kiest zelf: de app bewaart altijd in gr, ml of stuks en rekent om bij tonen en typen, dus twee mensen in hetzelfde huishouden kunnen verschillende systemen zien zonder de gegevens te veranderen. Producten per stuk blijven per stuk; je kunt opgeven wat één stuk weegt of bevat (Elk stuk ≈) zodat recepten het gebruiken.
+
 ## Lijsten
 
 **Hoe deel ik een lijst?**
@@ -238,7 +241,7 @@ Het voegt een tablet, een tweede telefoon of de online versie toe als jou: wat h
 Dat gebeurt als Android de sleutelopslag van de telefoon ongeldig maakt (bijvoorbeeld na het wijzigen van de schermvergrendeling of het herstellen van de telefoon). Tik in Instellingen › Synchronisatie eerst op “Opnieuw Proberen”. Blijft het, dan wist “Deze Telefoon Opnieuw Koppelen” alleen de onleesbare sleutels; daarna toont een beheerder de QR-code bij “Apparaat Koppelen” en komt de telefoon er weer bij. De gegevens op de telefoon en in de cloud gaan niet verloren.
 
 **Ik heb iemand aan het huishouden toegevoegd en die ziet de boekingen niet. Waarom?**
-Om twee mogelijke redenen. Vlak na het toetreden krijgt de telefoon de huishoudsleutels pas als de telefoon van een volwassene één keer synchroniseert (Start toont “Wachten op de sleutels van het huishouden” en probeert het zelf opnieuw). Daarna hangt wat ze ziet af van de rol: alleen een Beheerder ziet alles, net als jij. Om dat te wijzigen kies je in Instellingen › Synchronisatie in de lijst met personen Beheerder naast haar naam; of kies bij “Wie de Financiën Ziet” “Gedeeld”, dan zien leden en managers alle financiën, ook de oude.
+Om twee mogelijke redenen. Direct na het toetreden krijgt haar telefoon de huishoudsleutels pas als de telefoon van een volwassene één keer synchroniseert (haar Start toont „Wachten op de huishoudsleutels” en probeert het zelf opnieuw). Daarna hangt wat ze ziet af van de rol: beheerders en managers zien alle financiën; leden zien hun eigen en die van wie eronder staat. Om dit te wijzigen kies je in Instellingen › Synchronisatie, in de personenlijst, Manager of Beheerder naast haar naam; of kies bij „Wie Ziet de Financiën” „Gedeeld”, dan zien leden ook alle financiën, oude inbegrepen.
 
 **Kan ik maar een deel van mijn gegevens bewaren of herstellen?**
 Ja. Onder Instellingen › Kopieën en Herstel exporteert “Back-up per Sectie” de gekozen secties (lijsten, voorraad, uitgaven, rekeningen, plannen, maaltijden, agenda, voertuigen, personen…) in één bestand, of één bestand per sectie. Kies om te herstellen een willekeurig back-up- of sectiebestand: beheerders kunnen Alles herstellen of alleen de nodige secties aanvinken; managers herstellen huishoudsecties; leden met de rol Lijsten kunnen niet herstellen. Bevat het bestand meerdere leden, dan kun je alleen de boekingen van de aangevinkte leden terughalen (er wordt niets verwijderd). Rollen, rechten, deellinks en goedkeuringen worden nooit uit een bestand hersteld. Een bestand van een ander huishouden, of herstel in een gesynchroniseerd huishouden, vraagt om je bevestiging; je kunt het ook als apart huishouden openen. Vóór elk herstel wordt een veiligheidskopie bewaard.

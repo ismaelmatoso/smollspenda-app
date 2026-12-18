@@ -57,6 +57,9 @@ Sul credito (Pianificazione → Prestiti) e su carte e piattaforme di credito (C
 **Come funzionano i minimi?**
 Ogni prodotto ha una scorta minima. Quando scende sotto, compare negli avvisi e viene suggerito per la lista della spesa.
 
+**Posso usare once, libbre e fl oz invece di grammi e millilitri?**
+Sì. Scegli il sistema nell’assistente, in Impostazioni › Lingua o con «Mostra in» della Dispensa: Metrico (gr, kg, ml, cl, L), Imperiale USA (oz, lb, fl oz, cup, gal), Imperiale Regno Unito (oz, lb, fl oz, pt, gal; fl oz e gallone britannici sono diversi da quelli americani) o Misto (mostra in metrico e lascia scrivere in entrambi). Ogni telefono sceglie: l’app salva sempre in gr, ml o unità e converte quando mostra e quando scrivi, quindi due persone della stessa casa possono vedere sistemi diversi senza cambiare i dati. I prodotti a unità restano a unità; puoi indicare quanto pesa o contiene ognuna (Ogni unità ≈) per le ricette.
+
 ## Liste
 
 **Come condivido una lista?**
@@ -238,7 +241,7 @@ Aggiunge un tablet, un secondo telefono o la versione online come se fossi tu: c
 Succede quando Android invalida l’archivio chiavi del telefono (per esempio dopo aver cambiato il blocco schermo o ripristinato il telefono). In Impostazioni › Sincronizzazione tocca prima “Riprova”. Se continua, “Ricollega Questo Telefono” cancella solo le chiavi illeggibili; poi un amministratore mostra il codice QR in “Collegare un Dispositivo” e il telefono rientra. I dati sul telefono e nel cloud non si perdono.
 
 **Ho aggiunto una persona della casa e non vede i movimenti. Perché?**
-Per due motivi possibili. Subito dopo l’ingresso, il suo telefono riceve le chiavi della casa solo quando il telefono di un adulto si sincronizza una volta (la sua Home dice «In attesa delle chiavi della casa» e riprova da sola). Poi, ciò che vede dipende dal ruolo: solo l’Amministratore vede tutto, come te. Per cambiare, in Impostazioni › Sincronizzazione, nell’elenco delle persone, scegli Amministratore accanto al suo nome; oppure in «Chi Vede le Finanze» scegli «Condiviso», e membri e gestori vedono tutte le finanze, anche quelle passate.
+Per due possibili ragioni. Subito dopo l’ingresso, il suo telefono riceve le chiavi della casa solo quando il telefono di un adulto sincronizza una volta (la sua Home dice «In attesa delle chiavi della casa» e riprova da sola). Poi, ciò che vede dipende dal ruolo: amministratori e gestori vedono tutte le finanze; i membri vedono le proprie e quelle di chi sta sotto. Per cambiare, in Impostazioni › Sincronizzazione, nell’elenco delle persone, scegli Gestore o Amministratore accanto al suo nome; oppure in «Chi Vede le Finanze» scegli «Condivise», e anche i membri vedranno tutte le finanze, anche quelle passate.
 
 **Posso salvare o ripristinare solo una parte dei dati?**
 Sì. In Impostazioni › Copie e Recupero, «Backup per Sezione» esporta le sezioni scelte (liste, dispensa, spese, conti, piani, pasti, agenda, veicoli, persone…) in un solo file, o un file per sezione. Per ripristinare scegli un qualsiasi file di backup o di sezione: l’amministratore può ripristinare Tutto o spuntare solo le sezioni che servono; il gestore ripristina le sezioni della casa; chi ha il ruolo Liste non può ripristinare. Se il file contiene più membri, puoi recuperare solo i movimenti di quelli che spunti (nulla viene eliminato). Ruoli, permessi, link di condivisione e approvazioni non vengono mai ripristinati da un file. Un file di un’altra casa, o un ripristino in una casa sincronizzata, chiede la tua conferma e puoi aprirlo come casa separata. Prima di ogni ripristino viene conservata una copia di sicurezza.

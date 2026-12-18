@@ -57,6 +57,9 @@ Es lo que acumulas con las compras. Puede ser perpetuo o tener caducidad; la app
 **¿Cómo funcionan los mínimos?**
 Cada producto tiene un stock mínimo. Cuando baja de él, aparece en las alertas y se sugiere en la lista de la compra.
 
+**¿Puedo usar onzas, libras y fl oz en lugar de gramos y mililitros?**
+Sí. Elige el sistema en el asistente, en Ajustes › Idioma o con el «Mostrar en» de la Despensa: Métrico (gr, kg, ml, cl, L), Imperial de EE. UU. (oz, lb, fl oz, cup, gal), Imperial del Reino Unido (oz, lb, fl oz, pt, gal; la fl oz y el galón británicos son distintos de los americanos) o Mixto (muestra en métrico y deja escribir en ambos). Cada móvil elige: la app guarda siempre en gr, ml o unidades y convierte al mostrar y al escribir, así que dos personas de la misma casa pueden ver sistemas distintos sin cambiar los datos. Los productos por unidad siguen por unidad; puedes indicar cuánto pesa o contiene cada una (Cada unidad ≈) para las recetas.
+
 ## Listas
 
 **¿Cómo comparto una lista?**
@@ -238,7 +241,7 @@ Añade una tableta, un segundo teléfono o la versión online como si fueras tú
 Ocurre cuando Android invalida el almacén de claves del móvil (por ejemplo, tras cambiar el bloqueo de pantalla o restaurar el móvil). En Ajustes › Sincronización, toca primero “Intentar de Nuevo”. Si sigue, “Volver a Unir Este Móvil” borra solo las claves ilegibles; después un administrador muestra el código QR en “Conectar un Aparato” y el móvil vuelve a entrar. Los datos del móvil y de la nube no se pierden.
 
 **Uní a una persona del hogar y no ve los movimientos. ¿Por qué?**
-Por dos razones posibles. Justo después de entrar, su móvil solo recibe las claves del hogar cuando el móvil de un adulto sincroniza una vez (su Inicio dice «Esperando las claves de la casa» y lo vuelve a intentar solo). Después, lo que ve depende del papel: solo el Administrador lo ve todo, como tú. Para cambiarlo, en Ajustes › Sincronización, en la lista de personas, elige Administrador junto a su nombre; o en «Quién Ve las Finanzas» elige «Compartidas», y miembros y gestores pasan a ver todas las finanzas, también las antiguas.
+Por dos posibles razones. Justo después de entrar, su móvil solo recibe las claves de la casa cuando el móvil de un adulto sincroniza una vez (su Inicio dice «Esperando las claves de la casa» y lo reintenta solo). Después, lo que ve depende del papel: administradores y gestores ven todas las finanzas; los miembros ven las suyas y las de quien está por debajo. Para cambiarlo, en Ajustes › Sincronización, en la lista de personas, elige Gestor o Administrador junto a su nombre; o en «Quién Ve las Finanzas» elige «Compartidas», y los miembros también verán todas las finanzas, también las antiguas.
 
 **¿Puedo guardar o restaurar solo una parte de los datos?**
 Sí. En Ajustes › Copias y Recuperación, «Copia por Sección» exporta las secciones que elijas (listas, despensa, gastos, cuentas, planes, comidas, agenda, vehículos, personas…) en un solo archivo, o un archivo por sección. Para restaurar, elige cualquier archivo de copia o de sección: el administrador puede restaurar Todo o marcar solo las secciones que necesita; el gestor restaura las secciones del hogar; quien tiene el rol Listas no puede restaurar. Si el archivo tiene varios miembros, puedes recuperar solo los apuntes de los que marques (no se borra nada). Los roles, permisos, enlaces compartidos y aprobaciones nunca se restauran desde un archivo. Un archivo de otro hogar, o restaurar en un hogar sincronizado, pide tu confirmación, y puedes abrirlo como hogar aparte. Antes de cada restauración se guarda una copia de seguridad.

@@ -276,3 +276,11 @@ A lista de Movimentos ordenava só por dia, por isso os movimentos do mesmo dia 
 - `tests/t_restyle_086.cjs`.
 - **v0.86.1**: o mesmo aviso duas vezes no mesmo dia aparece uma vez com ×2 (`ntPlan`); `tests/t_qr_ui.cjs` espera que o registo de membros assente depois da sincronização que a aprovação agora inicia.
 - **v0.86.2**: os planos de refeições e de dieta têm o aviso de que não são aconselhamento médico nem de nutrição (`faDiet`), nas FAQ e nos Termos (9 línguas); na Dispensa as quantidades podem ser escritas em kg, cl e L (`UX`, `uxM`, `uOpts`): o stock continua em un/g/ml, sem migração. O símbolo continua "g" (SI e rotulagem da UE; "gr" é o grão, cerca de 0,065 g).
+
+## v0.87: Gestores Veem as Finanças; Unidades de Medida
+
+- **Pirâmide, gestores**: já nada é selado acima do nível 3 (`tierOf` limita a 3, ou a 2 com as finanças Partilhadas), por isso os gestores leem o que os administradores registam; membros e abaixo ficam iguais. O marcador de visibilidade passou a `p3`, por isso uma casa que selou no nível 4 reescreve a base uma vez na sincronização seguinte de cada telemóvel e o passado também abre (`tests/t_vis_p3.mjs` reconstrói a regra antiga para provar a migração).
+- **Unidades** (`src/modules/units.js`): o stock continua em un, g ou ml (sem migração, os mesmos números em todos os telemóveis). Cada aparelho escolhe Métrico, Imperial (EUA), Imperial (Reino Unido) ou Misto (`usys`, por defeito pela região; passo 1 do assistente, Configurações › Idioma, «Mostrar em» da Dispensa). `uShow` escreve uma quantidade com a unidade que melhor se lê, `fsel`/`qin` oferecem as unidades do sistema ao escrever, `uTo`/`uFrom` convertem os campos de edição (formas, porção), `conv` aceita qualquer unidade escrita (`uNorm`: gr, lb, fl oz…) para receitas e talões. Fatores legais exatos (`UT`); a fl oz, a pint e o galão britânicos são diferentes dos americanos.
+- Os gramas escrevem-se «gr» (`u.g`), exceto em inglês, onde «gr» é o grão.
+- Um produto contado à unidade pode dizer quanto pesa ou leva cada uma (`p.w`, só guardado se preenchido); as receitas em g ou ml usam-no em vez da estimativa de 100 g.
+- `tests/t_units.cjs`.
