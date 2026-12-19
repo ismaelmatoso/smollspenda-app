@@ -115,10 +115,13 @@ Em Configurações, no cartão “Dízimo”: escolhe a percentagem (10, 11, 15,
 ## Casa e pessoas
 
 **Que papéis existem?**
-Administrador (tudo), Gestor (quase tudo; apagar o que outro criou precisa de aprovação), Membro (vê e acrescenta), Júnior (só o que não é sensível, com a opção de acrescentar itens) e Só leitura.
+Administrador (tudo), Gestor (tudo menos papéis, o que cada um vê e apagar a casa; os administradores são avisados do que ele muda nos registos deles e podem desfazer), Membro (vê e acrescenta), Júnior (só o que não é sensível, com a opção de acrescentar itens) e Só leitura.
 
 **O que acontece quando dois telemóveis mexem no mesmo gasto?**
 A app junta as alterações. Gastos diferentes intercalam-se por data e hora; um gasto que parece repetido gera um aviso a ambos e decide quem tem mais privilégios.
+
+**O que pode fazer um gestor? E como sei o que ele mudou?**
+Quase tudo o que um administrador faz: lança, edita e apaga movimentos (também os criados por outros), gere a dispensa, o stock, as listas, os planos e as refeições, e abre todas as secções das Configurações. Só não mexe nos privilégios da pirâmide (papéis, o que cada pessoa vê, quem vê as finanças, quem usa a app) e não apaga a casa para todos. O que um gestor muda no que um administrador criou chega aos administradores: um alerta no Início, uma notificação (com os avisos ligados) e Configurações › Segurança › Alterações do Gestor, onde cada mudança se desfaz ou se mantém.
 
 ## Dados
 
@@ -250,7 +253,7 @@ Junta um tablet, um segundo telemóvel ou a versão online como sendo tu: o que 
 Acontece quando o Android invalida o cofre de chaves do telemóvel (por exemplo, depois de mudar o bloqueio do ecrã ou de restaurar o telemóvel). Em Configurações › Sincronização, toca primeiro em “Tentar de Novo”. Se continuar, “Voltar a Juntar Este Telemóvel” apaga só as chaves ilegíveis; depois um administrador mostra o código QR em “Ligar um Aparelho” e o telemóvel volta a entrar. Os dados no telemóvel e na nuvem não se perdem.
 
 **Juntei uma pessoa da casa e ela não vê os movimentos. Porquê?**
-Por duas razões possíveis. Logo a seguir a entrar, o telemóvel dela só recebe as chaves da casa quando o telemóvel de um adulto sincroniza uma vez (o Início dela diz «À espera das chaves da casa» e tenta de novo sozinho). Depois, o que vê depende do papel: administradores e gestores veem todas as finanças; membros veem as suas e as de quem está abaixo. Para mudar, em Configurações › Sincronização, na lista de pessoas, escolhe Gestor ou Administrador ao lado do nome dela; ou, em «Quem Vê as Finanças», escolhe «Partilhadas», e os membros também passam a ver todas as finanças, também as antigas.
+Por duas razões possíveis. Logo a seguir a entrar, o telemóvel dela só recebe as chaves da casa quando o telemóvel de um adulto sincroniza uma vez (o Início dela diz «À espera das chaves da casa» e tenta de novo sozinho). Depois, o que vê depende do papel: administradores e gestores veem todas as finanças; membros veem as suas e as de quem está abaixo. Desde a v0.89 não é preciso esperar pelo telemóvel de quem lançou: qualquer telemóvel com acesso passa as alterações a quem tem direito a elas. Para mudar o que ela vê, em Configurações › Sincronização, na lista de pessoas, escolhe Gestor ou Administrador ao lado do nome dela; ou, em «Quem Vê as Finanças», escolhe «Partilhadas», e os membros também passam a ver todas as finanças, também as antigas.
 
 **Posso guardar ou restaurar só uma parte dos dados?**
 Sim. Em Configurações › Cópias e Recuperação, “Cópia por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de cópia ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
@@ -405,7 +408,7 @@ Local mexe só neste telemóvel (útil se uma atualização correr mal). Os dado
 Para emergências (telemóvel perdido, pessoa que saiu da casa). O administrador marca o destino e, quando cada telemóvel sincroniza, apaga tudo sozinho sem perguntar. Telemóveis desligados só apagam quando voltarem a ligar; cópias exportadas não são apagadas.
 
 **Quem pode apagar o quê?**
-Aparência, bloqueio e IA: toda a gente, só no seu telemóvel. Secções da casa: gestor e administrador. Pessoas, apagar dados locais e apagar a casa: só o administrador. A app esconde o que o teu papel não permite e recusa-o mesmo assim.
+Aparência, bloqueio e IA: toda a gente, só no seu telemóvel. Secções da casa: gestor e administrador. Papéis, o que cada pessoa vê, quem vê as finanças, quem usa a app e apagar a casa para todos: só o administrador. A app esconde o que o teu papel não permite e recusa-o mesmo assim.
 
 ## Etiquetas
 

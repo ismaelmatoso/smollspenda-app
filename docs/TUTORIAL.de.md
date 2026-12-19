@@ -115,10 +115,13 @@ In den Einstellungen auf der Karte „Zehnter“: Prozentsatz wählen (10, 11, 1
 ## Haushalt und Personen
 
 **Welche Rollen gibt es?**
-Administrator (alles), Manager (fast alles; Löschen von Einträgen anderer braucht eine Genehmigung), Mitglied (sieht und ergänzt), Junior (nur nicht Sensibles, mit der Option, Artikel hinzuzufügen) und Nur Lesen.
+Administrator (alles), Verwalter (alles außer Rollen, was jede Person sieht und den Haushalt löschen; Administratoren erfahren, was er an ihren Einträgen ändert, und können es rückgängig machen), Mitglied (sieht und ergänzt), Junior (nur Nicht-Sensibles, mit der Option, Artikel hinzuzufügen) und Nur Lesen.
 
 **Was passiert, wenn zwei Handys dieselbe Ausgabe bearbeiten?**
 Die App führt die Änderungen zusammen. Verschiedene Ausgaben werden nach Datum und Uhrzeit eingeordnet; eine scheinbar doppelte Ausgabe löst bei beiden eine Warnung aus, und wer mehr Rechte hat, entscheidet.
+
+**Was darf ein Verwalter? Und wie sehe ich, was er geändert hat?**
+Fast alles, was ein Administrator tut: Buchungen erfassen, bearbeiten und löschen (auch die anderer), Vorrat, Bestand, Listen, Pläne und Mahlzeiten verwalten und alle Bereiche der Einstellungen öffnen. Die Rechte der Pyramide (Rollen, was jede Person sieht, wer die Finanzen sieht, wer die App nutzt) bleiben unberührt, und den Haushalt für alle löschen kann er nicht. Was ein Verwalter an dem ändert, was ein Administrator angelegt hat, erreicht die Administratoren: ein Hinweis auf der Startseite, eine Benachrichtigung (wenn aktiviert) und Einstellungen › Sicherheit › Änderungen des Verwalters, wo sich jede Änderung rückgängig machen oder behalten lässt.
 
 ## Daten
 
@@ -250,7 +253,7 @@ Es fügt ein Tablet, ein zweites Handy oder die Online-Version als dich hinzu: W
 Das passiert, wenn Android den Schlüsselspeicher des Handys ungültig macht (etwa nach dem Ändern der Bildschirmsperre oder einer Wiederherstellung). Tippe in Einstellungen › Synchronisierung zuerst auf „Erneut Versuchen“. Bleibt es so, löscht „Dieses Handy Neu Verbinden“ nur die unlesbaren Schlüssel; dann zeigt ein Administrator unter „Gerät Verbinden“ den QR-Code und das Handy kommt wieder dazu. Die Daten auf dem Handy und in der Cloud gehen nicht verloren.
 
 **Ich habe eine Person zum Haushalt hinzugefügt, und sie sieht die Buchungen nicht. Warum?**
-Aus zwei möglichen Gründen. Direkt nach dem Beitritt bekommt ihr Handy die Haushaltsschlüssel erst, wenn das Handy eines Erwachsenen einmal synchronisiert (ihr Start zeigt „Warte auf die Haushaltsschlüssel“ und versucht es selbst erneut). Danach hängt das Sichtbare von der Rolle ab: Administratoren und Manager sehen alle Finanzen; Mitglieder ihre eigenen und die der Personen darunter. Zum Ändern unter Einstellungen › Synchronisierung in der Personenliste Manager oder Administrator neben ihrem Namen wählen; oder unter „Wer Sieht die Finanzen“ „Geteilt“ wählen, dann sehen auch Mitglieder alle Finanzen, auch die alten.
+Zwei mögliche Gründe. Direkt nach dem Beitritt erhält ihr Handy die Schlüssel des Haushalts erst, wenn das Handy eines Erwachsenen einmal synchronisiert (ihre Startseite zeigt „Warte auf die Schlüssel des Haushalts“ und versucht es selbst erneut). Danach hängt das Sichtbare von der Rolle ab: Administratoren und Verwalter sehen alle Finanzen; Mitglieder ihre eigenen und die der Personen darunter. Seit v0.89 muss niemand auf das Handy dessen warten, der es erfasst hat: jedes Handy mit Zugriff gibt die Änderungen an die Berechtigten weiter. Um zu ändern, was sie sieht, wähle unter Einstellungen › Synchronisierung in der Personenliste neben ihrem Namen Verwalter oder Administrator; oder wähle unter „Wer die Finanzen Sieht“ „Geteilt“, dann sehen auch Mitglieder alle Finanzen, auch die alten.
 
 **Kann ich nur einen Teil der Daten sichern oder wiederherstellen?**
 Ja. Unter Einstellungen › Kopien und Wiederherstellung exportiert „Sicherung nach Abschnitt“ die gewählten Abschnitte (Listen, Vorrat, Ausgaben, Konten, Pläne, Mahlzeiten, Agenda, Fahrzeuge, Personen …) in eine Datei oder je Abschnitt eine Datei. Zum Wiederherstellen wählen Sie eine beliebige Sicherungs- oder Abschnittsdatei: Administratoren können Alles wiederherstellen oder nur die benötigten Abschnitte ankreuzen; Manager stellen Haushaltsabschnitte wieder her; Mitglieder mit der Rolle Listen können nicht wiederherstellen. Enthält die Datei mehrere Mitglieder, können Sie nur die Buchungen der angekreuzten zurückholen (nichts wird gelöscht). Rollen, Berechtigungen, Freigabelinks und Genehmigungen werden nie aus einer Datei wiederhergestellt. Eine Datei aus einem anderen Haushalt oder eine Wiederherstellung in einem synchronisierten Haushalt braucht Ihre Bestätigung; Sie können sie auch als getrennten Haushalt öffnen. Vor jeder Wiederherstellung bleibt eine Sicherheitskopie.
@@ -405,7 +408,7 @@ Lokal betrifft nur dieses Handy (nützlich, wenn ein Update schiefgeht). Haushal
 Für Notfälle (verlorenes Handy, jemand hat den Haushalt verlassen). Der Administrator markiert das Ziel, und sobald jedes Handy synchronisiert, löscht es alles selbst, ohne zu fragen. Ausgeschaltete Handys löschen erst, wenn sie wieder online sind; exportierte Backups werden nicht gelöscht.
 
 **Wer kann was löschen?**
-Darstellung, Sperre und KI: alle, nur auf dem eigenen Handy. Haushaltsbereiche: Manager und Administrator. Personen, lokale Daten löschen und Haushalt löschen: nur der Administrator. Die App blendet aus, was deine Rolle nicht erlaubt, und lehnt es trotzdem ab.
+Aussehen, Sperre und KI: alle, nur auf dem eigenen Handy. Haushaltsbereiche: Verwalter und Administrator. Rollen, was jede Person sieht, wer die Finanzen sieht, wer die App nutzt und den Haushalt für alle löschen: nur der Administrator. Die App blendet aus, was deine Rolle nicht erlaubt, und verweigert es trotzdem.
 
 ## Tags
 

@@ -115,10 +115,13 @@ In Impostazioni, nella scheda «Decima»: scegli la percentuale (10, 11, 15, 20 
 ## Casa e Persone
 
 **Quali ruoli esistono?**
-Amministratore (tutto), Gestore (quasi tutto; eliminare ciò che ha creato un altro richiede approvazione), Membro (vede e aggiunge), Junior (solo ciò che non è sensibile, con la possibilità di aggiungere articoli) e Sola lettura.
+Amministratore (tutto), Gestore (tutto tranne i ruoli, cosa vede ognuno ed eliminare la casa; gli amministratori sono avvisati di ciò che cambia nei loro record e possono annullarlo), Membro (vede e aggiunge), Junior (solo ciò che non è sensibile, con l’opzione di aggiungere articoli) e Sola lettura.
 
 **Cosa succede se due telefoni modificano la stessa spesa?**
 L’app unisce le modifiche. Spese diverse vengono intercalate per data e ora; una spesa che sembra duplicata genera un avviso per entrambe le persone, e decide chi ha più privilegi.
+
+**Cosa può fare un gestore? E come so cosa ha cambiato?**
+Quasi tutto ciò che fa un amministratore: registra, modifica ed elimina movimenti (anche quelli creati da altri), gestisce dispensa, scorte, liste, piani e pasti, e apre tutte le sezioni delle Impostazioni. Non tocca i privilegi della piramide (ruoli, cosa vede ogni persona, chi vede le finanze, chi usa l’app) e non può eliminare la casa per tutti. Ciò che un gestore cambia in ciò che un amministratore ha creato arriva agli amministratori: un avviso nella Home, una notifica (con gli avvisi attivi) e Impostazioni › Sicurezza › Modifiche del Gestore, dove ogni modifica si annulla o si mantiene.
 
 ## Dati
 
@@ -250,7 +253,7 @@ Aggiunge un tablet, un secondo telefono o la versione online come se fossi tu: c
 Succede quando Android invalida l’archivio chiavi del telefono (per esempio dopo aver cambiato il blocco schermo o ripristinato il telefono). In Impostazioni › Sincronizzazione tocca prima “Riprova”. Se continua, “Ricollega Questo Telefono” cancella solo le chiavi illeggibili; poi un amministratore mostra il codice QR in “Collegare un Dispositivo” e il telefono rientra. I dati sul telefono e nel cloud non si perdono.
 
 **Ho aggiunto una persona della casa e non vede i movimenti. Perché?**
-Per due possibili ragioni. Subito dopo l’ingresso, il suo telefono riceve le chiavi della casa solo quando il telefono di un adulto sincronizza una volta (la sua Home dice «In attesa delle chiavi della casa» e riprova da sola). Poi, ciò che vede dipende dal ruolo: amministratori e gestori vedono tutte le finanze; i membri vedono le proprie e quelle di chi sta sotto. Per cambiare, in Impostazioni › Sincronizzazione, nell’elenco delle persone, scegli Gestore o Amministratore accanto al suo nome; oppure in «Chi Vede le Finanze» scegli «Condivise», e anche i membri vedranno tutte le finanze, anche quelle passate.
+Per due possibili motivi. Subito dopo l’ingresso, il suo telefono riceve le chiavi della casa solo quando il telefono di un adulto sincronizza una volta (la sua Home dice «In attesa delle chiavi della casa» e riprova da solo). Poi, ciò che vede dipende dal ruolo: amministratori e gestori vedono tutte le finanze; i membri vedono le proprie e quelle di chi sta sotto. Dalla v0.89 non serve aspettare il telefono di chi l’ha registrato: qualsiasi telefono con accesso passa le modifiche a chi ne ha diritto. Per cambiare ciò che vede, in Impostazioni › Sincronizzazione, nella lista delle persone, scegli Gestore o Amministratore accanto al suo nome; oppure, in «Chi Vede le Finanze», scegli «Condiviso», e anche i membri vedono tutte le finanze, anche quelle vecchie.
 
 **Posso salvare o ripristinare solo una parte dei dati?**
 Sì. In Impostazioni › Copie e Recupero, «Backup per Sezione» esporta le sezioni scelte (liste, dispensa, spese, conti, piani, pasti, agenda, veicoli, persone…) in un solo file, o un file per sezione. Per ripristinare scegli un qualsiasi file di backup o di sezione: l’amministratore può ripristinare Tutto o spuntare solo le sezioni che servono; il gestore ripristina le sezioni della casa; chi ha il ruolo Liste non può ripristinare. Se il file contiene più membri, puoi recuperare solo i movimenti di quelli che spunti (nulla viene eliminato). Ruoli, permessi, link di condivisione e approvazioni non vengono mai ripristinati da un file. Un file di un’altra casa, o un ripristino in una casa sincronizzata, chiede la tua conferma e puoi aprirlo come casa separata. Prima di ogni ripristino viene conservata una copia di sicurezza.
@@ -405,7 +408,7 @@ Locale tocca solo questo telefono (utile se un aggiornamento va storto). I dati 
 Per le emergenze (telefono perso, qualcuno che ha lasciato la casa). L’amministratore segna la destinazione e, quando ogni telefono si sincronizza, elimina tutto da solo senza chiedere. I telefoni spenti eliminano solo quando tornano online; i backup esportati non vengono eliminati.
 
 **Chi può eliminare cosa?**
-Aspetto, blocco e IA: tutti, solo sul proprio telefono. Sezioni della casa: gestore e amministratore. Persone, eliminazione dei dati locali ed eliminazione della casa: solo l’amministratore. L’app nasconde ciò che il tuo ruolo non consente e lo rifiuta comunque.
+Aspetto, blocco e IA: tutti, solo sul proprio telefono. Sezioni della casa: gestore e amministratore. Ruoli, cosa vede ogni persona, chi vede le finanze, chi usa l’app ed eliminare la casa per tutti: solo l’amministratore. L’app nasconde ciò che il tuo ruolo non permette e lo rifiuta comunque.
 
 ## Tag
 

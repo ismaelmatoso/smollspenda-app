@@ -115,10 +115,13 @@ In Settings, on the “Tithe” card: choose the percentage (10, 11, 15, 20 % or
 ## Household and People
 
 **What roles are there?**
-Administrator (everything), Manager (almost everything; deleting what someone else created needs approval), Member (views and adds), Junior (only what is not sensitive, with the option to add items) and Read-only.
+Administrator (everything), Manager (everything except roles, what each person sees and deleting the household; administrators are told what they change in their records and can undo it), Member (sees and adds), Junior (only what is not sensitive, with the option of adding items) and Read-only.
 
 **What happens when two phones edit the same expense?**
 The app merges the changes. Different expenses are interleaved by date and time; an expense that looks duplicated raises a warning to both people, and whoever has more privileges decides.
+
+**What can a manager do? And how do I know what they changed?**
+Almost everything an administrator does: logs, edits and deletes entries (also ones others created), runs the pantry, stock, lists, plans and meals, and opens every Settings section. They do not touch the pyramid privileges (roles, what each person sees, who sees the finances, who uses the app) and cannot delete the household for everyone. What a manager changes in what an administrator created reaches the administrators: an alert on Home, a notification (with alerts on) and Settings › Security › Manager Changes, where each change can be undone or kept.
 
 ## Data
 
@@ -250,7 +253,7 @@ It adds a tablet, a second phone or the online version as you: what it records c
 It happens when Android invalidates the phone’s key store (for example after changing the screen lock or restoring the phone). In Settings › Sync, first tap “Try Again”. If it stays, “Rejoin This Phone” deletes only the unreadable keys; then an administrator shows the QR code in “Link a Device” and the phone joins again. The data on the phone and in the cloud is not lost.
 
 **I added a household member and they don’t see the movements. Why?**
-For two possible reasons. Right after joining, their phone only gets the household keys once an adult’s phone syncs (their Home says “Waiting for the household keys” and retries by itself). After that, what they see depends on the role: administrators and managers see all the finances; members see their own and those below them. To change it, in Settings › Sync, in the list of people, pick Manager or Administrator next to their name; or in “Who Sees the Finances” choose “Shared”, and members then see all the finances too, past ones included.
+Two possible reasons. Right after joining, her phone only receives the household keys when an adult's phone syncs once (her Home says “Waiting for the household keys” and tries again by itself). After that, what she sees depends on the role: administrators and managers see all the finances; members see their own and those of people below them. Since v0.89 there is no need to wait for the phone of whoever logged it: any phone with access passes the changes on to whoever is entitled to them. To change what she sees, in Settings › Sync, in the list of people, choose Manager or Administrator next to her name; or, under “Who Sees the Finances”, choose “Shared”, and members also see all the finances, the old ones too.
 
 **Can I save or restore only part of my data?**
 Yes. In Settings › Copies and Recovery, “Backup by Section” exports the sections you choose (lists, pantry, expenses, accounts, plans, meals, agenda, vehicles, people…) into one file, or one file per section. To restore, pick any backup or section file: administrators can restore Everything or tick only the sections they need; managers restore household sections; members with the Lists role cannot restore. If the file has several members you can bring back only the entries of the ones you tick (nothing is deleted). Roles, permissions, share links and approvals are never restored from a file. A file from another household, or a restore into a synced household, needs your confirmation, and you can open it as a separate household instead. A safety copy is kept before every restore.
@@ -405,7 +408,7 @@ Local only touches this phone (useful if an update goes wrong). Household data i
 For emergencies (lost phone, someone who left the household). The administrator marks the destination and, when each phone syncs, it deletes everything by itself without asking. Phones that are off only delete when they come back online; exported backups are not deleted.
 
 **Who can delete what?**
-Appearance, lock and AI: everyone, only on their own phone. Household sections: manager and administrator. People, deleting local data and deleting the household: only the administrator. The app hides what your role doesn't allow and refuses it anyway.
+Appearance, lock and AI: everyone, on their own phone only. Household sections: manager and administrator. Roles, what each person sees, who sees the finances, who uses the app and deleting the household for everyone: administrator only. The app hides what your role does not allow and refuses it anyway.
 
 ## Tags
 

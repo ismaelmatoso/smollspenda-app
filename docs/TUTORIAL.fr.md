@@ -115,10 +115,13 @@ Dans Réglages, sur la carte « Dîme » : choisis le pourcentage (10, 11, 15, 2
 ## Maison et Personnes
 
 **Quels rôles existe-t-il ?**
-Administrateur (tout), Gestionnaire (presque tout ; supprimer ce qu’une autre personne a créé nécessite une approbation), Membre (voit et ajoute), Junior (uniquement ce qui n’est pas sensible, avec l’option d’ajouter des articles) et Lecture seule.
+Administrateur (tout), Gestionnaire (tout sauf les rôles, ce que voit chacun et supprimer la maison ; les administrateurs sont avertis de ce qu’il change dans leurs enregistrements et peuvent l’annuler), Membre (voit et ajoute), Junior (seulement ce qui n’est pas sensible, avec l’option d’ajouter des articles) et Lecture seule.
 
 **Que se passe-t-il quand deux téléphones modifient la même dépense ?**
 L’app fusionne les modifications. Les dépenses différentes s’intercalent par date et heure ; une dépense qui semble en double génère un avertissement pour les deux et c’est la personne ayant le plus de privilèges qui décide.
+
+**Que peut faire un gestionnaire ? Et comment savoir ce qu’il a changé ?**
+Presque tout ce que fait un administrateur : saisit, modifie et supprime des opérations (aussi celles créées par d’autres), gère le garde-manger, le stock, les listes, les plans et les repas, et ouvre toutes les sections des Réglages. Il ne touche pas aux privilèges de la pyramide (rôles, ce que voit chaque personne, qui voit les finances, qui utilise l’app) et ne peut pas supprimer la maison pour tous. Ce qu’un gestionnaire change dans ce qu’un administrateur a créé parvient aux administrateurs : une alerte sur l’Accueil, une notification (avec les alertes activées) et Réglages › Sécurité › Modifications du Gestionnaire, où chaque modification s’annule ou se garde.
 
 ## Données
 
@@ -250,7 +253,7 @@ Il ajoute une tablette, un deuxième téléphone ou la version en ligne en tant 
 Cela arrive quand Android invalide le coffre de clés du téléphone (par exemple après un changement de verrouillage d’écran ou une restauration). Dans Réglages › Synchronisation, touchez d’abord « Réessayer ». Si cela persiste, « Rattacher à Nouveau Ce Téléphone » efface seulement les clés illisibles ; ensuite un administrateur affiche le code QR dans « Relier un Appareil » et le téléphone revient. Les données du téléphone et du cloud ne sont pas perdues.
 
 **J’ai ajouté une personne du foyer et elle ne voit pas les mouvements. Pourquoi ?**
-Pour deux raisons possibles. Juste après l’arrivée, son téléphone ne reçoit les clés du foyer que lorsque le téléphone d’un adulte se synchronise une fois (son Accueil indique « En attente des clés du foyer » et réessaie seul). Ensuite, ce qu’elle voit dépend du rôle : administrateurs et gestionnaires voient toutes les finances ; les membres voient les leurs et celles des personnes en dessous. Pour changer, dans Réglages › Synchronisation, dans la liste des personnes, choisis Gestionnaire ou Administrateur à côté de son nom ; ou dans « Qui Voit les Finances », choisis « Partagées », et les membres verront aussi toutes les finances, anciennes comprises.
+Deux raisons possibles. Juste après son arrivée, son téléphone ne reçoit les clés de la maison que lorsque le téléphone d’un adulte se synchronise une fois (son Accueil indique « En attente des clés de la maison » et réessaie tout seul). Ensuite, ce qu’elle voit dépend du rôle : les administrateurs et les gestionnaires voient toutes les finances ; les membres voient les leurs et celles des personnes en dessous. Depuis la v0.89, inutile d’attendre le téléphone de qui a saisi : tout téléphone qui y a accès transmet les modifications à qui y a droit. Pour changer ce qu’elle voit, dans Réglages › Synchronisation, dans la liste des personnes, choisis Gestionnaire ou Administrateur à côté de son nom ; ou, sous « Qui Voit les Finances », choisis « Partagées », et les membres voient aussi toutes les finances, anciennes comprises.
 
 **Puis-je enregistrer ou restaurer seulement une partie des données ?**
 Oui. Dans Réglages › Copies et Récupération, « Sauvegarde par Section » exporte les sections choisies (listes, garde-manger, dépenses, comptes, plans, repas, agenda, véhicules, personnes…) dans un seul fichier, ou un fichier par section. Pour restaurer, choisissez n’importe quel fichier de sauvegarde ou de section : l’administrateur peut tout restaurer ou cocher seulement les sections voulues ; le gestionnaire restaure les sections du foyer ; avec le rôle Listes on ne peut pas restaurer. Si le fichier contient plusieurs membres, vous pouvez ne récupérer que les écritures de ceux que vous cochez (rien n’est supprimé). Les rôles, autorisations, liens de partage et approbations ne sont jamais restaurés depuis un fichier. Un fichier d’un autre foyer, ou une restauration dans un foyer synchronisé, demande votre confirmation, et vous pouvez l’ouvrir comme foyer séparé. Une copie de sécurité est conservée avant chaque restauration.
@@ -405,7 +408,7 @@ Local ne touche que ce téléphone (utile si une mise à jour se passe mal). Les
 Pour les urgences (téléphone perdu, personne ayant quitté le foyer). L'administrateur marque la destination et, quand chaque téléphone se synchronise, il supprime tout tout seul sans demander. Les téléphones éteints ne suppriment qu'à leur reconnexion ; les sauvegardes exportées ne sont pas supprimées.
 
 **Qui peut supprimer quoi ?**
-Apparence, verrouillage et IA : tout le monde, uniquement sur son téléphone. Sections du foyer : gestionnaire et administrateur. Personnes, suppression des données locales et suppression du foyer : seul l'administrateur. L'appli masque ce que votre rôle n'autorise pas et le refuse de toute façon.
+Apparence, verrouillage et IA : tout le monde, seulement sur son téléphone. Sections de la maison : gestionnaire et administrateur. Rôles, ce que voit chaque personne, qui voit les finances, qui utilise l’app et supprimer la maison pour tous : administrateur seulement. L’app cache ce que ton rôle ne permet pas et le refuse quand même.
 
 ## Étiquettes
 

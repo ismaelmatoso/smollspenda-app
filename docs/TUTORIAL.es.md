@@ -115,10 +115,13 @@ En Ajustes, en la tarjeta «Diezmo»: elige el porcentaje (10, 11, 15, 20 % u ot
 ## Casa y Personas
 
 **¿Qué roles existen?**
-Administrador (todo), Gestor (casi todo; borrar lo que creó otra persona necesita aprobación), Miembro (ve y añade), Júnior (solo lo que no es sensible, con la opción de añadir artículos) y Solo lectura.
+Administrador (todo), Gestor (todo menos roles, lo que ve cada uno y borrar la casa; los administradores reciben aviso de lo que cambia en sus registros y pueden deshacerlo), Miembro (ve y añade), Júnior (solo lo que no es sensible, con la opción de añadir artículos) y Solo lectura.
 
 **¿Qué pasa cuando dos móviles tocan el mismo gasto?**
 La app une los cambios. Los gastos distintos se intercalan por fecha y hora; un gasto que parece repetido genera un aviso a ambos y decide quien tiene más privilegios.
+
+**¿Qué puede hacer un gestor? ¿Y cómo sé qué cambió?**
+Casi todo lo que hace un administrador: registra, edita y borra movimientos (también los creados por otros), gestiona la despensa, el stock, las listas, los planes y las comidas, y abre todas las secciones de Ajustes. No toca los privilegios de la pirámide (roles, lo que ve cada persona, quién ve las finanzas, quién usa la app) ni borra la casa para todos. Lo que un gestor cambia en lo que creó un administrador llega a los administradores: una alerta en Inicio, una notificación (con los avisos activados) y Ajustes › Seguridad › Cambios del Gestor, donde cada cambio se deshace o se mantiene.
 
 ## Datos
 
@@ -250,7 +253,7 @@ Añade una tableta, un segundo teléfono o la versión online como si fueras tú
 Ocurre cuando Android invalida el almacén de claves del móvil (por ejemplo, tras cambiar el bloqueo de pantalla o restaurar el móvil). En Ajustes › Sincronización, toca primero “Intentar de Nuevo”. Si sigue, “Volver a Unir Este Móvil” borra solo las claves ilegibles; después un administrador muestra el código QR en “Conectar un Aparato” y el móvil vuelve a entrar. Los datos del móvil y de la nube no se pierden.
 
 **Uní a una persona del hogar y no ve los movimientos. ¿Por qué?**
-Por dos posibles razones. Justo después de entrar, su móvil solo recibe las claves de la casa cuando el móvil de un adulto sincroniza una vez (su Inicio dice «Esperando las claves de la casa» y lo reintenta solo). Después, lo que ve depende del papel: administradores y gestores ven todas las finanzas; los miembros ven las suyas y las de quien está por debajo. Para cambiarlo, en Ajustes › Sincronización, en la lista de personas, elige Gestor o Administrador junto a su nombre; o en «Quién Ve las Finanzas» elige «Compartidas», y los miembros también verán todas las finanzas, también las antiguas.
+Por dos razones posibles. Justo después de entrar, su móvil solo recibe las claves de la casa cuando el móvil de un adulto sincroniza una vez (su Inicio dice «Esperando las claves de la casa» y lo vuelve a intentar solo). Después, lo que ve depende del rol: administradores y gestores ven todas las finanzas; los miembros ven las suyas y las de quien está por debajo. Desde la v0.89 no hace falta esperar al móvil de quien lo registró: cualquier móvil con acceso pasa los cambios a quien tiene derecho a ellos. Para cambiar lo que ve, en Ajustes › Sincronización, en la lista de personas, elige Gestor o Administrador junto a su nombre; o, en «Quién Ve las Finanzas», elige «Compartidas», y los miembros también pasan a ver todas las finanzas, también las antiguas.
 
 **¿Puedo guardar o restaurar solo una parte de los datos?**
 Sí. En Ajustes › Copias y Recuperación, «Copia por Sección» exporta las secciones que elijas (listas, despensa, gastos, cuentas, planes, comidas, agenda, vehículos, personas…) en un solo archivo, o un archivo por sección. Para restaurar, elige cualquier archivo de copia o de sección: el administrador puede restaurar Todo o marcar solo las secciones que necesita; el gestor restaura las secciones del hogar; quien tiene el rol Listas no puede restaurar. Si el archivo tiene varios miembros, puedes recuperar solo los apuntes de los que marques (no se borra nada). Los roles, permisos, enlaces compartidos y aprobaciones nunca se restauran desde un archivo. Un archivo de otro hogar, o restaurar en un hogar sincronizado, pide tu confirmación, y puedes abrirlo como hogar aparte. Antes de cada restauración se guarda una copia de seguridad.
@@ -405,7 +408,7 @@ Local solo afecta a este teléfono (útil si una actualización sale mal). Los d
 Para emergencias (teléfono perdido, persona que dejó la casa). El administrador marca el destino y, cuando cada teléfono sincroniza, borra todo solo sin preguntar. Los teléfonos apagados solo borran cuando vuelvan a conectarse; las copias exportadas no se borran.
 
 **¿Quién puede borrar qué?**
-Apariencia, bloqueo e IA: todos, solo en su teléfono. Secciones de la casa: gestor y administrador. Personas, borrar datos locales y borrar la casa: solo el administrador. La app oculta lo que tu rol no permite y lo rechaza igualmente.
+Apariencia, bloqueo e IA: todos, solo en su móvil. Secciones de la casa: gestor y administrador. Roles, lo que ve cada persona, quién ve las finanzas, quién usa la app y borrar la casa para todos: solo el administrador. La app oculta lo que tu rol no permite y lo rechaza igualmente.
 
 ## Etiquetas
 

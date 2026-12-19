@@ -115,10 +115,13 @@ In Instellingen, op de kaart “Tiende”: kies het percentage (10, 11, 15, 20 %
 ## Huishouden en Mensen
 
 **Welke rollen zijn er?**
-Beheerder (alles), Manager (bijna alles; het verwijderen van wat een ander heeft gemaakt heeft goedkeuring nodig), Lid (bekijkt en voegt toe), Junior (alleen wat niet gevoelig is, met de mogelijkheid artikelen toe te voegen) en Alleen-lezen.
+Beheerder (alles), Manager (alles behalve rollen, wat iedereen ziet en het huishouden wissen; beheerders horen wat hij in hun records verandert en kunnen het ongedaan maken), Lid (ziet en voegt toe), Junior (alleen wat niet gevoelig is, met de optie artikelen toe te voegen) en Alleen lezen.
 
 **Wat gebeurt er als twee telefoons dezelfde uitgave bewerken?**
 De app voegt de wijzigingen samen. Verschillende uitgaven worden op datum en tijd door elkaar gezet; een uitgave die dubbel lijkt geeft beide mensen een waarschuwing, en wie meer rechten heeft beslist.
+
+**Wat mag een manager? En hoe weet ik wat die veranderde?**
+Bijna alles wat een beheerder doet: boekingen invoeren, bewerken en wissen (ook die van anderen), de voorraad, lijsten, plannen en maaltijden beheren en alle onderdelen van Instellingen openen. Aan de rechten van de piramide (rollen, wat iedereen ziet, wie de financiën ziet, wie de app gebruikt) komt hij niet, en het huishouden voor iedereen wissen kan hij niet. Wat een manager verandert in wat een beheerder aanmaakte, komt bij de beheerders: een melding op Start, een notificatie (als meldingen aan staan) en Instellingen › Beveiliging › Wijzigingen van de Manager, waar je elke wijziging ongedaan maakt of behoudt.
 
 ## Gegevens
 
@@ -250,7 +253,7 @@ Het voegt een tablet, een tweede telefoon of de online versie toe als jou: wat h
 Dat gebeurt als Android de sleutelopslag van de telefoon ongeldig maakt (bijvoorbeeld na het wijzigen van de schermvergrendeling of het herstellen van de telefoon). Tik in Instellingen › Synchronisatie eerst op “Opnieuw Proberen”. Blijft het, dan wist “Deze Telefoon Opnieuw Koppelen” alleen de onleesbare sleutels; daarna toont een beheerder de QR-code bij “Apparaat Koppelen” en komt de telefoon er weer bij. De gegevens op de telefoon en in de cloud gaan niet verloren.
 
 **Ik heb iemand aan het huishouden toegevoegd en die ziet de boekingen niet. Waarom?**
-Om twee mogelijke redenen. Direct na het toetreden krijgt haar telefoon de huishoudsleutels pas als de telefoon van een volwassene één keer synchroniseert (haar Start toont „Wachten op de huishoudsleutels” en probeert het zelf opnieuw). Daarna hangt wat ze ziet af van de rol: beheerders en managers zien alle financiën; leden zien hun eigen en die van wie eronder staat. Om dit te wijzigen kies je in Instellingen › Synchronisatie, in de personenlijst, Manager of Beheerder naast haar naam; of kies bij „Wie Ziet de Financiën” „Gedeeld”, dan zien leden ook alle financiën, oude inbegrepen.
+Om twee mogelijke redenen. Direct na het toetreden krijgt haar telefoon de sleutels van het huishouden pas als de telefoon van een volwassene één keer synchroniseert (haar Start toont „Wachten op de sleutels van het huishouden” en probeert het vanzelf opnieuw). Daarna hangt wat ze ziet af van de rol: beheerders en managers zien alle financiën; leden zien hun eigen en die van wie onder hen staat. Sinds v0.89 hoef je niet te wachten op de telefoon van wie het invoerde: elke telefoon met toegang geeft de wijzigingen door aan wie er recht op heeft. Om te veranderen wat ze ziet, kies in Instellingen › Synchronisatie, in de lijst met mensen, Manager of Beheerder naast haar naam; of kies onder „Wie de Financiën Ziet” voor „Gedeeld”, dan zien ook leden alle financiën, ook de oude.
 
 **Kan ik maar een deel van mijn gegevens bewaren of herstellen?**
 Ja. Onder Instellingen › Kopieën en Herstel exporteert “Back-up per Sectie” de gekozen secties (lijsten, voorraad, uitgaven, rekeningen, plannen, maaltijden, agenda, voertuigen, personen…) in één bestand, of één bestand per sectie. Kies om te herstellen een willekeurig back-up- of sectiebestand: beheerders kunnen Alles herstellen of alleen de nodige secties aanvinken; managers herstellen huishoudsecties; leden met de rol Lijsten kunnen niet herstellen. Bevat het bestand meerdere leden, dan kun je alleen de boekingen van de aangevinkte leden terughalen (er wordt niets verwijderd). Rollen, rechten, deellinks en goedkeuringen worden nooit uit een bestand hersteld. Een bestand van een ander huishouden, of herstel in een gesynchroniseerd huishouden, vraagt om je bevestiging; je kunt het ook als apart huishouden openen. Vóór elk herstel wordt een veiligheidskopie bewaard.
@@ -405,7 +408,7 @@ Lokaal raakt alleen deze telefoon (handig als een update misgaat). Huishoudgegev
 Voor noodgevallen (verloren telefoon, iemand die het huishouden heeft verlaten). De beheerder markeert de bestemming en wanneer elke telefoon synchroniseert, verwijdert hij alles zelf zonder te vragen. Telefoons die uit staan verwijderen pas als ze weer online komen; geëxporteerde back-ups worden niet verwijderd.
 
 **Wie kan wat verwijderen?**
-Uiterlijk, vergrendeling en AI: iedereen, alleen op de eigen telefoon. Secties van het huishouden: manager en beheerder. Mensen, het verwijderen van lokale gegevens en het verwijderen van het huishouden: alleen de beheerder. De app verbergt wat je rol niet toestaat en weigert het sowieso.
+Uiterlijk, vergrendeling en AI: iedereen, alleen op de eigen telefoon. Onderdelen van het huishouden: manager en beheerder. Rollen, wat iedereen ziet, wie de financiën ziet, wie de app gebruikt en het huishouden voor iedereen wissen: alleen de beheerder. De app verbergt wat je rol niet toestaat en weigert het toch.
 
 ## Tags
 
