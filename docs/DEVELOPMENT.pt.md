@@ -335,3 +335,7 @@ A linha de adicionar de uma lista é refeita em cada desenho do ecrã, por isso 
 ## v0.90.2: O Nome da App Ocupa o Cabeçalho do Menu Principal
 
 Em `home` o botão de voltar é `display:none` (só tinha `visibility:hidden`, mas continuava a ocupar a largura) e o `fitT()` começa o título a 30px e só encolhe até caber: o maior tamanho que não toca em nenhum botão, em todos os temas, tamanhos de letra e larguras (a 320 px no Cyber aparecia «Smoll.»). Teste: `t_header_name.cjs`.
+
+## v0.90.3: O Título do Cabeçalho Reajusta-se Quando um Botão Aparece ou Desaparece
+
+Um título ajustado enquanto o botão de sincronização estava visível («Configurações» → «Confi.») ficava abreviado depois, porque o `fitT()` só corria ao desenhar e ao redimensionar. Um `ResizeObserver` no `#t` volta agora a ajustar (um fotograma depois) sempre que a largura muda. Teste: `t_header_name.cjs`.

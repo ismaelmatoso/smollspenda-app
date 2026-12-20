@@ -336,3 +336,7 @@ The add line of a list is rebuilt on every render, so a redraw (picking a sectio
 ## v0.90.2: The App Name Fills the Main-Menu Header
 
 On `home` the Back button is `display:none` (it only had `visibility:hidden`, still taking its width) and `fitT()` starts the title at 30px and shrinks only until it fits: the largest size touching no button, in every theme, text size and width (320 px Cyber used to show "Smoll."). Test: `t_header_name.cjs`.
+
+## v0.90.3: The Header Title Refits When a Header Button Comes or Goes
+
+A title fitted while the sync button was showing ("Settings" → "Confi.") stayed abbreviated afterwards, because `fitT()` only ran on render and resize. A `ResizeObserver` on `#t` now refits (one frame later) whenever its width changes. Test: `t_header_name.cjs`.
