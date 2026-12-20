@@ -332,3 +332,7 @@ The Movements list sorted by day only, so entries of the same day kept their ent
 ## v0.90.1: The Add-Item Line Keeps What Was Typed
 
 The add line of a list is rebuilt on every render, so a redraw (picking a section with the chip, a sync, the day change, focus leaving the field) wiped the name, quantity and "to pantry" tick. `list-sections.js` now keeps a draft (`LAD`, per list) on every input/change, puts it back in `RH.post` and clears it in `ad()`. Same pattern as `NPV` in the new-product form. Test: `t_lists_sections.cjs`.
+
+## v0.90.2: The App Name Fills the Main-Menu Header
+
+On `home` the Back button is `display:none` (it only had `visibility:hidden`, still taking its width) and `fitT()` starts the title at 30px and shrinks only until it fits: the largest size touching no button, in every theme, text size and width (320 px Cyber used to show "Smoll."). Test: `t_header_name.cjs`.

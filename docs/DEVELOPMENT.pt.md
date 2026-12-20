@@ -331,3 +331,7 @@ A lista de Movimentos ordenava só por dia, por isso os movimentos do mesmo dia 
 ## v0.90.1: A Linha de Adicionar Guarda o que Foi Escrito
 
 A linha de adicionar de uma lista é refeita em cada desenho do ecrã, por isso um redesenho (escolher a secção no botão, uma sincronização, a mudança de dia, o campo perder o foco) apagava o nome, a quantidade e a opção «Dispensa». O `list-sections.js` guarda agora um rascunho (`LAD`, por lista) a cada escrita, repõe-no no `RH.post` e limpa-o no `ad()`. Mesmo padrão do `NPV` no formulário de produto novo. Teste: `t_lists_sections.cjs`.
+
+## v0.90.2: O Nome da App Ocupa o Cabeçalho do Menu Principal
+
+Em `home` o botão de voltar é `display:none` (só tinha `visibility:hidden`, mas continuava a ocupar a largura) e o `fitT()` começa o título a 30px e só encolhe até caber: o maior tamanho que não toca em nenhum botão, em todos os temas, tamanhos de letra e larguras (a 320 px no Cyber aparecia «Smoll.»). Teste: `t_header_name.cjs`.
