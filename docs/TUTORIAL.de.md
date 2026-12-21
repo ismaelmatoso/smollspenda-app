@@ -478,6 +478,9 @@ Dauert eine Aktion länger (Synchronisieren, Wiederherstellen, Beleg oder Kontoa
 
 ## Darstellung
 
+**Folgt die Schriftgröße der des Telefons?**
+Ja, bis du eine andere wählst. Unter Einstellungen › Darstellung › Textgröße folgt „System“ (Standard) der Schriftgröße des Telefons; eine gewählte Größe gilt fest, egal was das Telefon nutzt. Um dem Telefon wieder zu folgen, tippe auf „System“. Ein langer Titel geht in zwei Zeilen über, statt abgeschnitten zu werden.
+
 **Können Schaltflächen nur Symbole oder nur Text zeigen?**
 Gemischt zeigt Symbol und Text. Nur Symbole blendet den Text aus, wo das Symbol genügt (Taste gedrückt halten, um den Namen zu sehen). Nur Text entfernt auch die Emojis vor den Beschriftungen. Der Symbolstil folgt dem Design. Ja. Unter Einstellungen › Darstellung › Symbole wählst du Nur Text, Gemischt oder Nur Symbole. Bei Nur Symbole bleibt nur das Symbol; ihren Text behalten die Haupttaste jedes Bildschirms (die, die die Aufgabe abschließt, am auffälligsten), Bestätigungen, Reiter und Filter sowie Tasten mit einem Wert; halte eine Taste gedrückt, um zu sehen, was sie tut. Jedes Design hat seinen Strich: Cyberpunk dünn mit Leuchten, Kawaii dick und rund, Fantasy und Clean ausgewogen. Die Karten auf der Startseite haben in jedem Design eigene Bilder (Clean klassisch, Cyberpunk technisch mit Neon, Kawaii niedlich in einer Blase, Fantasy magisch); bei Nur Text behalten sie das Emoji.
 

@@ -478,6 +478,9 @@ When an action takes a while (syncing, restoring, reading a receipt or statement
 
 ## Appearance
 
+**Does the text size follow the phone’s?**
+Yes, until you pick another. In Settings › Appearance › Text Size, “System” (the default) follows the text size set on the phone; picking one of the sizes fixes it, whatever the phone uses. To follow the phone again, tap “System”. A long title goes onto two lines instead of being cut.
+
 **Can buttons show only icons or only text?**
 Mixed shows icon and text. Icons Only hides the text where the icon is enough (hold a button to see its name). Text Only also drops the emoji in front of labels. The icon style follows the theme. Yes. In Settings › Appearance › Icons choose Text Only, Mixed or Icons Only. In Icons Only just the icon shows; the main button of each screen (the one that finishes the task, the most eye-catching), confirmations, tabs and filters, and buttons showing a value keep their text; hold any button to see what it does. Each theme has its own stroke: Cyberpunk thin with a glow, Kawaii thick and round, Fantasy and Clean balanced. The Home cards have their own pictures in each theme (Clean classic, Cyberpunk tech with neon, Kawaii cute in a bubble, Fantasy magical); in Text Only they keep the emoji.
 

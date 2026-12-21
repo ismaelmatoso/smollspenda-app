@@ -478,6 +478,9 @@ Duurt een actie even (synchroniseren, herstellen, een bon of afschrift lezen), d
 
 ## Uiterlijk
 
+**Volgt de tekstgrootte die van de telefoon?**
+Ja, tot je een andere kiest. In Instellingen › Weergave › Tekstgrootte volgt “Systeem” (standaard) de tekstgrootte van de telefoon; een gekozen grootte staat vast, wat de telefoon ook gebruikt. Tik opnieuw op “Systeem” om de telefoon weer te volgen. Een lange titel gaat over twee regels in plaats van afgekapt te worden.
+
 **Kunnen knoppen alleen pictogrammen of alleen tekst tonen?**
 Gemengd toont pictogram en tekst. Alleen Pictogrammen verbergt de tekst waar het pictogram volstaat (houd een knop ingedrukt om de naam te zien). Alleen Tekst haalt ook de emoji voor de labels weg. De stijl volgt het thema. Ja. Kies in Instellingen › Uiterlijk › Pictogrammen voor Alleen Tekst, Gemengd of Alleen Pictogrammen. Bij Alleen Pictogrammen blijft alleen het pictogram; hun tekst houden de hoofdknop van elk scherm (die de taak afrondt, de opvallendste), bevestigingen, tabbladen en filters en knoppen die een waarde tonen; houd een knop ingedrukt om te zien wat hij doet. Elk thema heeft zijn eigen lijn: Cyberpunk dun met gloed, Kawaii dik en rond, Fantasy en Clean in balans. De kaarten op het startscherm hebben in elk thema eigen afbeeldingen (Clean klassiek, Cyberpunk technisch met neon, Kawaii schattig in een bel, Fantasy magisch); bij Alleen Tekst houden ze de emoji.
 

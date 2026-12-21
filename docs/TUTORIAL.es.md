@@ -478,6 +478,9 @@ Cuando una acción tarda (sincronizar, restaurar, leer un ticket o extracto), la
 
 ## Apariencia
 
+**¿El tamaño de letra sigue al del móvil?**
+Sí, hasta que elijas otro. En Ajustes › Apariencia › Tamaño del Texto, «Sistema» (la opción por defecto) sigue el tamaño de letra del móvil; elegir un tamaño lo fija, sea cual sea el del móvil. Para volver a seguir el móvil, toca «Sistema». Un título largo pasa a dos líneas en vez de cortarse.
+
 **¿Pueden los botones mostrar solo iconos o solo texto?**
 Mixto muestra icono y texto. Solo Iconos oculta el texto donde el icono basta (mantén pulsado un botón para ver su nombre). Solo Texto quita también los emojis delante de las palabras. El estilo de los iconos sigue el tema. Sí. En Ajustes › Apariencia › Iconos elige Solo Texto, Mixto o Solo Iconos. En Solo Iconos queda solo el icono; mantienen el texto el botón principal de cada pantalla (el que termina la tarea, el más llamativo), las confirmaciones, las pestañas y filtros y los botones que muestran un valor; mantén pulsado cualquier botón para ver qué hace. Cada tema tiene su trazo: Cyberpunk fino y con brillo, Kawaii grueso y redondo, Fantasía y Clean equilibrados. Las tarjetas de Inicio tienen imágenes propias en cada tema (Clean clásico, Cyberpunk tecnológico con neón, Kawaii tierno en una burbuja, Fantasía mágico); en Solo Texto mantienen el emoji.
 

@@ -478,6 +478,9 @@ Quand une action prend du temps (synchroniser, restaurer, lire un ticket ou un r
 
 ## Apparence
 
+**La taille du texte suit-elle celle du téléphone ?**
+Oui, jusqu’à ce que vous en choisissiez une autre. Dans Réglages › Apparence › Taille du Texte, « Système » (par défaut) suit la taille de texte du téléphone ; choisir une taille la fixe, quelle que soit celle du téléphone. Pour suivre à nouveau le téléphone, touchez « Système ». Un titre long passe sur deux lignes au lieu d’être coupé.
+
 **Les boutons peuvent-ils n'afficher que des icônes ou que du texte ?**
 Mixte affiche icône et texte. Icônes Seules masque le texte quand l'icône suffit (maintiens un bouton pour voir son nom). Texte Seul retire aussi les émojis devant les libellés. Le style des icônes suit le thème. Oui. Dans Réglages › Apparence › Icônes, choisis Texte Seul, Mixte ou Icônes Seules. En Icônes Seules seule l'icône reste ; gardent leur texte le bouton principal de chaque écran (celui qui termine la tâche, le plus visible), les confirmations, les onglets et filtres, et les boutons qui affichent une valeur; maintiens un bouton pour voir ce qu'il fait. Chaque thème a son trait : Cyberpunk fin et lumineux, Kawaii épais et arrondi, Fantasy et Clean équilibrés. Les cartes de l’Accueil ont leurs propres images dans chaque thème (Clean classique, Cyberpunk technologique avec néon, Kawaii mignon dans une bulle, Fantasy magique) ; en Texte Seul elles gardent l’émoji.
 

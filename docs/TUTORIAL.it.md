@@ -478,6 +478,9 @@ Quando un'azione richiede tempo (sincronizzare, ripristinare, leggere uno scontr
 
 ## Aspetto
 
+**La dimensione del testo segue quella del telefono?**
+Sì, finché non ne scegli un’altra. In Impostazioni › Aspetto › Dimensione del Testo, «Sistema» (predefinito) segue la dimensione del testo del telefono; scegliere una dimensione la fissa, qualunque sia quella del telefono. Per tornare a seguire il telefono, tocca «Sistema». Un titolo lungo va su due righe invece di essere tagliato.
+
 **I pulsanti possono mostrare solo icone o solo testo?**
 Misto mostra icona e testo. Solo Icone nasconde il testo dove l'icona basta (tieni premuto un pulsante per vederne il nome). Solo Testo toglie anche i emoji davanti alle etichette. Lo stile delle icone segue il tema. Sì. In Impostazioni › Aspetto › Icone scegli Solo Testo, Misto o Solo Icone. In Solo Icone resta solo l'icona; mantengono il testo il pulsante principale di ogni schermata (quello che conclude il compito, il più evidente), le conferme, le schede e i filtri e i pulsanti che mostrano un valore; tieni premuto un pulsante per vedere cosa fa. Ogni tema ha il suo tratto: Cyberpunk sottile e luminoso, Kawaii spesso e arrotondato, Fantasy e Clean equilibrati. Le schede della Home hanno immagini proprie in ogni tema (Clean classico, Cyberpunk tecnologico con neon, Kawaii dolce in una bolla, Fantasy magico); in Solo Testo mantengono l’emoji.
 

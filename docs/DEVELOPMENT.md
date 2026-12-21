@@ -340,3 +340,10 @@ On `home` the Back button is `display:none` (it only had `visibility:hidden`, st
 ## v0.90.3: The Header Title Refits When a Header Button Comes or Goes
 
 A title fitted while the sync button was showing ("Settings" → "Confi.") stayed abbreviated afterwards, because `fitT()` only ran on render and resize. A `ResizeObserver` on `#t` now refits (one frame later) whenever its width changes. Test: `t_header_name.cjs`.
+
+## v0.91.0: Layout Audit (Languages × Themes × Text Sizes), System Text Size, Deep-Linked Alerts, Biometric Fix
+
+- **Audit**: a script drives every screen in 9 languages × 5 themes × 5 text sizes × 3 widths (320/360/412 px) and, by clicking every visible button, the forms and sheets they open; it reports clipped text, overlaps, off-screen elements and sideways scroll. Fixed: header titles go onto two lines before any abbreviation (then logo hidden, then tight spacing, then abbreviation); the bottom menu shrinks its labels to 8.5px and then wraps them; list names, the list switcher, the "fill with" buttons (read / paste / lab), the action grid and the amount field wrap instead of being cut; the meal-presence table in Settings fits 320 px; a button whose label is only a symbol (＋) shows its icon alone.
+- **Text size**: until the user picks one ("System", the default) it follows the phone: `osFs()` measures what the WebView already scaled (`p`, px text) and the browser's rem scale (`r`); default = Normal × `r` when the WebView did not scale, a picked size is divided by `p` so it is absolute. Tests: `t_textsize_os.cjs`.
+- **Alerts**: the recovery-code alert opens Settings → App Lock with the button marked and focused (`#lkrkb`); offline mode and first-sync alerts get a `hi` target too. Test: `t_alert_deeplink.cjs`.
+- **Biometrics**: `verifyIdentity` now passes `maxAttempts: 99` (default 1 closed the dialog at the first wrong finger and, on a lockout, while Android opened the PIN/pattern screen, so the right pattern went nowhere); a lockout error (code 2/4) is asked once more. Test: `t_lock_bio.cjs`.

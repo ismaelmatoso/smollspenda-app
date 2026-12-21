@@ -478,6 +478,9 @@ Quando uma ação demora (sincronizar, restaurar, ler um talão ou extrato), o e
 
 ## Aparência
 
+**O tamanho da letra segue o do telemóvel?**
+Sim, até escolheres outro. Em Configurações › Aparência › Tamanho do Texto, «Do Sistema» (a opção por defeito) acompanha o tamanho de letra definido no telemóvel; escolher um dos tamanhos fixa esse tamanho, seja qual for o do telemóvel. Para voltar a seguir o telemóvel, toca outra vez em «Do Sistema». Se um título for comprido, passa para duas linhas em vez de aparecer cortado.
+
 **Posso ter só ícones ou só texto nos botões?**
 Misto junta ícone e texto. Só Ícones esconde o texto onde o ícone chega para perceber (mantém o dedo no botão para ver o nome). Só Texto tira também os emojis à frente das palavras. O estilo dos ícones segue o tema. Sim. Em Configurações › Aparência › Ícones escolhe Só Texto, Misto ou Só Ícones. Em Só Ícones fica só o ícone; mantêm o texto o botão principal de cada ecrã (o que conclui a tarefa, mais vistoso), as confirmações, os separadores e filtros e os botões que mostram um valor; mantém o dedo em qualquer botão para ver o que faz. Cada tema tem o seu traço: Cyberpunk fino e com brilho, Kawaii grosso e redondo, Fantasia e Clean equilibrados. Os cartões do Início têm imagens próprias em cada tema (Clean clássico, Cyberpunk tecnológico com néon, Kawaii fofo numa bolha, Fantasia mágico); em Só Texto mantêm o emoji.
 
