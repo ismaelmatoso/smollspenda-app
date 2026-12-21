@@ -240,6 +240,9 @@ Choose pCloud in a position, the region (Europe or US, your account’s), the fo
 **How do I use my VPS or server as a destination?**
 Choose VPS / Own Server (WebDAV with HTTPS: Caddy, nginx, Apache, rclone serve webdav) or S3-Compatible (MinIO). Enter address, folder, user and password (or key), save and test. SFTP/SSH is not supported: apps can’t use it without an intermediate server.
 
+**I connected OneDrive (or Google Drive) on one phone. Do I have to connect it on the others?**
+No. On the next sync, the household’s other phones receive the encrypted connection and start using that destination on their own; a phone that joins later gets it in the welcome code. The app only asks for its own private folder in that account, which holds the encrypted files everyone already shares. To stop sharing, turn off “Share with the Household’s Other Phones” on the destination, in Settings › Sync. If someone leaves the household, revoke the app’s access in your account and connect again: the others get the new connection. Each household chooses: “One for the Whole Household” (default) or “Each Phone Its Own” (everyone signs in to their own account and nothing travels); only an administrator changes this choice.
+
 **Why does it say the clocks differ when the devices are in different time zones?**
 The time zone does not matter: the app compares the real instant (the same everywhere in the world), so a phone in Spain and one in Portugal agree as long as each has its own time zone right. The warning only appears when one device's instant is wrong, and a difference of exactly 1 hour is almost always a wrongly chosen time zone or a time set by hand. On both devices, in Settings › Date and time, turn on automatic date and time and automatic time zone, then show a new code.
 

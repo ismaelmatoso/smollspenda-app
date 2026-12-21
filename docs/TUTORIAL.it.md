@@ -240,6 +240,9 @@ Scegli pCloud in una posizione, la regione (Europa o USA, quella del tuo account
 **Come uso il mio VPS o server come destinazione?**
 Scegli VPS / Server Proprio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatibile S3 (MinIO). Inserisci indirizzo, cartella, utente e password (o chiave), salva e prova. SFTP/SSH non è supportato: le app non possono usarlo senza un server intermedio.
 
+**Ho collegato OneDrive (o Google Drive) su un telefono. Devo collegarlo sugli altri?**
+No. Alla sincronizzazione successiva, gli altri telefoni della casa ricevono il collegamento cifrato e usano quella destinazione da soli; un telefono che entra dopo lo riceve nel codice di benvenuto. L’app chiede solo la propria cartella privata in quell’account, con i file cifrati che tutti già condividono. Per non condividere, disattiva «Condividi con gli Altri Telefoni della Casa» sulla destinazione, in Impostazioni › Sincronizzazione. Se qualcuno lascia la casa, revoca l’accesso dell’app nel tuo account e ricollega: gli altri ricevono il nuovo collegamento. Ogni casa sceglie: «Uno per Tutta la Casa» (predefinito) o «Ogni Telefono il Suo» (ognuno accede al proprio account e nulla viaggia); solo un amministratore cambia questa scelta.
+
 **Perché dice che gli orologi differiscono se i dispositivi sono in fusi orari diversi?**
 Il fuso orario non conta: l'app confronta l'istante reale (lo stesso in tutto il mondo), quindi un telefono in Spagna e uno in Portogallo concordano se ognuno ha il proprio fuso giusto. L'avviso compare solo quando l'istante di un dispositivo è sbagliato, e una differenza di esattamente 1 ora è quasi sempre un fuso orario scelto male o un'ora impostata a mano. Su entrambi i dispositivi, in Impostazioni › Data e ora, attiva data e ora automatiche e fuso orario automatico, poi mostra un codice nuovo.
 

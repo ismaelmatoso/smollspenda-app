@@ -8,7 +8,7 @@
 <p align="center"><b>English</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.91.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.92.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -121,7 +121,7 @@ flowchart LR
   P -->|> 24 h| N2[/Destination alert/]
 ```
 
-**Available destinations:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · Synology / QNAP NAS · VPS or your own server (WebDAV) · S3-compatible (Backblaze B2, Cloudflare R2, MinIO, AWS…) · Google Drive · OneDrive · Dropbox. Everything is encrypted before it leaves the phone; only HTTPS is accepted.
+**Available destinations:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · Synology / QNAP NAS · VPS or your own server (WebDAV) · S3-compatible (Backblaze B2, Cloudflare R2, MinIO, AWS…) · Google Drive · OneDrive · Dropbox. Everything is encrypted before it leaves the phone; only HTTPS is accepted. Connecting Google Drive, OneDrive or Dropbox on one phone connects it on the household’s other phones too (the connection travels encrypted and only reaches the app’s private folder).
 
 * Not synced for more than **1 h** with new data? The main screen warns you: *“Not synced since 22/11/26, 10:00”*.
 * A destination unreachable for more than **24 h** raises its own alert.

@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <b>Português</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.91.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.92.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -121,7 +121,7 @@ flowchart LR
   P -->|> 24 h| N2[/Alerta do destino/]
 ```
 
-**Destinos disponíveis:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · NAS Synology / QNAP · VPS ou servidor próprio (WebDAV) · S3 compatível (Backblaze B2, Cloudflare R2, MinIO, AWS…) · Google Drive · OneDrive · Dropbox. Tudo vai cifrado antes de sair do telemóvel; só se aceita HTTPS.
+**Destinos disponíveis:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · NAS Synology / QNAP · VPS ou servidor próprio (WebDAV) · S3 compatível (Backblaze B2, Cloudflare R2, MinIO, AWS…) · Google Drive · OneDrive · Dropbox. Tudo vai cifrado antes de sair do telemóvel; só se aceita HTTPS. Ligar o Google Drive, o OneDrive ou o Dropbox num telemóvel liga-o também nos outros telemóveis da casa (a ligação segue cifrada e só chega à pasta privada da app).
 
 * Sem sincronizar há mais de **1 h** com dados novos? O ecrã principal avisa: *“Sem sincronizar desde 22/11/26, 10:00”*.
 * Um destino inacessível há mais de **24 h** gera um aviso próprio.

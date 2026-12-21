@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.91.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.92.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="Plattformen" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -121,7 +121,7 @@ flowchart LR
   P -->|> 24 h| N2[/Warnung des Ziels/]
 ```
 
-**Verfügbare Ziele:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · Synology- / QNAP-NAS · VPS oder eigener Server (WebDAV) · S3-kompatibel (Backblaze B2, Cloudflare R2, MinIO, AWS …) · Google Drive · OneDrive · Dropbox. Alles wird verschlüsselt, bevor es das Handy verlässt; nur HTTPS wird akzeptiert.
+**Verfügbare Ziele:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · Synology- / QNAP-NAS · VPS oder eigener Server (WebDAV) · S3-kompatibel (Backblaze B2, Cloudflare R2, MinIO, AWS …) · Google Drive · OneDrive · Dropbox. Alles wird verschlüsselt, bevor es das Handy verlässt; nur HTTPS wird akzeptiert. Wer Google Drive, OneDrive oder Dropbox auf einem Telefon verbindet, verbindet es auch auf den anderen Telefonen des Haushalts (die Verbindung reist verschlüsselt und erreicht nur den privaten Ordner der App).
 
 * Seit mehr als **1 h** mit neuen Daten nicht synchronisiert? Der Hauptbildschirm warnt dich: *„Nicht synchronisiert seit 22/11/26, 10:00“*.
 * Ein Ziel, das länger als **24 h** nicht erreichbar ist, löst eine eigene Warnung aus.

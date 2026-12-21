@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <b>Español</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.91.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.92.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -121,7 +121,7 @@ flowchart LR
   P -->|> 24 h| N2[/Alerta del destino/]
 ```
 
-**Destinos disponibles:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · NAS Synology / QNAP · VPS o servidor propio (WebDAV) · S3 compatible (Backblaze B2, Cloudflare R2, MinIO, AWS…) · Google Drive · OneDrive · Dropbox. Todo va cifrado antes de salir del móvil; solo se acepta HTTPS.
+**Destinos disponibles:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · NAS Synology / QNAP · VPS o servidor propio (WebDAV) · S3 compatible (Backblaze B2, Cloudflare R2, MinIO, AWS…) · Google Drive · OneDrive · Dropbox. Todo va cifrado antes de salir del móvil; solo se acepta HTTPS. Conectar Google Drive, OneDrive o Dropbox en un móvil lo conecta también en los otros móviles del hogar (la conexión viaja cifrada y solo llega a la carpeta privada de la app).
 
 * ¿Sin sincronizar hace más de **1 h** con datos nuevos? La pantalla principal avisa: *“Sin sincronizar desde 22/11/26, 10:00”*.
 * Un destino inaccesible durante más de **24 h** genera su propio aviso.

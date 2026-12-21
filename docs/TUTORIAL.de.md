@@ -240,6 +240,9 @@ Wähle pCloud an einer Position, die Region (Europa oder USA, die deines Kontos)
 **Wie nutze ich meinen VPS oder Server als Ziel?**
 Wähle VPS / Eigener Server (WebDAV mit HTTPS: Caddy, nginx, Apache, rclone serve webdav) oder S3-kompatibel (MinIO). Gib Adresse, Ordner, Benutzer und Passwort (oder Schlüssel) an, speichere und teste. SFTP/SSH wird nicht unterstützt: Apps können es ohne Zwischenserver nicht nutzen.
 
+**Ich habe OneDrive (oder Google Drive) auf einem Telefon verbunden. Muss ich es auf den anderen verbinden?**
+Nein. Bei der nächsten Synchronisierung erhalten die anderen Telefone des Haushalts die verschlüsselte Verbindung und nutzen dieses Ziel selbst; ein später hinzukommendes Telefon erhält sie im Willkommenscode. Die App fragt in diesem Konto nur nach ihrem eigenen privaten Ordner mit den verschlüsselten Dateien, die ohnehin alle teilen. Um nicht zu teilen, schalte beim Ziel „Mit den Anderen Telefonen des Haushalts Teilen“ unter Einstellungen › Synchronisierung aus. Verlässt jemand den Haushalt, entziehe der App den Zugriff in deinem Konto und verbinde neu: Die anderen erhalten die neue Verbindung. Jeder Haushalt wählt: „Eine für den Ganzen Haushalt“ (Standard) oder „Jedes Telefon Seine Eigene“ (jeder meldet sich beim eigenen Konto an, nichts reist); nur ein Administrator ändert diese Wahl.
+
 **Warum heißt es, die Uhren wichen ab, wenn die Geräte in verschiedenen Zeitzonen sind?**
 Die Zeitzone zählt nicht: Die App vergleicht den echten Zeitpunkt (überall auf der Welt derselbe), ein Handy in Spanien und eines in Portugal stimmen also überein, wenn jedes seine Zeitzone richtig hat. Die Warnung erscheint nur, wenn der Zeitpunkt eines Geräts falsch ist, und genau 1 Stunde Unterschied ist fast immer eine falsch gewählte Zeitzone oder eine von Hand gestellte Uhrzeit. Schalte auf beiden Geräten unter Einstellungen › Datum und Uhrzeit automatisches Datum und Uhrzeit und automatische Zeitzone ein und zeige einen neuen Code.
 

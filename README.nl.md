@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <b>Nederlands</b></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.91.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.92.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -121,7 +121,7 @@ flowchart LR
   P -->|> 24 u| N2[/Waarschuwing van de bestemming/]
 ```
 
-**Beschikbare bestemmingen:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · Synology / QNAP NAS · VPS of je eigen server (WebDAV) · S3-compatibel (Backblaze B2, Cloudflare R2, MinIO, AWS…) · Google Drive · OneDrive · Dropbox. Alles wordt versleuteld voordat het de telefoon verlaat; alleen HTTPS wordt geaccepteerd.
+**Beschikbare bestemmingen:** Nextcloud / ownCloud · pCloud · Koofr · Hetzner Storage Box · Synology / QNAP NAS · VPS of je eigen server (WebDAV) · S3-compatibel (Backblaze B2, Cloudflare R2, MinIO, AWS…) · Google Drive · OneDrive · Dropbox. Alles wordt versleuteld voordat het de telefoon verlaat; alleen HTTPS wordt geaccepteerd. Google Drive, OneDrive of Dropbox koppelen op één telefoon koppelt het ook op de andere telefoons van het huishouden (de koppeling gaat versleuteld en bereikt alleen de privémap van de app).
 
 * Langer dan **1 u** niet gesynchroniseerd met nieuwe gegevens? Het hoofdscherm waarschuwt je: *“Niet gesynchroniseerd sinds 22/11/26, 10:00”*.
 * Een bestemming die langer dan **24 u** onbereikbaar is, geeft een eigen waarschuwing.

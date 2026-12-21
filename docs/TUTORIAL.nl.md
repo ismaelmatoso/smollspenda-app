@@ -240,6 +240,9 @@ Kies pCloud bij een positie, de regio (Europa of VS, die van je account), de map
 **Hoe gebruik ik mijn VPS of server als bestemming?**
 Kies VPS / Eigen Server (WebDAV met HTTPS: Caddy, nginx, Apache, rclone serve webdav) of S3-Compatibel (MinIO). Voer adres, map, gebruiker en wachtwoord (of sleutel) in, sla op en test. SFTP/SSH wordt niet ondersteund: apps kunnen het niet gebruiken zonder tussenserver.
 
+**Ik heb OneDrive (of Google Drive) op één telefoon gekoppeld. Moet ik het op de andere ook koppelen?**
+Nee. Bij de volgende synchronisatie krijgen de andere telefoons van het huishouden de versleutelde koppeling en gebruiken ze die bestemming zelf; een telefoon die later meedoet, krijgt ze in de welkomstcode. De app vraagt in dat account alleen om haar eigen privémap, met de versleutelde bestanden die iedereen al deelt. Om niet te delen, zet je “Delen met de Andere Telefoons van het Huishouden” uit bij de bestemming, in Instellingen › Synchronisatie. Verlaat iemand het huishouden, trek dan de toegang van de app in je account in en koppel opnieuw: de anderen krijgen de nieuwe koppeling. Elk huishouden kiest: “Eén voor het Hele Huishouden” (standaard) of “Elke Telefoon Zijn Eigen” (iedereen logt in op zijn eigen account en er reist niets); alleen een beheerder wijzigt deze keuze.
+
 **Waarom staat er dat de klokken verschillen als de apparaten in verschillende tijdzones staan?**
 De tijdzone telt niet mee: de app vergelijkt het echte tijdstip (overal ter wereld hetzelfde), dus een telefoon in Spanje en een in Portugal komen overeen als elk zijn eigen tijdzone goed heeft. De waarschuwing verschijnt alleen als het tijdstip van één apparaat niet klopt, en precies 1 uur verschil is bijna altijd een verkeerd gekozen tijdzone of met de hand ingestelde tijd. Zet op beide apparaten bij Instellingen › Datum en tijd automatische datum en tijd en automatische tijdzone aan en toon een nieuwe code.
 

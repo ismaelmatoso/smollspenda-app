@@ -240,6 +240,9 @@ Elige pCloud en una posición, la región (Europa o EE. UU., la de tu cuenta), l
 **¿Cómo uso mi VPS o servidor como destino?**
 Elige VPS / Servidor propio (WebDAV con HTTPS: Caddy, nginx, Apache, rclone serve webdav) o Compatible con S3 (MinIO). Indica dirección, carpeta, usuario y contraseña (o clave), guarda y prueba. SFTP/SSH no está soportado: las apps no pueden usarlo sin un servidor intermedio.
 
+**Conecté OneDrive (o Google Drive) en un móvil. ¿Tengo que conectarlo en los demás?**
+No. En la siguiente sincronización, los otros móviles del hogar reciben la conexión cifrada y empiezan a usar ese destino solos; un móvil que entre después la recibe en el código de bienvenida. La app solo pide acceso a su propia carpeta privada en esa cuenta, con los archivos cifrados que todos ya comparten. Para no compartir, desactiva «Compartir con los Otros Móviles del Hogar» en el destino, en Ajustes › Sincronización. Si alguien sale del hogar, revoca el acceso de la app en tu cuenta y vuelve a conectar: los demás reciben la nueva conexión. Cada hogar elige: «Una para Todo el Hogar» (por defecto) o «Cada Móvil con la Suya» (cada uno inicia sesión en su cuenta y nada viaja); solo un administrador cambia esta elección.
+
 **¿Por qué dice que los relojes difieren si los dispositivos están en zonas horarias distintas?**
 La zona horaria no cuenta: la app compara el instante real (el mismo en todo el mundo), así que un móvil en España y otro en Portugal coinciden si cada uno tiene bien su zona horaria. El aviso solo aparece cuando el instante de un dispositivo es erróneo, y una diferencia de exactamente 1 hora casi siempre es una zona horaria mal elegida o la hora puesta a mano. En los dos dispositivos, en Ajustes › Fecha y hora, activa la fecha y hora automáticas y la zona horaria automática, y muestra un código nuevo.
 
