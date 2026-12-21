@@ -361,3 +361,7 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 
 - **Alerta falso de «alguém saiu»**: `oasCut` contava entradas da cadeia com `ak` (marca de confirmação, posta em membros normais) e, para ligações feitas antes da v0.92 (sem `at`), todas as entradas desde o início da casa. Agora só conta remoções (`active:false`) ou chave substituída (`pub` diferente da entrada anterior), e só depois de `oas0[p]`, o momento em que a ligação deste telemóvel foi encontrada pela primeira vez no ficheiro da casa.
 - **Título do cabeçalho cortado com «…»**: além do observador de tamanho, o título volta a ajustar-se quando uma letra web acaba de carregar (`loadingdone` de `document.fonts`) e é verificado de novo 0,7 s depois de cada ajuste (no máximo duas vezes por título e largura).
+
+## v0.92.3: Pedido de Revisão Resolve ao Guardar
+
+- Abrir um pedido de revisão pelo alerta ou pela Revisão (`rqOpen`) guarda a nota (`F.rq0`); guardar sem mexer na nota limpa o pedido e mostra um aviso. Alterar a nota mantém-no. O botão ✓ continua a funcionar.

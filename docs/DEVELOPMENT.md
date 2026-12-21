@@ -362,3 +362,7 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 
 - **False "someone left" alert**: `oasCut` counted ledger entries with `ak` (an acknowledgement flag, set on ordinary members) and, for sign-ins made before v0.92 (no `at`), every entry since the household began. It now counts only removals (`active:false`) or a replaced key (a `pub` different from the previous entry), and only after `oas0[p]`, the moment this phone's sign-in was first found in the household's file.
 - **Header title cut with "…"**: besides the size observer, the title refits when a web font finishes loading (`document.fonts` `loadingdone`) and is checked again 0.7 s after each fit (at most twice per title and width).
+
+## v0.92.3: Review Request Resolves on Save
+
+- Opening a review request from the alert or Review (`rqOpen`) remembers the note (`F.rq0`); saving with the note untouched clears the request and shows a toast. Editing the note keeps it. The ✓ button still works.
