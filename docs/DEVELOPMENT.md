@@ -347,3 +347,7 @@ A title fitted while the sync button was showing ("Settings" → "Confi.") staye
 - **Text size**: until the user picks one ("System", the default) it follows the phone: `osFs()` measures what the WebView already scaled (`p`, px text) and the browser's rem scale (`r`); default = Normal × `r` when the WebView did not scale, a picked size is divided by `p` so it is absolute. Tests: `t_textsize_os.cjs`.
 - **Alerts**: the recovery-code alert opens Settings → App Lock with the button marked and focused (`#lkrkb`); offline mode and first-sync alerts get a `hi` target too. Test: `t_alert_deeplink.cjs`.
 - **Biometrics**: `verifyIdentity` now passes `maxAttempts: 99` (default 1 closed the dialog at the first wrong finger and, on a lockout, while Android opened the PIN/pattern screen, so the right pattern went nowhere); a lockout error (code 2/4) is asked once more. Test: `t_lock_bio.cjs`.
+
+## v0.91.1: Own Calendar With a "Today" Button
+
+The system date dialog cannot be extended, so every `input[type=date]` (tap, Enter or Space) opens `src/modules/date-picker.js` instead: month grid in the locale's week order, month and year selects, Today / Clear / Cancel, `min`/`max` respected, Escape and the Back button close it, and it fires normal `input`/`change` events. `data-today="any"` (the entry form) lets Today leave the field's month range; the form then moves to the current month. Test: `t_datepicker.cjs`.

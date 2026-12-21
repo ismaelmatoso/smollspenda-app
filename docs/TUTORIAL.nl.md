@@ -478,6 +478,9 @@ Duurt een actie even (synchroniseren, herstellen, een bon of afschrift lezen), d
 
 ## Uiterlijk
 
+**Hoe kies ik snel de datum van vandaag?**
+Tik op een datumveld: er opent een kalender met een knop “Vandaag”. Tik erop en de datum wordt vandaag; “Wissen” maakt het veld leeg en “Annuleren” (of de knop Terug) sluit zonder iets te wijzigen. In het invoerformulier schakelt “Vandaag” ook naar de huidige maand.
+
 **Volgt de tekstgrootte die van de telefoon?**
 Ja, tot je een andere kiest. In Instellingen › Weergave › Tekstgrootte volgt “Systeem” (standaard) de tekstgrootte van de telefoon; een gekozen grootte staat vast, wat de telefoon ook gebruikt. Tik opnieuw op “Systeem” om de telefoon weer te volgen. Een lange titel gaat over twee regels in plaats van afgekapt te worden.
 

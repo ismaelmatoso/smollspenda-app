@@ -478,6 +478,9 @@ Quando un'azione richiede tempo (sincronizzare, ripristinare, leggere uno scontr
 
 ## Aspetto
 
+**Come scelgo rapidamente la data di oggi?**
+Tocca un campo data: si apre un calendario con il pulsante «Oggi». Toccalo e la data diventa quella di oggi; «Cancella» svuota il campo e «Annulla» (o il tasto Indietro) chiude senza cambiare nulla. Nel modulo dei movimenti «Oggi» passa anche al mese corrente.
+
 **La dimensione del testo segue quella del telefono?**
 Sì, finché non ne scegli un’altra. In Impostazioni › Aspetto › Dimensione del Testo, «Sistema» (predefinito) segue la dimensione del testo del telefono; scegliere una dimensione la fissa, qualunque sia quella del telefono. Per tornare a seguire il telefono, tocca «Sistema». Un titolo lungo va su due righe invece di essere tagliato.
 

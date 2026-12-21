@@ -346,3 +346,7 @@ Um título ajustado enquanto o botão de sincronização estava visível («Conf
 - **Tamanho da letra**: enquanto não escolhes um («Do Sistema», por defeito) segue o do telemóvel: `osFs()` mede o que a WebView já escalou (`p`, texto em px) e a escala rem do navegador (`r`); por defeito = Normal × `r` quando a WebView não escalou; um tamanho escolhido divide-se por `p`, ficando absoluto. Teste: `t_textsize_os.cjs`.
 - **Alertas**: o alerta do código de recuperação abre Configurações → Bloqueio da App com o botão marcado e com foco (`#lkrkb`); os do modo offline e da primeira sincronização também têm destino `hi`. Teste: `t_alert_deeplink.cjs`.
 - **Biometria**: `verifyIdentity` passa `maxAttempts: 99` (por defeito 1 fechava o diálogo ao primeiro dedo errado e, num bloqueio, enquanto o Android abria o ecrã de PIN/padrão, pelo que o padrão certo não ia a lado nenhum); um erro de bloqueio (código 2/4) é pedido mais uma vez. Teste: `t_lock_bio.cjs`.
+
+## v0.91.1: Calendário Próprio com Botão «Hoje»
+
+O diálogo de data do sistema não se pode alargar, por isso cada `input[type=date]` (toque, Enter ou Espaço) abre `src/modules/date-picker.js`: grelha do mês na ordem de semana da língua, seletores de mês e ano, Hoje / Limpar / Cancelar, respeita `min`/`max`, Escape e o botão Voltar fecham-no, e dispara os eventos `input`/`change` normais. `data-today="any"` (formulário de movimentos) deixa o Hoje sair do intervalo do mês; o formulário passa então para o mês atual. Teste: `t_datepicker.cjs`.

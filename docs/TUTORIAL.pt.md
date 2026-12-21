@@ -478,6 +478,9 @@ Quando uma ação demora (sincronizar, restaurar, ler um talão ou extrato), o e
 
 ## Aparência
 
+**Como escolho a data de hoje rapidamente?**
+Toca em qualquer campo de data: abre um calendário com o botão «Hoje». Tocas nele e a data fica a de hoje; «Limpar» esvazia o campo e «Cancelar» (ou o botão Voltar) fecha sem mudar nada. No formulário de movimentos, «Hoje» também muda para o mês atual.
+
 **O tamanho da letra segue o do telemóvel?**
 Sim, até escolheres outro. Em Configurações › Aparência › Tamanho do Texto, «Do Sistema» (a opção por defeito) acompanha o tamanho de letra definido no telemóvel; escolher um dos tamanhos fixa esse tamanho, seja qual for o do telemóvel. Para voltar a seguir o telemóvel, toca outra vez em «Do Sistema». Se um título for comprido, passa para duas linhas em vez de aparecer cortado.
 

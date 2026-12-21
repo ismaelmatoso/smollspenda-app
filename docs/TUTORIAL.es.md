@@ -478,6 +478,9 @@ Cuando una acción tarda (sincronizar, restaurar, leer un ticket o extracto), la
 
 ## Apariencia
 
+**¿Cómo elijo la fecha de hoy rápidamente?**
+Toca cualquier campo de fecha: se abre un calendario con el botón «Hoy». Tócalo y la fecha pasa a ser la de hoy; «Borrar» vacía el campo y «Cancelar» (o el botón Atrás) cierra sin cambiar nada. En el formulario de movimientos, «Hoy» también cambia al mes actual.
+
 **¿El tamaño de letra sigue al del móvil?**
 Sí, hasta que elijas otro. En Ajustes › Apariencia › Tamaño del Texto, «Sistema» (la opción por defecto) sigue el tamaño de letra del móvil; elegir un tamaño lo fija, sea cual sea el del móvil. Para volver a seguir el móvil, toca «Sistema». Un título largo pasa a dos líneas en vez de cortarse.
 

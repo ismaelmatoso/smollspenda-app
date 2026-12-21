@@ -478,6 +478,9 @@ When an action takes a while (syncing, restoring, reading a receipt or statement
 
 ## Appearance
 
+**How do I pick today’s date quickly?**
+Tap any date field: a calendar opens with a “Today” button. Tap it and the date becomes today; “Clear” empties the field and “Cancel” (or the Back button) closes without changing anything. In the entry form, “Today” also switches to the current month.
+
 **Does the text size follow the phone’s?**
 Yes, until you pick another. In Settings › Appearance › Text Size, “System” (the default) follows the text size set on the phone; picking one of the sizes fixes it, whatever the phone uses. To follow the phone again, tap “System”. A long title goes onto two lines instead of being cut.
 

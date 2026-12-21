@@ -478,6 +478,9 @@ Dauert eine Aktion länger (Synchronisieren, Wiederherstellen, Beleg oder Kontoa
 
 ## Darstellung
 
+**Wie wähle ich schnell das heutige Datum?**
+Tippe auf ein Datumsfeld: Es öffnet sich ein Kalender mit der Schaltfläche „Heute“. Tippe darauf, und das Datum ist heute; „Leeren“ leert das Feld, „Abbrechen“ (oder die Zurück-Taste) schließt ohne Änderung. Im Eingabeformular wechselt „Heute“ auch in den aktuellen Monat.
+
 **Folgt die Schriftgröße der des Telefons?**
 Ja, bis du eine andere wählst. Unter Einstellungen › Darstellung › Textgröße folgt „System“ (Standard) der Schriftgröße des Telefons; eine gewählte Größe gilt fest, egal was das Telefon nutzt. Um dem Telefon wieder zu folgen, tippe auf „System“. Ein langer Titel geht in zwei Zeilen über, statt abgeschnitten zu werden.
 

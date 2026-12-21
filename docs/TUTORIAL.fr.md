@@ -478,6 +478,9 @@ Quand une action prend du temps (synchroniser, restaurer, lire un ticket ou un r
 
 ## Apparence
 
+**Comment choisir rapidement la date du jour ?**
+Touchez un champ de date : un calendrier s’ouvre avec un bouton « Aujourd’hui ». Touchez-le et la date devient celle du jour ; « Effacer » vide le champ et « Annuler » (ou le bouton Retour) ferme sans rien changer. Dans le formulaire de mouvements, « Aujourd’hui » passe aussi au mois en cours.
+
 **La taille du texte suit-elle celle du téléphone ?**
 Oui, jusqu’à ce que vous en choisissiez une autre. Dans Réglages › Apparence › Taille du Texte, « Système » (par défaut) suit la taille de texte du téléphone ; choisir une taille la fixe, quelle que soit celle du téléphone. Pour suivre à nouveau le téléphone, touchez « Système ». Un titre long passe sur deux lignes au lieu d’être coupé.
 
