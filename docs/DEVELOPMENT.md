@@ -371,3 +371,7 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 
 - `recSync`: saving with "Repeat" on marks the entry `g11` and creates one monthly rule (before, the entry was not marked, so it looked like nothing happened and every retry added a rule). Reopening shows it on; identical copies are removed on save; turning it off removes the rule. Savings-plan rules are untouched.
 - In & Out search filters while typing (`mvFind` redraws only `#mvl`), ignoring accents. Settings and Help searches keep the keyboard (`liveFind`).
+
+## v0.92.5: Keyboard Blink in the Entry Form
+
+- `render()` defers when it was not asked by a user event (`!window.event`) and a field of the open form (`#ov`) has focus; it runs on `focusout` (`_rp`). Background sync and the member refresh no longer replace the field being typed in.

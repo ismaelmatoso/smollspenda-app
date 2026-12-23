@@ -370,3 +370,7 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 
 - `recSync`: guardar com «Repetir» ligado marca o lançamento (`g11`) e cria uma só regra mensal (antes o lançamento não ficava marcado, parecia que nada acontecia e cada tentativa criava outra regra). Ao reabrir aparece ligado; cópias iguais são removidas ao guardar; desligar remove a regra. As regras dos planos de poupança não mudam.
 - A pesquisa das Entradas & Saídas filtra enquanto se escreve (`mvFind` redesenha só `#mvl`), ignorando acentos. As pesquisas das Configurações e da Ajuda mantêm o teclado (`liveFind`).
+
+## v0.92.5: Teclado a Piscar no Formulário
+
+- O `render()` adia-se quando não foi pedido por um toque ou tecla (`!window.event`) e um campo do formulário aberto (`#ov`) tem o foco; corre no `focusout` (`_rp`). A sincronização e a verificação de membros deixam de substituir o campo em que se escreve.
