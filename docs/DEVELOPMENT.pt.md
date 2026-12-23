@@ -365,3 +365,8 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 ## v0.92.3: Pedido de Revisão Resolve ao Guardar
 
 - Abrir um pedido de revisão pelo alerta ou pela Revisão (`rqOpen`) guarda a nota (`F.rq0`); guardar sem mexer na nota limpa o pedido e mostra um aviso. Alterar a nota mantém-no. O botão ✓ continua a funcionar.
+
+## v0.92.4: Repetir num Lançamento Gravado, Pesquisa ao Escrever
+
+- `recSync`: guardar com «Repetir» ligado marca o lançamento (`g11`) e cria uma só regra mensal (antes o lançamento não ficava marcado, parecia que nada acontecia e cada tentativa criava outra regra). Ao reabrir aparece ligado; cópias iguais são removidas ao guardar; desligar remove a regra. As regras dos planos de poupança não mudam.
+- A pesquisa das Entradas & Saídas filtra enquanto se escreve (`mvFind` redesenha só `#mvl`), ignorando acentos. As pesquisas das Configurações e da Ajuda mantêm o teclado (`liveFind`).

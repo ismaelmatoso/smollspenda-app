@@ -366,3 +366,8 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 ## v0.92.3: Review Request Resolves on Save
 
 - Opening a review request from the alert or Review (`rqOpen`) remembers the note (`F.rq0`); saving with the note untouched clears the request and shows a toast. Editing the note keeps it. The ✓ button still works.
+
+## v0.92.4: Repeat on a Saved Entry, Search While Typing
+
+- `recSync`: saving with "Repeat" on marks the entry `g11` and creates one monthly rule (before, the entry was not marked, so it looked like nothing happened and every retry added a rule). Reopening shows it on; identical copies are removed on save; turning it off removes the rule. Savings-plan rules are untouched.
+- In & Out search filters while typing (`mvFind` redraws only `#mvl`), ignoring accents. Settings and Help searches keep the keyboard (`liveFind`).
