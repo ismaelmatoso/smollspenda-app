@@ -374,3 +374,8 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 ## v0.92.5: Teclado a Piscar no Formulário
 
 - O `render()` adia-se quando não foi pedido por um toque ou tecla (`!window.event`) e um campo do formulário aberto (`#ov`) tem o foco; corre no `focusout` (`_rp`). A sincronização e a verificação de membros deixam de substituir o campo em que se escreve.
+
+## v0.92.6: Pedidos de Revisão Importados, Medição do Título
+
+- Os lançamentos importados estão nos dados base (`T`), com as alterações em `S.ov`. Apagar um campo em `S.ov` fazia voltar o valor base: o `rqPut` passa a esvaziar a nota importada e guardar anula os campos removidos de um lançamento importado.
+- O `tFits` compara larguras exatas (fracionárias): `scrollWidth`/`clientWidth` inteiros com 1 px de folga deixavam um excesso desenhar "…".

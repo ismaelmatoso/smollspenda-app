@@ -375,3 +375,8 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 ## v0.92.5: Keyboard Blink in the Entry Form
 
 - `render()` defers when it was not asked by a user event (`!window.event`) and a field of the open form (`#ov`) has focus; it runs on `focusout` (`_rp`). Background sync and the member refresh no longer replace the field being typed in.
+
+## v0.92.6: Imported Review Requests, Title Measurement
+
+- Imported entries live in the base data (`T`), with changes in `S.ov`. Deleting a field from `S.ov` let the base value come back: `rqPut` now blanks an imported note, and saving nulls any field removed from an imported entry.
+- `tFits` compares exact (fractional) widths: integer `scrollWidth`/`clientWidth` with a 1 px tolerance let an overflow draw "…".
