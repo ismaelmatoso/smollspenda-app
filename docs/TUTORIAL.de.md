@@ -392,6 +392,9 @@ Im Kalender unter „Exportieren und mit Kalendern Synchronisieren“: Wähle di
 **Kann eine Familienerinnerung bei den Hinweisen auf der Startseite erscheinen?**
 Ja. Tippe unter Planungen → Agenda auf Erinnerung (ein Arzttermin, ein Einkaufstag, ein Angebot…), wähle das Datum, optional Uhrzeit und Wiederholung, und unter «Hinweis auf der Startseite», wie viele Tage vorher er erscheinen soll (am Tag selbst, 1, 2, 3, 7, 14 oder 30 Tage). Ab dann bis zum Tag erscheint er bei den Hinweisen auf der Startseite, mit ✕ zum zeitweisen Ausblenden; jede Person kann die Erinnerungshinweise in ihren Hinweis-Einstellungen ausschalten. Erinnerungen werden wie andere Einträge mit dem Haushalt synchronisiert, und mit eingeschalteten Benachrichtigungen warnt dich das Handy am gewählten Tag.
 
+**Was passiert mit der Einkaufsliste, wenn ich Mahlzeiten plane?**
+Wenn du einen Essens- oder Diätplan bestätigst, ergänzt die App die Liste nur um das, was im Vorrat fehlt. Stand das Produkt schon darauf, bleibt deine Menge und die des Plans kommt dazu (2 kg + 550 g = 2,55 kg). Tauschst, entfernst oder streichst du eine Mahlzeit oder beendest den Plan, verschwindet nur der dafür gedachte Teil. Sind an diesen Tagen schon Mahlzeiten eingeplant, fragt die App, ob sie bleiben oder ersetzt werden.
+
 ## Einstellungen
 
 **Wo finde ich welche Einstellung?**

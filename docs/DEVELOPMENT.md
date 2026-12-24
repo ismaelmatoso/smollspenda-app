@@ -384,3 +384,11 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 ## v0.93.0: Duplicate an Entry
 
 - `dupAsk`/`dupAt` (forms): the entry form gets "Duplicate"; the app calendar asks only the date. What is on screen is saved as a new entry through the normal save path (split, payment, tags, pantry items, credit: next instalment). Expiry dates move by the same number of days; odometer and review note are not copied.
+
+## v0.93.1: Meals and the Shopping List
+
+- `src/modules/meal-shopping.js`: every change to the scheduled meals goes through `mealTx(fn)`: what the meals from today on still need (minus the pantry) is computed before and after, and only the difference reaches the shopping list. Never push to or filter `S.ag` for planned meals outside it.
+- List items keep the plans' part apart: `i.m` (g/ml/un) and `i.mq` (what the person had written, only if anything). A quantity edited by hand, or received from another household, becomes the person's (`lsOwn`). Items created before this version have no `m`, so they count as the person's.
+- `qPt`/`qAdd`/`qBase` read and add written quantities; "550 gr" now enters the pantry as 550 g (it used to count 550 packages). Stock and need are compared in the product's own unit (`conv`).
+- `planMeals` starts from the pantry minus what other plans will use, and skips people who already have that meal. A new meal plan over days with meals asks once (`mfClash`: keep or replace); replacing takes out only the people of the new plan (`mealOut`). A diet re-checks conflicts if its dates, meals or people changed.
+- `planBuy` (the "to buy" of a proposal) is the same calculation as the approval. Ending a plan and deleting a meal or reminder ask for confirmation.

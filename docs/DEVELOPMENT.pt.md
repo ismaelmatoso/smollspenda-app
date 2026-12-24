@@ -383,3 +383,11 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 ## v0.93.0: Duplicar um Movimento
 
 - `dupAsk`/`dupAt` (forms): o formulário do movimento ganha «Duplicar»; o calendário da app pergunta só a data. O que está no ecrã é guardado como movimento novo pelo caminho normal (divisão, pagamento, etiquetas, artigos da dispensa, crédito: prestação seguinte). As validades avançam o mesmo número de dias; o conta-quilómetros e o pedido de revisão não são copiados.
+
+## v0.93.1: Refeições e Lista de Compras
+
+- `src/modules/meal-shopping.js`: todas as alterações às refeições marcadas passam por `mealTx(fn)`: calcula-se o que as refeições de hoje em diante ainda precisam (menos a dispensa) antes e depois, e só a diferença chega à lista de compras. Nunca mexer em `S.ag` (refeições planeadas) por fora.
+- Os itens guardam à parte o que é dos planos: `i.m` (g/ml/un) e `i.mq` (o que a pessoa tinha escrito, só se houver). Uma quantidade mudada à mão, ou recebida de outra casa, passa a ser da pessoa (`lsOwn`). Itens anteriores a esta versão não têm `m`, por isso contam como da pessoa.
+- `qPt`/`qAdd`/`qBase` leem e somam quantidades escritas; "550 gr" entra na dispensa como 550 g (antes contava 550 embalagens). Stock e necessidade comparam-se na unidade do produto (`conv`).
+- `planMeals` parte da dispensa menos o que os outros planos vão gastar e salta quem já tem essa refeição. Um plano novo sobre dias com refeições pergunta uma vez (`mfClash`: manter ou substituir); substituir tira só as pessoas do plano novo (`mealOut`). A dieta volta a verificar conflitos se mudarem datas, refeições ou pessoas.
+- `planBuy` (o "a comprar" da proposta) é o mesmo cálculo da aprovação. Terminar um plano e apagar uma refeição ou lembrete pedem confirmação.

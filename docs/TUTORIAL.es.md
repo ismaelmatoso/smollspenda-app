@@ -392,6 +392,9 @@ En la Agenda, en «Exportar y Sincronizar con Calendarios»: elige los tipos y d
 **¿Puede un recordatorio familiar aparecer en los avisos de Inicio?**
 Sí. En Planes → Agenda, toca Recordatorio (una cita médica, un día de compras, una oferta…), elige la fecha, opcionalmente la hora y la repetición, y en «Aviso en Inicio» con cuántos días de antelación debe aparecer (el mismo día, 1, 2, 3, 7, 14 o 30 días). Desde entonces y hasta el día aparece en los avisos de Inicio, con ✕ para ocultarlo un tiempo; cada persona puede desactivar los avisos de Recordatorios en sus ajustes de avisos. Los recordatorios se sincronizan con la casa como los demás registros y, con las notificaciones activadas, el teléfono te avisa el mismo día que elegiste.
 
+**¿Qué pasa con la lista de la compra cuando planifico comidas?**
+Al aprobar un plan de comidas o una dieta, la app suma a la lista solo lo que falta en la despensa. Si el producto ya estaba en la lista, tu cantidad se queda y se suma la del plan (2 kg + 550 g = 2,55 kg). Si cambias, quitas o dejas libre una comida, o terminas el plan, sale de la lista solo la parte que era para ella. Si ya hay comidas programadas esos días, la app pregunta si quieres mantenerlas o sustituirlas.
+
 ## Ajustes
 
 **¿Dónde está cada ajuste?**

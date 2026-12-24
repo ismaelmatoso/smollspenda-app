@@ -392,6 +392,9 @@ In de Agenda, onder “Exporteren en Synchroniseren met Agenda’s”: kies de t
 **Kan een gezinsherinnering bij de meldingen op Start verschijnen?**
 Ja. Tik in Plannen → Agenda op Herinnering (een doktersafspraak, een boodschappendag, een aanbieding…), kies de datum, eventueel tijd en herhaling, en bij «Melding op Start» hoeveel dagen vooraf die moet verschijnen (op de dag zelf, 1, 2, 3, 7, 14 of 30 dagen). Vanaf dan tot de dag zelf staat ze bij de meldingen op Start, met ✕ om ze even te verbergen; iedereen kan de meldingen van Herinneringen uitzetten in de eigen meldingsinstellingen. Herinneringen synchroniseren met het huishouden zoals andere invoer, en met meldingen aan waarschuwt de telefoon je op de gekozen dag.
 
+**Wat gebeurt er met de boodschappenlijst als ik maaltijden plan?**
+Als je een maaltijd- of dieetplan goedkeurt, zet de app alleen op de lijst wat in de voorraad ontbreekt. Stond het product er al op, dan blijft jouw hoeveelheid en komt die van het plan erbij (2 kg + 550 g = 2,55 kg). Wissel, verwijder of schrap je een maaltijd, of beëindig je het plan, dan verdwijnt alleen het deel dat daarvoor was. Staan er op die dagen al maaltijden, dan vraagt de app of je ze wilt houden of vervangen.
+
 ## Instellingen
 
 **Waar vind ik welke instelling?**

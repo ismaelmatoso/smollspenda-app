@@ -392,6 +392,9 @@ Dans l’Agenda, sous « Exporter et Synchroniser avec les Calendriers » : choi
 **Un rappel familial peut-il apparaître dans les alertes de l'Accueil ?**
 Oui. Dans Plans → Agenda, touche Rappel (un rendez-vous médical, un jour de courses, une promotion…), choisis la date, éventuellement l'heure et la répétition, et dans « Alerte sur l'Accueil » combien de jours avant elle doit apparaître (le jour même, 1, 2, 3, 7, 14 ou 30 jours). Dès lors et jusqu'au jour, elle s'affiche dans les alertes de l'Accueil, avec ✕ pour la masquer un moment ; chaque personne peut désactiver les alertes Rappels dans ses réglages d'alertes. Les rappels se synchronisent avec le foyer comme les autres saisies et, avec les notifications activées, le téléphone te prévient le jour choisi.
 
+**Que devient la liste de courses quand je planifie des repas ?**
+Quand tu approuves un plan de repas ou un régime, l’app ajoute à la liste seulement ce qui manque au garde-manger. Si le produit y était déjà, ta quantité reste et celle du plan s’ajoute (2 kg + 550 g = 2,55 kg). Si tu changes, retires ou libères un repas, ou termines le plan, seule la part prévue pour lui quitte la liste. Si des repas sont déjà prévus ces jours-là, l’app demande s’il faut les garder ou les remplacer.
+
 ## Réglages
 
 **Où se trouve chaque réglage ?**

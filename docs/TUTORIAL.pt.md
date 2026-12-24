@@ -392,6 +392,9 @@ Na Agenda, em “Exportar e Sincronizar com Calendários”: escolhe os tipos e 
 **Um lembrete da família pode aparecer nos alertas do Início?**
 Sim. Em Planeamentos → Agenda, toca em Lembrete (uma consulta médica, um dia de compras, uma promoção…), escolhe a data, opcionalmente a hora e a repetição, e em «Alerta no Início» com quantos dias de antecedência deve aparecer (no próprio dia, 1, 2, 3, 7, 14 ou 30 dias). A partir daí e até ao dia aparece nos alertas do Início, com ✕ para o ocultar durante algum tempo; cada pessoa pode desligar os alertas de Lembretes nas suas definições de alertas. Os lembretes sincronizam com a casa como os outros registos e, com as notificações ligadas, o telemóvel avisa-te no mesmo dia que escolheste.
 
+**O que acontece à lista de compras quando planeio refeições?**
+Ao aprovares um plano ou uma dieta, a app soma à lista só o que falta na dispensa. Se já tinhas o produto na lista, a tua quantidade fica e a do plano é somada (2 kg + 550 gr = 2,55 kg). Se trocares, tirares ou deixares livre uma refeição, ou terminares o plano, sai da lista só a parte que era para ela. Se já houver refeições marcadas nesses dias, a app pergunta se queres mantê-las ou substituí-las.
+
 ## Configurações
 
 **Onde está cada definição?**

@@ -392,6 +392,9 @@ Nell’Agenda, in “Esporta e Sincronizza con i Calendari”: scegli i tipi e s
 **Un promemoria di famiglia può comparire negli avvisi della Home?**
 Sì. In Piani → Agenda, tocca Promemoria (una visita medica, un giorno di spesa, un'offerta…), scegli la data, facoltativamente l'ora e la ripetizione, e in «Avviso nella Home» con quanti giorni di anticipo deve comparire (il giorno stesso, 1, 2, 3, 7, 14 o 30 giorni). Da quel momento fino al giorno compare negli avvisi della Home, con ✕ per nasconderlo per un po'; ogni persona può disattivare gli avvisi dei Promemoria nelle proprie impostazioni degli avvisi. I promemoria si sincronizzano con la casa come le altre voci e, con le notifiche attive, il telefono ti avvisa nel giorno scelto.
 
+**Cosa succede alla lista della spesa quando pianifico i pasti?**
+Quando approvi un piano pasti o una dieta, l’app aggiunge alla lista solo ciò che manca in dispensa. Se il prodotto c’era già, la tua quantità resta e quella del piano si somma (2 kg + 550 g = 2,55 kg). Se cambi, togli o liberi un pasto, o termini il piano, esce dalla lista solo la parte che serviva per quello. Se in quei giorni ci sono già pasti previsti, l’app chiede se mantenerli o sostituirli.
+
 ## Impostazioni
 
 **Dove si trova ogni impostazione?**

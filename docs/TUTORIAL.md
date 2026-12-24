@@ -392,6 +392,9 @@ In the Agenda, under “Export and Sync With Calendars”: choose the types and 
 **Can a family reminder show up in the Home alerts?**
 Yes. In Plans → Agenda, tap Reminder (a doctor's appointment, a shopping day, a sale…), choose the date, optionally the time and the repetition, and in «Alert on Home» how many days before it should appear (on the day, 1, 2, 3, 7, 14 or 30 days). From then until the day it shows in the Home alerts, with ✕ to hide it for a while; each person can turn the Reminders alerts off in their alert settings. Reminders sync with the household like the other entries, and with notifications on the phone warns you on the same day you chose.
 
+**What happens to the shopping list when I plan meals?**
+When you approve a meal or diet plan, the app adds to the list only what the pantry is missing. If the product was already on the list, your quantity stays and the plan’s is added (2 kg + 550 g = 2.55 kg). If you swap, remove or free a meal, or end the plan, only the part meant for it leaves the list. If meals are already scheduled on those days, the app asks whether to keep or replace them.
+
 ## Settings
 
 **Where is each setting?**
