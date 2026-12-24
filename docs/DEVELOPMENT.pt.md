@@ -379,3 +379,7 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 
 - Os lançamentos importados estão nos dados base (`T`), com as alterações em `S.ov`. Apagar um campo em `S.ov` fazia voltar o valor base: o `rqPut` passa a esvaziar a nota importada e guardar anula os campos removidos de um lançamento importado.
 - O `tFits` compara larguras exatas (fracionárias): `scrollWidth`/`clientWidth` inteiros com 1 px de folga deixavam um excesso desenhar "…".
+
+## v0.93.0: Duplicar um Movimento
+
+- `dupAsk`/`dupAt` (forms): o formulário do movimento ganha «Duplicar»; o calendário da app pergunta só a data. O que está no ecrã é guardado como movimento novo pelo caminho normal (divisão, pagamento, etiquetas, artigos da dispensa, crédito: prestação seguinte). As validades avançam o mesmo número de dias; o conta-quilómetros e o pedido de revisão não são copiados.

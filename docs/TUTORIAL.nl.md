@@ -145,6 +145,9 @@ In Instellingen → Kopieën en Herstel bewaart “Back-up Exporteren (JSON)” 
 **Waarom zijn latere boekingen van deze maand ingeklapt?**
 In de huidige maand staan boekingen met een datum na vandaag (bijvoorbeeld al geboekte terugkerende) achter een knop boven de lijst, zodat je vandaag en eerdere dagen direct ziet zonder te scrollen. Tik op de knop om ze te openen of te sluiten. De maandtotalen tellen ze nog steeds mee. De maandbalk en de knop Nieuw blijven altijd bovenaan. Zoeken, filteren op label of Te Controleren kiezen toont alles.
 
+**Hoe dupliceer ik een boeking?**
+Open de boeking, tik op „Dupliceren” (naast verwijderen) en kies de datum. Op die datum komt een gelijke boeking, met dezelfde categorie, verdeling, betaling, labels en voorraadartikelen; het origineel blijft. Kilometerstand en controleverzoek worden niet gekopieerd.
+
 ## Rekeningen en Kaarten
 
 **Wat toont Rekeningen & Kaarten?**

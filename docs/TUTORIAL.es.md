@@ -145,6 +145,9 @@ En Ajustes → Copias y Recuperación, “Exportar copia (JSON)” guarda todo (
 **¿Por qué están plegados los registros posteriores de este mes?**
 En el mes actual, los registros con fecha posterior a hoy (por ejemplo, los recurrentes ya registrados) quedan tras un botón sobre la lista, así ves de inmediato hoy y los días anteriores sin bajar. Toca el botón para abrirlos o cerrarlos. Los totales del mes siguen contándolos. La barra del mes y el botón Nuevo quedan siempre arriba. Buscar, filtrar por etiqueta o elegir Por Revisar muestra todo.
 
+**¿Cómo duplico un movimiento?**
+Abre el movimiento, pulsa «Duplicar» (junto a borrar) y elige la fecha. Se crea un movimiento igual en esa fecha, con la misma categoría, división, pago, etiquetas y artículos de despensa; el original no cambia. El cuentakilómetros y la solicitud de revisión no se copian.
+
 ## Cuentas y Tarjetas
 
 **¿Qué muestra Cuentas y Tarjetas?**

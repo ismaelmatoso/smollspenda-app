@@ -145,6 +145,9 @@ In Impostazioni → Copie e Recupero, “Esporta Backup (JSON)” salva tutto (c
 **Perché le voci successive del mese sono ripiegate?**
 Nel mese corrente, le voci con data dopo oggi (ad esempio le ricorrenti già registrate) stanno dietro un pulsante sopra l’elenco, così vedi subito oggi e i giorni precedenti senza scorrere. Tocca il pulsante per aprirle o chiuderle. I totali del mese le contano comunque. La barra del mese e il pulsante Nuovo restano sempre in alto. Cercare, filtrare per etichetta o scegliere Da Rivedere mostra tutto.
 
+**Come duplico una voce?**
+Apri la voce, tocca «Duplica» (accanto a elimina) e scegli la data. Viene creata una voce uguale in quella data, con stessa categoria, suddivisione, pagamento, etichette e articoli della dispensa; l’originale non cambia. Il contachilometri e la richiesta di revisione non vengono copiati.
+
 ## Conti e Carte
 
 **Cosa mostra Conti e Carte?**

@@ -145,6 +145,9 @@ In Settings → Copies and Recovery, “Export Backup (JSON)” saves everything
 **Why are entries later this month folded away?**
 In the current month, entries dated after today (already posted recurring ones, for example) sit behind a button above the list, so today’s and earlier days show without scrolling. Tap the button to open or close them. The month’s totals still count them. The month bar and the New button always stay at the top. Searching, filtering by tag or choosing To Review shows everything.
 
+**How do I duplicate an entry?**
+Open the entry, tap “Duplicate” (next to delete) and pick the date. An identical entry is created on that date, with the same category, split, payment, tags and pantry items; the original is unchanged. The odometer reading and the review request are not copied.
+
 ## Accounts and Cards
 
 **What does Accounts & Cards show?**

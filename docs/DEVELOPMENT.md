@@ -380,3 +380,7 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 
 - Imported entries live in the base data (`T`), with changes in `S.ov`. Deleting a field from `S.ov` let the base value come back: `rqPut` now blanks an imported note, and saving nulls any field removed from an imported entry.
 - `tFits` compares exact (fractional) widths: integer `scrollWidth`/`clientWidth` with a 1 px tolerance let an overflow draw "…".
+
+## v0.93.0: Duplicate an Entry
+
+- `dupAsk`/`dupAt` (forms): the entry form gets "Duplicate"; the app calendar asks only the date. What is on screen is saved as a new entry through the normal save path (split, payment, tags, pantry items, credit: next instalment). Expiry dates move by the same number of days; odometer and review note are not copied.

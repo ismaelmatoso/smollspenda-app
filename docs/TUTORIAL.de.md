@@ -145,6 +145,9 @@ Unter Einstellungen → Kopien und Wiederherstellung speichert „Backup exporti
 **Warum sind spätere Einträge dieses Monats eingeklappt?**
 Im laufenden Monat liegen Einträge mit Datum nach heute (z. B. bereits gebuchte Daueraufträge) hinter einer Schaltfläche über der Liste, sodass du heute und frühere Tage ohne Scrollen siehst. Tippe darauf, um sie zu öffnen oder zu schließen. Die Monatssummen zählen sie weiter. Monatsleiste und Neu-Schaltfläche bleiben immer oben. Suchen, nach Etikett filtern oder Zu Prüfen wählen zeigt alles.
 
+**Wie dupliziere ich einen Eintrag?**
+Öffne den Eintrag, tippe auf „Duplizieren“ (neben Löschen) und wähle das Datum. Ein gleicher Eintrag wird an diesem Datum angelegt, mit gleicher Kategorie, Aufteilung, Zahlung, Tags und Vorratsartikeln; das Original bleibt. Kilometerstand und Prüfanfrage werden nicht kopiert.
+
 ## Konten und Karten
 
 **Was zeigt Konten & Karten?**

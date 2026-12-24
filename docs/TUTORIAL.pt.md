@@ -145,6 +145,9 @@ Em Configurações → Cópias e Recuperação, “Exportar Cópia (JSON)” gua
 **Porque é que os lançamentos mais à frente estão escondidos?**
 No mês atual, os lançamentos com data depois de hoje (recorrentes já lançados, por exemplo) ficam num botão por cima da lista, para veres logo o de hoje e dos dias anteriores sem descer. Toca no botão para os abrir ou fechar. Os totais do mês continuam a contá-los. A barra do mês e o botão Novo ficam sempre no topo. Pesquisar, filtrar por etiqueta ou escolher Por Rever mostra tudo.
 
+**Como duplico um movimento?**
+Abre o movimento, carrega em «Duplicar» (junto ao apagar) e escolhe a data. É criado um movimento igual nessa data, com a mesma rubrica, divisão, forma de pagamento, etiquetas e artigos da dispensa; o original não muda. O conta-quilómetros e o pedido de revisão não são copiados.
+
 ## Contas e Cartões
 
 **O que mostra Contas & Cartões?**

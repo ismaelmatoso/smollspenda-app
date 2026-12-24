@@ -145,6 +145,9 @@ Dans Réglages → Copies et Récupération, « Exporter la sauvegarde (JSON) »
 **Pourquoi les écritures plus tardives du mois sont-elles repliées ?**
 Dans le mois en cours, les écritures datées après aujourd’hui (par exemple les récurrentes déjà saisies) sont derrière un bouton au-dessus de la liste : tu vois tout de suite aujourd’hui et les jours précédents sans faire défiler. Touche le bouton pour les ouvrir ou les fermer. Les totaux du mois les comptent toujours. La barre du mois et le bouton Nouveau restent toujours en haut. Chercher, filtrer par étiquette ou choisir À Réviser affiche tout.
 
+**Comment dupliquer une écriture ?**
+Ouvre l’écriture, touche « Dupliquer » (près de supprimer) et choisis la date. Une écriture identique est créée à cette date, avec la même catégorie, répartition, paiement, étiquettes et articles du garde-manger ; l’originale ne change pas. Le compteur kilométrique et la demande de révision ne sont pas copiés.
+
 ## Comptes et Cartes
 
 **Que montre Comptes & Cartes ?**
