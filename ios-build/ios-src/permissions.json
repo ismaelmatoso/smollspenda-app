@@ -1,0 +1,56 @@
+{
+ "en": {
+  "NSCameraUsageDescription": "Take pictures of receipts and read the QR codes that join a household.",
+  "NSPhotoLibraryUsageDescription": "Choose pictures of receipts and invoices.",
+  "NSFaceIDUsageDescription": "Unlock the app with your face.",
+  "NSLocalNetworkUsageDescription": "Reach your own server at home or a computer linked to this device."
+ },
+ "pt": {
+  "NSCameraUsageDescription": "Fotografar talões e ler os códigos QR para entrar numa casa.",
+  "NSPhotoLibraryUsageDescription": "Escolher fotografias de talões e faturas.",
+  "NSFaceIDUsageDescription": "Desbloquear a app com o rosto.",
+  "NSLocalNetworkUsageDescription": "Chegar ao teu servidor em casa ou a um computador ligado a este aparelho."
+ },
+ "es": {
+  "NSCameraUsageDescription": "Fotografiar tiques y leer los códigos QR para entrar en una casa.",
+  "NSPhotoLibraryUsageDescription": "Elegir fotos de tiques y facturas.",
+  "NSFaceIDUsageDescription": "Desbloquear la app con la cara.",
+  "NSLocalNetworkUsageDescription": "Llegar a tu servidor en casa o a un ordenador vinculado a este aparato."
+ },
+ "fr": {
+  "NSCameraUsageDescription": "Photographier les tickets et lire les codes QR pour rejoindre un foyer.",
+  "NSPhotoLibraryUsageDescription": "Choisir des photos de tickets et de factures.",
+  "NSFaceIDUsageDescription": "Déverrouiller l'app avec le visage.",
+  "NSLocalNetworkUsageDescription": "Joindre votre serveur à la maison ou un ordinateur lié à cet appareil."
+ },
+ "de": {
+  "NSCameraUsageDescription": "Kassenbons fotografieren und QR-Codes lesen, um einem Haushalt beizutreten.",
+  "NSPhotoLibraryUsageDescription": "Fotos von Kassenbons und Rechnungen auswählen.",
+  "NSFaceIDUsageDescription": "Die App mit dem Gesicht entsperren.",
+  "NSLocalNetworkUsageDescription": "Den eigenen Server zu Hause oder einen verbundenen Computer erreichen."
+ },
+ "it": {
+  "NSCameraUsageDescription": "Fotografare gli scontrini e leggere i codici QR per entrare in una casa.",
+  "NSPhotoLibraryUsageDescription": "Scegliere foto di scontrini e fatture.",
+  "NSFaceIDUsageDescription": "Sbloccare l'app con il volto.",
+  "NSLocalNetworkUsageDescription": "Raggiungere il tuo server in casa o un computer collegato a questo dispositivo."
+ },
+ "uk": {
+  "NSCameraUsageDescription": "Фотографувати чеки та зчитувати QR-коди, щоб приєднатися до дому.",
+  "NSPhotoLibraryUsageDescription": "Вибирати фото чеків і рахунків.",
+  "NSFaceIDUsageDescription": "Розблоковувати застосунок обличчям.",
+  "NSLocalNetworkUsageDescription": "Звертатися до вашого сервера вдома або комп’ютера, пов’язаного з цим пристроєм."
+ },
+ "ru": {
+  "NSCameraUsageDescription": "Фотографировать чеки и считывать QR-коды, чтобы присоединиться к дому.",
+  "NSPhotoLibraryUsageDescription": "Выбирать фото чеков и счетов.",
+  "NSFaceIDUsageDescription": "Разблокировать приложение лицом.",
+  "NSLocalNetworkUsageDescription": "Обращаться к вашему серверу дома или к компьютеру, связанному с этим устройством."
+ },
+ "nl": {
+  "NSCameraUsageDescription": "Bonnen fotograferen en QR-codes lezen om bij een huishouden te komen.",
+  "NSPhotoLibraryUsageDescription": "Foto's van bonnen en facturen kiezen.",
+  "NSFaceIDUsageDescription": "De app met je gezicht ontgrendelen.",
+  "NSLocalNetworkUsageDescription": "Je eigen server thuis of een gekoppelde computer bereiken."
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "appId": "app.smollspenda.family",
+  "appName": "SmollSpenda",
+  "webDir": "www",
+  "server": { "androidScheme": "https", "cleartext": false },
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false,
+    "includePlugins": ["@aparajita/capacitor-secure-storage", "@capacitor/app", "@capacitor/browser", "@capacitor/clipboard", "@capacitor/filesystem", "@capacitor/local-notifications", "@capacitor/share"]
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "SystemBars": { "insetsHandling": "native", "initialViewportFitValueHint": "cover" }
+  }
+}

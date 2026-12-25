@@ -1,0 +1,25 @@
+{
+  "name": "smollspenda",
+  "version": "0.98.0",
+  "private": true,
+  "description": "SmollSpenda: family app for responsible shopping, less food waste, budget planning and savings. Less waste. More Living. Private and offline-first.",
+  "dependencies": {
+    "@aparajita/capacitor-secure-storage": "^9.0.0",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/browser": "^9.0.3",
+    "@capacitor/clipboard": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/local-notifications": "^9.0.1",
+    "@capacitor/share": "^9.0.3",
+    "@capgo/capacitor-native-biometric": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "playwright": "^1.66.1",
+    "typescript": "5.6.3"
+  },
+  "license": "AGPL-3.0-only"
+}
