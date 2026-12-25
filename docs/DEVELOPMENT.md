@@ -415,3 +415,10 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 - **Fields and icons** (`src/modules/field-fit.js`): a field whose text does not fit drops the part in brackets or takes a line of its own; emoji written by the app in tabs, chips and titles become the line icons of `ICP` (map `ICE`).
 - Typed passwords survive a redraw with `pwKeep`; a deleted entry comes back with `mvUndo` as a new record; `askFor(selector, key)` says what is missing in an empty box.
 - Tests: `t_visit.cjs`, `t_safe_copies.cjs`, `t_audit_fixes.cjs`; `t_workflows.cjs` checks the split.
+
+## v0.96.0: Settings in two levels
+
+- The entry shows one tile per group (`stTile`; descriptions `st.d-<group>`); `STGV` holds the open group. `stGroups(q)` builds the panels, `dad()` draws the level.
+- **Never scroll to a Settings element by hand.** Name the line with `alHi([...])` (it opens the group through `stFind`) or a group with `stGo(group)`. Give the target an `id`; a selector `#g-<group>` is the fallback.
+- A new panel marker (`PM`) must be listed in `STD`, or it lands in Advanced.
+- The header arrow and the system Back return to the tiles; opening Settings again starts there; search looks in every group.

@@ -414,3 +414,10 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 - **Campos e ícones** (`src/modules/field-fit.js`): um campo cujo texto não cabe perde a parte entre parênteses ou passa para uma linha própria; os emojis escritos pela app em separadores, botões e títulos passam aos ícones de linha de `ICP` (mapa `ICE`).
 - As palavras-passe a meio sobrevivem a um redesenho com `pwKeep`; um movimento apagado volta com `mvUndo` como registo novo; `askFor(seletor, chave)` diz o que falta numa caixa vazia.
 - Testes: `t_visit.cjs`, `t_safe_copies.cjs`, `t_audit_fixes.cjs`; `t_workflows.cjs` verifica a separação.
+
+## v0.96.0: Configurações em dois níveis
+
+- A entrada mostra um mosaico por grupo (`stTile`; descrições `st.d-<grupo>`); `STGV` guarda o grupo aberto. `stGroups(q)` constrói os painéis, `dad()` desenha o nível.
+- **Nunca deslocar o ecrã à mão até um elemento das Configurações.** Indicar a linha com `alHi([...])` (abre o grupo através de `stFind`) ou o grupo com `stGo(grupo)`. Dar um `id` ao alvo; o seletor `#g-<grupo>` é o recurso.
+- Um novo marcador de painel (`PM`) tem de constar de `STD`, senão vai parar a Avançado.
+- A seta do cabeçalho e o gesto de voltar regressam aos mosaicos; reabrir as Configurações começa aí; a pesquisa procura em todos os grupos.

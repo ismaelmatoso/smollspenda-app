@@ -416,7 +416,7 @@ It is for birthdays, guests or eating out. On the diet card tap “Free Day”, 
 ## Settings
 
 **Where is each setting?**
-Settings are grouped by what you want to do, and the buttons at the top jump to each group; every function has one place. Household and People: the household and meal times, people, members, ownership, vehicles, other households and sharing. Look and Alerts: language, theme, text size and alerts. Categories and Rules: categories, tags, tithe and IRS. Smart Features: AI and receipts. Security and Access: app lock, confirmation of admin actions and who sees the finances. Sync and Devices: Link a Device (add a phone, tablet or computer) and Sync (destinations, offline mode and exchange by file). Copies and Recovery: whether your data is protected, Back Up Now, Restore a Copy and Lost a Phone. App Updates: version and updates. Advanced: deleting data.
+Settings are grouped by what you want to do, with one tile per group: tap a tile to see only its settings (the ← arrow at the top, or the back gesture, returns to the tiles; search looks in all of them); every function has one place. Household and People: the household and meal times, people, members, ownership, vehicles, other households and sharing. Look and Alerts: language, theme, text size and alerts. Categories and Rules: categories, tags, tithe and IRS. Smart Features: AI and receipts. Security and Access: app lock, confirmation of admin actions and who sees the finances. Sync and Devices: Link a Device (add a phone, tablet or computer) and Sync (destinations, offline mode and exchange by file). Copies and Recovery: whether your data is protected, Back Up Now, Restore a Copy and Lost a Phone. App Updates: version and updates. Advanced: deleting data.
 
 ## Expense
 
