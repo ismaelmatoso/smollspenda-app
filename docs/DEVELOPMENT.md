@@ -401,3 +401,17 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 - Meal alerts open the exact meal (`mealOpen`); diet alerts highlight the diet card. Generated plans and diets of the same day get a number in their displayed name (derived, nothing stored).
 - `.mpg.g3` rows and the Plans tabs keep at least the longest word of each button (`min-width:min-content`), so words are never cut at the largest text size on a 340 px screen.
 - Tests: `t_meal_ui.cjs` (real taps through the whole flow) and `t_meal_list.cjs`.
+
+## v0.95.0: Audit of 25 Dec 2026
+
+- **Handlers**: `codehole` (tools/handlers.py) now also refuses a `${..}` that is a statement of its own (`onclick="${x.go}"`): it reached the click as a text and nothing ran. It found the savings-coach buttons and the how-to-update choices. Pass a key and use a function (`coGap`, `updWay`).
+- **Read-only visit** (`src/modules/visit.js`): `visSnap` builds the picture field by field (whitelist), `visSeal`/`visOpen` the file `smollspenda-visit.1.*`, `visMount` opens it in the same memory-only frame as the web link (`WLI.vis`). Anything new that is stored and should be visible to a visitor must be added to `visSnap` on purpose; nothing enters by itself. `?visit=1` opens the box on the online version.
+- **Protected copies** (`src/modules/safe-copies.js`): every copy goes through `cpyData` + `cpySeal`; every reader through `sbText`. Never write household data to a file any other way.
+- **Lists shared between households**: `xlInv` makes a v2 invitation (sealed, 48 h); `netPub` checks the folder address; `xlJoin` is the only way in.
+- **Addresses**: `netOk` (https, or this computer in a browser) for everything the person types.
+- **AI keys**: `IKS` in secure storage, loaded by `iaKLoad`; `IA.pv[].k` exists only in memory.
+- **Screen guard**: `ScreenGuardPlugin.java` + `src/modules/screen-guard.js`.
+- **APK build**: job `build` (no secrets) and job `publish` (installs nothing). `gh workflow run android.yml --ref <branch>` compiles a branch without publishing. Dependencies change only through `package-lock.json`.
+- **Fields and icons** (`src/modules/field-fit.js`): a field whose text does not fit drops the part in brackets or takes a line of its own; emoji written by the app in tabs, chips and titles become the line icons of `ICP` (map `ICE`).
+- Typed passwords survive a redraw with `pwKeep`; a deleted entry comes back with `mvUndo` as a new record; `askFor(selector, key)` says what is missing in an empty box.
+- Tests: `t_visit.cjs`, `t_safe_copies.cjs`, `t_audit_fixes.cjs`; `t_workflows.cjs` checks the split.

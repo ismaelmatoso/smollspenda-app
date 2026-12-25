@@ -58,7 +58,7 @@ It is what you accumulate from purchases. It can be perpetual or have an expiry;
 Each product has a minimum stock. When it drops below, it shows up in alerts and is suggested for the shopping list.
 
 **Can I use ounces, pounds and fl oz instead of grams and millilitres?**
-Yes. Pick the system in the wizard, in Settings › Language or with the Pantry’s “Show in”: Metric (g, kg, ml, cl, L), US Customary (oz, lb, fl oz, cup, gal), UK Imperial (oz, lb, fl oz, pt, gal; the British fl oz and gallon differ from the American ones) or Mixed (shows metric and lets you type in both). Each phone chooses: the app always stores grams, millilitres or units and converts when showing and typing, so two people in the same household can see different systems without changing the data. Products counted by the unit stay by the unit; you can say what each one weighs or holds (Each one ≈) for recipes to use.
+Yes. Pick the system in the wizard or in Settings › Language: Metric (g, kg, ml, cl, L), US Customary (oz, lb, fl oz, cup, gal), UK Imperial (oz, lb, fl oz, pt, gal; the British fl oz and gallon differ from the American ones) or Mixed (shows metric and lets you type in both). Each phone chooses: the app always stores grams, millilitres or units and converts when showing and typing, so two people in the same household can see different systems without changing the data. Products counted by the unit stay by the unit; you can say what each one weighs or holds (Each one ≈) for recipes to use.
 
 **How does Count by Photo work?**
 In the Pantry, tap Count by Photo (BETA). Pick Check Stock (sets only what appears in the photos) or Add Stock (adds). Take one photo per shelf, straight on, labels facing you, up to about 15 items. The AI gets your product list, first points at every object and then counts; you review everything (doubts in yellow, unknown items in blue) and the stock only changes when you tap Apply, with Undo. Without AI in the app, use the Receipt Reader on claude.ai. It is a tool in testing: always check the counts.
@@ -284,6 +284,9 @@ Authenticator: in Settings › Security, Use Authenticator › Show as QR, and y
 **What do I do if I forget the PIN or biometrics break?**
 With biometrics, Android also accepts the phone PIN or pattern, so you do not need another. When you turn the lock on, the app shows a recovery code (once): keep it outside the phone. On the lock screen, "I Can't Unlock" accepts that code (or the authenticator code, the admin PIN or a backup code) and turns the lock off without deleting anything. You can create a new code in Settings › App Lock. Only if you have none is deleting this phone's data left: the app tells you first whether there is a copy to restore it.
 
+**Who can open my backup copies?**
+With a copies password, only you. Set it in Settings › Backups and Recovery › Is Your Data Safe?. The app encrypts new copies and also the older ones in Documents/SmollSpenda. On this phone they open without asking; on another one they ask for the password or the vault's recovery key. If you lose both, nobody can open them. Each phone has its own. The CSV file for Excel always stays readable.
+
 **How do I unlock the app? And what if I restore a backup?**
 Biometrics or PIN, only on this phone. When you restore a backup or pack, the lock is reset, so nobody gets locked out of their own app. The authenticator PIN (administrator) is something else: it confirms sensitive actions.
 
@@ -340,6 +343,9 @@ No. The app lock (biometrics or PIN) and the code for admin actions are optional
 
 **Is the link between the computer and the phone safe?**
 It is a direct, end-to-end encrypted link (WebRTC with DTLS); each side only accepts the certificate whose fingerprint came in the codes, and both screens show the same check code. Nothing passes through a server and nothing is written on the computer. The computer never gets the household key, the cloud passwords or the identity, so it cannot approve members or change sync. Limits: whoever sits at the computer during the session sees what your role sees, so end the session when you leave; and the page comes from the online version's address, so use the official one. While linked, the app lock on the phone is paused (the phone only shows the link screen, with “End Session”) and the app locks as soon as the session ends, on either side and for any reason.
+
+**How do I show my finances to someone without giving access to the household?**
+With a Read-Only Visitor file: Settings › Other Households and Sharing. Choose the areas, whether to hide amounts or descriptions and for how many days it opens. The app makes an encrypted file and a password: send the file and tell the password another way. The other person opens it in the app or in the online version, with nothing to install, and cannot change anything. What you do not share is not even in the file. It is a snapshot of that day: it does not update and, once sent, it cannot be taken back.
 
 ## Notifications
 
@@ -476,7 +482,7 @@ After the setup wizard, Home shows three steps: log an entry, create the shoppin
 An optional mode that keeps Home and the bottom bar to Entries, Lists, Pantry and Finances, plus alerts, Settings and Help. Accounts and Cards, Tithes, Contracts, Plans and the extra cards on Home are only tucked away, not deleted: data keeps syncing, forms work, and an alert or a link still opens them. Choose it in the setup wizard or in Settings. Show Everything on Home turns it off.
 
 **Can I use SmollSpenda in a browser?**
-Yes. The online version is at ismaelmatoso.github.io/smollspenda-app and complements the phone app: use it to try things out, to send data from a computer to the household server or to show the app to someone. On the first visit you choose the language (the browser's comes preselected) and one of three ways in: First Time (a short tour), Demo Mode (an invented family to practise with) or I Already Use SmollSpenda. Change the language at any time with the 🌐 button. Data stays only in that browser, so keep a backup (Settings, Data). What needs the Android app does not appear online: fingerprint lock, alerts with the app closed, updates, Offline Mode and Google Drive, OneDrive and Dropbox; sync works with WebDAV or S3 servers that allow the site (CORS).
+Yes. The online version is at ismaelmatoso.github.io/smollspenda-app and complements the phone app: use it to try things out, to send data from a computer to the household server or to show the app to someone. On the first visit you choose the language (the browser's comes preselected) and one of three ways in: First Time (a short tour), Demo Mode (an invented family to practise with) or I Already Use SmollSpenda. Change the language at any time with the 🌐 button. Data stays only in that browser, so keep a backup (Settings, Data). What needs the Android app does not appear online: fingerprint lock, alerts with the app closed, updates, Offline Mode and Google Drive, OneDrive and Dropbox; sync works with WebDAV or S3 servers that allow the site (CORS). It also opens a Read-Only Visitor file someone sent you.
 
 **Can I try the app without my own data?**
 Yes, in the online version: Demo Mode. It opens a separate household with an invented family, months of entries, contracts, a savings plan and meal and diet plans. Use it to practise or to show the app to someone. It does not sync, does not use AI and your own household is untouched. Reset Demo makes new data; Leave Demo Mode takes you back to your household. It is also in Settings, Online Version.

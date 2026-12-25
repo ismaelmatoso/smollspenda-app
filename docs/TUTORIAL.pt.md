@@ -8,7 +8,7 @@ Gerado automaticamente a partir da secção Ajuda da app (`FAQ`). Atualiza-se em
 Em Mov., carrega em Gasto, preenche dia, descrição, valor e rubrica. O resto (dividir, como paguei, crédito…) está em botões opcionais por baixo.
 
 **Para que servem os botões opcionais?**
-Cada um abre uma secção só quando precisas: dividir por rubricas, forma de pagamento, artigos da dispensa, etiquetas, crédito, compra conjunta, IRS, garantia, veículo e talão.
+Cada um abre uma secção só quando precisas: dividir por rubricas, forma de pagamento, artigos da despensa, etiquetas, crédito, compra conjunta, IRS, garantia, veículo e talão.
 
 **Como encontro uma rubrica depressa?**
 Ao registar uma despesa, começa a escrever no campo de pesquisa junto à rubrica: a lista salta para a primeira rubrica que corresponde, sem acentos nem maiúsculas.
@@ -33,7 +33,7 @@ Experimenta um PDF em vez de foto, ou cola o texto. Se a soma das linhas não ba
 Sim, nos dois sentidos. Em Importar: Mostrar QR para o Leitor põe a chave de uso único e as tuas rubricas num só código; no Leitor, «Ler QR da App» abre uma captura de ecrã ou fotografia dele (nada para escrever). No regresso, com o Leitor num computador: «Mostrar QR Para a App» mostra os talões cifrados em códigos que mudam sozinhos; na app, Ler o QR do Leitor com a câmara. Os ficheiros e o copiar-colar continuam a funcionar; os avisos de lançamentos que já estão nos Movimentos precisam do ficheiro de contexto.
 
 **Como a app sugere a rubrica de cada artigo?**
-Primeiro pelo que já sabe da dispensa e do que corrigiste. Se não conhece o artigo, usa palavras comuns (arroz, porco, banana, detergente…). O que ficar duvidoso entra dividido como sugestão: confirma e corrige, e a app aprende.
+Primeiro pelo que já sabe da despensa e do que corrigiste. Se não conhece o artigo, usa palavras comuns (arroz, porco, banana, detergente…). O que ficar duvidoso entra dividido como sugestão: confirma e corrige, e a app aprende.
 
 **Como funciona a leitura de talões em cada nível de IA?**
 PDF com texto: lê-se sem IA, no próprio telemóvel, com as regras de cada loja. Foto: precisa de IA que leia imagens. OldSchool: só PDF com texto ou texto colado. IA Lite: a tua conta grátis (ex.: Gemini) ou, dentro do claude.ai, a tua conta Claude. IA+: qualquer conta, paga ou grátis. A casa pode limitar o nível em “O que o SmollSpenda Permite”.
@@ -52,22 +52,22 @@ No crédito (Planeamentos → Créditos) e nos cartões e plataformas de crédit
 **Como Entram as Compras com Saldo de Cartão**
  _(na app há um esquema)_
 
-## Dispensa
+## Despensa
 
 **Como funcionam os mínimos?**
 Cada produto tem um stock mínimo. Quando fica abaixo, aparece nos alertas e sugere-se na lista de compras.
 
 **Posso usar onças, libras e fl oz em vez de gramas e mililitros?**
-Sim. Escolhe o sistema no assistente, em Configurações › Idioma ou no «Mostrar em» da Dispensa: Métrico (gr, kg, ml, cl, L), Imperial dos EUA (oz, lb, fl oz, cup, gal), Imperial do Reino Unido (oz, lb, fl oz, pt, gal; o fl oz e o galão britânicos são diferentes dos americanos) ou Misto (mostra em métrico e deixa escrever nos dois). A escolha é de cada telemóvel: a app guarda sempre em gr, ml ou unidades e converte ao mostrar e ao escrever, por isso duas pessoas da mesma casa podem ver em sistemas diferentes sem mudar nada aos dados. Produtos contados à unidade continuam à unidade; podes dizer quanto pesa ou leva cada unidade (Cada unidade ≈) para as receitas usarem.
+Sim. Escolhe o sistema no assistente ou em Configurações › Idioma: Métrico (gr, kg, ml, cl, L), Imperial dos EUA (oz, lb, fl oz, cup, gal), Imperial do Reino Unido (oz, lb, fl oz, pt, gal; o fl oz e o galão britânicos são diferentes dos americanos) ou Misto (mostra em métrico e deixa escrever nos dois). A escolha é de cada telemóvel: a app guarda sempre em gr, ml ou unidades e converte ao mostrar e ao escrever, por isso duas pessoas da mesma casa podem ver em sistemas diferentes sem mudar nada aos dados. Produtos contados à unidade continuam à unidade; podes dizer quanto pesa ou leva cada unidade (Cada unidade ≈) para as receitas usarem.
 
 **Como funciona o Contar por Foto?**
-Na Dispensa, toca em Contar por Foto (BETA). Escolhe Conferir Stock (acerta só o que aparece nas fotos) ou Dar Entrada (soma). Tira uma foto por prateleira, de frente, com os rótulos para ti e até cerca de 15 artigos. A IA recebe a lista dos teus produtos, primeiro aponta cada objeto e depois conta; tu revês tudo (as dúvidas aparecem a amarelo, os desconhecidos a azul) e só ao tocar em Aplicar o stock muda, com Desfazer. Sem IA na app, usa o Leitor de Talões no claude.ai. É uma ferramenta em teste: confere sempre as contagens.
+Na Despensa, toca em Contar por Foto (BETA). Escolhe Conferir Stock (acerta só o que aparece nas fotos) ou Dar Entrada (soma). Tira uma foto por prateleira, de frente, com os rótulos para ti e até cerca de 15 artigos. A IA recebe a lista dos teus produtos, primeiro aponta cada objeto e depois conta; tu revês tudo (as dúvidas aparecem a amarelo, os desconhecidos a azul) e só ao tocar em Aplicar o stock muda, com Desfazer. Sem IA na app, usa o Leitor de Talões no claude.ai. É uma ferramenta em teste: confere sempre as contagens.
 
 **A app aprende? Como passo isso para outra IA?**
 A IA não é treinada: a app guarda as tuas correções. Ao escrever um lançamento, propõe a rubrica mais usada para esse nome (calculada do histórico); uma linha de talão ou um rótulo de foto que ligaste a um produto fica no Caderno de Leitura e é reconhecido sozinho; as palavras dos talões que corriges passam à frente das de origem. Na próxima leitura, a app aplica isto antes da IA e manda-lhe só os exemplos que interessam. Em Configurações › Caderno de Leitura vês e apagas o que foi aprendido, e Exportar Skill gera um SKILL.md (Agent Skills) para usares no Claude ou noutras IAs.
 
 **Criei produtos a mais ou registei uma entrada por engano. Como corrijo sem «consumir»?**
-Na Dispensa, abre o produto (⋯). Na Atividade, o ✕ de cada linha apaga essa entrada, compra ou consumo como se nunca tivesse existido. Em Produto e Formas de Compra, «Juntar a» passa tudo para outro produto e «Apagar Produto» tira-o com as suas linhas. Se o mesmo nome aparece várias vezes, o cartão Produtos Repetidos junta-os de uma vez. Há sempre Desfazer no topo da Dispensa.
+Na Despensa, abre o produto (⋯). Na Atividade, o ✕ de cada linha apaga essa entrada, compra ou consumo como se nunca tivesse existido. Em Produto e Formas de Compra, «Juntar a» passa tudo para outro produto e «Apagar Produto» tira-o com as suas linhas. Se o mesmo nome aparece várias vezes, o cartão Produtos Repetidos junta-os de uma vez. Há sempre Desfazer no topo da Despensa.
 
 ## Listas
 
@@ -75,13 +75,13 @@ Na Dispensa, abre o produto (⋯). Na Atividade, o ✕ de cada linha apaga essa 
 Em Configurações → Outras Casas e Partilhas → Partilhar com outra casa. Podes dar só leitura ou também marcar e acrescentar, com código e prazo.
 
 **O que acontece ao riscar um artigo da lista?**
-Riscar marca como comprado e o artigo desce para o fim da secção. O stock entra na Dispensa quando lançares o talão (os artigos do talão riscam a lista sozinhos); sem talão, usa “→ Dispensa” nos que dizem “Vai para a Dispensa”. “Limpar Comprados” tira da lista tudo o que está riscado, com Desfazer durante uns segundos.
+Riscar marca como comprado e o artigo desce para o fim da secção. O stock entra na Despensa quando lançares o talão (os artigos do talão riscam a lista sozinhos); sem talão, usa “→ Despensa” nos que dizem “Vai para a Despensa”. “Limpar Comprados” tira da lista tudo o que está riscado, com Desfazer durante uns segundos.
 
 **Como mudo, crio ou ordeno as secções da lista?**
-Cada secção tem um ícone e um número com o que falta comprar; tocar no título dobra ou abre a secção. O ✎ muda o nome e o ícone (“Repor Original” volta ao de origem). “＋ Nova Secção”, no fim da lista ou ao escolher a secção de um artigo, cria outra. “↕ Ordenar Secções” põe-nas pela ordem dos corredores da tua loja. As mudanças valem para toda a casa, nas listas e na Dispensa; os adultos da casa podem fazê-las. Ao escrever um artigo, a app sugere a secção pelo nome (da Dispensa ou de compras anteriores); toca no botão da secção para escolher outra.
+Cada secção tem um ícone e um número com o que falta comprar; tocar no título dobra ou abre a secção. O ✎ muda o nome e o ícone (“Repor Original” volta ao de origem). “＋ Nova Secção”, no fim da lista ou ao escolher a secção de um artigo, cria outra. “↕ Ordenar Secções” põe-nas pela ordem dos corredores da tua loja. As mudanças valem para toda a casa, nas listas e na Despensa; os adultos da casa podem fazê-las. Ao escrever um artigo, a app sugere a secção pelo nome (da Despensa ou de compras anteriores); toca no botão da secção para escolher outra.
 
 **Enganei-me num artigo ou apaguei-o sem querer. E agora?**
-Toca no nome do artigo: abre uma janela para mudar o nome, a quantidade, a secção e se vai para a Dispensa. O ✕ apaga, mas aparece logo “Desfazer” no topo da lista durante uns segundos; o mesmo depois de “Limpar Comprados”.
+Toca no nome do artigo: abre uma janela para mudar o nome, a quantidade, a secção e se vai para a Despensa. O ✕ apaga, mas aparece logo “Desfazer” no topo da lista durante uns segundos; o mesmo depois de “Limpar Comprados”.
 
 **O que é a estrela ★ nos itens da lista?**
 Marca um item como imprescindível. Enquanto não estiver comprado, aparece nos alertas, em vermelho, para quem tem acesso às listas.
@@ -93,7 +93,7 @@ Os essenciais do dia a dia (água, leite, pão, ovos, arroz, massa, azeite, pape
 O ecrã Listas abre sempre a última lista que usaste neste telemóvel. Para mudar de lista, toca no nome dela no topo (com ▾); “+ Lista” cria outra e o botão ⋯ muda o nome, mostra o tipo ou apaga a lista. A seta de voltar fecha primeiro a janela aberta e depois leva-te ao menu principal.
 
 **Que tipos de lista existem?**
-Compras (as que contam para avisos e dispensa), Futuro (ideias para mais tarde), Checklist (tarefas ou a levar numa viagem: nunca mexe na dispensa nem nos avisos) e Doação (marcar um item da dispensa retira-o do stock sem contar como desperdício; o que ainda tens de comprar fica só marcado).
+Compras (as que contam para avisos e despensa), Futuro (ideias para mais tarde), Checklist (tarefas ou a levar numa viagem: nunca mexe na despensa nem nos avisos) e Doação (marcar um item da despensa retira-o do stock sem contar como desperdício; o que ainda tens de comprar fica só marcado).
 
 ## Dízimo
 
@@ -121,7 +121,7 @@ Administrador (tudo), Gestor (tudo menos papéis, o que cada um vê e apagar a c
 A app junta as alterações. Gastos diferentes intercalam-se por data e hora; um gasto que parece repetido gera um aviso a ambos e decide quem tem mais privilégios.
 
 **O que pode fazer um gestor? E como sei o que ele mudou?**
-Quase tudo o que um administrador faz: lança, edita e apaga movimentos (também os criados por outros), gere a dispensa, o stock, as listas, os planos e as refeições, e abre todas as secções das Configurações. Só não mexe nos privilégios da pirâmide (papéis, o que cada pessoa vê, quem vê as finanças, quem usa a app) e não apaga a casa para todos. O que um gestor muda no que um administrador criou chega aos administradores: um alerta no Início, uma notificação (com os avisos ligados) e Configurações › Segurança › Alterações do Gestor, onde cada mudança se desfaz ou se mantém.
+Quase tudo o que um administrador faz: lança, edita e apaga movimentos (também os criados por outros), gere a despensa, o stock, as listas, os planos e as refeições, e abre todas as secções das Configurações. Só não mexe nos privilégios da pirâmide (papéis, o que cada pessoa vê, quem vê as finanças, quem usa a app) e não apaga a casa para todos. O que um gestor muda no que um administrador criou chega aos administradores: um alerta no Início, uma notificação (com os avisos ligados) e Configurações › Segurança › Alterações do Gestor, onde cada mudança se desfaz ou se mantém.
 
 ## Dados
 
@@ -132,7 +132,7 @@ Em Configurações → Cópias e Recuperação: Fazer Cópia Agora guarda um fic
 Só vão para o destino que escolheres (o teu servidor ou a tua nuvem). A IA só é chamada se a ligares, com as tuas contas.
 
 **Porque é que as lojas, produtos e receitas de exemplo mudam com o idioma?**
-No primeiro arranque a app cria dados de exemplo do país do teu idioma (Portugal, EUA, Espanha, França, Alemanha, Itália, Ucrânia, Rússia ou Países Baixos): lojas, produtos da dispensa com embalagens locais, lista de compras e receitas. São só exemplos: edita ou apaga à vontade. Mudar de idioma depois não reescreve os teus dados, mas as sugestões de receitas passam a ser do novo país.
+No primeiro arranque a app cria dados de exemplo do país do teu idioma (Portugal, EUA, Espanha, França, Alemanha, Itália, Ucrânia, Rússia ou Países Baixos): lojas, produtos da despensa com embalagens locais, lista de compras e receitas. São só exemplos: edita ou apaga à vontade. Mudar de idioma depois não reescreve os teus dados, mas as sugestões de receitas passam a ser do novo país.
 
 **O que acontece quando algo corre mal?**
 A app nunca falha em silêncio: avisa no fundo do ecrã e regista o erro em Ajuda → Erros Registados. Se escreveres um valor que não é número, volta ao último valor aceite. Se um ecrã der erro, volta ao Início; se a última alteração impedir a app de abrir, é desfeita. Se os dados do dispositivo estiverem danificados, restaura a cópia automática do dia (são guardadas 3) e guarda o original à parte.
@@ -146,7 +146,7 @@ Em Configurações → Cópias e Recuperação, “Exportar Cópia (JSON)” gua
 No mês atual, os lançamentos com data depois de hoje (recorrentes já lançados, por exemplo) ficam num botão por cima da lista, para veres logo o de hoje e dos dias anteriores sem descer. Toca no botão para os abrir ou fechar. Os totais do mês continuam a contá-los. A barra do mês e o botão Novo ficam sempre no topo. Pesquisar, filtrar por etiqueta ou escolher Por Rever mostra tudo.
 
 **Como duplico um movimento?**
-Abre o movimento, carrega em «Duplicar» (junto ao apagar) e escolhe a data. É criado um movimento igual nessa data, com a mesma rubrica, divisão, forma de pagamento, etiquetas e artigos da dispensa; o original não muda. O conta-quilómetros e o pedido de revisão não são copiados.
+Abre o movimento, carrega em «Duplicar» (junto ao apagar) e escolhe a data. É criado um movimento igual nessa data, com a mesma rubrica, divisão, forma de pagamento, etiquetas e artigos da despensa; o original não muda. O conta-quilómetros e o pedido de revisão não são copiados.
 
 ## Contas e Cartões
 
@@ -177,7 +177,7 @@ Em Contas → Giftcards e Validade → “Novo Giftcard”: loja, valor, data li
 Enquanto um mês não está revisto, as rubricas usam os totais do Excel. Ao marcá-lo como revisto, passam a vir só das linhas: substitui, não soma, por isso nada fica duplicado.
 
 **O que faz o contador ⚠ no canto superior?**
-Mostra quantos alertas tens. Ao tocar, abre Revisão e Alertas: saldos a expirar, dispensa abaixo do mínimo, pedidos de revisão e itens imprescindíveis por comprar. Cada alerta pode ser ocultado por algum tempo. Toca num alerta para abrir o que ele indica (o movimento, a lista, o produto…).
+Mostra quantos alertas tens. Ao tocar, abre Revisão e Alertas: saldos a expirar, despensa abaixo do mínimo, pedidos de revisão e itens imprescindíveis por comprar. Cada alerta pode ser ocultado por algum tempo. Toca num alerta para abrir o que ele indica (o movimento, a lista, o produto…).
 
 **Como peço a alguém para rever um lançamento?**
 No lançamento, abre “Mais” e escolhe “Pedir Revisão”, escreve o que não sabes (por exemplo “não sei a rubrica”). Quem tem acesso às finanças vê o pedido nos alertas e em Revisão, abre-o, corrige e marca “Resolvido”.
@@ -262,7 +262,7 @@ Acontece quando o Android invalida o cofre de chaves do telemóvel (por exemplo,
 Por duas razões possíveis. Logo a seguir a entrar, o telemóvel dela só recebe as chaves da casa quando o telemóvel de um adulto sincroniza uma vez (o Início dela diz «À espera das chaves da casa» e tenta de novo sozinho). Depois, o que vê depende do papel: administradores e gestores veem todas as finanças; membros veem as suas e as de quem está abaixo. Desde a v0.89 não é preciso esperar pelo telemóvel de quem lançou: qualquer telemóvel com acesso passa as alterações a quem tem direito a elas. Para mudar o que ela vê, em Configurações › Sincronização, na lista de pessoas, escolhe Gestor ou Administrador ao lado do nome dela; ou, em «Quem Vê as Finanças», escolhe «Partilhadas», e os membros também passam a ver todas as finanças, também as antigas.
 
 **Posso guardar ou restaurar só uma parte dos dados?**
-Sim. Em Configurações › Cópias e Recuperação, “Cópia por Secção” exporta as secções que escolheres (listas, dispensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de cópia ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
+Sim. Em Configurações › Cópias e Recuperação, “Cópia por Secção” exporta as secções que escolheres (listas, despensa, despesas, contas, planos, refeições, agenda, veículos, pessoas…) num só ficheiro, ou um ficheiro por secção. Para restaurar, escolhe qualquer ficheiro de cópia ou de secção: o administrador pode restaurar Tudo ou marcar só as secções de que precisa; o gestor restaura as secções da casa; quem tem o papel Listas não restaura. Se o ficheiro tiver vários membros, podes trazer só os lançamentos dos que marcares (nada é apagado). Papéis, permissões, ligações de partilha e aprovações nunca são restaurados a partir de um ficheiro. Um ficheiro de outra casa, ou restaurar numa casa sincronizada, pede a tua confirmação, e podes abri-lo como casa separada. Antes de cada restauro fica uma cópia de segurança.
 
 **Como estão os meus dados protegidos contra perdas?**
 Cada alteração é guardada primeiro no telemóvel, por isso nada depende da rede. Um ficheiro danificado é recuperado das cópias diárias (3) ou da cópia feita antes de cada atualização. A sincronização só junta, nunca substitui, e «Desfazer a Última Fusão» anula a última; com dois ou mais destinos, cada um guarda a casa completa. Além disso, a app Android grava uma vez por dia um ficheiro de cópia verificado (7 ficheiros rotativos em Documentos/SmollSpenda/auto, que se mantêm mesmo que desinstales a app), e Configurações → Dados mostra o que está protegido e avisa quando não está. Para estares a salvo da perda do telemóvel, mantém a sincronização ligada ou copia esses ficheiros para outro sítio de vez em quando.
@@ -283,6 +283,9 @@ Autenticador: em Configurações › Segurança, Usar Autenticador › Mostrar e
 
 **O que faço se me esquecer do PIN ou a biometria avariar?**
 Na biometria, o Android aceita também o PIN ou padrão do telemóvel, por isso não precisas de outro. Ao ligar o bloqueio, a app mostra um código de recuperação (uma só vez): guarda-o fora do telemóvel. No ecrã de bloqueio, «Não Consigo Desbloquear» aceita esse código (ou o código do autenticador, o PIN de administração ou um código de reserva) e desliga o bloqueio sem apagar nada. Podes criar um código novo em Configurações › Bloqueio da App. Só se não tiveres nenhum é que resta apagar os dados deste telemóvel: a app diz-te antes se há cópia para os repor.
+
+**Quem consegue abrir as minhas cópias de segurança?**
+Com uma palavra-passe das cópias, só tu. Define-a em Configurações › Cópias e Recuperação › Os Teus Dados Estão Protegidos?. A app cifra as cópias novas e também as antigas que estão em Documentos/SmollSpenda. Neste telemóvel abrem sem perguntar nada; noutro, pedem a palavra-passe ou a chave de recuperação do cofre. Se perderes as duas, ninguém as consegue abrir. Cada telemóvel tem a sua. O ficheiro CSV para o Excel fica sempre legível.
 
 **Como desbloqueio a app? E se restaurar uma cópia?**
 Biometria ou PIN, só neste telemóvel. Ao restaurar uma cópia ou pacote, o bloqueio recomeça, para ninguém ficar fora da própria app. O PIN do autenticador (administrador) é outra coisa: confirma ações sensíveis.
@@ -311,11 +314,11 @@ Sobrecarregado (503): a app já tenta uma segunda vez; espera um minuto e tenta 
 **Como leio talões com a minha subscrição Claude?**
 Movimentos → Novo Movimento → Importar. Toca em Nova Chave e Guardar Ficheiro de Contexto. No Leitor de Talões (um artefacto no claude.ai, código na pasta tools do projeto) escreve a chave, carrega o ficheiro de contexto, envia os talões, revê-os e exporta. De volta à app, toca em Escolher Ficheiro e importa: os movimentos aparecem já divididos por rubricas. A chave serve uma vez e é esquecida depois da importação; o leitor esquece tudo depois de exportar. Se um talão precisar de acerto, toca em Corrigir Talão: abre no formulário normal, corriges linhas, categorias ou total e, ao guardar, volta à lista. Diferenças de cêntimos entram sozinhas como uma linha de Ajuste.
 
-**Como o Leitor de Talões preenche a Dispensa?**
-Cada linha de comida, bebida, higiene ou limpeza vem marcada como Dispensa, com unidades e quantidade ou peso. No leitor podes marcar ou desmarcar a caixa Dispensa e corrigir os números. Artigos vendidos ao peso mas que são peças (hambúrgueres, douradas, salsichas) contam em unidades e guardam o peso aproximado de cada uma. Ao importar, os artigos entram na Dispensa juntamente com o movimento. Contas de água, luz, gás ou internet mostram só o total, sem Dispensa.
+**Como o Leitor de Talões preenche a Despensa?**
+Cada linha de comida, bebida, higiene ou limpeza vem marcada como Despensa, com unidades e quantidade ou peso. No leitor podes marcar ou desmarcar a caixa Despensa e corrigir os números. Artigos vendidos ao peso mas que são peças (hambúrgueres, douradas, salsichas) contam em unidades e guardam o peso aproximado de cada uma. Ao importar, os artigos entram na Despensa juntamente com o movimento. Contas de água, luz, gás ou internet mostram só o total, sem Despensa.
 
 **Como o Leitor de Talões evita duplicados?**
-Há dois avisos. Na app, ao importar, cada talão é comparado com os teus movimentos (mesmo valor, até 3 dias de diferença, nome parecido): podes Completar o Movimento Existente (o teu lançamento rápido fica como base e recebe a divisão por rubricas e os artigos da Dispensa), Adicionar Na Mesma ou Ignorar. No leitor, se guardares o Contexto com Últimos Movimentos, o talão é comparado logo ao ser lido. O contexto normal não leva movimentos, para quem prefere mais sigilo. E ao lançar um movimento à mão, a app avisa se já existir um igual. O contexto normal leva só rubricas, tema e língua. O contexto com movimentos leva também data, valor e nome das despesas dos últimos 60 dias (cifrado), para o leitor avisar se um talão já está nos Movimentos. Escolhe o nível de sigilo que preferires; a app avisa sempre na importação.
+Há dois avisos. Na app, ao importar, cada talão é comparado com os teus movimentos (mesmo valor, até 3 dias de diferença, nome parecido): podes Completar o Movimento Existente (o teu lançamento rápido fica como base e recebe a divisão por rubricas e os artigos da Despensa), Adicionar Na Mesma ou Ignorar. No leitor, se guardares o Contexto com Últimos Movimentos, o talão é comparado logo ao ser lido. O contexto normal não leva movimentos, para quem prefere mais sigilo. E ao lançar um movimento à mão, a app avisa se já existir um igual. O contexto normal leva só rubricas, tema e língua. O contexto com movimentos leva também data, valor e nome das despesas dos últimos 60 dias (cifrado), para o leitor avisar se um talão já está nos Movimentos. Escolhe o nível de sigilo que preferires; a app avisa sempre na importação.
 
 **Como escondo os valores no Início, por exemplo para mostrar a app a alguém?**
 Toca no olho no topo do Início: os cartões fecham, ficam só os pontos (vermelho para urgente, amarelo para avisos) e os valores dos mosaicos passam a pontos. Para voltar a mostrar toca no olho; se a app tem bloqueio (PIN ou biometria) pede-o primeiro, e se não tem abre logo. Os cartões já começam recolhidos: toca num título para o abrir. Em Configurações, Segurança e Acesso há um Modo Discreto que também oculta os valores no resto da app enquanto o olho estiver fechado. Isto fica só neste telemóvel.
@@ -341,10 +344,13 @@ Não. O bloqueio da app (biometria ou PIN) e o código para ações de administr
 **A ligação entre o computador e o telemóvel é segura?**
 É uma ligação direta e cifrada de ponta a ponta (WebRTC com DTLS); cada lado só aceita o certificado cuja impressão digital veio nos códigos, e os dois ecrãs mostram o mesmo código de verificação. Nada passa por um servidor e nada é gravado no computador. O computador nunca recebe a chave da casa, as palavras-passe da nuvem nem a identidade, por isso não pode aprovar membros nem mudar a sincronização. Limites: quem estiver ao computador durante a sessão vê o que o teu papel vê, por isso termina a sessão quando saíres; e a página vem do endereço da versão online, por isso usa o oficial. Enquanto estiver ligado, o bloqueio da app no telemóvel fica em pausa (o telemóvel só mostra o ecrã de ligação, com «Terminar Sessão») e a app bloqueia assim que a sessão termina, de qualquer lado e por qualquer motivo.
 
+**Como mostro as minhas finanças a alguém sem lhe dar acesso à casa?**
+Com uma Visita Só Leitura: Configurações › Outras Casas e Partilhas. Escolhe as áreas, se queres esconder valores ou descrições e por quantos dias abre. A app cria um ficheiro cifrado e uma palavra-passe: envia o ficheiro e diz a palavra-passe por outro caminho. A outra pessoa abre-o na app ou na versão online, sem instalar nada, e não consegue mudar nada. O que não partilhares nem sequer vai no ficheiro. É uma fotografia do dia: não se atualiza e, depois de enviada, não se pode recolher.
+
 ## Notificações
 
 **Que avisos a app pode dar com ela fechada?**
-Prazos de contratos, garantias, veículos e validades da dispensa; as refeições planeadas do dia; e, se escolheres um Dia de Compras, um lembrete com o que está nas listas e o que falta repor. Liga em Configurações › Avisos com a App Fechada, no botão 🔔 de um plano de refeições ou no ⋯ de uma lista de compras. Cada telemóvel escolhe os seus, e por defeito o ecrã bloqueado não mostra detalhes. Só no telemóvel (Android), não na versão online.
+Prazos de contratos, garantias, veículos e validades da despensa; as refeições planeadas do dia; e, se escolheres um Dia de Compras, um lembrete com o que está nas listas e o que falta repor. Liga em Configurações › Avisos com a App Fechada, no botão 🔔 de um plano de refeições ou no ⋯ de uma lista de compras. Cada telemóvel escolhe os seus, e por defeito o ecrã bloqueado não mostra detalhes. Só no telemóvel (Android), não na versão online.
 
 ## Poupança
 
@@ -358,7 +364,7 @@ Em Contas & Cartões, no mealheiro, carrega em “Criar Plano”. O plano abre j
 Sim: “Interromper” pára a transferência mensal, mas a conta e o valor ficam como estão. “Retomar” continua a partir do valor atual, sem contar os meses parados como atraso. “Cancelar Plano” é que fecha o plano e pergunta para onde vai o dinheiro.
 
 **Como sugere a app onde poupar, sem IA?**
-Em Poupança (ecrã inicial → cartão 💡) a app usa só contas feitas no teu telemóvel, sobre os últimos 12 meses completos: rubricas que subiram (face ao mesmo período do ano passado ou à média anterior), tetos para as maiores despesas flexíveis, contratos que vale a pena comparar (energia, comunicações, seguros, banco), assinaturas e duplicados, posto de combustível mais barato, desperdício da dispensa, objetivo de alimentação e trocas de proteína. Cada medida mostra a poupança estimada por mês e por ano.
+Em Poupança (ecrã inicial → cartão 💡) a app usa só contas feitas no teu telemóvel, sobre os últimos 12 meses completos: rubricas que subiram (face ao mesmo período do ano passado ou à média anterior), tetos para as maiores despesas flexíveis, contratos que vale a pena comparar (energia, comunicações, seguros, banco), assinaturas e duplicados, posto de combustível mais barato, desperdício da despensa, objetivo de alimentação e trocas de proteína. Cada medida mostra a poupança estimada por mês e por ano.
 
 **O que são rubricas essenciais, flexíveis e protegidas?**
 A app classifica cada rubrica por palavras e podes corrigir em Poupança → Essencial, Flexível ou Protegida. Só as flexíveis recebem sugestões de corte; as essenciais (renda, água, luz, saúde, supermercado…) só recebem sugestões de comparação de preço ou fornecedor; as protegidas (dízimos, ofertas, missões) nunca são tocadas. Só guardamos as tuas correções.
@@ -381,7 +387,7 @@ Mais meses de movimentos (com 12, compara com o mesmo período do ano passado), 
 Não. Os planos de refeições e de dieta juntam receitas da biblioteca da app conforme as datas, as pessoas e o objetivo que escolhes; não conhecem a tua saúde nem fazem contas de calorias ou nutrientes por pessoa. São sugestões gerais e automáticas, não aconselhamento médico, de nutrição ou dietético. Com doença, alergias ou intolerâncias, gravidez, crianças e adolescentes, ou objetivos de peso, fala com um médico ou nutricionista antes de seguir um plano.
 
 **Para que serve a Agenda?**
-A Agenda é o calendário de refeições da casa: mostra, dia a dia e por refeição (pequeno-almoço, almoço, lanche, jantar), o que está planeado cozinhar, de 7 dias atrás a 21 à frente. Alimenta-se de planos de refeições, de planos de dieta e de receitas agendadas à mão na Dispensa. Ao agendar, os ingredientes em falta vão para a lista Compras; “Cozinhei” dá baixa na dispensa.
+A Agenda é o calendário de refeições da casa: mostra, dia a dia e por refeição (pequeno-almoço, almoço, lanche, jantar), o que está planeado cozinhar, de 7 dias atrás a 21 à frente. Alimenta-se de planos de refeições, de planos de dieta e de receitas agendadas à mão na Despensa. Ao agendar, os ingredientes em falta vão para a lista Compras; “Cozinhei” dá baixa na despensa.
 
 **Como funciona a Agenda Geral?**
 Mostra num só calendário refeições, contratos, garantias, veículos, créditos, saldos de cartão a expirar, contas fixas e os teus lembretes. Navegas por mês e por ano (« ‹ › »), filtras por tipo e tocas num dia para ver só o que lá está. Só as refeições e os lembretes ficam guardados; o resto calcula-se na hora a partir dos dados que já tens, por isso não ocupa espaço. _(na app há um esquema)_
@@ -393,7 +399,7 @@ Na Agenda, em “Exportar e Sincronizar com Calendários”: escolhe os tipos e 
 Sim. Em Planeamentos → Agenda, toca em Lembrete (uma consulta médica, um dia de compras, uma promoção…), escolhe a data, opcionalmente a hora e a repetição, e em «Alerta no Início» com quantos dias de antecedência deve aparecer (no próprio dia, 1, 2, 3, 7, 14 ou 30 dias). A partir daí e até ao dia aparece nos alertas do Início, com ✕ para o ocultar durante algum tempo; cada pessoa pode desligar os alertas de Lembretes nas suas definições de alertas. Os lembretes sincronizam com a casa como os outros registos e, com as notificações ligadas, o telemóvel avisa-te no mesmo dia que escolheste.
 
 **O que acontece à lista de compras quando planeio refeições?**
-Ao aprovares um plano ou uma dieta, a app soma à lista só o que falta na dispensa. Se já tinhas o produto na lista, a tua quantidade fica e a do plano é somada (2 kg + 550 gr = 2,55 kg). Se trocares, tirares ou deixares livre uma refeição, ou terminares o plano, sai da lista só a parte que era para ela. Se já houver refeições marcadas nesses dias, a app pergunta se queres mantê-las ou substituí-las.
+Ao aprovares um plano ou uma dieta, a app soma à lista só o que falta na despensa. Se já tinhas o produto na lista, a tua quantidade fica e a do plano é somada (2 kg + 550 gr = 2,55 kg). Se trocares, tirares ou deixares livre uma refeição, ou terminares o plano, sai da lista só a parte que era para ela. Se já houver refeições marcadas nesses dias, a app pergunta se queres mantê-las ou substituí-las.
 
 **Como crio um plano de refeições?**
 Em Planeamentos → Refeições, toca em “Novo Plano de Refeições”. Escolhe quando começa, a duração, as refeições, quem come e de onde vêm os ingredientes, e toca em “Ver Proposta”. Vês a proposta antes de nada ficar marcado; “Aprovar e Agendar” marca-a. Se já houver refeições nesses dias, podes “Substituir Todas”, “Manter Todas” ou “Escolher Uma a Uma”.
@@ -420,7 +426,7 @@ Numa despesa de restaurante, cabeleireiro ou barbeiro, bem-estar, oficina ou tá
 ## Apagar e Repor
 
 **Posso apagar só uma parte dos dados?**
-Sim. Em Configurações → Avançado → Repor e Apagar Dados escolhes onde (Só Neste Telemóvel (Local) ou Dados da Casa (Cada Secção Por Si)) e depois a secção (por exemplo só a Dispensa ou só os Gastos). Antes de apagar, a app guarda uma cópia; cada secção mostra o que deixa de existir e onde ainda pode haver cópias.
+Sim. Em Configurações → Avançado → Repor e Apagar Dados escolhes onde (Só Neste Telemóvel (Local) ou Dados da Casa (Cada Secção Por Si)) e depois a secção (por exemplo só a Despensa ou só os Gastos). Antes de apagar, a app guarda uma cópia; cada secção mostra o que deixa de existir e onde ainda pode haver cópias.
 
 **Qual a diferença entre apagar local e apagar a casa?**
 Local mexe só neste telemóvel (útil se uma atualização correr mal). Os dados da casa apagam-se para todos os membros, dentro do que o papel de cada um permite. Só o administrador pode apagar a casa inteira. _(na app há um esquema)_
@@ -473,10 +479,10 @@ Sim. Numa instalação nova a app abre um assistente curto: língua e moeda, exe
 Depois do assistente de configuração, o Início mostra três passos: lançar um movimento, criar a lista de compras e juntar um contrato ou conta. Cada um abre o ecrã certo, fica marcado quando feito e o cartão desaparece quando os três estiverem concluídos. Ocultar remove-o mais cedo. No Modo Simples, o passo do contrato fica de fora.
 
 **O que é o Modo Simples?**
-Um modo opcional que deixa o Início e a barra de baixo só com Entradas e Saídas, Listas, Dispensa e Finanças, mais os alertas, as Configurações e a Ajuda. Contas e Cartões, Dízimos, Contratos, Planeamentos e os cartões extra do Início ficam apenas arrumados, não apagados: os dados continuam a sincronizar, os formulários funcionam e um alerta ou ligação ainda os abre. Escolhe-se no assistente ou nas Configurações. Mostrar Tudo no Início desliga-o.
+Um modo opcional que deixa o Início e a barra de baixo só com Entradas e Saídas, Listas, Despensa e Finanças, mais os alertas, as Configurações e a Ajuda. Contas e Cartões, Dízimos, Contratos, Planeamentos e os cartões extra do Início ficam apenas arrumados, não apagados: os dados continuam a sincronizar, os formulários funcionam e um alerta ou ligação ainda os abre. Escolhe-se no assistente ou nas Configurações. Mostrar Tudo no Início desliga-o.
 
 **Posso usar a SmollSpenda no navegador?**
-Sim. A versão online está em ismaelmatoso.github.io/smollspenda-app e complementa a app do telemóvel: serve para experimentar, para enviar dados do computador para o servidor da casa ou para explicar a app a alguém. Na primeira visita escolhes o idioma (vem já o do navegador) e uma de três entradas: Primeira Vez (explicação curta), Modo Demo (família inventada para treinar) ou Já Uso a SmollSpenda. O idioma muda-se a qualquer momento no botão 🌐. Os dados ficam só nesse navegador, por isso guarda uma cópia de segurança (Configurações, Dados). Online não aparece o que precisa da app Android: bloqueio por impressão digital, alertas com a app fechada, atualizações, Modo Offline e ligação a Google Drive, OneDrive e Dropbox; a sincronização funciona com servidores WebDAV ou S3 que permitam o site (CORS).
+Sim. A versão online está em ismaelmatoso.github.io/smollspenda-app e complementa a app do telemóvel: serve para experimentar, para enviar dados do computador para o servidor da casa ou para explicar a app a alguém. Na primeira visita escolhes o idioma (vem já o do navegador) e uma de três entradas: Primeira Vez (explicação curta), Modo Demo (família inventada para treinar) ou Já Uso a SmollSpenda. O idioma muda-se a qualquer momento no botão 🌐. Os dados ficam só nesse navegador, por isso guarda uma cópia de segurança (Configurações, Dados). Online não aparece o que precisa da app Android: bloqueio por impressão digital, alertas com a app fechada, atualizações, Modo Offline e ligação a Google Drive, OneDrive e Dropbox; a sincronização funciona com servidores WebDAV ou S3 que permitam o site (CORS). Também serve para abrir uma Visita Só Leitura que te enviaram.
 
 **Posso experimentar a app sem os meus dados?**
 Sim, na versão online: Modo Demo. Abre uma casa à parte com uma família inventada, meses de movimentos, contratos, um plano de poupança e planos de refeições e de dieta. Serve para treinar ou para explicar a app a alguém. Não sincroniza, não usa IA e a tua casa fica intacta. Repor Demo cria dados novos; Sair do Modo Demo volta à tua casa. Também está em Configurações, Versão Online.
