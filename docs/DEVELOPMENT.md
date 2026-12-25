@@ -71,7 +71,9 @@ A single source: the `VERSION` file, in the format `v0.MINOR` or `v0.MINOR.PATCH
 - Android's `versionCode` is `MAJOR×1,000,000 + MINOR×1,000 + PATCH`, so it always grows. Old `vNN` tags read as `v0.NN`.
 
 ## iOS (iPhone/iPad)
-The `.github/workflows/ios.yml` workflow generates an **unsigned** `smollspenda.ipa` (GitHub's macOS runner). Install it with AltStore or SideStore (they sign with your Apple ID; the free certificate renews every 7 days) or sign with an Apple developer account. On iOS the app does not update itself: see the release page on GitHub. It could not be tested here (no network/macOS).
+`.github/workflows/ios.yml` (Actions → Build iOS → Run workflow; needs Xcode 27, so a GitHub macOS machine) makes `smollspenda-vX.Y.Z.ipa`, **unsigned**: iloader, SideStore or Sideloadly sign it with the person's Apple ID (a free one lasts 7 days; SideStore renews it on the device). With `simulator` it also opens the app in a simulated iPad, checks that the keys survive a restart and leaves a picture. With `publish` it adds the file to the public release. iPadOS/iOS 16 or later.
+- `scripts/prepare-ios.mjs` puts our files into Capacitor's template: `ios-src/App.swift` (hides the content in the app switcher), `CapacitorView.swift` (`ScreenGuard` plugin), icon and opening picture (`tools/gen_icons.cjs`), permission texts (`ios-src/permissions.json`, 9 languages, placed by `scripts/ios-strings.mjs`).
+- Updates: the app looks for the newest release that has an `.ipa` and hands it to SideStore (`sidestore://install?url=`). Never publish a `.sha256` for the `.ipa`: phones up to v0.97.1 take the first `.sha256` of a release as the one of the APK.
 
 ## Online Version (PWA)
 `www/` is a static site (manifest + service worker). Host it on GitHub Pages, Cloudflare Pages or your own server, **always over HTTPS** (browser cryptography requires it). To store copies on Nextcloud from the browser, the Nextcloud server must allow CORS for the app's address; on Android/iOS this is not needed.
@@ -431,6 +433,15 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 - An operation may carry `al` (dropped id -> its previous one), so tidying a log never turns an informed edit into a conflict. New identifiers carry the device: `adds#123~ab1@uid`.
 - Capacitor 8.6, versions at least two weeks old when chosen (9 exists; 8 is still maintained). Java 21, Android 7 or later. `targetSdkVersion` stays 34 (`prepare-android.mjs`), and `SystemBars` is told not to touch the insets, so no screen changes (roadmap D22).
 - `DeviceUnlockPlugin.java` takes the place of `@capgo/capacitor-native-biometric` on Android: its version 8 no longer accepts the phone's PIN or pattern. The package stays only for iPhone (`android.includePlugins`).
-- v0.97.1: `@capacitor/local-notifications` is held at exactly 8.2.1. From 8.3 on it asks for `SCHEDULE_EXACT_ALARM` and, without that grant (the default on Android 14), `schedule()` opens the system's Alarms page. The signing job now stops when the APK holds a permission outside a fixed list. Before moving a plugin up, read the difference in its Android code.
+- v0.97.1 (until v0.98.0): `@capacitor/local-notifications` was held at exactly 8.2.1. From 8.3 on it asks for `SCHEDULE_EXACT_ALARM` and, without that grant (the default on Android 14), `schedule()` opens the system's Alarms page. The signing job now stops when the APK holds a permission outside a fixed list. Before moving a plugin up, read the difference in its Android code.
 - `docs/DATA_MODEL.md`: one page with every stored key, checked by `t_sync_keys`.
 - Fuzz test with other seeds: `FROM=1000 N=300 STEPS=300 node tests/t_sync_fuzz.mjs`; one seed: `node tests/t_sync_fuzz.mjs 67`.
+
+## v0.98.0: Capacitor 9, newest Android screen rules, iPad
+
+- Capacitor 9.2, plugins 9, Playwright 1.66: `npm audit` reports nothing. Needs Node 24, Java 21, Xcode 27. Android 8 or later (API 26), rules of Android 17 (target 37).
+- **The app is drawn under the system bars.** The page clears them with `env(safe-area-inset-*)` on the four sides (`t_safe_area`); on older web views Capacitor pads the window itself. `PhoneSystemPlugin.java` gives the bars the theme's colour (`psBars` in `phone-system.js`) and repeats it after Capacitor repaints them.
+- **Secure storage 9 moves every item to one new encrypted file** on first use. An item it cannot open stays behind and would read as "does not exist"; `CN.store.get` asks `PhoneSystem.unmoved()` and treats it as a failed read, so no new household keys are ever created by mistake.
+- **Exact alarms:** the permission is removed from the manifest and reminders ask for the exact minute only up to Android 11 (`ntExact`). Otherwise the plugin opens the system's Alarms page.
+- **Home network:** `ACCESS_LOCAL_NETWORK` is asked for before the first contact with a device at home (`lanAsk`: requests to a local address, the computer linked to the phone). Android 17 and later only.
+- **Update check on emulators:** `gh workflow run android.yml --ref <branch> -f quick=true` compiles, installs the published version on Android 14 and 16, saves keys, updates to the new one and checks them, reminders, files, the screen in front and crashes. `-f from_run=<run>` reuses an APK already compiled. Pictures are in the log (`PIC`, base64).

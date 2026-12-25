@@ -64,7 +64,9 @@ Uma só fonte: o ficheiro `VERSION`, no formato `v0.MINOR` ou `v0.MINOR.PATCH` (
 - O `versionCode` do Android é `MAJOR×1 000 000 + MINOR×1 000 + PATCH`, por isso cresce sempre. Etiquetas antigas `vNN` leem-se como `v0.NN`.
 
 ## iOS (iPhone/iPad)
-O fluxo `.github/workflows/ios.yml` gera `smollspenda.ipa` **sem assinatura** (runner macOS do GitHub). Instala-se com AltStore ou SideStore (assinam com o teu Apple ID; certificado gratuito renova de 7 em 7 dias) ou assinas com conta de programador Apple. No iOS a app não se autoatualiza: vê a página da versão no GitHub. Não foi possível testar aqui (sem rede/macOS).
+O `.github/workflows/ios.yml` (Actions → Build iOS → Run workflow; precisa do Xcode 27, por isso de uma máquina macOS do GitHub) gera `smollspenda-vX.Y.Z.ipa` **sem assinatura**: o iloader, o SideStore ou o Sideloadly assinam-no com o Apple ID da pessoa (um gratuito dura 7 dias; o SideStore renova-o no aparelho). Com `simulator` também abre a app num iPad simulado, confirma que as chaves sobrevivem a um reinício e deixa uma imagem. Com `publish` junta o ficheiro à versão pública. iPadOS/iOS 16 ou mais recente.
+- O `scripts/prepare-ios.mjs` põe os nossos ficheiros no modelo do Capacitor: `ios-src/App.swift` (esconde o conteúdo na lista de apps), `CapacitorView.swift` (plugin `ScreenGuard`), ícone e imagem de abertura (`tools/gen_icons.cjs`), textos das permissões (`ios-src/permissions.json`, 9 idiomas, colocados pelo `scripts/ios-strings.mjs`).
+- Atualizações: a app procura a versão mais recente que tenha um `.ipa` e entrega-a ao SideStore (`sidestore://install?url=`). Nunca publicar um `.sha256` do `.ipa`: os telemóveis até à v0.97.1 usam o primeiro `.sha256` da versão como sendo o do APK.
 
 ## Versão online (PWA)
 `www/` é um site estático (manifest + service worker). Alojar em GitHub Pages, Cloudflare Pages ou no teu servidor, **sempre em HTTPS** (a criptografia do navegador exige-o). Para guardar cópias no Nextcloud a partir do navegador, o servidor Nextcloud tem de permitir CORS para o endereço da app; na app Android/iOS isso não é preciso.
@@ -430,6 +432,15 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 - Uma operação pode levar `al` (id eliminado -> o anterior dele), para a arrumação de um registo nunca transformar uma edição informada num conflito. Os identificadores novos levam o aparelho: `adds#123~ab1@uid`.
 - Capacitor 8.6, versões com pelo menos duas semanas quando foram escolhidas (existe o 9; o 8 continua mantido). Java 21, Android 7 ou mais recente. O `targetSdkVersion` fica em 34 (`prepare-android.mjs`) e o `SystemBars` não mexe nas margens, por isso nenhum ecrã muda (roadmap D22).
 - O `DeviceUnlockPlugin.java` ocupa o lugar do `@capgo/capacitor-native-biometric` no Android: a versão 8 deste já não aceita o PIN nem o padrão do telemóvel. O pacote fica só para o iPhone (`android.includePlugins`).
-- v0.97.1: o `@capacitor/local-notifications` fica exatamente na 8.2.1. A partir da 8.3 pede `SCHEDULE_EXACT_ALARM` e, sem essa autorização (o normal no Android 14), o `schedule()` abre a página Alarmes do sistema. O passo de assinatura agora para se o APK tiver uma permissão fora de uma lista fixa. Antes de subir um plugin, ler a diferença no código Android dele.
+- v0.97.1 (até à v0.98.0): o `@capacitor/local-notifications` ficou exatamente na 8.2.1. A partir da 8.3 pede `SCHEDULE_EXACT_ALARM` e, sem essa autorização (o normal no Android 14), o `schedule()` abre a página Alarmes do sistema. O passo de assinatura agora para se o APK tiver uma permissão fora de uma lista fixa. Antes de subir um plugin, ler a diferença no código Android dele.
 - `docs/DATA_MODEL.pt.md`: uma página com todas as chaves guardadas, verificada pelo `t_sync_keys`.
 - Teste aleatório com outras sementes: `FROM=1000 N=300 STEPS=300 node tests/t_sync_fuzz.mjs`; só uma: `node tests/t_sync_fuzz.mjs 67`.
+
+## v0.98.0: Capacitor 9, regras de ecrã novas do Android, iPad
+
+- Capacitor 9.2, plugins 9, Playwright 1.66: o `npm audit` não aponta nada. Precisa do Node 24, Java 21 e Xcode 27. Android 8 ou mais recente (API 26), regras do Android 17 (alvo 37).
+- **A app é desenhada por baixo das barras do sistema.** A página afasta-se delas com `env(safe-area-inset-*)` nos quatro lados (`t_safe_area`); em componentes web mais antigos é o Capacitor que afasta a janela. O `PhoneSystemPlugin.java` dá às barras a cor do tema (`psBars` em `phone-system.js`) e repete-a depois de o Capacitor as pintar.
+- **O armazenamento seguro 9 passa tudo para um só ficheiro cifrado novo** na primeira utilização. O que não conseguir abrir fica para trás e seria lido como "não existe"; o `CN.store.get` pergunta ao `PhoneSystem.unmoved()` e trata-o como leitura falhada, por isso nunca se criam chaves de casa novas por engano.
+- **Alarmes exatos:** a permissão é retirada do manifesto e os lembretes só pedem o minuto exato até ao Android 11 (`ntExact`). De outra forma o plugin abre a página Alarmes do sistema.
+- **Rede de casa:** o `ACCESS_LOCAL_NETWORK` é pedido antes do primeiro contacto com um aparelho em casa (`lanAsk`: pedidos a um endereço local, o computador ligado ao telemóvel). Só a partir do Android 17.
+- **Prova da atualização em emuladores:** `gh workflow run android.yml --ref <ramo> -f quick=true` compila, instala a versão publicada no Android 14 e 16, grava chaves, atualiza para a nova e confirma as chaves, lembretes, ficheiros, o ecrã que fica à frente e falhas. `-f from_run=<execução>` reaproveita um APK já compilado. As imagens ficam no registo (`PIC`, base64).

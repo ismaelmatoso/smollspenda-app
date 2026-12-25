@@ -138,19 +138,19 @@ _Feito: 2026-12-07_
 
 ## Antes da v1.0 — 2/14
 
-### ⬜ V06 · 👤 Verificação de programador Android (necessária para instalar fora da Google Play) (A: antes de a fase acabar)
+### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
-1. **Agora é urgente.** A 25 dez 2026, a página da Google diz que o arranque mundial é em **janeiro de 2027**, com sete distribuidores, entre eles a Google Play, a Oppo e a Xiaomi, e que chega a todas as formas de instalar ao longo dos meses seguintes. Não dá data para Portugal nem Espanha, nem diz o que acontece às apps já instaladas.
-2. Caminho grátis, que chega para a família e para a beta: **Android Developer Console** (botão em baixo) → conta de **distribuição limitada**: sem taxa, sem documento de identificação, até 50 aparelhos autorizados (eram 20).
-3. Regista lá a app: pacote `app.smollspenda.family` e a chave de assinatura, SHA-256 `EB:10:64:7D:FF:17:BE:DA:A8:0B:AD:F0:4F:A3:64:D2:CB:10:97:EE:8A:58:CE:A7:3D:A5:64:6B:6C:7C:28:B6` (SHA-1 `AD:A0:53:76:D3:1A:27:E1:6E:10:79:68:75:97:34:7B:70:D4:CB:53`). Se pedir um ficheiro de teste assinado por ti, diz-me: eu preparo.
-4. Só antes de dar a app a quem quiser: conta completa (25 USD, uma vez, e verificação de identidade).
+1. **Corrigido a 25 dez 2026.** O arranque de janeiro de 2027 abrange sete **lojas** de apps (Google Play, a loja da Oppo e outras). Um APK descarregado do GitHub só é afetado quando a Google alargar a todas as formas de instalar, nos meses seguintes, sem data para Portugal ou Espanha.
+2. A conta grátis (distribuição limitada) em princípio não serve: a ajuda da Google diz que só aceita nomes de pacote nunca vistos no Android, e `app.smollspenda.family` já está em telemóveis. Mudar o nome seria uma app nova e passar os dados de todas as casas.
+3. Quando chegar, cada telemóvel da família autoriza a app uma vez (Opções de programador → permitir apps de programadores não verificados, reiniciar, esperar 24 horas, escolher «indefinidamente»).
+4. Antes de uma v1 pública: conta completa (25 USD uma vez, com documento de identificação), para as outras pessoas não precisarem de nada disso.
 
 Fontes: <https://developer.android.com/blog/posts/android-developer-verification-2027> · <https://developer.android.com/developer-verification/guides>
 
 ### ⬜ V01 · 👤 Testar em telemóveis a sério: o que falta (A: antes de a fase acabar)
 
 1. Feito por ti e visto nos relatórios: primeiro arranque, movimentos, listas e despensa em três telemóveis, entrada por QR, versão web ligada ao telemóvel.
-2. v0.97.0 nos três telemóveis: abre, desbloqueia com o **dedo errado várias vezes e depois o padrão**, vê se está tudo lá e sincroniza.
+2. v0.98.0 nos três telemóveis: abre, desbloqueia com o **dedo errado várias vezes e depois o padrão**, vê se está tudo lá e sincroniza.
 3. Escreve uma despesa **enquanto** o «Sincronizar Agora» está a correr: tem de ficar.
 4. Passa uma vez pelos 9 idiomas (Início, Listas, Despensa, Finanças, Ajuda): procura texto cortado ou na língua errada.
 5. Modo Offline ligado: escreve algo, nada sai; desliga e vê chegar ao outro telemóvel.
@@ -228,6 +228,9 @@ _Feito: 2026-12-25_
 
 1. Ambas precisam de política de privacidade (V08) e capturas de ecrã (já geradas em 9 idiomas). A Google Play também resolve o V06.
 
-### ⬜ V14 · 👤 ✋ Decidir sobre iPhone para a v1 (C: quando der jeito)
+### ⬜ V14 · 👤 iPhone e iPad na v1: testar no iPad do dono (B: logo a seguir)
 
-1. A compilação iOS existe mas nunca foi testada num iPhone. Marca para deixar o iPhone fora da v1 (a versão web funciona no iPhone); deixa uma nota se o quiseres incluir.
+1. Decidido a 25 dez 2026: o iPhone e o iPad entram, com o iPad do dono como aparelho de teste.
+2. Pronto: projeto Xcode com o Capacitor 9, ícone, imagem de abertura, textos das permissões em 9 idiomas, desbloqueio com rosto, dedo ou código, conteúdo escondido na lista de apps, atualizações pelo SideStore.
+3. Falta: instalar no iPad e fazer o cartão de testes.
+4. Para pessoas fora da família: conta de programador da Apple (99 USD por ano) e TestFlight ou App Store; sem ela, cada pessoa assina a app com o seu Apple ID.

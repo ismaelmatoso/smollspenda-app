@@ -138,19 +138,19 @@ _Done: 2026-12-07_
 
 ## Before v1.0 — 2/14
 
-### ⬜ V06 · 👤 Android developer verification (needed for installs outside Google Play) (A: before the phase ends)
+### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
-1. **Now urgent.** On 25 Dec 2026 Google's page says the worldwide start is **January 2027**, with seven distributors that include Google Play, Oppo and Xiaomi, reaching every way of installing over the following months. It gives no date for Portugal or Spain, and does not say what happens to apps already installed.
-2. Free way, enough for the family and the beta: **Android Developer Console** (button below) → **limited distribution** account: no fee, no ID, up to 50 authorised devices (it was 20).
-3. Register the app there: package `app.smollspenda.family` and the signing key, SHA-256 `EB:10:64:7D:FF:17:BE:DA:A8:0B:AD:F0:4F:A3:64:D2:CB:10:97:EE:8A:58:CE:A7:3D:A5:64:6B:6C:7C:28:B6` (SHA-1 `AD:A0:53:76:D3:1A:27:E1:6E:10:79:68:75:97:34:7B:70:D4:CB:53`). If it asks for a test file signed by you, tell me: I prepare it.
-4. Only before giving the app to anyone who wants it: full account (25 USD, once, and identity check).
+1. **Corrected on 25 Dec 2026.** The January 2027 start covers seven app **stores** (Google Play, Oppo's store and others). An APK downloaded from GitHub is affected only when Google extends it to every way of installing, over the following months, with no date for Portugal or Spain.
+2. The free account (limited distribution) probably does not fit: Google's help says it accepts only package names never seen on Android, and `app.smollspenda.family` is already on phones. Changing the name would mean a new app and moving every household's data.
+3. When it arrives, a phone of the family allows the app once (Developer options → allow apps from unverified developers, restart, wait 24 hours, choose «indefinitely»).
+4. Before a public v1: full account (25 USD once, with identity document), so that other people need none of that.
 
 Sources: <https://developer.android.com/blog/posts/android-developer-verification-2027> · <https://developer.android.com/developer-verification/guides>
 
 ### ⬜ V01 · 👤 Test on real phones: what is left (A: before the phase ends)
 
 1. Done by you and seen in the reports: first start, entries, lists and pantry on three phones, joining by QR, the web version linked to the phone.
-2. v0.97.0 on the three phones: open, unlock with a **wrong finger several times and then the pattern**, see that everything is there and sync.
+2. v0.98.0 on the three phones: open, unlock with a **wrong finger several times and then the pattern**, see that everything is there and sync.
 3. Write an expense **while** «Sync Now» is running: it must stay.
 4. Go through the 9 languages once (Home, Lists, Pantry, Finance, Help): look for cut or wrong-language text.
 5. Offline mode on: write something, nothing leaves; turn it off and see it arrive on the other phone.
@@ -228,6 +228,9 @@ _Done: 2026-12-25_
 
 1. Both need a privacy policy (V08) and screenshots (already generated in 9 languages). Google Play also covers V06.
 
-### ⬜ V14 · 👤 ✋ Decide about iPhone for v1 (C: when convenient)
+### ⬜ V14 · 👤 iPhone and iPad in v1: test on the owner's iPad (B: soon after)
 
-1. The iOS build exists but was never tested on an iPhone. Tick to leave iPhone out of v1 (the web version works on iPhone); leave a note if you want it in.
+1. Decided on 25 Dec 2026: iPhone and iPad come in, with the owner's iPad as the test device.
+2. Ready: Xcode project on Capacitor 9, icon, opening picture, permission texts in 9 languages, unlock with face, finger or code, hidden content in the app switcher, updates through SideStore.
+3. To do: install it on the iPad and go through the test card.
+4. For people outside the family: the Apple developer account (99 USD a year) and TestFlight or the App Store; without it each person signs the app with their own Apple ID.
