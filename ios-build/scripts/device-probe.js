@@ -1,5 +1,5 @@
 /* Added to config.js of a test copy of the app (scripts/emulator-check.sh, ios.yml), never of a published one: runs inside the real app on an emulator and writes what it finds to Documents/probe.txt. */
-setTimeout(async()=>{const P=Capacitor.Plugins,out=[],t=async(n,f)=>{let r;try{r=await f()}catch(e){r='ERROR '+(e&&e.message||e)}out.push(n+'='+(typeof r==='string'?r:JSON.stringify(r)))};
+setTimeout(async()=>{const P=Capacitor.Plugins,out=[],t=async(n,f)=>{let r;try{r=await Promise.race([Promise.resolve(f()),new Promise(z=>setTimeout(z,8000,'no answer in 8 s (waiting for the person?)'))])}catch(e){r='ERROR '+(e&&e.message||e)}out.push(n+'='+(typeof r==='string'?r:JSON.stringify(r)))};
  await t('version',()=>APPV);
  await t('keys',async()=>{const o=await CN.store.get('probe');if(o)return 'kept '+o.v+' '+o.big.length;await CN.store.set('probe',{v:'áé€漢',big:'x'.repeat(9000)});await CN.store.set('probe2',[1,2]);return 'written'});
  await t('keys2',()=>CN.store.get('probe2'));await t('never saved',()=>CN.store.get('probe-none'));await t('degraded',()=>CN.store.degraded||0);
