@@ -395,6 +395,18 @@ Oui. Dans Plans → Agenda, touche Rappel (un rendez-vous médical, un jour de c
 **Que devient la liste de courses quand je planifie des repas ?**
 Quand tu approuves un plan de repas ou un régime, l’app ajoute à la liste seulement ce qui manque au garde-manger. Si le produit y était déjà, ta quantité reste et celle du plan s’ajoute (2 kg + 550 g = 2,55 kg). Si tu changes, retires ou libères un repas, ou termines le plan, seule la part prévue pour lui quitte la liste. Si des repas sont déjà prévus ces jours-là, l’app demande s’il faut les garder ou les remplacer.
 
+**Comment créer un plan de repas ?**
+Dans Plans → Repas, touche « Nouveau Plan de Repas ». Choisis le début, la durée, les repas, qui mange et d’où viennent les ingrédients, puis touche « Voir la Proposition ». Tu vois la proposition avant que rien ne soit planifié ; « Approuver et Planifier » la planifie. Si ces jours ont déjà des repas, tu peux « Tout Remplacer », « Tout Garder » ou « Choisir Un par Un ».
+
+**Comment créer un régime ?**
+Dans Plans → Régime, touche « Nouveau Régime ». Choisis l’objectif et le type de régime, les jours et qui le suit ; note allergies et intolérances dans « Allergies et Restrictions ». Vérifie la proposition et approuve. Ensuite, indique sur la carte du régime si tu l’as suivi et l’app ajuste les repas suivants.
+
+**Comment changer une recette ?**
+Touche le repas dans la proposition, sur la carte du plan ou dans l’Agenda. La recette s’ouvre avec les ingrédients que tu as (✓) et ceux qui manquent (○). Sous « Changer de Recette », touche la recette préférée ; chacune indique ce qui manque. La liste de courses suit.
+
+**À quoi sert le « Jour Libre » d’un régime ?**
+Il sert aux anniversaires, visites ou repas dehors. Sur la carte du régime, touche « Jour Libre », choisis le jour et toute la journée ou un seul repas, puis « Laisser Libre ». Ces repas sortent du régime et de la liste de courses. Pour annuler, touche le ✕ de ce jour dans « Jours Libres ».
+
 ## Réglages
 
 **Où se trouve chaque réglage ?**

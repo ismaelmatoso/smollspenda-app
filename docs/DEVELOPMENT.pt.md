@@ -267,7 +267,7 @@ A lista de Movimentos ordenava só por dia, por isso os movimentos do mesmo dia 
 
 - **Mosaicos** (`src/modules/tiles.js`): `tile(nome)` desenha um ícone Phosphor duotone (MIT) no mosaico das secções (`.sci`); `UIC` tem os ícones novos, `SECI` os das secções. Vazio no modo de ícones só texto, por isso cada chamada mantém o texto.
 - **Finanças, vista de barras**: rubricas agrupadas pelo grupo (ícone de `GIC`, total do grupo), grupos e rubricas por valor (`finGrp`). A tarte não muda.
-- **Planeamentos**: mosaicos nos separadores (`PLI`); o cartão do plano de refeições mostra o progresso e a semana do plano (`mpWeek`, um dia abre na Agenda); a dieta mostra o cumprimento numa barra.
+- **Planeamentos**: mosaicos nos separadores (`PLI`); o cartão do plano de refeições mostrava o progresso e a semana do plano (na v0.94.0 passou a mostrar as próximas refeições); a dieta mostra o cumprimento numa barra.
 - **Poupança & Avaliação**: a Saúde Orçamental (`HEALTH()`, fórmula igual) no topo, como anel de 0 a 100 com os cinco fatores (`hlTop`); sugestões com mosaicos (`COT`, prazos de contratos com o calendário).
 - **Produto da Dispensa**: uma barra de ações (Usar, Quebra, Contar, Entrada: `pxForm`, `PXM`) com um só formulário, por isso Contar já não sai do ecrã a 390 px; histórico em linha do tempo com ícone por movimento.
 - **Maiúsculas**: uma unidade logo a seguir a um número fica como está (`TCU`: "≈150 g"); o seletor de unidade do produto não é alterado (`data-tc="0"`).
@@ -391,3 +391,12 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 - `qPt`/`qAdd`/`qBase` leem e somam quantidades escritas; "550 gr" entra na dispensa como 550 g (antes contava 550 embalagens). Stock e necessidade comparam-se na unidade do produto (`conv`).
 - `planMeals` parte da dispensa menos o que os outros planos vão gastar e salta quem já tem essa refeição. Um plano novo sobre dias com refeições pergunta uma vez (`mfClash`: manter ou substituir); substituir tira só as pessoas do plano novo (`mealOut`). A dieta volta a verificar conflitos se mudarem datas, refeições ou pessoas.
 - `planBuy` (o "a comprar" da proposta) é o mesmo cálculo da aprovação. Terminar um plano e apagar uma refeição ou lembrete pedem confirmação.
+
+## v0.94.0: Ecrãs de Refeições e Dieta
+
+- `src/modules/meal-ui.js` desenha os planos de refeições e as dietas: um só formulário (`planForm`), uma só pergunta de conflito (`clashUI`: substituir todas, manter todas ou uma a uma; nada vem escolhido), uma proposta (`propUI`), um cartão (`planCard`) e uma folha inferior (`mshUI`: receita com o que há e o que falta na dispensa, restrições, dia livre). `generatePlan(kind, act)` substitui os antigos passos de verificar conflitos e gerar.
+- Os handlers no HTML têm de ser texto literal (o build compila-os), por isso os botões de escolha passam pela tabela fechada `MPA`/`mpDo`.
+- A Agenda usa quadrados com ícone (`CALI`; o emoji fica para o modo só texto e para os ficheiros de calendário) e a linha de uma refeição abre a mesma folha da receita. Uma refeição cozinhada ou respondida aparece como foi, sem troca.
+- Os alertas de refeições abrem a refeição exata (`mealOpen`); os de dieta realçam o cartão da dieta. Planos e dietas gerados no mesmo dia ganham um número no nome mostrado (calculado, nada é guardado).
+- As filas `.mpg.g3` e os separadores dos Planos guardam pelo menos a palavra mais comprida de cada botão (`min-width:min-content`), por isso nenhuma palavra é cortada com a maior letra num ecrã de 340 px.
+- Testes: `t_meal_ui.cjs` (toques reais no fluxo todo) e `t_meal_list.cjs`.

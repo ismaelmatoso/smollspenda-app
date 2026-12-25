@@ -395,6 +395,18 @@ Sim. Em Planeamentos → Agenda, toca em Lembrete (uma consulta médica, um dia 
 **O que acontece à lista de compras quando planeio refeições?**
 Ao aprovares um plano ou uma dieta, a app soma à lista só o que falta na dispensa. Se já tinhas o produto na lista, a tua quantidade fica e a do plano é somada (2 kg + 550 gr = 2,55 kg). Se trocares, tirares ou deixares livre uma refeição, ou terminares o plano, sai da lista só a parte que era para ela. Se já houver refeições marcadas nesses dias, a app pergunta se queres mantê-las ou substituí-las.
 
+**Como crio um plano de refeições?**
+Em Planeamentos → Refeições, toca em “Novo Plano de Refeições”. Escolhe quando começa, a duração, as refeições, quem come e de onde vêm os ingredientes, e toca em “Ver Proposta”. Vês a proposta antes de nada ficar marcado; “Aprovar e Agendar” marca-a. Se já houver refeições nesses dias, podes “Substituir Todas”, “Manter Todas” ou “Escolher Uma a Uma”.
+
+**Como crio um plano de dieta?**
+Em Planeamentos → Dieta, toca em “Nova Dieta”. Escolhe o objetivo e o tipo de dieta, os dias e quem a segue; em “Alergias e Restrições” marcas alergias e intolerâncias. Vês a proposta e aprovas. Depois, no cartão da dieta, respondes “Seguiste?” e a app ajusta as refeições seguintes.
+
+**Como troco uma receita?**
+Toca na refeição, na proposta, no cartão do plano ou na Agenda. Abre a receita com os ingredientes que tens (✓) e os que faltam (○). Em “Trocar por Outra”, toca na receita que preferes; cada uma diz quantos ingredientes faltam. A lista de compras acompanha.
+
+**O que faz o “Dia Livre” de uma dieta?**
+Serve para aniversários, visitas ou jantar fora. No cartão da dieta toca em “Dia Livre”, escolhe o dia e o dia todo ou só uma refeição, e “Deixar Livre”. Essas refeições saem da dieta e da lista de compras. Para voltar atrás, toca no ✕ desse dia em “Dias Livres”.
+
 ## Configurações
 
 **Onde está cada definição?**

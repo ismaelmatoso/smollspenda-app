@@ -395,6 +395,18 @@ Ja. Tippe unter Planungen → Agenda auf Erinnerung (ein Arzttermin, ein Einkauf
 **Was passiert mit der Einkaufsliste, wenn ich Mahlzeiten plane?**
 Wenn du einen Essens- oder Diätplan bestätigst, ergänzt die App die Liste nur um das, was im Vorrat fehlt. Stand das Produkt schon darauf, bleibt deine Menge und die des Plans kommt dazu (2 kg + 550 g = 2,55 kg). Tauschst, entfernst oder streichst du eine Mahlzeit oder beendest den Plan, verschwindet nur der dafür gedachte Teil. Sind an diesen Tagen schon Mahlzeiten eingeplant, fragt die App, ob sie bleiben oder ersetzt werden.
 
+**Wie erstelle ich einen Essensplan?**
+Unter Planungen → Mahlzeiten tippe auf „Neuer Essensplan“. Wähle Beginn, Dauer, Mahlzeiten, wer mitisst und woher die Zutaten kommen, und tippe auf „Vorschlag Ansehen“. Du siehst den Vorschlag, bevor etwas eingeplant wird; „Genehmigen und Einplanen“ plant ihn ein. Haben diese Tage schon Mahlzeiten, gibt es „Alle Ersetzen“, „Alle Behalten“ oder „Einzeln Auswählen“.
+
+**Wie erstelle ich eine Diät?**
+Unter Planungen → Ernährung tippe auf „Neue Diät“. Wähle Ziel und Diätform, die Tage und wer mitmacht; Allergien und Unverträglichkeiten markierst du unter „Allergien und Einschränkungen“. Prüfe den Vorschlag und bestätige ihn. Danach beantwortest du auf der Diätkarte, ob du ihn befolgt hast, und die App passt die nächsten Mahlzeiten an.
+
+**Wie tausche ich ein Rezept?**
+Tippe auf die Mahlzeit im Vorschlag, auf der Plankarte oder in der Agenda. Das Rezept zeigt, welche Zutaten da sind (✓) und welche fehlen (○). Unter „Gegen ein Anderes Tauschen“ tippst du auf das gewünschte Rezept; bei jedem steht, wie viele Zutaten fehlen. Die Einkaufsliste passt sich an.
+
+**Was bewirkt „Freier Tag“ bei einer Diät?**
+Für Geburtstage, Besuch oder auswärts essen. Tippe auf der Diätkarte auf „Freier Tag“, wähle den Tag und den ganzen Tag oder eine Mahlzeit, dann „Freigeben“. Diese Mahlzeiten fallen aus der Diät und von der Einkaufsliste. Rückgängig mit dem ✕ des Tages unter „Freie Tage“.
+
 ## Einstellungen
 
 **Wo finde ich welche Einstellung?**

@@ -395,6 +395,18 @@ Sì. In Piani → Agenda, tocca Promemoria (una visita medica, un giorno di spes
 **Cosa succede alla lista della spesa quando pianifico i pasti?**
 Quando approvi un piano pasti o una dieta, l’app aggiunge alla lista solo ciò che manca in dispensa. Se il prodotto c’era già, la tua quantità resta e quella del piano si somma (2 kg + 550 g = 2,55 kg). Se cambi, togli o liberi un pasto, o termini il piano, esce dalla lista solo la parte che serviva per quello. Se in quei giorni ci sono già pasti previsti, l’app chiede se mantenerli o sostituirli.
 
+**Come creo un piano pasti?**
+In Piani → Pasti, tocca “Nuovo Piano Pasti”. Scegli l’inizio, la durata, i pasti, chi mangia e da dove vengono gli ingredienti, poi tocca “Vedi la Proposta”. Vedi la proposta prima che venga pianificato qualcosa; “Approva e Pianifica” la pianifica. Se in quei giorni ci sono già pasti, puoi scegliere “Sostituisci Tutti”, “Tieni Tutti” o “Scegli Uno a Uno”.
+
+**Come creo un piano di dieta?**
+In Piani → Dieta, tocca “Nuova Dieta”. Scegli l’obiettivo e il tipo di dieta, i giorni e chi la segue; in “Allergie e Restrizioni” indichi allergie e intolleranze. Controlla la proposta e approva. Poi sulla scheda della dieta indichi se l’hai seguita e l’app adatta i pasti successivi.
+
+**Come cambio una ricetta?**
+Tocca il pasto nella proposta, nella scheda del piano o nell’Agenda. Si apre la ricetta con gli ingredienti che hai (✓) e quelli mancanti (○). In “Cambia Ricetta” tocca la ricetta che preferisci; ognuna dice quanti ingredienti mancano. La lista della spesa si aggiorna.
+
+**Cosa fa il “Giorno Libero” di una dieta?**
+Serve per compleanni, ospiti o cene fuori. Sulla scheda della dieta tocca “Giorno Libero”, scegli il giorno e tutto il giorno o un solo pasto, poi “Lascia Libero”. Quei pasti escono dalla dieta e dalla lista della spesa. Per annullare, tocca la ✕ di quel giorno in “Giorni Liberi”.
+
 ## Impostazioni
 
 **Dove si trova ogni impostazione?**

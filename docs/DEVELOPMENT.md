@@ -268,7 +268,7 @@ The Movements list sorted by day only, so entries of the same day kept their ent
 
 - **Tiles** (`src/modules/tiles.js`): `tile(name)` draws a Phosphor duotone icon (MIT) in the list-section tile (`.sci`); `UIC` holds the extra icons, `SECI` the section ones. Empty in text-only icon mode, so every caller keeps a text fallback.
 - **Finances, bars view**: rubrics grouped under their group (icon from `GIC`, group total), groups and rubrics by value (`finGrp`). The pie view is unchanged.
-- **Plans**: icon tiles on the tabs (`PLI`); the meal plan card shows progress and the plan's week (`mpWeek`, a day opens in the Agenda); the diet card shows adherence as a bar.
+- **Plans**: icon tiles on the tabs (`PLI`); the meal plan card showed progress and the plan’s week (replaced in v0.94.0 by the next meals); the diet card shows adherence as a bar.
 - **Savings & Assessments**: Budget Health (`HEALTH()`, unchanged formula) on top as a 0-100 ring with its five factors (`hlTop`); suggestions with icon tiles (`COT`, contract dates get the calendar).
 - **Pantry product**: one action bar (Use, Waste, Count, Add: `pxForm`, `PXM`) with one form, so Count no longer overflows at 390 px; history as a timeline with an icon per move.
 - **Title case**: a unit right after a number stays as written (`TCU`: "≈150 g"); the unit select of a product opts out (`data-tc="0"`).
@@ -392,3 +392,12 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 - `qPt`/`qAdd`/`qBase` read and add written quantities; "550 gr" now enters the pantry as 550 g (it used to count 550 packages). Stock and need are compared in the product's own unit (`conv`).
 - `planMeals` starts from the pantry minus what other plans will use, and skips people who already have that meal. A new meal plan over days with meals asks once (`mfClash`: keep or replace); replacing takes out only the people of the new plan (`mealOut`). A diet re-checks conflicts if its dates, meals or people changed.
 - `planBuy` (the "to buy" of a proposal) is the same calculation as the approval. Ending a plan and deleting a meal or reminder ask for confirmation.
+
+## v0.94.0: Meals and Diet Screens
+
+- `src/modules/meal-ui.js` draws both meal plans and diets: one form (`planForm`), one conflict question (`clashUI`: replace all, keep all, or one by one; nothing preselected), one proposal (`propUI`), one card (`planCard`) and one bottom sheet (`mshUI`: recipe with what is in the pantry and what is missing, restrictions, free day). `generatePlan(kind, act)` replaces the old check-conflicts and generate steps.
+- Handlers in HTML must be literal text (the build compiles them), so the choice buttons go through the closed table `MPA`/`mpDo`.
+- The Agenda uses icon tiles (`CALI`; the emoji stays for text-only icon mode and the calendar files) and a meal row opens the same recipe sheet. A cooked or answered meal is shown as it was, with no swap.
+- Meal alerts open the exact meal (`mealOpen`); diet alerts highlight the diet card. Generated plans and diets of the same day get a number in their displayed name (derived, nothing stored).
+- `.mpg.g3` rows and the Plans tabs keep at least the longest word of each button (`min-width:min-content`), so words are never cut at the largest text size on a 340 px screen.
+- Tests: `t_meal_ui.cjs` (real taps through the whole flow) and `t_meal_list.cjs`.

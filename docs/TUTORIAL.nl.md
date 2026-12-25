@@ -395,6 +395,18 @@ Ja. Tik in Plannen → Agenda op Herinnering (een doktersafspraak, een boodschap
 **Wat gebeurt er met de boodschappenlijst als ik maaltijden plan?**
 Als je een maaltijd- of dieetplan goedkeurt, zet de app alleen op de lijst wat in de voorraad ontbreekt. Stond het product er al op, dan blijft jouw hoeveelheid en komt die van het plan erbij (2 kg + 550 g = 2,55 kg). Wissel, verwijder of schrap je een maaltijd, of beëindig je het plan, dan verdwijnt alleen het deel dat daarvoor was. Staan er op die dagen al maaltijden, dan vraagt de app of je ze wilt houden of vervangen.
 
+**Hoe maak ik een maaltijdplan?**
+Ga naar Plannen → Maaltijden en tik op “Nieuw Maaltijdplan”. Kies de start, de duur, de maaltijden, wie mee-eet en waar de ingrediënten vandaan komen, en tik op “Voorstel Bekijken”. Je ziet het voorstel voordat er iets wordt ingepland; “Goedkeuren en Plannen” plant het in. Staan er al maaltijden op die dagen, dan kun je “Alles Vervangen”, “Alles Houden” of “Eén voor Eén Kiezen”.
+
+**Hoe maak ik een dieet?**
+Ga naar Plannen → Dieet en tik op “Nieuw Dieet”. Kies het doel en soort dieet, de dagen en wie meedoet; allergieën en intoleranties geef je aan bij “Allergieën en Beperkingen”. Bekijk het voorstel en keur het goed. Beantwoord daarna op de dieetkaart of je het hebt gevolgd; de app past de volgende maaltijden aan.
+
+**Hoe verwissel ik een recept?**
+Tik op de maaltijd in het voorstel, op de plankaart of in de Agenda. Het recept opent met de ingrediënten die je hebt (✓) en die ontbreken (○). Tik onder “Wissel voor een Ander” op het recept dat je liever hebt; bij elk staat hoeveel er ontbreekt. De boodschappenlijst past zich aan.
+
+**Wat doet “Vrije Dag” bij een dieet?**
+Voor verjaardagen, bezoek of uit eten. Tik op de dieetkaart op “Vrije Dag”, kies de dag en de hele dag of één maaltijd, en dan “Vrij Maken”. Die maaltijden verdwijnen uit het dieet en van de boodschappenlijst. Ongedaan maken: tik op de ✕ van die dag onder “Vrije Dagen”.
+
 ## Instellingen
 
 **Waar vind ik welke instelling?**

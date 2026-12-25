@@ -395,6 +395,18 @@ Yes. In Plans → Agenda, tap Reminder (a doctor's appointment, a shopping day, 
 **What happens to the shopping list when I plan meals?**
 When you approve a meal or diet plan, the app adds to the list only what the pantry is missing. If the product was already on the list, your quantity stays and the plan’s is added (2 kg + 550 g = 2.55 kg). If you swap, remove or free a meal, or end the plan, only the part meant for it leaves the list. If meals are already scheduled on those days, the app asks whether to keep or replace them.
 
+**How do I create a meal plan?**
+In Plans → Meals, tap “New Meal Plan”. Choose the start, the length, the meals, who eats and where the ingredients come from, then tap “See Proposal”. You see the proposal before anything is scheduled; “Approve and Schedule” schedules it. If those days already have meals, you can “Replace All”, “Keep All” or “Choose One by One”.
+
+**How do I create a diet plan?**
+In Plans → Diet, tap “New Diet”. Choose the goal and diet type, the days and who follows it; mark allergies and intolerances in “Allergies and Restrictions”. Check the proposal and approve. Then answer “Did You Follow It?” on the diet card and the app adjusts the next meals.
+
+**How do I change a recipe?**
+Tap the meal in the proposal, on the plan card or in the Agenda. The recipe opens with the ingredients you have (✓) and the ones missing (○). Under “Swap for Another”, tap the recipe you prefer; each one says how many ingredients are missing. The shopping list follows.
+
+**What does “Free Day” do in a diet?**
+It is for birthdays, guests or eating out. On the diet card tap “Free Day”, pick the day and the whole day or one meal, then “Make It Free”. Those meals leave the diet and the shopping list. To undo, tap the ✕ of that day under “Free Days”.
+
 ## Settings
 
 **Where is each setting?**

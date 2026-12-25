@@ -395,6 +395,18 @@ Sí. En Planes → Agenda, toca Recordatorio (una cita médica, un día de compr
 **¿Qué pasa con la lista de la compra cuando planifico comidas?**
 Al aprobar un plan de comidas o una dieta, la app suma a la lista solo lo que falta en la despensa. Si el producto ya estaba en la lista, tu cantidad se queda y se suma la del plan (2 kg + 550 g = 2,55 kg). Si cambias, quitas o dejas libre una comida, o terminas el plan, sale de la lista solo la parte que era para ella. Si ya hay comidas programadas esos días, la app pregunta si quieres mantenerlas o sustituirlas.
 
+**¿Cómo creo un plan de comidas?**
+En Planes → Comidas, toca “Nuevo Plan de Comidas”. Elige cuándo empieza, la duración, las comidas, quién come y de dónde salen los ingredientes, y toca “Ver Propuesta”. Ves la propuesta antes de programar nada; “Aprobar y Programar” la programa. Si esos días ya tienen comidas, puedes “Sustituir Todas”, “Mantener Todas” o “Elegir Una a Una”.
+
+**¿Cómo creo un plan de dieta?**
+En Planes → Dieta, toca “Nueva Dieta”. Elige el objetivo y el tipo de dieta, los días y quién la sigue; en “Alergias y Restricciones” marcas alergias e intolerancias. Revisa la propuesta y apruébala. Después responde en la tarjeta de la dieta si la seguiste y la app ajusta las comidas siguientes.
+
+**¿Cómo cambio una receta?**
+Toca la comida en la propuesta, en la tarjeta del plan o en la Agenda. Se abre la receta con los ingredientes que tienes (✓) y los que faltan (○). En “Cambiar por Otra”, toca la receta que prefieras; cada una dice cuántos ingredientes faltan. La lista de la compra se actualiza.
+
+**¿Qué hace el “Día Libre” de una dieta?**
+Sirve para cumpleaños, visitas o cenar fuera. En la tarjeta de la dieta toca “Día Libre”, elige el día y todo el día o una sola comida, y “Dejar Libre”. Esas comidas salen de la dieta y de la lista de la compra. Para deshacer, toca la ✕ de ese día en “Días Libres”.
+
 ## Ajustes
 
 **¿Dónde está cada ajuste?**
