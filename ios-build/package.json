@@ -1,6 +1,6 @@
 {
   "name": "smollspenda",
-  "version": "0.98.0",
+  "version": "0.98.1",
   "private": true,
   "description": "SmollSpenda: family app for responsible shopping, less food waste, budget planning and savings. Less waste. More Living. Private and offline-first.",
   "dependencies": {
