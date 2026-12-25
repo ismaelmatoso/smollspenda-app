@@ -136,27 +136,26 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 1/15
+## Antes da v1.0 — 2/14
 
 ### ⬜ V06 · 👤 Verificação de programador Android (necessária para instalar fora da Google Play) (A: antes de a fase acabar)
 
-1. O Google passou a exigir que as apps instaladas em telemóveis certificados estejam registadas por um programador verificado: começou a 30 set 2026 no Brasil, Indonésia, Singapura e Tailândia e chega ao resto do mundo a partir de 2027. Apps não registadas só se instalam por ADB ou por um «fluxo avançado» mais lento.
-2. Opção grátis já: **Android Developer Console** → conta de distribuição limitada (conta Google com verificação em 2 passos e perfil de pagamentos, sem documento de identificação): até 20 aparelhos autorizados, chega para a família e uma beta fechada.
-3. Antes da distribuição pública: conta completa (taxa única de 25 USD e verificação de identidade) e registar o pacote `app.smollspenda.family` com a chave de assinatura.
+1. **Agora é urgente.** A 25 dez 2026, a página da Google diz que o arranque mundial é em **janeiro de 2027**, com sete distribuidores, entre eles a Google Play, a Oppo e a Xiaomi, e que chega a todas as formas de instalar ao longo dos meses seguintes. Não dá data para Portugal nem Espanha, nem diz o que acontece às apps já instaladas.
+2. Caminho grátis, que chega para a família e para a beta: **Android Developer Console** (botão em baixo) → conta de **distribuição limitada**: sem taxa, sem documento de identificação, até 50 aparelhos autorizados (eram 20).
+3. Regista lá a app: pacote `app.smollspenda.family` e a chave de assinatura, SHA-256 `EB:10:64:7D:FF:17:BE:DA:A8:0B:AD:F0:4F:A3:64:D2:CB:10:97:EE:8A:58:CE:A7:3D:A5:64:6B:6C:7C:28:B6` (SHA-1 `AD:A0:53:76:D3:1A:27:E1:6E:10:79:68:75:97:34:7B:70:D4:CB:53`). Se pedir um ficheiro de teste assinado por ti, diz-me: eu preparo.
+4. Só antes de dar a app a quem quiser: conta completa (25 USD, uma vez, e verificação de identidade).
 
-Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html>
+Fontes: <https://developer.android.com/blog/posts/android-developer-verification-2027> · <https://developer.android.com/developer-verification/guides>
 
-### ⬜ V01 · 👤 Testar num Android a sério (e num tablet, se tiveres) (A: antes de a fase acabar)
+### ⬜ V01 · 👤 Testar em telemóveis a sério: o que falta (A: antes de a fase acabar)
 
-1. Primeiro arranque: idioma e moeda detetados; o assistente.
-2. Passa pelos 9 idiomas e abre Início, Listas, Despensa, Finanças e Ajuda: procura texto cortado ou na língua errada.
-3. Cria uma despesa, uma lista, um produto na despensa e um lembrete com «Alerta no Início»; fecha e volta a abrir.
-4. Dois telemóveis: convite, código de segurança, código de boas-vindas; depois «Este Telemóvel Substitui o Meu Telemóvel Perdido».
-5. Modo sem ligação: nada sai do telemóvel.
-6. Tablet: o ecrã usa uma coluna centrada e mosaicos em várias colunas.
-7. QR (dois telemóveis lado a lado): nos dois telemóveis Configurações › Ligar um Aparelho: o novo mostra o código, o teu lê-o (Ler o Código do Aparelho Novo), confirma que o número é igual, escolhe Outro Aparelho Meu e deixa o novo ler as boas-vindas. Permite a câmara quando o Android pedir. Depois experimenta Importar › Mostrar QR para o Leitor com o Leitor de Talões.
-8. Web ligada ao telemóvel: num computador em casa abre a versão online › Usar Com o Telemóvel; no telemóvel Definições › Ligar a um Computador; cria um lançamento no computador e confirma que aparece no telemóvel (e sincroniza).
-9. Se algo falhar: **Configurações → Dados → exportar o registo de erros** e envia-mo.
+1. Feito por ti e visto nos relatórios: primeiro arranque, movimentos, listas e despensa em três telemóveis, entrada por QR, versão web ligada ao telemóvel.
+2. v0.97.0 nos três telemóveis: abre, desbloqueia com o **dedo errado várias vezes e depois o padrão**, vê se está tudo lá e sincroniza.
+3. Escreve uma despesa **enquanto** o «Sincronizar Agora» está a correr: tem de ficar.
+4. Passa uma vez pelos 9 idiomas (Início, Listas, Despensa, Finanças, Ajuda): procura texto cortado ou na língua errada.
+5. Modo Offline ligado: escreve algo, nada sai; desliga e vê chegar ao outro telemóvel.
+6. Tablet, se tiveres.
+7. Se algo falhar: Ajuda › Erros Registados › copia o relatório e envia-mo.
 
 ### ⬜ V11 · 👤 Ensaio de recuperação (A: antes de a fase acabar)
 
@@ -168,26 +167,18 @@ Fontes: <https://android-developers.googleblog.com/2026/03/android-developer-ver
 
 1. Inclui um telemóvel modesto. No fim, pede o registo de erros (Configurações → Dados).
 
-### ⬜ V12 · 🤝 Congelar o modelo de dados (A: antes de a fase acabar)
+### ⬜ V12 · 👤 ✋ Aprovar congelar o modelo de dados (A: antes de a fase acabar)
 
-1. Depois da v1.0 cada mudança no que se guarda precisa de um passo de migração. O desenvolvimento prepara um resumo de uma página dos dados guardados; tu aprovas.
+1. Preparado: uma página com tudo o que a app guarda, `docs/DATA_MODEL.pt.md`.
+2. A decidir: congelar como está (recomendado) ou dar antes um identificador fixo às contas e mealheiros, o que obrigaria todos os telemóveis da casa a atualizar no mesmo dia. Marca este ponto para aprovar congelar como está; deixa uma nota se preferires a outra.
 
-### ⬜ V02 · 👤 Google Drive: registar a app e evitar avisos de segurança (grátis) (A: antes de a fase acabar)
+### ⬜ V02 · 👤 Google Drive: publicar a app (um botão) (A: antes de a fase acabar)
 
-1. console.cloud.google.com → novo projeto **SmollSpenda** → **APIs e serviços → Biblioteca → Google Drive API → Ativar**.
-2. **Google Auth Platform → Branding**: nome SmollSpenda, e-mail de suporte, logótipo opcional. **Audience**: Externo.
-3. **Data Access**: junta só `https://www.googleapis.com/auth/drive.appdata`. É um âmbito **não sensível** (a app só vê a sua pasta escondida), por isso o Google **não mostra o ecrã de “app não verificada”** nem exige **avaliação de segurança**.
-4. **Clients → Criar cliente**: tipo **Android**, pacote `app.smollspenda.family`, SHA-1 `AD:A0:53:76:D3:1A:27:E1:6E:10:79:68:75:97:34:7B:70:D4:CB:53` (lido do APK publicado; não precisas da keystore nem da palavra-passe). Depois **Definições avançadas → Ativar esquema de URI personalizado** (nos clientes Android novos vem desligado). Para a versão web, um segundo cliente do tipo **Aplicação Web** com o endereço do site.
-5. **Audience → Publicar app** (de Teste para Em produção). Em Teste só até 100 utilizadores de teste e cada sessão expira ao fim de 7 dias; em produção qualquer pessoa usa.
-6. Opcional e grátis: **verificação da marca** para o ecrã de consentimento mostrar o nome e o logótipo. Precisa de página inicial e política de privacidade num domínio que proves ser teu no Google Search Console (um site do GitHub Pages pode servir; um domínio próprio serve sempre). Ver V08.
-7. Envia os IDs dos clientes (não são segredos): o desenvolvimento põe-nos no `www/config.js` e testa no telemóvel.
-8. Progresso (dono, 8–11 dez 2026): Branding preenchido (página inicial, privacidade, termos, e-mail de suporte), utilizador de teste adicionado, cliente Android criado. Falta: enviar o ID do cliente Android, o cliente web mais tarde e depois Publicar a app.
+1. Feito: projeto, Branding, permissão do Drive, cliente Android e o início de sessão a funcionar nos teus telemóveis.
+2. **Audience → Publicar app** (de Teste para Em produção). Enquanto está em Teste, só entram as pessoas que puseste na lista e **cada sessão expira ao fim de 7 dias**.
+3. Opcional e grátis: verificação da marca, para o ecrã mostrar o nome e o logótipo e deixar de dizer «não verificada». Precisa de um domínio teu (V07).
 
 Fontes: <https://developers.google.com/workspace/drive/api/guides/api-specific-auth> · <https://support.google.com/cloud/answer/15549945> · <https://support.google.com/cloud/answer/7454865> · <https://developers.googleblog.com/improving-user-safety-in-oauth-flows-through-new-oauth-custom-uri-scheme-restrictions/>
-
-### ⬜ D10 · 🛠 Google Drive no Android: a Google já não aceita redirecionamentos com esquema de URI próprio em clientes OAuth Android, que é como a app entra hoje (app.smollspenda.family://oauth); precisa da API de autorização Android (Google Identity Services) com um plugin nativo, ou de um redirecionamento https por App Link; até lá usar OneDrive, Dropbox, Nextcloud ou S3 no Android (A: antes de a fase acabar)
-
-1. Contorno ativo desde a v0.80.2: o cliente Android tem «Ativar esquema de URI personalizado» ligado, por isso o início de sessão pelo navegador funciona. O Google pode retirar essa opção; a solução duradoura é a API de autorização Android (Google Identity Services) com um plugin nativo.
 
 ### ✅ V03 · 👤 OneDrive: registar a app (contas Microsoft pessoais)
 
@@ -201,7 +192,7 @@ _Feito: 2026-12-12_
 
 Fontes: <https://learn.microsoft.com/entra/identity-platform/publisher-verification-overview>
 
-### ⬜ V04 · 👤 Dropbox: registar a app (aprovação de produção grátis mais tarde) (A: antes de a fase acabar)
+### ⬜ V04 · 👤 Dropbox: registar a app (opcional: só se quiseres o Dropbox na v1) (C: quando der jeito)
 
 1. dropbox.com/developers/apps → **Create app** → Scoped access → **App folder** → nome SmollSpenda.
 2. **Permissions**: `files.content.read` e `files.content.write`. **Settings → Redirect URIs**: os mesmos dois endereços. **Branding**: junta um ícone.
@@ -210,10 +201,11 @@ Fontes: <https://learn.microsoft.com/entra/identity-platform/publisher-verificat
 
 Fontes: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide>
 
-### ⬜ V05 · 🛠 Pôr os IDs das nuvens na app e testar cada início de sessão no telemóvel (A: antes de a fase acabar)
+### ✅ V05 · 🛠 IDs das nuvens na app: Google Drive e OneDrive
 
-1. Depois do V02–V04. Se o Google recusar o endereço de regresso, passar à forma com uma barra `app.smollspenda.family:/oauth` só para o Google.
-2. Google (v0.80.2): ID do cliente Android no www/config.js; a app regressa por app.smollspenda.family:/oauth2redirect (uma barra, a forma que o Google exige para um esquema próprio) e o filtro de intents do Android passa a aceitar só o esquema. Falta confirmar no telemóvel: Configurações › Sincronização e Aparelhos › Destinos de Sincronização › Google Drive (o teu Gmail tem de ser utilizador de teste).
+_Feito: 2026-12-25_
+
+1. Google Drive e OneDrive: IDs na app, início de sessão em uso nos telemóveis do dono desde 21 dez 2026 e partilhado com os outros telemóveis da casa (v0.92). O Dropbox entra quando o V04 estiver feito.
 
 ### ⬜ V08 · 🤝 Página inicial e política de privacidade (para a verificação da marca da Google e lojas) (B: logo a seguir)
 

@@ -100,7 +100,7 @@ The `.github/workflows/ios.yml` workflow generates an **unsigned** `smollspenda.
 ## v0.23: Lists Between Households, Lock, Alerts, Physical Cash
 - **Tighter pyramid history:** whoever is below a member does not see what they did (neither the verb, nor the object, nor the amount), only an **action code** (`A-XXXX`) with the author. Enforced in the engine (`native/merge-ops.js`), not just on screen.
 - **Sharing a list with another household** (grandparents, friends…): only the list passes, with its own random key that travels in the invite (`smollspenda-invite.…`). Two ways: encrypted text/file (`smollspenda-list.…`, by WhatsApp or email, no server) or, optionally, a shared Nextcloud folder that syncs by itself. Per-item merge (last change wins; deleting propagates through a removal mark).
-- **App lock:** biometrics (fingerprint/face, plugin `@capgo/capacitor-native-biometric`) and/or PIN. It belongs to this phone: outside copies and sync, and reset when restoring. A UI lock; it does not encrypt data at rest.
+- **App lock:** biometrics (fingerprint/face, or the phone's own PIN or pattern: `DeviceUnlockPlugin.java`) and/or PIN. It belongs to this phone: outside copies and sync, and reset when restoring. A UI lock; it does not encrypt data at rest.
 - **Alerts with the app closed:** local notifications (`@capacitor/local-notifications`) for contracts, warranties, vehicles and expiry dates; generic text by default (locked screen). No server; new items from other members only arrive with the app open.
 - **Physical cash and real balance:** where the cash is (wallets, envelopes, piggy banks, USD with its own rate). Real balance = bank + cash + receivable this month, compared with the waterline.
 - **People:** the "Me/Spouse" markers are adopted by the member who joins (no duplicates).
@@ -422,3 +422,14 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 - **Never scroll to a Settings element by hand.** Name the line with `alHi([...])` (it opens the group through `stFind`) or a group with `stGo(group)`. Give the target an `id`; a selector `#g-<group>` is the fallback.
 - A new panel marker (`PM`) must be listed in `STD`, or it lands in Advanced.
 - The header arrow and the system Back return to the tiles; opening Settings again starts there; search looks in every group.
+
+## v0.97.0: sync that never loses data, Capacitor 8
+
+- `CN.m2.run` new options: `flush` (what goes out is first safe on the phone), `lk` (the member chain could not be read: nothing at the destination is written over), `keep` (collections whose order on this phone stays), `moved(prev,next,mv,may)` (accounts changed place). New results: `late`, `moved`, `recon`, `healed`, `replaced`.
+- **`sySet` is the only way a sync result replaces `S`.** It saves, follows the open form, and throws when there is no room, so the sync state stays as it was.
+- **Restoring an older state by code:** keep `S.nv` when the person chose it (it goes out as an edit); set `S.nv.syt=-1` when the app did it alone (the household's data wins).
+- An operation may carry `al` (dropped id -> its previous one), so tidying a log never turns an informed edit into a conflict. New identifiers carry the device: `adds#123~ab1@uid`.
+- Capacitor 8.6, versions at least two weeks old when chosen (9 exists; 8 is still maintained). Java 21, Android 7 or later. `targetSdkVersion` stays 34 (`prepare-android.mjs`), and `SystemBars` is told not to touch the insets, so no screen changes (roadmap D22).
+- `DeviceUnlockPlugin.java` takes the place of `@capgo/capacitor-native-biometric` on Android: its version 8 no longer accepts the phone's PIN or pattern. The package stays only for iPhone (`android.includePlugins`).
+- `docs/DATA_MODEL.md`: one page with every stored key, checked by `t_sync_keys`.
+- Fuzz test with other seeds: `FROM=1000 N=300 STEPS=300 node tests/t_sync_fuzz.mjs`; one seed: `node tests/t_sync_fuzz.mjs 67`.

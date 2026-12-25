@@ -93,7 +93,7 @@ O fluxo `.github/workflows/ios.yml` gera `smollspenda.ipa` **sem assinatura** (r
 ## v0.23 – listas entre casas, bloqueio, avisos, dinheiro físico
 - **Histórico em pirâmide mais fechado:** quem está abaixo de um membro não vê o que ele fez (nem o verbo, nem o objeto, nem o valor), só um **código da ação** (`A-XXXX`) com o autor. Aplicado no motor (`native/merge-ops.js`), não só no ecrã.
 - **Partilha de uma lista com outra casa** (avós, amigos…): só a lista passa, com chave própria aleatória que vai no convite (`smollspenda-invite.…`). Duas vias: texto/ficheiro cifrado (`smollspenda-list.…`, por WhatsApp ou e-mail, sem servidor) ou, opcionalmente, uma pasta Nextcloud comum que sincroniza sozinha. Fusão por item (última alteração ganha; apagar propaga por marca de remoção).
-- **Bloqueio da app:** biometria (impressão digital/rosto, plugin `@capgo/capacitor-native-biometric`) e/ou PIN. É deste telemóvel: fora das cópias e da sincronização, e reposto ao restaurar. Bloqueio de interface, não cifra dados em repouso.
+- **Bloqueio da app:** biometria (impressão digital/rosto, ou o PIN ou padrão do telemóvel: `DeviceUnlockPlugin.java`) e/ou PIN. É deste telemóvel: fora das cópias e da sincronização, e reposto ao restaurar. Bloqueio de interface, não cifra dados em repouso.
 - **Avisos com a app fechada:** notificações locais (`@capacitor/local-notifications`) para contratos, garantias, veículos e validades; texto genérico por omissão (ecrã bloqueado). Sem servidor; itens novos de outros membros só chegam com a app aberta.
 - **Dinheiro físico e saldo real:** onde está o numerário (carteiras, envelopes, mealheiros, USD com taxa própria). Saldo real = banco + numerário + a receber este mês, comparado com a linha d’água.
 - **Pessoas:** os marcadores “Eu/Esposa” são adotados pelo membro que entra (sem duplicados).
@@ -421,3 +421,14 @@ Escolha da casa (v0.92.0, a pedido de uma casa): um administrador escolhe «Uma 
 - **Nunca deslocar o ecrã à mão até um elemento das Configurações.** Indicar a linha com `alHi([...])` (abre o grupo através de `stFind`) ou o grupo com `stGo(grupo)`. Dar um `id` ao alvo; o seletor `#g-<grupo>` é o recurso.
 - Um novo marcador de painel (`PM`) tem de constar de `STD`, senão vai parar a Avançado.
 - A seta do cabeçalho e o gesto de voltar regressam aos mosaicos; reabrir as Configurações começa aí; a pesquisa procura em todos os grupos.
+
+## v0.97.0: sincronização que nunca perde dados, Capacitor 8
+
+- Novas opções de `CN.m2.run`: `flush` (o que sai está primeiro seguro no telemóvel), `lk` (a corrente de membros não se conseguiu ler: nada no destino é substituído), `keep` (coleções cuja ordem neste telemóvel se mantém), `moved(antes,depois,mv,pode)` (contas que mudaram de lugar). Novos resultados: `late`, `moved`, `recon`, `healed`, `replaced`.
+- **`sySet` é a única forma de o resultado de uma sincronização substituir o `S`.** Grava, acompanha o formulário aberto e dá erro se não houver espaço, para o estado da sincronização ficar como estava.
+- **Repor um estado antigo por código:** manter o `S.nv` quando foi a pessoa a escolher (sai como edição); pôr `S.nv.syt=-1` quando foi a app sozinha (ganham os dados da casa).
+- Uma operação pode levar `al` (id eliminado -> o anterior dele), para a arrumação de um registo nunca transformar uma edição informada num conflito. Os identificadores novos levam o aparelho: `adds#123~ab1@uid`.
+- Capacitor 8.6, versões com pelo menos duas semanas quando foram escolhidas (existe o 9; o 8 continua mantido). Java 21, Android 7 ou mais recente. O `targetSdkVersion` fica em 34 (`prepare-android.mjs`) e o `SystemBars` não mexe nas margens, por isso nenhum ecrã muda (roadmap D22).
+- O `DeviceUnlockPlugin.java` ocupa o lugar do `@capgo/capacitor-native-biometric` no Android: a versão 8 deste já não aceita o PIN nem o padrão do telemóvel. O pacote fica só para o iPhone (`android.includePlugins`).
+- `docs/DATA_MODEL.pt.md`: uma página com todas as chaves guardadas, verificada pelo `t_sync_keys`.
+- Teste aleatório com outras sementes: `FROM=1000 N=300 STEPS=300 node tests/t_sync_fuzz.mjs`; só uma: `node tests/t_sync_fuzz.mjs 67`.

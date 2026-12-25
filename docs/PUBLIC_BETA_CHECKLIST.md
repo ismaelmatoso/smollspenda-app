@@ -136,27 +136,26 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 1/15
+## Before v1.0 — 2/14
 
 ### ⬜ V06 · 👤 Android developer verification (needed for installs outside Google Play) (A: before the phase ends)
 
-1. Google now requires apps installed on certified phones to be registered by a verified developer: enforcement started on 30 Sep 2026 in Brazil, Indonesia, Singapore and Thailand, and reaches the rest of the world from 2027. Unregistered apps only install through ADB or a slower «advanced flow».
-2. Free option now: **Android Developer Console** → limited distribution account (Google account with 2-step verification and a payments profile, no ID): up to 20 authorised devices, enough for the family and a closed beta.
-3. Before public distribution: full account (25 USD one-time fee plus identity check) and register the package `app.smollspenda.family` with the signing key.
+1. **Now urgent.** On 25 Dec 2026 Google's page says the worldwide start is **January 2027**, with seven distributors that include Google Play, Oppo and Xiaomi, reaching every way of installing over the following months. It gives no date for Portugal or Spain, and does not say what happens to apps already installed.
+2. Free way, enough for the family and the beta: **Android Developer Console** (button below) → **limited distribution** account: no fee, no ID, up to 50 authorised devices (it was 20).
+3. Register the app there: package `app.smollspenda.family` and the signing key, SHA-256 `EB:10:64:7D:FF:17:BE:DA:A8:0B:AD:F0:4F:A3:64:D2:CB:10:97:EE:8A:58:CE:A7:3D:A5:64:6B:6C:7C:28:B6` (SHA-1 `AD:A0:53:76:D3:1A:27:E1:6E:10:79:68:75:97:34:7B:70:D4:CB:53`). If it asks for a test file signed by you, tell me: I prepare it.
+4. Only before giving the app to anyone who wants it: full account (25 USD, once, and identity check).
 
-Sources: <https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html>
+Sources: <https://developer.android.com/blog/posts/android-developer-verification-2027> · <https://developer.android.com/developer-verification/guides>
 
-### ⬜ V01 · 👤 Test on a real Android phone (and a tablet if you have one) (A: before the phase ends)
+### ⬜ V01 · 👤 Test on real phones: what is left (A: before the phase ends)
 
-1. First start: language and currency detected; the wizard.
-2. Change through the 9 languages and open Home, Lists, Pantry, Finance and Help: look for cut or wrong-language text.
-3. Create an expense, a list, a pantry product and a reminder with «Alert on Home»; close and reopen.
-4. Two phones: invitation, safety code, welcome code; then «This Phone Replaces My Lost Phone».
-5. Offline mode: nothing leaves the phone.
-6. Tablet: the screen uses a centred column and tiles in several columns.
-7. QR (two phones side by side): on both phones Settings › Link a Device: the new one shows its code, yours reads it (Read the New Device's Code), check the number matches, pick Another Device of Mine, and let the new one read the welcome. Allow the camera when Android asks. Then try Import › Show QR for the Reader with the Receipt Reader.
-8. Web linked to the phone: on a computer at home open the online version › Use With the Phone; on the phone Settings › Link to a Computer; add an entry on the computer and check it appears on the phone (and syncs).
-9. If something fails: **Settings → Data → export the error log** and send it.
+1. Done by you and seen in the reports: first start, entries, lists and pantry on three phones, joining by QR, the web version linked to the phone.
+2. v0.97.0 on the three phones: open, unlock with a **wrong finger several times and then the pattern**, see that everything is there and sync.
+3. Write an expense **while** «Sync Now» is running: it must stay.
+4. Go through the 9 languages once (Home, Lists, Pantry, Finance, Help): look for cut or wrong-language text.
+5. Offline mode on: write something, nothing leaves; turn it off and see it arrive on the other phone.
+6. Tablet, if you have one.
+7. If something fails: Help › Logged Errors › copy the report and send it to me.
 
 ### ⬜ V11 · 👤 Recovery drill (A: before the phase ends)
 
@@ -168,26 +167,18 @@ Sources: <https://android-developers.googleblog.com/2026/03/android-developer-ve
 
 1. Include a modest phone. At the end, ask for the error log (Settings → Data).
 
-### ⬜ V12 · 🤝 Freeze the data model (A: before the phase ends)
+### ⬜ V12 · 👤 ✋ Approve freezing the data model (A: before the phase ends)
 
-1. After v1.0 every change of what is stored needs a migration step. Development prepares a one-page summary of the stored data; you approve it.
+1. Prepared: one page with everything the app stores, `docs/DATA_MODEL.md`.
+2. To decide: freeze it as it is (recommended) or first give accounts and piggy banks a fixed identifier, which would make every phone of the household update on the same day. Mark this item to approve freezing it as it is; leave a note if you prefer the other.
 
-### ⬜ V02 · 👤 Google Drive: register the app and avoid security warnings (free) (A: before the phase ends)
+### ⬜ V02 · 👤 Google Drive: publish the app (one button) (A: before the phase ends)
 
-1. console.cloud.google.com → new project **SmollSpenda** → **APIs & Services → Library → Google Drive API → Enable**.
-2. **Google Auth Platform → Branding**: app name SmollSpenda, support email, logo optional. **Audience**: External.
-3. **Data Access**: add only `https://www.googleapis.com/auth/drive.appdata`. It is a **non-sensitive** scope (the app only sees its own hidden folder), so Google shows **no “unverified app” screen** and needs **no security assessment**.
-4. **Clients → Create client**: type **Android**, package `app.smollspenda.family`, SHA-1 `AD:A0:53:76:D3:1A:27:E1:6E:10:79:68:75:97:34:7B:70:D4:CB:53` (read from the published APK; no keystore or password needed). Then **Advanced settings → Enable custom URI scheme** (new Android clients have it off). For the web version, a second client of type **Web application** with the site address.
-5. **Audience → Publish app** (from Testing to In production). In Testing only up to 100 test users and every sign-in expires after 7 days; in production anyone can use it.
-6. Optional, free: **brand verification** so the consent screen shows the name and logo. Needs a home page and a privacy policy on a domain you prove you own in Google Search Console (a GitHub Pages site can work; a custom domain always does). See V08.
-7. Send the client IDs (they are not secrets): development puts them in `www/config.js` and tests on the phone.
-8. Progress (owner, 8–11 Dec 2026): Branding filled (home page, privacy, terms, support e-mail), test user added, Android client created. Left: send the Android Client ID, web client later, then Publish app.
+1. Done: project, Branding, Drive permission, Android client, and the sign-in working on your phones.
+2. **Audience → Publish app** (from Testing to In production). While it is in Testing only the people you listed can sign in and **each sign-in expires after 7 days**.
+3. Optional, free: brand verification, so the screen shows the name and logo and no longer says «not verified». Needs a domain of yours (V07).
 
 Sources: <https://developers.google.com/workspace/drive/api/guides/api-specific-auth> · <https://support.google.com/cloud/answer/15549945> · <https://support.google.com/cloud/answer/7454865> · <https://developers.googleblog.com/improving-user-safety-in-oauth-flows-through-new-oauth-custom-uri-scheme-restrictions/>
-
-### ⬜ D10 · 🛠 Google Drive on Android: Google no longer accepts custom URI scheme redirects for Android OAuth clients, which is how the app signs in today (app.smollspenda.family://oauth); needs the Android authorization API (Google Identity Services) through a native plugin, or an https App Link redirect; until then use OneDrive, Dropbox, Nextcloud or S3 on Android (A: before the phase ends)
-
-1. Workaround in place since v0.80.2: the Android client has "Enable custom URI scheme" on, so the browser sign-in works. Google may remove that switch; the lasting fix is the Android authorization API (Google Identity Services) with a native plugin.
 
 ### ✅ V03 · 👤 OneDrive: register the app (personal Microsoft accounts)
 
@@ -201,7 +192,7 @@ _Done: 2026-12-12_
 
 Sources: <https://learn.microsoft.com/entra/identity-platform/publisher-verification-overview>
 
-### ⬜ V04 · 👤 Dropbox: register the app (free production approval later) (A: before the phase ends)
+### ⬜ V04 · 👤 Dropbox: register the app (optional: only if you want Dropbox in v1) (C: when convenient)
 
 1. dropbox.com/developers/apps → **Create app** → Scoped access → **App folder** → name SmollSpenda.
 2. **Permissions**: `files.content.read` and `files.content.write`. **Settings → Redirect URIs**: the same two addresses. **Branding**: add an icon.
@@ -210,10 +201,11 @@ Sources: <https://learn.microsoft.com/entra/identity-platform/publisher-verifica
 
 Sources: <https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide>
 
-### ⬜ V05 · 🛠 Put the cloud IDs in the app and test each sign-in on the phone (A: before the phase ends)
+### ✅ V05 · 🛠 Cloud IDs in the app: Google Drive and OneDrive
 
-1. After V02–V04. If Google refuses the return address, switch to the single-slash form `app.smollspenda.family:/oauth` for Google only.
-2. Google (v0.80.2): Android client ID in www/config.js; the app returns to app.smollspenda.family:/oauth2redirect (single slash, the form Google wants for a custom scheme) and the Android intent filter now matches the scheme alone. To confirm on the phone: Settings › Sync and Devices › Sync Destinations › Google Drive (your Gmail must be a test user).
+_Done: 2026-12-25_
+
+1. Google Drive and OneDrive: IDs in the app, sign-in used on the owner's phones since 21 Dec 2026 and shared with the household's other phones (v0.92). Dropbox goes in when V04 is done.
 
 ### ⬜ V08 · 🤝 Home page and privacy policy (for Google brand verification and app stores) (B: soon after)
 
