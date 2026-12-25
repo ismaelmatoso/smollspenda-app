@@ -231,6 +231,6 @@ _Feito: 2026-12-25_
 ### ⬜ V14 · 👤 iPhone e iPad na v1: testar no iPad do dono (B: logo a seguir)
 
 1. Decidido a 25 dez 2026: o iPhone e o iPad entram, com o iPad do dono como aparelho de teste.
-2. Pronto: projeto Xcode com o Capacitor 9, ícone, imagem de abertura, textos das permissões em 9 idiomas, desbloqueio com rosto, dedo ou código, conteúdo escondido na lista de apps, atualizações pelo SideStore.
-3. Falta: instalar no iPad e fazer o cartão de testes.
+2. Pronto e compilado (25 dez 2026, no repositório público). Num iPad simulado com iPadOS 27 abre, mantém as chaves da casa depois de reiniciar, grava ficheiros e responde ao desbloqueio.
+3. Falta: instalar no iPad 9 do dono (iPadOS 27.2.1) com o Sideloadly e fazer o cartão de testes. O SideStore fica em espera: a app de que precisa saiu da App Store em dezembro de 2026.
 4. Para pessoas fora da família: conta de programador da Apple (99 USD por ano) e TestFlight ou App Store; sem ela, cada pessoa assina a app com o seu Apple ID.

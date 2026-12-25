@@ -231,6 +231,6 @@ _Done: 2026-12-25_
 ### ⬜ V14 · 👤 iPhone and iPad in v1: test on the owner's iPad (B: soon after)
 
 1. Decided on 25 Dec 2026: iPhone and iPad come in, with the owner's iPad as the test device.
-2. Ready: Xcode project on Capacitor 9, icon, opening picture, permission texts in 9 languages, unlock with face, finger or code, hidden content in the app switcher, updates through SideStore.
-3. To do: install it on the iPad and go through the test card.
+2. Ready and compiled (25 Dec 2026, in the public repository). In a simulated iPad with iPadOS 27 it opens, keeps the household keys after a restart, writes files and answers the unlock question.
+3. To do: install it on the owner's iPad 9 (iPadOS 27.2.1) with Sideloadly and go through the test card. SideStore is on hold: the app it needs left the App Store in December 2026.
 4. For people outside the family: the Apple developer account (99 USD a year) and TestFlight or the App Store; without it each person signs the app with their own Apple ID.
