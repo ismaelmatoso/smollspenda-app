@@ -431,5 +431,6 @@ Household choice (v0.92.0, from a household's request): an administrator picks "
 - An operation may carry `al` (dropped id -> its previous one), so tidying a log never turns an informed edit into a conflict. New identifiers carry the device: `adds#123~ab1@uid`.
 - Capacitor 8.6, versions at least two weeks old when chosen (9 exists; 8 is still maintained). Java 21, Android 7 or later. `targetSdkVersion` stays 34 (`prepare-android.mjs`), and `SystemBars` is told not to touch the insets, so no screen changes (roadmap D22).
 - `DeviceUnlockPlugin.java` takes the place of `@capgo/capacitor-native-biometric` on Android: its version 8 no longer accepts the phone's PIN or pattern. The package stays only for iPhone (`android.includePlugins`).
+- v0.97.1: `@capacitor/local-notifications` is held at exactly 8.2.1. From 8.3 on it asks for `SCHEDULE_EXACT_ALARM` and, without that grant (the default on Android 14), `schedule()` opens the system's Alarms page. The signing job now stops when the APK holds a permission outside a fixed list. Before moving a plugin up, read the difference in its Android code.
 - `docs/DATA_MODEL.md`: one page with every stored key, checked by `t_sync_keys`.
 - Fuzz test with other seeds: `FROM=1000 N=300 STEPS=300 node tests/t_sync_fuzz.mjs`; one seed: `node tests/t_sync_fuzz.mjs 67`.
