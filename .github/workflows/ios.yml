@@ -63,8 +63,12 @@ jobs:
           ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if 'iPad' in x['name']][-1])")
           xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID" -b >/dev/null
           xcrun simctl install "$ID" build/Build/Products/Release-iphonesimulator/App.app
-          D=$(xcrun simctl get_app_container "$ID" app.smollspenda.family data)
-          for n in first second; do rm -f "$D/Documents/probe.txt"; xcrun simctl launch "$ID" app.smollspenda.family; for _ in $(seq 30); do sleep 3; [ -s "$D/Documents/probe.txt" ] && break; done; sleep 2; xcrun simctl io "$ID" screenshot "sim/ipad-$n.png"; cp "$D/Documents/probe.txt" "sim/probe-$n.txt"; echo "== $n start"; cat "sim/probe-$n.txt"; sips -s format jpeg -s formatOptions 45 -Z 760 "sim/ipad-$n.png" --out /tmp/p.jpg >/dev/null && echo "PIC ipad-$n $(base64 -i /tmp/p.jpg | tr -d '\n')"; xcrun simctl terminate "$ID" app.smollspenda.family; done
+          for n in first second; do
+            xcrun simctl launch "$ID" app.smollspenda.family; for _ in $(seq 40); do sleep 3; D=$(xcrun simctl get_app_container "$ID" app.smollspenda.family data); [ -s "$D/Documents/probe.txt" ] && break; done; sleep 2
+            xcrun simctl io "$ID" screenshot "sim/ipad-$n.png"; sips -s format jpeg -s formatOptions 45 -Z 760 "sim/ipad-$n.png" --out /tmp/p.jpg >/dev/null && echo "PIC ipad-$n $(base64 -i /tmp/p.jpg | tr -d '\n')"
+            if [ -s "$D/Documents/probe.txt" ]; then mv "$D/Documents/probe.txt" "sim/probe-$n.txt"; echo "== $n start"; cat "sim/probe-$n.txt"; else echo "== $n start: no answer from the page"; ls -R "$D/Documents" "$D/Library" | head -30; xcrun simctl spawn "$ID" log show --last 4m --style compact --predicate 'process == "App"' | grep -vE "CFNetwork|TCC|boringssl" | tail -80 | cut -c1-300; fi
+            xcrun simctl terminate "$ID" app.smollspenda.family || true
+          done
           grep -q '^keys=kept' sim/probe-second.txt
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: ${{ always() && inputs.simulator }}
