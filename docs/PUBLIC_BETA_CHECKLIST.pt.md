@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 2/14
+## Antes da v1.0 — 7/21
 
 ### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
@@ -150,7 +150,7 @@ Fontes: <https://developer.android.com/blog/posts/android-developer-verification
 ### ⬜ V01 · 👤 Testar em telemóveis a sério: o que falta (A: antes de a fase acabar)
 
 1. Feito por ti e visto nos relatórios: primeiro arranque, movimentos, listas e despensa em três telemóveis, entrada por QR, versão web ligada ao telemóvel.
-2. v0.98.0 nos três telemóveis: abre, desbloqueia com o **dedo errado várias vezes e depois o padrão**, vê se está tudo lá e sincroniza.
+2. v0.98.1 nos três telemóveis: abre, desbloqueia com o **dedo errado várias vezes e depois o padrão**, vê se está tudo lá e sincroniza.
 3. Escreve uma despesa **enquanto** o «Sincronizar Agora» está a correr: tem de ficar.
 4. Passa uma vez pelos 9 idiomas (Início, Listas, Despensa, Finanças, Ajuda): procura texto cortado ou na língua errada.
 5. Modo Offline ligado: escreve algo, nada sai; desliga e vê chegar ao outro telemóvel.
@@ -170,7 +170,7 @@ Fontes: <https://developer.android.com/blog/posts/android-developer-verification
 ### ⬜ V12 · 👤 ✋ Aprovar congelar o modelo de dados (A: antes de a fase acabar)
 
 1. Preparado: uma página com tudo o que a app guarda, `docs/DATA_MODEL.pt.md`.
-2. A decidir: congelar como está (recomendado) ou dar antes um identificador fixo às contas e mealheiros, o que obrigaria todos os telemóveis da casa a atualizar no mesmo dia. Marca este ponto para aprovar congelar como está; deixa uma nota se preferires a outra.
+2. Decidido a 25 dez 2026: as contas e os mealheiros passam a ter números fixos (v0.99.0). Com a v0.99.0 a funcionar nos três telemóveis, marca este ponto para aprovar congelar o modelo de dados.
 
 ### ⬜ V02 · 👤 Google Drive: publicar a app (um botão) (A: antes de a fase acabar)
 
@@ -234,3 +234,29 @@ _Feito: 2026-12-25_
 2. Pronto e compilado (25 dez 2026, no repositório público). Num iPad simulado com iPadOS 27 abre, mantém as chaves da casa depois de reiniciar, grava ficheiros e responde ao desbloqueio.
 3. Falta: instalar no iPad 9 do dono (iPadOS 27.2.1) com o Sideloadly e fazer o cartão de testes. O SideStore fica em espera: a app de que precisa saiu da App Store em dezembro de 2026.
 4. Para pessoas fora da família: conta de programador da Apple (99 USD por ano) e TestFlight ou App Store; sem ela, cada pessoa assina a app com o seu Apple ID.
+
+### ✅ D24 · 🛠 Números fixos para contas e mealheiros, esquema de dados 13 (v0.99.0)
+
+_Feito: 2026-12-25_
+
+### ✅ U41 · 🛠 Mealheiros da mesma pessoa juntos, com o total, e dinheiro passado entre dois num só movimento (v0.99.0)
+
+_Feito: 2026-12-25_
+
+### ✅ U43 · 🛠 Receita recebida em dinheiro entra logo na carteira; locais do dinheiro pela ordem que cada casa quiser (v0.99.0)
+
+_Feito: 2026-12-26_
+
+### ✅ U45 · 🛠 O cofre de recuperação que já existe aparece, volta a guardar-se com a mesma chave e a chave pode ser testada (v0.99.0)
+
+_Feito: 2026-12-26_
+
+### ✅ U46 · 🛠 Movimentos filtrados pela forma como se pagou ou recebeu, com a soma; o dinheiro destaca-se com o local (v0.99.0)
+
+_Feito: 2026-12-26_
+
+### ⬜ U44 · 🛠 Verificação do mês com o extrato: o que está confirmado, o que falta, o que foi mal escrito, e o que provavelmente explica a diferença (B: logo a seguir)
+
+1. Hoje o extrato só encontra o que falta na app. Falta: movimentos da app que o banco não mostra, valores trocados, repetidos, e os suspeitos da diferença por explicar.
+
+### ⬜ D25 · 🛠 Um telemóvel com uma versão de dados mais antiga do que a casa para de sincronizar sozinho e pede para atualizar (A: antes de a fase acabar)

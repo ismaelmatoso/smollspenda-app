@@ -157,7 +157,13 @@ Dove sono i tuoi soldi: il saldo bancario, i salvadanai, i contanti in casa e i 
 Non fa parte del confronto con la banca, quindi il futuro collegamento bancario non creerà differenze. “Approssimativo” = non serve contare al centesimo; si regola quando la busta viene aperta (pulsante Conta).
 
 **Come funziona il contante in casa?**
-Facoltativo. Se vuoi che il saldo reale includa i contanti che tieni, aggiungi un luogo (portafoglio, busta, cassaforte…) e contali. Il primo luogo (★) è quello predefinito: prelievi e pagamenti in contanti vanno lì, a meno che tu non ne scelga un altro. Quei soldi sono già tuoi: non si sommano al conto. I luoghi in un’altra valuta contano nel totale dopo aver indicato il cambio.
+Facoltativo. Se vuoi che il saldo reale includa i contanti che tieni, aggiungi un luogo (portafoglio, busta, cassaforte…) e contali. Il primo luogo (★) è quello predefinito: prelievi e pagamenti in contanti vanno lì, a meno che tu non ne scelga un altro. Quei soldi sono già tuoi: non si sommano al conto. I luoghi in un’altra valuta contano nel totale dopo aver indicato il cambio. Per cambiare l’ordine premi «↕ Ordina»: il primo nella valuta della casa prende la ★.
+
+**Ho ricevuto contanti (una mancia, un regalo). Come li registro?**
+In una nuova registrazione scegli Entrata, scrivi l’importo e in «Ricevuto su» scegli il portafoglio. I soldi contano subito lì e non vengono cercati nell’estratto conto. La prossima volta che scrivi la stessa descrizione, l’app propone già il portafoglio. Se hai contato il portafoglio lo stesso giorno, l’app chiede se quei soldi erano già nel conteggio.
+
+**Come vedo solo ciò che ho pagato o ricevuto in un certo modo?**
+In Movimenti, sotto la ricerca, scegli in «Metodo» la banca, un portafoglio, un salvadanaio o una carta. Vedi l’elenco e, sopra, quanto è entrato, quanto è uscito e la differenza di quel mese. Ciò che è stato pagato in contanti ha un’etichetta di un altro colore con il nome del portafoglio; «(predefinito)» vuol dire che quel movimento non diceva quale: aprilo e scegli quello giusto. In Conti e Carte, «Vedi Movimenti» su ogni luogo dei contanti porta allo stesso elenco.
 
 **Come registro un prelievo di contanti?**
 Solo se tieni traccia dei contanti. In Nuova voce scegli Trasferimento, come destinazione Contanti (o il luogo, se ne hai più di uno) e poi «Prelevato dalla banca». Non è una spesa: il denaro passa solo dalla banca ai contanti, quindi i budget e i totali del mese non cambiano. Con due o più luoghi, «Spostato in un altro luogo» sposta denaro tra di essi. All’importazione dell’estratto conto, le righe di prelievo vengono proposte come prelievi. Dall’ultimo conteggio, l’app stima ogni luogo: conteggio + prelievi − ciò che hai pagato in contanti da lì (in Pagamento scegli Contanti o il luogo). Se non registri ciò che paghi in contanti, registra semplicemente il prelievo come spesa.
@@ -166,10 +172,13 @@ Solo se tieni traccia dei contanti. In Nuova voce scegli Trasferimento, come des
 Quelli di qualsiasi banca che esporti i movimenti in CSV, XLS o XLSX (sul sito o nell’app della banca, cerca «esporta movimenti»). In Conti e Carte › Importa Estratto Conto, l’app trova per nome le colonne data, descrizione e importo (o addebiti e accrediti), in 9 lingue, e capisce se la data inizia dal giorno o dal mese. I movimenti già registrati si collegano da soli; chiede solo ciò che è dubbio o nuovo. Prelievi e versamenti di contanti vengono riconosciuti. È facoltativo: puoi registrare tutto a mano.
 
 **Come gestisco i salvadanai (rinominare, archiviare, eliminare)?**
-→ Conti e Carte › Banca e Contanti — ogni salvadanaio ha un ⋯: lì lo rinomini, indichi dove sono i soldi (banca, busta a casa, portafoglio, altro) e se l'importo è approssimativo, imposti l'importo contato, archivi o riattivi e crei un piano. Un salvadanaio archiviato non compare più quando registri trasferimenti, ma la cronologia resta. Non c'è «elimina» perché le voci vecchie puntano a lui; archiviare dà lo stesso risultato senza rompere nulla. «Savings USA» viene dal foglio Excel ed è già archiviato.
+→ Conti e Carte › Banca e Contanti — ogni salvadanaio ha un ⋯: lì lo rinomini, indichi dove sono i soldi (banca, busta a casa, portafoglio, altro) e se l'importo è approssimativo, imposti l'importo contato, archivi o riattivi, crei un piano, dici di chi è e sposti denaro in un altro. Un salvadanaio archiviato non compare più quando registri trasferimenti, ma la cronologia resta. Non c'è «elimina» perché le voci vecchie puntano a lui; archiviare dà lo stesso risultato senza rompere nulla.
 
 **Come registro un buono regalo con scadenza?**
 In Conti → Buoni Regalo e Scadenza → “Nuovo Buono Regalo”: negozio, importo, scadenza e chi l’ha regalato. Il saldo va nella carta di quel negozio e la scadenza compare nell’Agenda e negli avvisi.
+
+**Una persona può avere due salvadanai, uno sul conto e uno a casa?**
+Sì. In Conti e Carte › Banca e Contanti, crea un salvadanaio per ogni posto. Nel ⋯ di ciascuno scegli dove sono i soldi e, in «Di chi è», la stessa persona: compaiono insieme, con il totale. Per portare denaro dall’uno all’altro, tocca «Sposta Denaro» nel ⋯ di quello da cui esce, scrivi l’importo e salva. È una sola voce e non conta come spesa.
 
 ## Avvisi e Revisione
 
@@ -286,6 +295,9 @@ Con la biometria, Android accetta anche il PIN o la sequenza del telefono, quind
 
 **Chi può aprire le mie copie di sicurezza?**
 Con una password delle copie, solo tu. Impostala in Impostazioni › Copie e Recupero. L'app cifra le copie nuove e anche quelle vecchie in Documenti/SmollSpenda. Su questo telefono si aprono senza chiedere nulla; su un altro chiedono la password o la chiave di recupero della cassaforte. Se perdi entrambe, nessuno può aprirle. Ogni telefono ha la sua. Il file CSV per Excel resta sempre leggibile.
+
+**Devo creare ogni volta una nuova Cassaforte di Recupero?**
+No. La crei una volta e conservi la chiave. Poi il pulsante per salvare il file te lo dà aggiornato, e si apre con la stessa chiave; «Prova la Mia Chiave» ti dice se quella che hai scritto è giusta. Il contenuto del file sembra sempre diverso perché viene cifrato di nuovo ogni volta. «Cambia la Chiave» serve solo se l’hai persa o se qualcuno l’ha vista: la precedente non vale più per i file nuovi, ma un file vecchio si apre ancora con la chiave che aveva.
 
 **Come sblocco l’app? E se ripristino un backup?**
 Biometria o PIN, solo su questo telefono. Quando ripristini un backup o un pacchetto, il blocco viene reimpostato, così nessuno resta chiuso fuori dalla propria app. Il PIN dell’autenticatore (amministratore) è un’altra cosa: conferma le azioni sensibili.

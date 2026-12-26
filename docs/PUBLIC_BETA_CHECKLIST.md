@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 2/14
+## Before v1.0 — 7/21
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -150,7 +150,7 @@ Sources: <https://developer.android.com/blog/posts/android-developer-verificatio
 ### ⬜ V01 · 👤 Test on real phones: what is left (A: before the phase ends)
 
 1. Done by you and seen in the reports: first start, entries, lists and pantry on three phones, joining by QR, the web version linked to the phone.
-2. v0.98.0 on the three phones: open, unlock with a **wrong finger several times and then the pattern**, see that everything is there and sync.
+2. v0.98.1 on the three phones: open, unlock with a **wrong finger several times and then the pattern**, see that everything is there and sync.
 3. Write an expense **while** «Sync Now» is running: it must stay.
 4. Go through the 9 languages once (Home, Lists, Pantry, Finance, Help): look for cut or wrong-language text.
 5. Offline mode on: write something, nothing leaves; turn it off and see it arrive on the other phone.
@@ -170,7 +170,7 @@ Sources: <https://developer.android.com/blog/posts/android-developer-verificatio
 ### ⬜ V12 · 👤 ✋ Approve freezing the data model (A: before the phase ends)
 
 1. Prepared: one page with everything the app stores, `docs/DATA_MODEL.md`.
-2. To decide: freeze it as it is (recommended) or first give accounts and piggy banks a fixed identifier, which would make every phone of the household update on the same day. Mark this item to approve freezing it as it is; leave a note if you prefer the other.
+2. Decided on 25 Dec 2026: accounts and piggy banks get fixed numbers (v0.99.0). With v0.99.0 working on the three phones, mark this item to approve freezing the data model.
 
 ### ⬜ V02 · 👤 Google Drive: publish the app (one button) (A: before the phase ends)
 
@@ -234,3 +234,29 @@ _Done: 2026-12-25_
 2. Ready and compiled (25 Dec 2026, in the public repository). In a simulated iPad with iPadOS 27 it opens, keeps the household keys after a restart, writes files and answers the unlock question.
 3. To do: install it on the owner's iPad 9 (iPadOS 27.2.1) with Sideloadly and go through the test card. SideStore is on hold: the app it needs left the App Store in December 2026.
 4. For people outside the family: the Apple developer account (99 USD a year) and TestFlight or the App Store; without it each person signs the app with their own Apple ID.
+
+### ✅ D24 · 🛠 Fixed numbers for accounts and piggy banks, data schema 13 (v0.99.0)
+
+_Done: 2026-12-25_
+
+### ✅ U41 · 🛠 Piggy banks of one person together, with the total, and money moved between two in one entry (v0.99.0)
+
+_Done: 2026-12-25_
+
+### ✅ U43 · 🛠 Income received in cash goes straight to the wallet; places of cash in the order each household wants (v0.99.0)
+
+_Done: 2026-12-26_
+
+### ✅ U45 · 🛠 The recovery vault that already exists is shown, saved again with the same key and can have its key tested (v0.99.0)
+
+_Done: 2026-12-26_
+
+### ✅ U46 · 🛠 Entries filtered by how they were paid or received, with the total; cash stands out with its place (v0.99.0)
+
+_Done: 2026-12-26_
+
+### ⬜ U44 · 🛠 Monthly check with the bank statement: what is confirmed, what is missing, what was typed wrong, and what probably explains the difference (B: soon after)
+
+1. Today the statement only finds what is missing in the app. Missing: entries of the app that the bank does not show, wrong amounts, repeated entries, and suspects for the unexplained difference.
+
+### ⬜ D25 · 🛠 A phone on an older data version than the household stops syncing by itself and asks to update (A: before the phase ends)

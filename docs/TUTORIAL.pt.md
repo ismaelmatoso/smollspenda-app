@@ -157,7 +157,13 @@ Onde está o teu dinheiro: o saldo do banco, os mealheiros, o dinheiro em casa e
 Não entra na comparação com o banco, por isso a futura ligação ao banco não cria diferenças. “Aproximado” = não é preciso contar ao cêntimo; acerta-se quando se abrir o envelope (botão Contar).
 
 **Como funciona o dinheiro físico em casa?**
-Opcional. Se quiseres que o saldo real inclua o dinheiro que tens em mão, acrescenta um local (carteira, envelope, cofre…) e conta-o. O primeiro local (★) é o predefinido: levantamentos e pagamentos em dinheiro vão para lá, a não ser que escolhas outro. Esse dinheiro já é teu: não se soma à conta bancária. Locais noutra moeda entram no total quando indicares a taxa.
+Opcional. Se quiseres que o saldo real inclua o dinheiro que tens em mão, acrescenta um local (carteira, envelope, cofre…) e conta-o. O primeiro local (★) é o predefinido: levantamentos e pagamentos em dinheiro vão para lá, a não ser que escolhas outro. Esse dinheiro já é teu: não se soma à conta bancária. Locais noutra moeda entram no total quando indicares a taxa. Para mudar a ordem, carrega em «↕ Ordenar»: o primeiro na moeda da casa fica com a ★.
+
+**Recebi dinheiro em mão (uma gorjeta, uma prenda). Como registo?**
+Em Novo Lançamento escolhe Receita, escreve o valor e em «Recebido em» escolhe a carteira. O dinheiro conta logo nela e não é procurado no extrato do banco. Da próxima vez que escreveres a mesma descrição, a app já propõe a carteira. Se contaste a carteira nesse mesmo dia, a app pergunta se esse dinheiro já estava na contagem.
+
+**Como vejo só o que paguei ou recebi de uma certa forma?**
+Em Movimentos, por baixo da pesquisa, escolhe em «Método» o banco, uma carteira, um mealheiro ou um cartão. Aparece a lista e, por cima, quanto entrou, quanto saiu e a diferença nesse mês. O que foi pago em dinheiro tem uma etiqueta de outra cor com o nome da carteira; «(por defeito)» quer dizer que esse movimento não dizia qual: abre-o e escolhe a certa. Em Contas & Cartões, «Ver Movimentos» em cada local do dinheiro leva-te à mesma lista.
 
 **Como registo um levantamento de dinheiro?**
 Só se acompanhares o dinheiro em mão. Em Novo Lançamento escolhe Transferência, como destino Dinheiro (ou o local, se tiveres vários) e depois «Levantei do Banco». Não é despesa: o dinheiro só passa do banco para a mão, por isso os orçamentos e os totais do mês não mudam. Com dois ou mais locais, «Passei para Outro Local» move dinheiro entre eles. Ao importar o extrato, as linhas de levantamento são propostas como levantamento. Desde a última contagem, a app estima cada local: contagem + levantamentos − o que pagaste em dinheiro a partir dele (em Como Paguei, escolhe Dinheiro ou o local). Se não registas o que pagas em dinheiro, lança simplesmente o levantamento como despesa.
@@ -166,10 +172,13 @@ Só se acompanhares o dinheiro em mão. Em Novo Lançamento escolhe Transferênc
 Os de qualquer banco que exporte os movimentos em CSV, XLS ou XLSX (no site ou na app do banco, procura «exportar movimentos»). Em Contas & Cartões › Importar Extrato do Banco, a app procura pelo nome as colunas de data, descrição e montante (ou débito e crédito), em 9 línguas, e percebe se a data começa pelo dia ou pelo mês. Movimentos já lançados ficam ligados sozinhos; só pergunta o que é duvidoso ou novo. Levantamentos e depósitos de dinheiro são reconhecidos. É opcional: podes lançar tudo à mão.
 
 **Como giro os mealheiros (mudar o nome, arquivar, apagar)?**
-→ Contas & Cartões › Banco e Dinheiro — cada mealheiro tem um ⋯: aí mudas o nome, onde está o dinheiro (banco, envelope em casa, carteira, outro) e se o valor é aproximado, acertas o valor contado, arquivas ou reativas e crias um plano. Um mealheiro arquivado deixa de aparecer ao lançar transferências, mas o histórico fica. Não há «apagar» porque os lançamentos antigos apontam para ele; arquivar dá o mesmo resultado sem estragar nada. O «Savings USA» vem da folha de Excel e já está arquivado.
+→ Contas & Cartões › Banco e Dinheiro — cada mealheiro tem um ⋯: aí mudas o nome, onde está o dinheiro (banco, envelope em casa, carteira, outro) e se o valor é aproximado, acertas o valor contado, arquivas ou reativas, crias um plano, dizes de quem é e passas dinheiro para outro. Um mealheiro arquivado deixa de aparecer ao lançar transferências, mas o histórico fica. Não há «apagar» porque os lançamentos antigos apontam para ele; arquivar dá o mesmo resultado sem estragar nada.
 
 **Como registo um giftcard com validade?**
 Em Contas → Giftcards e Validade → “Novo Giftcard”: loja, valor, data limite e quem ofereceu. O saldo entra no cartão dessa loja e a validade aparece na Agenda e nos avisos.
+
+**Uma pessoa pode ter dois mealheiros, um na conta e outro em casa?**
+Sim. Em Contas & Cartões › Banco e Dinheiro, cria um mealheiro para cada sítio. No ⋯ de cada um, escolhe onde está o dinheiro e, em «De quem é», a mesma pessoa: aparecem juntos, com o total. Para levar dinheiro de um para o outro, carrega em «Passar Dinheiro» no ⋯ do mealheiro de onde sai, escreve o valor e guarda. É um só movimento e não conta como despesa.
 
 ## Alertas e Revisão
 
@@ -286,6 +295,9 @@ Na biometria, o Android aceita também o PIN ou padrão do telemóvel, por isso 
 
 **Quem consegue abrir as minhas cópias de segurança?**
 Com uma palavra-passe das cópias, só tu. Define-a em Configurações › Cópias e Recuperação › Os Teus Dados Estão Protegidos?. A app cifra as cópias novas e também as antigas que estão em Documentos/SmollSpenda. Neste telemóvel abrem sem perguntar nada; noutro, pedem a palavra-passe ou a chave de recuperação do cofre. Se perderes as duas, ninguém as consegue abrir. Cada telemóvel tem a sua. O ficheiro CSV para o Excel fica sempre legível.
+
+**Preciso de criar um Cofre de Recuperação novo de cada vez?**
+Não. Crias uma vez e guardas a chave. Depois, «Guardar Ficheiro do Cofre» dá-te o ficheiro atualizado, que abre com a mesma chave, e «Testar a Minha Chave» diz-te se a que tens escrita está certa. O conteúdo do ficheiro parece sempre diferente porque é cifrado de novo de cada vez. «Trocar a Chave» só é preciso se a perdeste ou se alguém a viu: a anterior deixa de servir para os cofres novos, mas um ficheiro antigo continua a abrir com a chave que tinha.
 
 **Como desbloqueio a app? E se restaurar uma cópia?**
 Biometria ou PIN, só neste telemóvel. Ao restaurar uma cópia ou pacote, o bloqueio recomeça, para ninguém ficar fora da própria app. O PIN do autenticador (administrador) é outra coisa: confirma ações sensíveis.

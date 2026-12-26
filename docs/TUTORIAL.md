@@ -157,7 +157,13 @@ Where your money is: the bank balance, piggy banks, cash at home and debts. Card
 It isn’t part of the comparison with the bank, so the future bank connection won’t create differences. “Approximate” = no need to count to the cent; it’s settled when the envelope is opened (Count button).
 
 **How does cash at home work?**
-Optional. If you want the real balance to include the cash you keep, add a place (wallet, envelope, safe…) and count it. The first place (★) is the default: withdrawals and cash payments go there unless you choose another. That cash is already yours: it is not added to the bank account. Places in another currency count in the total once you give the rate.
+Optional. If you want the real balance to include the cash you keep, add a place (wallet, envelope, safe…) and count it. The first place (★) is the default: withdrawals and cash payments go there unless you choose another. That cash is already yours: it is not added to the bank account. Places in another currency count in the total once you give the rate. To change the order, press “↕ Sort”: the first one in the household currency gets the ★.
+
+**I was given cash (a tip, a gift). How do I record it?**
+In New Entry choose Income, write the amount and under “Received in” choose the wallet. The money counts there right away and is not looked for on the bank statement. The next time you write the same description, the app already suggests the wallet. If you counted the wallet on that same day, the app asks whether that money was already in the count.
+
+**How do I see only what I paid or received in a certain way?**
+In Entries, under the search, choose the bank, a wallet, a piggy bank or a card in “Method”. You get the list and, above it, how much came in, how much went out and the difference in that month. What was paid in cash has a label in another colour with the name of the wallet; “(by default)” means that entry did not say which one: open it and choose the right one. In Accounts & Cards, “See Entries” on each place of cash takes you to the same list.
 
 **How do I log a cash withdrawal?**
 Only if you keep track of your cash. In New Entry choose Transfer, pick Cash (or the place, if you have several) as the destination, then “Withdrew From Bank”. It is not an expense: the money only moves from the bank to your cash, so budgets and the month’s totals do not change. With two or more places, “Moved to Another Place” moves money between them. When you import the statement, withdrawal lines are offered as withdrawals. Since the last count, the app estimates each place: count + withdrawals − what you paid in cash from it (in How I Paid, choose Cash or the place). If you don’t log what you pay in cash, just log the withdrawal as an expense.
@@ -166,10 +172,13 @@ Only if you keep track of your cash. In New Entry choose Transfer, pick Cash (or
 Those of any bank that exports transactions as CSV, XLS or XLSX (on the bank’s website or app, look for “export transactions”). In Accounts & Cards › Import Bank Statement, the app finds the date, description and amount (or debit and credit) columns by their names, in 9 languages, and works out whether dates start with the day or the month. Transactions you already logged are linked by themselves; it only asks about what is doubtful or new. Cash withdrawals and deposits are recognised. It is optional: you can log everything by hand.
 
 **How do I manage piggy banks (rename, archive, delete)?**
-→ Accounts & Cards › Bank and Cash — each piggy bank has a ⋯: there you rename it, say where the money is (bank, envelope at home, wallet, other) and whether the amount is approximate, set the counted amount, archive or reactivate it and create a plan. An archived piggy bank no longer shows when you log transfers, but its history stays. There is no “delete” because old entries point to it; archiving gives the same result without breaking anything. “Savings USA” comes from the Excel sheet and is already archived.
+→ Accounts & Cards › Bank and Cash — each piggy bank has a ⋯: there you rename it, say where the money is (bank, envelope at home, wallet, other) and whether the amount is approximate, set the counted amount, archive or reactivate it, create a plan, say whose it is and move money to another one. An archived piggy bank no longer shows when you log transfers, but its history stays. There is no “delete” because old entries point to it; archiving gives the same result without breaking anything.
 
 **How do I log a gift card with an expiry?**
 In Accounts → Gift Cards and Expiry → “New Gift Card”: store, amount, deadline and who gave it. The balance goes into that store’s card and the expiry shows in the Agenda and in the alerts.
+
+**Can one person have two piggy banks, one in the account and one at home?**
+Yes. In Accounts & Cards › Bank and Cash, create one piggy bank for each place. In the ⋯ of each, choose where the money is and, under “Whose it is”, the same person: they show together, with the total. To take money from one to the other, tap “Move Money” in the ⋯ of the one it leaves, type the amount and save. It is a single entry and does not count as spending.
 
 ## Alerts and Review
 
@@ -286,6 +295,9 @@ With biometrics, Android also accepts the phone PIN or pattern, so you do not ne
 
 **Who can open my backup copies?**
 With a copies password, only you. Set it in Settings › Backups and Recovery › Is Your Data Safe?. The app encrypts new copies and also the older ones in Documents/SmollSpenda. On this phone they open without asking; on another one they ask for the password or the vault's recovery key. If you lose both, nobody can open them. Each phone has its own. The CSV file for Excel always stays readable.
+
+**Do I need to create a new Recovery Vault every time?**
+No. You create it once and keep the key. After that, “Save Vault File” gives you the up-to-date file, which opens with the same key, and “Test My Key” tells you whether the one you wrote down is right. The content of the file always looks different because it is encrypted again each time. “Change the Key” is only needed if you lost it or someone saw it: the earlier one no longer works for new vaults, but an old file still opens with the key it had.
 
 **How do I unlock the app? And what if I restore a backup?**
 Biometrics or PIN, only on this phone. When you restore a backup or pack, the lock is reset, so nobody gets locked out of their own app. The authenticator PIN (administrator) is something else: it confirms sensitive actions.

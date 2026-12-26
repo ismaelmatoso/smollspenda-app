@@ -157,7 +157,13 @@ Dónde está tu dinero: el saldo del banco, las huchas, el efectivo en casa y la
 No entra en la comparación con el banco, así que la futura conexión con el banco no crea diferencias. «Aproximado» = no hace falta contar al céntimo; se ajusta cuando se abra el sobre (botón Contar).
 
 **¿Cómo funciona el efectivo en casa?**
-Opcional. Si quieres que el saldo real incluya el efectivo que guardas, añade un lugar (cartera, sobre, caja fuerte…) y cuéntalo. El primer lugar (★) es el predeterminado: las retiradas y los pagos en efectivo van allí salvo que elijas otro. Ese dinero ya es tuyo: no se suma a la cuenta. Los lugares en otra moneda cuentan en el total cuando indiques el cambio.
+Opcional. Si quieres que el saldo real incluya el efectivo que guardas, añade un lugar (cartera, sobre, caja fuerte…) y cuéntalo. El primer lugar (★) es el predeterminado: las retiradas y los pagos en efectivo van allí salvo que elijas otro. Ese dinero ya es tuyo: no se suma a la cuenta. Los lugares en otra moneda cuentan en el total cuando indiques el cambio. Para cambiar el orden, pulsa «↕ Ordenar»: el primero en la moneda de la casa se queda con la ★.
+
+**Me han dado dinero en mano (una propina, un regalo). ¿Cómo lo registro?**
+En Nuevo registro elige Ingreso, escribe el importe y en «Recibido en» elige la cartera. El dinero cuenta allí al momento y no se busca en el extracto del banco. La próxima vez que escribas la misma descripción, la app ya propone la cartera. Si contaste la cartera ese mismo día, la app pregunta si ese dinero ya estaba en el recuento.
+
+**¿Cómo veo solo lo que pagué o recibí de una forma concreta?**
+En Movimientos, debajo de la búsqueda, elige en «Método» el banco, una cartera, una hucha o una tarjeta. Aparece la lista y, encima, cuánto entró, cuánto salió y la diferencia de ese mes. Lo pagado en efectivo lleva una etiqueta de otro color con el nombre de la cartera; «(por defecto)» significa que ese movimiento no decía cuál: ábrelo y elige la correcta. En Cuentas y Tarjetas, «Ver Movimientos» en cada lugar del efectivo te lleva a la misma lista.
 
 **¿Cómo registro una retirada de efectivo?**
 Solo si controlas el efectivo. En Nuevo registro elige Transferencia, como destino Efectivo (o el lugar, si tienes varios) y luego «Retiré del banco». No es un gasto: el dinero solo pasa del banco a tu efectivo, así que los presupuestos y los totales del mes no cambian. Con dos o más lugares, «Pasé a otro lugar» mueve dinero entre ellos. Al importar el extracto, las líneas de retirada se proponen como retirada. Desde el último recuento, la app estima cada lugar: recuento + retiradas − lo que pagaste en efectivo desde él (en Cómo Pagué, elige Efectivo o el lugar). Si no registras lo que pagas en efectivo, registra la retirada como gasto y listo.
@@ -166,10 +172,13 @@ Solo si controlas el efectivo. En Nuevo registro elige Transferencia, como desti
 Los de cualquier banco que exporte los movimientos en CSV, XLS o XLSX (en la web o la app del banco, busca «exportar movimientos»). En Cuentas y Tarjetas › Importar Extracto del Banco, la app busca por su nombre las columnas de fecha, concepto e importe (o cargo y abono), en 9 idiomas, y deduce si la fecha empieza por el día o por el mes. Los movimientos ya registrados se enlazan solos; solo pregunta lo dudoso o nuevo. Reconoce retiradas e ingresos de efectivo. Es opcional: puedes registrarlo todo a mano.
 
 **¿Cómo gestiono las huchas (cambiar el nombre, archivar, borrar)?**
-→ Cuentas y Tarjetas › Banco y Efectivo — cada hucha tiene un ⋯: ahí cambias el nombre, dónde está el dinero (banco, sobre en casa, cartera, otro) y si el importe es aproximado, ajustas el importe contado, archivas o reactivas y creas un plan. Una hucha archivada deja de aparecer al registrar transferencias, pero el historial se mantiene. No hay «borrar» porque los apuntes antiguos apuntan a ella; archivar da el mismo resultado sin romper nada. «Savings USA» viene de la hoja de Excel y ya está archivada.
+→ Cuentas y Tarjetas › Banco y Efectivo — cada hucha tiene un ⋯: ahí cambias el nombre, dónde está el dinero (banco, sobre en casa, cartera, otro) y si el importe es aproximado, ajustas el importe contado, archivas o reactivas, creas un plan, dices de quién es y pasas dinero a otra. Una hucha archivada deja de aparecer al registrar transferencias, pero el historial se mantiene. No hay «borrar» porque los apuntes antiguos apuntan a ella; archivar da el mismo resultado sin romper nada.
 
 **¿Cómo registro una tarjeta regalo con caducidad?**
 En Cuentas → Tarjetas regalo y caducidad → «Nueva tarjeta regalo»: tienda, importe, fecha límite y quién la regaló. El saldo entra en la tarjeta de esa tienda y la caducidad aparece en la Agenda y en los avisos.
+
+**¿Una persona puede tener dos huchas, una en la cuenta y otra en casa?**
+Sí. En Cuentas y Tarjetas › Banco y Efectivo, crea una hucha para cada lugar. En el ⋯ de cada una, elige dónde está el dinero y, en «De quién es», la misma persona: aparecen juntas, con el total. Para llevar dinero de una a otra, toca «Pasar Dinero» en el ⋯ de la hucha de la que sale, escribe el importe y guarda. Es un solo movimiento y no cuenta como gasto.
 
 ## Avisos y Revisión
 
@@ -286,6 +295,9 @@ Con la biometría, Android también acepta el PIN o patrón del móvil, así que
 
 **¿Quién puede abrir mis copias de seguridad?**
 Con una contraseña de las copias, solo tú. Ponla en Configuración › Copias y Recuperación. La app cifra las copias nuevas y también las antiguas que están en Documentos/SmollSpenda. En este móvil se abren sin preguntar; en otro piden la contraseña o la clave de recuperación de la caja fuerte. Si pierdes las dos, nadie puede abrirlas. Cada móvil tiene la suya. El archivo CSV para Excel siempre se puede leer.
+
+**¿Tengo que crear una Caja Fuerte de Recuperación nueva cada vez?**
+No. La creas una vez y guardas la clave. Después, el botón de guardar el archivo te da uno actualizado, que se abre con la misma clave, y «Probar Mi Clave» te dice si la que tienes escrita es correcta. El contenido del archivo siempre parece distinto porque se cifra de nuevo cada vez. «Cambiar la Clave» solo hace falta si la perdiste o si alguien la vio: la anterior deja de servir para los archivos nuevos, pero un archivo antiguo se sigue abriendo con la clave que tenía.
 
 **¿Cómo desbloqueo la app? ¿Y si restauro una copia?**
 Biometría o PIN, solo en este teléfono. Al restaurar una copia o paquete el bloqueo se restablece, para que nadie se quede fuera de su propia app. El PIN del autenticador (administrador) es otra cosa: confirma acciones sensibles.

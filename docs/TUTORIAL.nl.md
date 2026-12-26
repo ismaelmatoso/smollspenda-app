@@ -157,7 +157,13 @@ Waar je geld is: het banksaldo, spaarpotjes, contant geld thuis en schulden. Kaa
 Het maakt geen deel uit van de vergelijking met de bank, dus de toekomstige bankkoppeling maakt geen verschillen. “Bij benadering” = niet op de cent tellen; het wordt geregeld wanneer de envelop wordt geopend (knop Tellen).
 
 **Hoe werkt contant geld thuis?**
-Optioneel. Wil je dat het werkelijke saldo je contant geld meetelt, voeg dan een plek toe (portemonnee, envelop, kluis…) en tel het. De eerste plek (★) is de standaard: opnames en contante betalingen gaan daarheen, tenzij je een andere kiest. Dat geld is al van jou: het komt niet bij de rekening. Plekken in een andere valuta tellen mee zodra je de koers invult.
+Optioneel. Wil je dat het werkelijke saldo je contant geld meetelt, voeg dan een plek toe (portemonnee, envelop, kluis…) en tel het. De eerste plek (★) is de standaard: opnames en contante betalingen gaan daarheen, tenzij je een andere kiest. Dat geld is al van jou: het komt niet bij de rekening. Plekken in een andere valuta tellen mee zodra je de koers invult. Volgorde wijzigen doe je met ‘↕ Sorteren’: de eerste in de munt van het huishouden krijgt de ★.
+
+**Ik kreeg contant geld (een fooi, een cadeau). Hoe boek ik dat?**
+Kies bij een nieuwe boeking Inkomst, vul het bedrag in en kies bij ‘Ontvangen op’ de portemonnee. Het geld telt daar meteen mee en wordt niet op het bankafschrift gezocht. De volgende keer dat je dezelfde omschrijving typt, stelt de app de portemonnee al voor. Heb je de portemonnee op dezelfde dag geteld, dan vraagt de app of dat geld al in de telling zat.
+
+**Hoe zie ik alleen wat ik op een bepaalde manier betaalde of ontving?**
+Kies bij de boekingen onder het zoekveld in ‘Methode’ de bank, een portemonnee, een spaarpotje of een kaart. Je ziet de lijst en daarboven hoeveel er die maand binnenkwam, hoeveel eruit ging en het verschil. Wat contant is betaald heeft een label in een andere kleur met de naam van de portemonnee; ‘(standaard)’ betekent dat die boeking niet zei welke: open hem en kies de juiste. Bij Rekeningen & Kaarten brengt ‘Boekingen Bekijken’ bij elke contante plek je naar dezelfde lijst.
 
 **Hoe boek ik een geldopname?**
 Alleen als je je contant geld bijhoudt. Kies in Nieuwe boeking Overboeking, als bestemming Contant (of de plek, als je er meerdere hebt) en dan 'Van bank opgenomen'. Het is geen uitgave: het geld gaat alleen van de bank naar je contant geld, dus budgetten en maandtotalen veranderen niet. Met twee of meer plekken verplaatst 'Naar andere plek verplaatst' geld tussen de plekken. Bij het importeren van het afschrift worden opnames als opname voorgesteld. Sinds de laatste telling schat de app elke plek: telling + opnames − wat je daaruit contant betaalde (kies bij Betaald met Contant of de plek). Houd je contante betalingen niet bij, boek de opname dan gewoon als uitgave.
@@ -166,10 +172,13 @@ Alleen als je je contant geld bijhoudt. Kies in Nieuwe boeking Overboeking, als 
 Die van elke bank die transacties exporteert als CSV, XLS of XLSX (zoek op de website of in de app van de bank naar ‘transacties exporteren’). In Rekeningen en Kaarten › Bankafschrift Importeren vindt de app de kolommen datum, omschrijving en bedrag (of af en bij) op naam, in 9 talen, en ziet of de datum met de dag of de maand begint. Transacties die je al hebt ingevoerd worden vanzelf gekoppeld; alleen twijfelachtige of nieuwe regels worden gevraagd. Geldopnames en stortingen worden herkend. Het is optioneel: je kunt alles met de hand invoeren.
 
 **Hoe beheer ik spaarpotjes (hernoemen, archiveren, verwijderen)?**
-→ Rekeningen en Kaarten › Bank en Contant — heeft elk spaarpotje een ⋯: daar hernoem je het, geef je aan waar het geld is (bank, envelop thuis, portemonnee, anders) en of het bedrag bij benadering is, stel je het getelde bedrag in, archiveer of heractiveer je het en maak je een plan. Een gearchiveerd spaarpotje verschijnt niet meer bij overboekingen, maar de geschiedenis blijft. Verwijderen kan niet omdat oude boekingen ernaar verwijzen; archiveren geeft hetzelfde resultaat zonder iets te breken. 'Savings USA' komt uit het Excel-blad en is al gearchiveerd.
+→ Rekeningen en Kaarten › Bank en Contant — heeft elk spaarpotje een ⋯: daar hernoem je het, geef je aan waar het geld is (bank, envelop thuis, portemonnee, anders) en of het bedrag bij benadering is, stel je het getelde bedrag in, archiveer of heractiveer je het, maak je een plan, geef je aan van wie het is en verplaats je geld naar een ander. Een gearchiveerd spaarpotje verschijnt niet meer bij overboekingen, maar de geschiedenis blijft. Verwijderen kan niet omdat oude boekingen ernaar verwijzen; archiveren geeft hetzelfde resultaat zonder iets te breken.
 
 **Hoe registreer ik een cadeaubon met vervaldatum?**
 In Rekeningen → Cadeaubonnen en Vervaldatum → “Nieuwe Cadeaubon”: winkel, bedrag, einddatum en wie hem gaf. Het saldo komt op de kaart van die winkel en de vervaldatum verschijnt in de Agenda en in de meldingen.
+
+**Kan één persoon twee spaarpotjes hebben, een op de rekening en een thuis?**
+Ja. Maak in Rekeningen en Kaarten › Bank en Contant een spaarpotje voor elke plek. Kies in de ⋯ van elk waar het geld is en bij “Van wie” dezelfde persoon: ze staan dan samen, met het totaal. Om geld van het ene naar het andere te brengen, tik je op “Geld Verplaatsen” in de ⋯ van het spaarpotje waar het uit komt, vul je het bedrag in en sla je op. Het is één boeking en telt niet als uitgave.
 
 ## Meldingen en Controle
 
@@ -286,6 +295,9 @@ Bij biometrie accepteert Android ook de pincode of het patroon van de telefoon, 
 
 **Wie kan mijn back-ups openen?**
 Met een kopieënwachtwoord alleen jij. Stel het in bij Instellingen › Kopieën en Herstel. De app versleutelt nieuwe kopieën en ook de oudere in Documenten/SmollSpenda. Op deze telefoon openen ze zonder vragen; op een andere vragen ze om het wachtwoord of de herstelsleutel van de kluis. Raak je beide kwijt, dan kan niemand ze openen. Elke telefoon heeft zijn eigen wachtwoord. Het CSV-bestand voor Excel blijft altijd leesbaar.
+
+**Moet ik elke keer een nieuwe herstelkluis maken?**
+Nee. Je maakt hem één keer en bewaart de sleutel. Daarna geeft de opslaanknop je het bijgewerkte bestand, dat met dezelfde sleutel opent, en ‘Mijn Sleutel Testen’ zegt of de sleutel die je opschreef klopt. De inhoud van het bestand ziet er altijd anders uit, omdat het elke keer opnieuw wordt versleuteld. ‘Sleutel Wijzigen’ is alleen nodig als je hem kwijt bent of als iemand hem gezien heeft: de vorige werkt niet meer voor nieuwe bestanden, maar een oud bestand opent nog met zijn eigen sleutel.
 
 **Hoe ontgrendel ik de app? En wat als ik een back-up herstel?**
 Biometrie of pincode, alleen op deze telefoon. Wanneer je een back-up of pakket herstelt, wordt de vergrendeling gereset, zodat niemand buiten de eigen app komt te staan. De authenticator-pincode (beheerder) is iets anders: die bevestigt gevoelige acties.

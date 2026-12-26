@@ -157,7 +157,13 @@ Où est votre argent : le solde bancaire, les tirelires, les espèces à la mais
 Cela n’entre pas dans la comparaison avec la banque, donc la future connexion bancaire ne crée pas d’écarts. « Approximatif » = pas besoin de compter au centime près ; on ajuste quand l’enveloppe est ouverte (bouton Compter).
 
 **Comment fonctionnent les espèces à la maison ?**
-Facultatif. Si tu veux que le solde réel inclue l’argent liquide que tu gardes, ajoute un lieu (portefeuille, enveloppe, coffre…) et compte-le. Le premier lieu (★) est celui par défaut : les retraits et les paiements en espèces y vont, sauf si tu en choisis un autre. Cet argent est déjà à toi : il ne s’ajoute pas au compte. Les lieux dans une autre devise comptent dans le total une fois le taux indiqué.
+Facultatif. Si tu veux que le solde réel inclue l’argent liquide que tu gardes, ajoute un lieu (portefeuille, enveloppe, coffre…) et compte-le. Le premier lieu (★) est celui par défaut : les retraits et les paiements en espèces y vont, sauf si tu en choisis un autre. Cet argent est déjà à toi : il ne s’ajoute pas au compte. Les lieux dans une autre devise comptent dans le total une fois le taux indiqué. Pour changer l’ordre, appuie sur « ↕ Trier » : le premier dans la devise du foyer reçoit la ★.
+
+**On m’a donné des espèces (un pourboire, un cadeau). Comment les noter ?**
+Dans Nouvelle écriture, choisis Revenu, écris le montant et, sous « Reçu sur », choisis le portefeuille. L’argent y compte aussitôt et n’est pas cherché sur le relevé bancaire. La prochaine fois que tu écris la même description, l’app propose déjà le portefeuille. Si tu as compté le portefeuille ce même jour, l’app demande si cet argent était déjà dans le comptage.
+
+**Comment voir seulement ce que j’ai payé ou reçu d’une certaine façon ?**
+Dans Mouvements, sous la recherche, choisis dans « Moyen » la banque, un portefeuille, une tirelire ou une carte. Tu vois la liste et, au-dessus, ce qui est entré, ce qui est sorti et la différence du mois. Ce qui a été payé en espèces porte une étiquette d’une autre couleur avec le nom du portefeuille ; « (par défaut) » veut dire que ce mouvement ne disait pas lequel : ouvre-le et choisis le bon. Dans Comptes & Cartes, « Voir les Mouvements » sur chaque lieu des espèces mène à la même liste.
 
 **Comment saisir un retrait d’espèces ?**
 Seulement si tu suis ton argent liquide. Dans Nouvelle écriture, choisis Virement, puis Espèces (ou le lieu, si tu en as plusieurs) comme destination, puis « Retiré de la banque ». Ce n’est pas une dépense : l’argent passe seulement de la banque à tes espèces, donc les budgets et les totaux du mois ne changent pas. Avec deux lieux ou plus, « Déplacé vers un autre lieu » déplace l’argent entre eux. À l’import du relevé, les lignes de retrait sont proposées comme retraits. Depuis le dernier comptage, l’app estime chaque lieu : comptage + retraits − ce que tu as payé en espèces depuis ce lieu (dans Paiement, choisis Espèces ou le lieu). Si tu ne notes pas ce que tu paies en espèces, saisis simplement le retrait comme dépense.
@@ -166,10 +172,13 @@ Seulement si tu suis ton argent liquide. Dans Nouvelle écriture, choisis Vireme
 Ceux de toute banque qui exporte les opérations en CSV, XLS ou XLSX (sur le site ou l’app de la banque, cherche « exporter les opérations »). Dans Comptes & Cartes › Importer le Relevé Bancaire, l’app trouve par leur nom les colonnes date, libellé et montant (ou débit et crédit), en 9 langues, et devine si la date commence par le jour ou le mois. Les opérations déjà saisies se relient toutes seules ; elle ne pose de questions que sur ce qui est douteux ou nouveau. Les retraits et dépôts d’espèces sont reconnus. C’est facultatif : tu peux tout saisir à la main.
 
 **Comment gérer les tirelires (renommer, archiver, supprimer) ?**
-→ Comptes & Cartes › Banque et Espèces — chaque tirelire a un ⋯ : vous y renommez, indiquez où est l'argent (banque, enveloppe à la maison, portefeuille, autre) et si le montant est approximatif, réglez le montant compté, archivez ou réactivez et créez un plan. Une tirelire archivée n'apparaît plus lors des virements, mais l'historique reste. Il n'y a pas de « supprimer » car les anciennes écritures y renvoient ; archiver donne le même résultat sans rien casser. « Savings USA » vient de la feuille Excel et est déjà archivée.
+→ Comptes & Cartes › Banque et Espèces — chaque tirelire a un ⋯ : vous y renommez, indiquez où est l'argent (banque, enveloppe à la maison, portefeuille, autre) et si le montant est approximatif, réglez le montant compté, archivez ou réactivez, créez un plan, indiquez à qui elle est et déplacez de l’argent vers une autre. Une tirelire archivée n'apparaît plus lors des virements, mais l'historique reste. Il n'y a pas de « supprimer » car les anciennes écritures y renvoient ; archiver donne le même résultat sans rien casser.
 
 **Comment enregistrer une carte cadeau avec une validité ?**
 Dans Comptes → Cartes cadeaux et validité → « Nouvelle carte cadeau » : magasin, montant, date limite et qui l’a offerte. Le solde entre dans la carte de ce magasin et la validité apparaît dans l’Agenda et dans les alertes.
+
+**Une personne peut-elle avoir deux tirelires, une sur le compte et une à la maison ?**
+Oui. Dans Comptes & Cartes › Banque et Espèces, crée une tirelire pour chaque lieu. Dans le ⋯ de chacune, choisis où est l’argent et, sous « À qui », la même personne : elles s’affichent ensemble, avec le total. Pour passer de l’argent de l’une à l’autre, touche « Déplacer l’Argent » dans le ⋯ de celle d’où il sort, saisis le montant et enregistre. C’est une seule écriture et ce n’est pas une dépense.
 
 ## Alertes et Révision
 
@@ -286,6 +295,9 @@ Avec la biométrie, Android accepte aussi le PIN ou schéma du téléphone : inu
 
 **Qui peut ouvrir mes copies de sauvegarde ?**
 Avec un mot de passe des copies, toi seul. Définis-le dans Paramètres › Copies et Récupération. L'appli chiffre les nouvelles copies et aussi les anciennes dans Documents/SmollSpenda. Sur ce téléphone elles s'ouvrent sans rien demander ; sur un autre, elles demandent le mot de passe ou la clé de récupération du coffre. Si tu perds les deux, personne ne peut les ouvrir. Chaque téléphone a le sien. Le fichier CSV pour Excel reste toujours lisible.
+
+**Dois-je créer un nouveau Coffre de Récupération à chaque fois ?**
+Non. Tu le crées une fois et tu gardes la clé. Ensuite, le bouton d’enregistrement donne un fichier à jour, qui s’ouvre avec la même clé, et « Tester Ma Clé » te dit si celle que tu as notée est la bonne. Le contenu du fichier semble toujours différent, car il est chiffré à nouveau à chaque fois. « Changer la Clé » n’est utile que si tu l’as perdue ou si quelqu’un l’a vue : l’ancienne ne sert plus pour les nouveaux fichiers, mais un ancien fichier s’ouvre toujours avec sa clé.
 
 **Comment déverrouiller l'appli ? Et si je restaure une sauvegarde ?**
 Biométrie ou code PIN, uniquement sur ce téléphone. Lors de la restauration d'une sauvegarde ou d'un pack, le verrouillage est réinitialisé, pour que personne ne soit exclu de sa propre appli. Le code PIN de l'authentificateur (administrateur) est autre chose : il confirme les actions sensibles.

@@ -157,7 +157,13 @@ Wo dein Geld ist: Banksaldo, Sparschweine, Bargeld zu Hause und Schulden. Karten
 Es fließt nicht in den Bankvergleich ein, daher entstehen durch die künftige Bankanbindung keine Differenzen. „Ungefähr“ = es muss nicht auf den Cent gezählt werden; es wird beim Öffnen des Umschlags abgeglichen (Schaltfläche Zählen).
 
 **Wie funktioniert Bargeld zu Hause?**
-Optional. Wenn der reale Kontostand dein Bargeld einschließen soll, füge einen Ort hinzu (Geldbörse, Umschlag, Tresor…) und zähle es. Der erste Ort (★) ist der Standard: Abhebungen und Barzahlungen gehen dorthin, außer du wählst einen anderen. Dieses Geld gehört dir schon: Es wird nicht zum Konto addiert. Orte in einer anderen Währung zählen zur Summe, sobald du den Kurs angibst.
+Optional. Wenn der reale Kontostand dein Bargeld einschließen soll, füge einen Ort hinzu (Geldbörse, Umschlag, Tresor…) und zähle es. Der erste Ort (★) ist der Standard: Abhebungen und Barzahlungen gehen dorthin, außer du wählst einen anderen. Dieses Geld gehört dir schon: Es wird nicht zum Konto addiert. Orte in einer anderen Währung zählen zur Summe, sobald du den Kurs angibst. Die Reihenfolge änderst du mit „↕ Sortieren“: Der erste in der Haushaltswährung bekommt den ★.
+
+**Ich habe bar Geld bekommen (Trinkgeld, Geschenk). Wie buche ich das?**
+Wähle bei einer neuen Buchung Einnahme, gib den Betrag ein und wähle bei „Eingegangen auf“ die Geldbörse. Das Geld zählt sofort dort und wird nicht im Kontoauszug gesucht. Bei derselben Beschreibung schlägt die App die Geldbörse beim nächsten Mal schon vor. Hast du die Geldbörse am selben Tag gezählt, fragt die App, ob das Geld schon mitgezählt war.
+
+**Wie sehe ich nur, was ich auf eine bestimmte Art bezahlt oder erhalten habe?**
+Wähle bei den Buchungen unter der Suche in „Zahlungsart“ die Bank, eine Geldbörse, ein Sparschwein oder eine Karte. Du siehst die Liste und darüber, wie viel in diesem Monat hereinkam, wie viel hinausging und die Differenz. Bar Bezahltes trägt ein Etikett in einer anderen Farbe mit dem Namen der Geldbörse; „(Vorgabe)“ heißt, dass die Buchung nicht sagte, welche: Öffne sie und wähle die richtige. Bei Konten & Karten führt „Buchungen Ansehen“ an jedem Bargeldort zur selben Liste.
 
 **Wie erfasse ich eine Bargeldabhebung?**
 Nur wenn du dein Bargeld verfolgst. Wähle in Neuer Eintrag Überweisung, als Ziel Bargeld (oder den Ort, wenn du mehrere hast) und dann „Von der Bank abgehoben“. Es ist keine Ausgabe: Das Geld wechselt nur von der Bank ins Bargeld, Budgets und Monatssummen ändern sich nicht. Mit zwei oder mehr Orten verschiebt „In einen anderen Ort gelegt“ Geld zwischen ihnen. Beim Import des Kontoauszugs werden Abhebungen als Abhebung vorgeschlagen. Seit der letzten Zählung schätzt die App jeden Ort: Zählung + Abhebungen − was du daraus bar bezahlt hast (unter Bezahlt mit Bargeld oder den Ort wählen). Wenn du Barzahlungen nicht erfasst, erfasse die Abhebung einfach als Ausgabe.
@@ -165,11 +171,14 @@ Nur wenn du dein Bargeld verfolgst. Wähle in Neuer Eintrag Überweisung, als Zi
 **Welche Kontoauszüge kann ich importieren?**
 Die jeder Bank, die Umsätze als CSV, XLS oder XLSX exportiert (auf der Website oder in der App der Bank „Umsätze exportieren“ suchen). Unter Konten & Karten › Kontoauszug Importieren findet die App die Spalten Datum, Buchungstext und Betrag (oder Soll und Haben) über ihre Namen in 9 Sprachen und erkennt, ob das Datum mit Tag oder Monat beginnt. Bereits erfasste Buchungen werden selbst verknüpft; gefragt wird nur nach Unklarem oder Neuem. Bargeldabhebungen und -einzahlungen werden erkannt. Es ist optional: Du kannst alles von Hand erfassen.
 
-**Wie verwalte ich Spardosen (umbenennen, archivieren, löschen)?**
-→ Konten & Karten › Bank und Bargeld — hat jede Spardose ein ⋯: Dort benennst du sie um, sagst, wo das Geld ist (Bank, Umschlag zu Hause, Geldbeutel, anderes) und ob der Betrag ungefähr ist, gibst den gezählten Betrag ein, archivierst oder reaktivierst sie und legst einen Plan an. Eine archivierte Spardose erscheint beim Erfassen von Überweisungen nicht mehr, der Verlauf bleibt. Ein „Löschen“ gibt es nicht, weil alte Einträge auf sie verweisen; Archivieren hat dasselbe Ergebnis, ohne etwas zu zerstören. „Savings USA“ stammt aus der Excel-Tabelle und ist bereits archiviert.
+**Wie verwalte ich Sparschweine (umbenennen, archivieren, löschen)?**
+→ Konten & Karten › Bank und Bargeld — hat jedes Sparschwein ein ⋯: Dort benennst du es um, sagst, wo das Geld ist (Bank, Umschlag zu Hause, Geldbeutel, anderes) und ob der Betrag ungefähr ist, gibst den gezählten Betrag ein, archivierst oder reaktivierst es, legst einen Plan an, sagst, wem es gehört, und verschiebst Geld in ein anderes. Ein archiviertes Sparschwein erscheint beim Erfassen von Überweisungen nicht mehr, der Verlauf bleibt. Ein „Löschen“ gibt es nicht, weil alte Einträge darauf verweisen; Archivieren hat dasselbe Ergebnis, ohne etwas zu zerstören.
 
 **Wie erfasse ich eine Geschenkkarte mit Ablauf?**
 In Konten → Geschenkkarten und Ablauf → „Neue Geschenkkarte“: Geschäft, Betrag, Frist und wer sie geschenkt hat. Das Guthaben geht auf die Karte dieses Geschäfts und der Ablauf erscheint im Kalender und in den Hinweisen.
+
+**Kann eine Person zwei Sparschweine haben, eines auf dem Konto und eines zu Hause?**
+Ja. Lege unter Konten & Karten › Bank und Bargeld für jeden Ort ein Sparschwein an. Wähle im ⋯ jedes Sparschweins, wo das Geld ist, und unter „Wem es gehört“ dieselbe Person: Sie stehen dann zusammen, mit der Summe. Um Geld von einem ins andere zu legen, tippe im ⋯ des Sparschweins, aus dem es kommt, auf „Geld Verschieben“, gib den Betrag ein und speichere. Das ist ein einziger Eintrag und zählt nicht als Ausgabe.
 
 ## Hinweise und Prüfung
 
@@ -287,6 +296,9 @@ Bei Biometrie akzeptiert Android auch PIN oder Muster des Handys, du brauchst al
 **Wer kann meine Sicherungskopien öffnen?**
 Mit einem Kopien-Passwort nur du. Lege es unter Einstellungen › Kopien und Wiederherstellung fest. Die App verschlüsselt neue Kopien und auch die älteren unter Dokumente/SmollSpenda. Auf diesem Handy öffnen sie sich ohne Nachfrage; auf einem anderen fragen sie nach dem Passwort oder dem Wiederherstellungsschlüssel des Tresors. Verlierst du beides, kann sie niemand öffnen. Jedes Handy hat sein eigenes. Die CSV-Datei für Excel bleibt immer lesbar.
 
+**Muss ich jedes Mal einen neuen Wiederherstellungstresor erstellen?**
+Nein. Du erstellst ihn einmal und bewahrst den Schlüssel auf. Danach bekommst du mit der Schaltfläche zum Speichern die aktuelle Datei, die sich mit demselben Schlüssel öffnet, und „Meinen Schlüssel Testen“ sagt dir, ob der aufgeschriebene stimmt. Der Inhalt der Datei sieht immer anders aus, weil sie jedes Mal neu verschlüsselt wird. „Schlüssel Ändern“ brauchst du nur, wenn du ihn verloren hast oder jemand ihn gesehen hat: Der alte passt nicht mehr zu neuen Dateien, eine alte Datei öffnet sich aber weiter mit ihrem Schlüssel.
+
 **Wie entsperre ich die App? Und was, wenn ich ein Backup wiederherstelle?**
 Biometrie oder PIN, nur auf diesem Handy. Beim Wiederherstellen eines Backups oder Pakets wird die Sperre zurückgesetzt, damit niemand aus der eigenen App ausgesperrt wird. Die Authenticator-PIN (Administrator) ist etwas anderes: Sie bestätigt sensible Aktionen.
 
@@ -358,7 +370,7 @@ Fristen von Verträgen, Garantien und Fahrzeugen sowie Ablaufdaten im Vorrat; di
 Nein. SmollSpenda ist weder Finanz-, Anlage- oder Steuerberatung noch Buchhaltung oder Anwalt. Die Budget-Gesundheit, die Möglichen Einsparungen, die Vorschläge und die KI-Tipps sind automatische, informative Berechnungen nur aus deinen Eingaben: Sie können falsch oder unvollständig sein und kennen nicht deine ganze Lage. Du entscheidest; bei wichtigen Entscheidungen (Kredite, Anlagen, Steuern, Verträge) frag eine qualifizierte Fachperson. Die Nutzungsbedingungen erklären das im Detail.
 
 **Ich habe schon Erspartes. Wie verknüpfe ich es mit einem Plan mit Ziel?**
-Tippe unter Konten & Karten bei der Spardose auf „Plan Erstellen“. Der Plan öffnet sich bereits mit diesem Konto verknüpft: Du gibst Ziel und Frist an (der Monatsbetrag ist optional). Was schon dort liegt, zählt sofort für das Ziel.
+Tippe unter Konten & Karten beim Sparschwein auf „Plan Erstellen“. Der Plan öffnet sich bereits mit diesem Konto verknüpft: Du gibst Ziel und Frist an (der Monatsbetrag ist optional). Was schon dort liegt, zählt sofort für das Ziel.
 
 **Kann ich einen Plan anhalten, ohne das Gesparte zu verlieren?**
 Ja: „Anhalten“ stoppt die monatliche Überweisung, aber Konto und Betrag bleiben, wie sie sind. „Fortsetzen“ macht ab dem aktuellen Betrag weiter, ohne die angehaltenen Monate als Rückstand zu zählen. „Plan Abbrechen“ schließt den Plan und fragt, wohin das Geld geht.
