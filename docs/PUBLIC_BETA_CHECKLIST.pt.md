@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 7/21
+## Antes da v1.0 — 10/24
 
 ### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
@@ -254,6 +254,18 @@ _Feito: 2026-12-26_
 ### ✅ U46 · 🛠 Movimentos filtrados pela forma como se pagou ou recebeu, com a soma; o dinheiro destaca-se com o local (v0.99.0)
 
 _Feito: 2026-12-26_
+
+### ✅ U47 · 🛠 A mesma pessoa em dois registos é detetada e junta num só; um segundo telemóvel já não entra como pessoa nova (v0.99.1)
+
+_Feito: 2026-12-27_
+
+### ✅ U48 · 🛠 Uma autorização de nuvem que acabou é dita e renova-se com um toque; pedidos de revisão mostrados uma só vez (v0.99.1)
+
+_Feito: 2026-12-27_
+
+### ✅ U49 · 🛠 Extrato do banco em PDF, de qualquer banco, com cada linha confirmada pelo saldo (v0.99.1)
+
+_Feito: 2026-12-27_
 
 ### ⬜ U44 · 🛠 Verificação do mês com o extrato: o que está confirmado, o que falta, o que foi mal escrito, e o que provavelmente explica a diferença (B: logo a seguir)
 

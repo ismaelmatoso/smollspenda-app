@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 7/21
+## Before v1.0 — 10/24
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -254,6 +254,18 @@ _Done: 2026-12-26_
 ### ✅ U46 · 🛠 Entries filtered by how they were paid or received, with the total; cash stands out with its place (v0.99.0)
 
 _Done: 2026-12-26_
+
+### ✅ U47 · 🛠 The same person in two records is noticed and joined into one; a second phone no longer enters as a new person (v0.99.1)
+
+_Done: 2026-12-27_
+
+### ✅ U48 · 🛠 A cloud sign-in that ended says so and is renewed with one tap; review requests listed once (v0.99.1)
+
+_Done: 2026-12-27_
+
+### ✅ U49 · 🛠 Bank statement in PDF, any bank, each line checked against the balance (v0.99.1)
+
+_Done: 2026-12-27_
 
 ### ⬜ U44 · 🛠 Monthly check with the bank statement: what is confirmed, what is missing, what was typed wrong, and what probably explains the difference (B: soon after)
 
