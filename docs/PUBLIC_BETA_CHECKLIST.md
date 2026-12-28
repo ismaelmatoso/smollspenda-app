@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 13/27
+## Before v1.0 — 16/29
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -228,7 +228,7 @@ _Done: 2026-12-25_
 
 1. Both need a privacy policy (V08) and screenshots (already generated in 9 languages). Google Play also covers V06.
 
-### ⬜ V14 · 👤 iPhone and iPad in v1: test on the owner's iPad (B: soon after)
+### ⬜ V14 · 👤 iPhone and iPad in v1: test on the owner's iPad (paused since 28 Dec 2026, by the owner) (B: soon after)
 
 1. Decided on 25 Dec 2026: iPhone and iPad come in, with the owner's iPad as the test device.
 2. Ready and compiled (25 Dec 2026, in the public repository). In a simulated iPad with iPadOS 27 it opens, keeps the household keys after a restart, writes files and answers the unlock question.
@@ -279,8 +279,16 @@ _Done: 2026-12-27_
 
 _Done: 2026-12-27_
 
-### ⬜ U44 · 🛠 Monthly check with the bank statement: what is confirmed, what is missing, what was typed wrong, and what probably explains the difference (B: soon after)
+### ✅ U53 · 🛠 Pantry: only expiry dates written by hand alert; estimates are optional (v0.100.0)
 
-1. Today the statement only finds what is missing in the app. Missing: entries of the app that the bank does not show, wrong amounts, repeated entries, and suspects for the unexplained difference.
+_Done: 2026-12-28_
+
+### ✅ U54 · 🛠 Sync: a field taken off an entry stays off on every phone (v0.100.1)
+
+_Done: 2026-12-28_
+
+### ✅ U44 · 🛠 Monthly check with the bank statement: what is confirmed, what is missing, what was typed wrong, and what probably explains the difference (v0.100.0)
+
+_Done: 2026-12-28_
 
 ### ⬜ D25 · 🛠 A phone on an older data version than the household stops syncing by itself and asks to update (A: before the phase ends)

@@ -57,6 +57,9 @@ Es lo que acumulas con las compras. Puede ser perpetuo o tener caducidad; la app
 **¿Cómo funcionan los mínimos?**
 Cada producto tiene un stock mínimo. Cuando baja de él, aparece en las alertas y se sugiere en la lista de la compra.
 
+**¿De qué caducidades me avisa la app?**
+Solo de las que escribes a mano, desde 3 días antes. Un producto sin caducidad escrita queda sin fecha y sin aviso. Si quieres que la app calcule las demás, abre Configuración, busca «Caducidades de la Despensa» y activa «Estimar las Demás»; aparecen con ≈. Los avisos de esas son una segunda opción en el mismo sitio.
+
 **¿Puedo usar onzas, libras y fl oz en lugar de gramos y mililitros?**
 Sí. Elige el sistema en el asistente o en Ajustes › Idioma: Métrico (gr, kg, ml, cl, L), Imperial de EE. UU. (oz, lb, fl oz, cup, gal), Imperial del Reino Unido (oz, lb, fl oz, pt, gal; la fl oz y el galón británicos son distintos de los americanos) o Mixto (muestra en métrico y deja escribir en ambos). Cada móvil elige: la app guarda siempre en gr, ml o unidades y convierte al mostrar y al escribir, así que dos personas de la misma casa pueden ver sistemas distintos sin cambiar los datos. Los productos por unidad siguen por unidad; puedes indicar cuánto pesa o contiene cada una (Cada unidad ≈) para las recetas.
 
@@ -169,10 +172,13 @@ En Movimientos, debajo de la búsqueda, elige en «Método» el banco, una carte
 Solo si controlas el efectivo. En Nuevo registro elige Transferencia: en «De» la cuenta bancaria y en «A» tu cartera (u otro lugar). No es un gasto: el dinero solo pasa del banco a tu efectivo, así que los presupuestos y los totales del mes no cambian. La misma lista sirve para lo demás: ingresar, pasar de una hucha a la cartera o entre dos carteras. Al importar el extracto, las líneas de retirada se proponen como retirada. Desde el último recuento, la app estima cada lugar: recuento + retiradas − lo que pagaste en efectivo desde él (en Cómo Pagué, elige Efectivo o el lugar). Si no registras lo que pagas en efectivo, registra la retirada como gasto y listo.
 
 **¿Qué extractos bancarios puedo importar?**
-Los de cualquier banco que exporte los movimientos en CSV, XLS o XLSX (en la web o la app del banco, busca «exportar movimientos»). En Cuentas y Tarjetas › Importar Extracto del Banco, la app busca por su nombre las columnas de fecha, concepto e importe (o cargo y abono), en 9 idiomas, y deduce si la fecha empieza por el día o por el mes. Los movimientos ya registrados se enlazan solos; solo pregunta lo dudoso o nuevo. Reconoce retiradas e ingresos de efectivo. Es opcional: puedes registrarlo todo a mano. También lee el extracto en PDF y comprueba cada línea con el saldo.
+Los de cualquier banco que exporte los movimientos en CSV, XLS o XLSX (en la web o la app del banco, busca «exportar movimientos»). En Cuentas y Tarjetas › Revisión del Extracto, la app busca por su nombre las columnas de fecha, concepto e importe (o cargo y abono), en 9 idiomas, y deduce si la fecha empieza por el día o por el mes. Los movimientos ya registrados se enlazan solos; solo pregunta lo dudoso o nuevo. Reconoce retiradas e ingresos de efectivo. Es opcional: puedes registrarlo todo a mano. También lee el extracto en PDF y comprueba cada línea con el saldo.
 
 **¿Cómo gestiono las huchas (cambiar el nombre, archivar, borrar)?**
 → Cuentas y Tarjetas › Banco y Efectivo — cada hucha tiene un ⋯: ahí cambias el nombre, dónde está el dinero (banco, sobre en casa, cartera, otro) y si el importe es aproximado, ajustas el importe contado, archivas o reactivas, creas un plan, dices de quién es y pasas dinero a otra. Una hucha archivada deja de aparecer al registrar transferencias, pero el historial se mantiene. No hay «borrar» porque los apuntes antiguos apuntan a ella; archivar da el mismo resultado sin romper nada.
+
+**¿Cómo reviso el mes con el extracto del banco?**
+En Cuentas y Tarjetas abre «Revisión del Extracto» y elige el archivo del banco. La app muestra la diferencia en esos días y una tarjeta por cada punto que la explica: lo que falta por registrar, importes mal escritos, repetidos, o lo que en realidad se pagó en efectivo. Resuelves cada uno con un toque y siempre puedes Deshacer. Cuando no quede ninguno, pulsa «Marcar como Revisado». Lo que aún no ha salido del banco espera al próximo extracto. El archivo no se guarda: si cierras la app a medias, elígelo otra vez y sigues donde estabas.
 
 **¿Cómo registro una tarjeta regalo con caducidad?**
 En Cuentas → Tarjetas regalo y caducidad → «Nueva tarjeta regalo»: tienda, importe, fecha límite y quién la regaló. El saldo entra en la tarjeta de esa tienda y la caducidad aparece en la Agenda y en los avisos.

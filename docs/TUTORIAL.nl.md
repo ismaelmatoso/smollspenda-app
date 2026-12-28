@@ -57,6 +57,9 @@ Het is wat je met aankopen opbouwt. Het kan eeuwig geldig zijn of een vervaldatu
 **Hoe werken minimumvoorraden?**
 Elk product heeft een minimumvoorraad. Zakt het eronder, dan verschijnt het in de meldingen en wordt het voorgesteld voor de boodschappenlijst.
 
+**Voor welke houdbaarheidsdata krijg ik een melding?**
+Alleen voor data die je zelf invult, vanaf 3 dagen ervoor. Een product zonder ingevulde datum heeft geen datum en geen melding. Wil je dat de app de andere berekent, open dan Instellingen, zoek ‘Houdbaarheid in de Voorraad’ en zet ‘De Andere Schatten’ aan; ze verschijnen met ≈. Meldingen daarvoor zijn een tweede optie op dezelfde plek.
+
 **Kan ik ons, pond en fl oz gebruiken in plaats van gram en milliliter?**
 Ja. Kies het systeem in de wizard of in Instellingen › Taal: Metrisch (gr, kg, ml, cl, L), Imperiaal VS (oz, lb, fl oz, cup, gal), Imperiaal VK (oz, lb, fl oz, pt, gal; de Britse fl oz en gallon verschillen van de Amerikaanse) of Gemengd (toont metrisch, je typt in beide). Elke telefoon kiest zelf: de app bewaart altijd in gr, ml of stuks en rekent om bij tonen en typen, dus twee mensen in hetzelfde huishouden kunnen verschillende systemen zien zonder de gegevens te veranderen. Producten per stuk blijven per stuk; je kunt opgeven wat één stuk weegt of bevat (Elk stuk ≈) zodat recepten het gebruiken.
 
@@ -169,10 +172,13 @@ Kies bij de boekingen onder het zoekveld in ‘Methode’ de bank, een portemonn
 Alleen als je je contant geld bijhoudt. Kies in Nieuwe boeking Overboeking: de bankrekening bij ‘Van’ en je portemonnee (of een andere plek) bij ‘Naar’. Het is geen uitgave: het geld gaat alleen van de bank naar je contant geld, dus budgetten en maandtotalen veranderen niet. Dezelfde lijst doet de rest: storten, van een spaarpotje naar je portemonnee of tussen twee portemonnees. Bij het importeren van het afschrift worden opnames als opname voorgesteld. Sinds de laatste telling schat de app elke plek: telling + opnames − wat je daaruit contant betaalde (kies bij Betaald met Contant of de plek). Houd je contante betalingen niet bij, boek de opname dan gewoon als uitgave.
 
 **Welke bankafschriften kan ik importeren?**
-Die van elke bank die transacties exporteert als CSV, XLS of XLSX (zoek op de website of in de app van de bank naar ‘transacties exporteren’). In Rekeningen en Kaarten › Bankafschrift Importeren vindt de app de kolommen datum, omschrijving en bedrag (of af en bij) op naam, in 9 talen, en ziet of de datum met de dag of de maand begint. Transacties die je al hebt ingevoerd worden vanzelf gekoppeld; alleen twijfelachtige of nieuwe regels worden gevraagd. Geldopnames en stortingen worden herkend. Het is optioneel: je kunt alles met de hand invoeren. Ze leest ook het afschrift in PDF en controleert elke regel met het saldo.
+Die van elke bank die transacties exporteert als CSV, XLS of XLSX (zoek op de website of in de app van de bank naar ‘transacties exporteren’). In Rekeningen en Kaarten › Afschrift Controleren vindt de app de kolommen datum, omschrijving en bedrag (of af en bij) op naam, in 9 talen, en ziet of de datum met de dag of de maand begint. Transacties die je al hebt ingevoerd worden vanzelf gekoppeld; alleen twijfelachtige of nieuwe regels worden gevraagd. Geldopnames en stortingen worden herkend. Het is optioneel: je kunt alles met de hand invoeren. Ze leest ook het afschrift in PDF en controleert elke regel met het saldo.
 
 **Hoe beheer ik spaarpotjes (hernoemen, archiveren, verwijderen)?**
 → Rekeningen en Kaarten › Bank en Contant — heeft elk spaarpotje een ⋯: daar hernoem je het, geef je aan waar het geld is (bank, envelop thuis, portemonnee, anders) en of het bedrag bij benadering is, stel je het getelde bedrag in, archiveer of heractiveer je het, maak je een plan, geef je aan van wie het is en verplaats je geld naar een ander. Een gearchiveerd spaarpotje verschijnt niet meer bij overboekingen, maar de geschiedenis blijft. Verwijderen kan niet omdat oude boekingen ernaar verwijzen; archiveren geeft hetzelfde resultaat zonder iets te breken.
+
+**Hoe controleer ik de maand met het bankafschrift?**
+Open in Rekeningen & Kaarten ‘Afschrift Controleren’ en kies het bestand van je bank. De app toont het verschil in die dagen en een kaart voor elk punt dat het verklaart: wat ontbreekt, verkeerd getypte bedragen, dubbele, of wat eigenlijk contant is betaald. Je lost elk punt met één tik op en kunt het altijd ongedaan maken. Is er niets meer over, tik dan op ‘Markeren als Gecontroleerd’. Wat nog niet is afgeschreven wacht op het volgende afschrift. Het bestand wordt niet bewaard: sluit je de app halverwege, kies het dan opnieuw en ga verder waar je was.
 
 **Hoe registreer ik een cadeaubon met vervaldatum?**
 In Rekeningen → Cadeaubonnen en Vervaldatum → “Nieuwe Cadeaubon”: winkel, bedrag, einddatum en wie hem gaf. Het saldo komt op de kaart van die winkel en de vervaldatum verschijnt in de Agenda en in de meldingen.

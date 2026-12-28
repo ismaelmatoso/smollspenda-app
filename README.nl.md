@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <b>Nederlands</b></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.99.3-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.100.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -76,7 +76,7 @@ Elk gezin is eigenaar van zijn gegevens: ze blijven versleuteld op de telefoon e
 | 📱 **Telefoon en tablet** | Op een tablet of breed scherm gebruikt de app één gecentreerde kolom met tegels in meerdere kolommen. |
 | 🧭 **Opgeruimde schermen** | Het belangrijkste in beeld op 360 px en in elke taal: een nieuwe boeking past op één scherm met Opslaan altijd binnen bereik; uitleg zit achter het **?** van elke sectie, dat de Help bij die vraag opent. |
 | 🏧 **Contant geld, optioneel** | Alleen als je wilt: plekken als Portemonnee of een envelop, elk in zijn eigen valuta. Opnames zijn een Overboeking naar Contant, geen uitgave; de app schat elke plek en je kunt geld tussen plekken verplaatsen. Niemand hoeft te zeggen hoe hij betaalde. |
-| 🏦 **Afschriften van elke bank** | Importeer de CSV- of Excel-export van je bank: de kolommen datum, omschrijving en bedrag (of af/bij) worden op naam gevonden in 9 talen; alleen twijfelachtige of nieuwe regels worden gevraagd. |
+| 🏦 **Afschrift controleren, elke bank** | Laad één keer per maand de pdf, CSV of Excel van je bank: de app toont het exacte verschil en wat het verklaart (ontbreekt, verkeerd getypt, dubbel of contant betaald), elk punt los je met één tik op. Kolommen worden op naam gevonden in 9 talen; het bestand wordt nooit bewaard. |
 
 ## Talen en valuta
 

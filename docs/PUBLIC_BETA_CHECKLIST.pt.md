@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 13/27
+## Antes da v1.0 — 16/29
 
 ### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
@@ -228,7 +228,7 @@ _Feito: 2026-12-25_
 
 1. Ambas precisam de política de privacidade (V08) e capturas de ecrã (já geradas em 9 idiomas). A Google Play também resolve o V06.
 
-### ⬜ V14 · 👤 iPhone e iPad na v1: testar no iPad do dono (B: logo a seguir)
+### ⬜ V14 · 👤 iPhone e iPad na v1: testar no iPad do dono (em pausa desde 28/12/2026, a pedido do dono) (B: logo a seguir)
 
 1. Decidido a 25 dez 2026: o iPhone e o iPad entram, com o iPad do dono como aparelho de teste.
 2. Pronto e compilado (25 dez 2026, no repositório público). Num iPad simulado com iPadOS 27 abre, mantém as chaves da casa depois de reiniciar, grava ficheiros e responde ao desbloqueio.
@@ -279,8 +279,16 @@ _Feito: 2026-12-27_
 
 _Feito: 2026-12-27_
 
-### ⬜ U44 · 🛠 Verificação do mês com o extrato: o que está confirmado, o que falta, o que foi mal escrito, e o que provavelmente explica a diferença (B: logo a seguir)
+### ✅ U53 · 🛠 Despensa: só alertam as validades escritas à mão; as estimadas são opcionais (v0.100.0)
 
-1. Hoje o extrato só encontra o que falta na app. Falta: movimentos da app que o banco não mostra, valores trocados, repetidos, e os suspeitos da diferença por explicar.
+_Feito: 2026-12-28_
+
+### ✅ U54 · 🛠 Sincronização: um campo retirado de um lançamento fica retirado em todos os telemóveis (v0.100.1)
+
+_Feito: 2026-12-28_
+
+### ✅ U44 · 🛠 Verificação do mês com o extrato: o que está confirmado, o que falta, o que foi mal escrito, e o que provavelmente explica a diferença (v0.100.0)
+
+_Feito: 2026-12-28_
 
 ### ⬜ D25 · 🛠 Um telemóvel com uma versão de dados mais antiga do que a casa para de sincronizar sozinho e pede para atualizar (A: antes de a fase acabar)

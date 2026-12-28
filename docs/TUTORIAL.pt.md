@@ -57,6 +57,9 @@ No crédito (Planeamentos → Créditos) e nos cartões e plataformas de crédit
 **Como funcionam os mínimos?**
 Cada produto tem um stock mínimo. Quando fica abaixo, aparece nos alertas e sugere-se na lista de compras.
 
+**De que validades me avisa a app?**
+Só das que escreves à mão, a partir de 3 dias antes. Um produto sem validade escrita fica sem data e sem alerta. Se quiseres que a app calcule as outras, abre Configurações › Aspeto e Avisos › Validades da Despensa e liga «Estimar as Outras»; aparecem com ≈. Os alertas para essas são uma segunda opção, no mesmo sítio.
+
 **Posso usar onças, libras e fl oz em vez de gramas e mililitros?**
 Sim. Escolhe o sistema no assistente ou em Configurações › Idioma: Métrico (gr, kg, ml, cl, L), Imperial dos EUA (oz, lb, fl oz, cup, gal), Imperial do Reino Unido (oz, lb, fl oz, pt, gal; o fl oz e o galão britânicos são diferentes dos americanos) ou Misto (mostra em métrico e deixa escrever nos dois). A escolha é de cada telemóvel: a app guarda sempre em gr, ml ou unidades e converte ao mostrar e ao escrever, por isso duas pessoas da mesma casa podem ver em sistemas diferentes sem mudar nada aos dados. Produtos contados à unidade continuam à unidade; podes dizer quanto pesa ou leva cada unidade (Cada unidade ≈) para as receitas usarem.
 
@@ -169,10 +172,13 @@ Em Movimentos, por baixo da pesquisa, escolhe em «Método» o banco, uma cartei
 Só se acompanhares o dinheiro em mão. Em Novo Lançamento escolhe Transferência: em «De» a Conta Bancária, em «Para» a tua carteira (ou outro local). Não é despesa: o dinheiro só passa do banco para a mão, por isso os orçamentos e os totais do mês não mudam. A mesma lista serve para o resto: depositar, passar de um mealheiro para a carteira ou entre duas carteiras. Ao importar o extrato, as linhas de levantamento são propostas como levantamento. Desde a última contagem, a app estima cada local: contagem + levantamentos − o que pagaste em dinheiro a partir dele (em Como Paguei, escolhe Dinheiro ou o local). Se não registas o que pagas em dinheiro, lança simplesmente o levantamento como despesa.
 
 **Que extratos bancários posso importar?**
-Os de qualquer banco que exporte os movimentos em CSV, XLS ou XLSX (no site ou na app do banco, procura «exportar movimentos»). Em Contas & Cartões › Importar Extrato do Banco, a app procura pelo nome as colunas de data, descrição e montante (ou débito e crédito), em 9 línguas, e percebe se a data começa pelo dia ou pelo mês. Movimentos já lançados ficam ligados sozinhos; só pergunta o que é duvidoso ou novo. Levantamentos e depósitos de dinheiro são reconhecidos. É opcional: podes lançar tudo à mão. Também lê o extrato em PDF e confirma cada linha pelo saldo.
+Os de qualquer banco que exporte os movimentos em CSV, XLS ou XLSX (no site ou na app do banco, procura «exportar movimentos»). Em Contas & Cartões › Auditoria do Extrato, a app procura pelo nome as colunas de data, descrição e montante (ou débito e crédito), em 9 línguas, e percebe se a data começa pelo dia ou pelo mês. Movimentos já lançados ficam ligados sozinhos; só pergunta o que é duvidoso ou novo. Levantamentos e depósitos de dinheiro são reconhecidos. É opcional: podes lançar tudo à mão. Também lê o extrato em PDF e confirma cada linha pelo saldo.
 
 **Como giro os mealheiros (mudar o nome, arquivar, apagar)?**
 → Contas & Cartões › Banco e Dinheiro — cada mealheiro tem um ⋯: aí mudas o nome, onde está o dinheiro (banco, envelope em casa, carteira, outro) e se o valor é aproximado, acertas o valor contado, arquivas ou reativas, crias um plano, dizes de quem é e passas dinheiro para outro. Um mealheiro arquivado deixa de aparecer ao lançar transferências, mas o histórico fica. Não há «apagar» porque os lançamentos antigos apontam para ele; arquivar dá o mesmo resultado sem estragar nada.
+
+**Como confiro o mês com o extrato do banco?**
+Em Contas & Cartões abre «Auditoria do Extrato» e escolhe o ficheiro do banco. A app mostra a diferença nesses dias e um cartão por cada ponto que a explica: o que falta registar, valores mal escritos, repetidos, ou o que afinal foi pago em dinheiro. Resolves cada um com um toque e podes sempre Desfazer. Quando não sobrar nenhum, carrega em «Marcar como Verificado». O que ainda não saiu do banco fica à espera do próximo extrato. O ficheiro não é guardado: se fechares a app a meio, escolhe-o outra vez e continuas onde estavas.
 
 **Como registo um giftcard com validade?**
 Em Contas → Giftcards e Validade → “Novo Giftcard”: loja, valor, data limite e quem ofereceu. O saldo entra no cartão dessa loja e a validade aparece na Agenda e nos avisos.

@@ -57,6 +57,9 @@ It is what you accumulate from purchases. It can be perpetual or have an expiry;
 **How do minimums work?**
 Each product has a minimum stock. When it drops below, it shows up in alerts and is suggested for the shopping list.
 
+**Which expiry dates does the app alert me about?**
+Only the ones you write by hand, from 3 days before. A product with no written date has no date and no alert. If you want the app to work out the others, open Settings and search for “Pantry Expiry Dates”, then turn on “Estimate the Others”; they are shown with ≈. Alerts for those are a second option in the same place.
+
 **Can I use ounces, pounds and fl oz instead of grams and millilitres?**
 Yes. Pick the system in the wizard or in Settings › Language: Metric (g, kg, ml, cl, L), US Customary (oz, lb, fl oz, cup, gal), UK Imperial (oz, lb, fl oz, pt, gal; the British fl oz and gallon differ from the American ones) or Mixed (shows metric and lets you type in both). Each phone chooses: the app always stores grams, millilitres or units and converts when showing and typing, so two people in the same household can see different systems without changing the data. Products counted by the unit stay by the unit; you can say what each one weighs or holds (Each one ≈) for recipes to use.
 
@@ -169,10 +172,13 @@ In Entries, under the search, choose the bank, a wallet, a piggy bank or a card 
 Only if you keep track of your cash. In New Entry choose Transfer: Bank Account under “From” and your wallet (or another place) under “To”. It is not an expense: the money only moves from the bank to your cash, so budgets and the month’s totals do not change. The same list does the rest: deposit, move from a piggy bank to a wallet, or between two wallets. When you import the statement, withdrawal lines are offered as withdrawals. Since the last count, the app estimates each place: count + withdrawals − what you paid in cash from it (in How I Paid, choose Cash or the place). If you don’t log what you pay in cash, just log the withdrawal as an expense.
 
 **Which bank statements can I import?**
-Those of any bank that exports transactions as CSV, XLS or XLSX (on the bank’s website or app, look for “export transactions”). In Accounts & Cards › Import Bank Statement, the app finds the date, description and amount (or debit and credit) columns by their names, in 9 languages, and works out whether dates start with the day or the month. Transactions you already logged are linked by themselves; it only asks about what is doubtful or new. Cash withdrawals and deposits are recognised. It is optional: you can log everything by hand. It also reads the PDF statement and checks each line against the balance.
+Those of any bank that exports transactions as CSV, XLS or XLSX (on the bank’s website or app, look for “export transactions”). In Accounts & Cards › Bank Statement Check, the app finds the date, description and amount (or debit and credit) columns by their names, in 9 languages, and works out whether dates start with the day or the month. Transactions you already logged are linked by themselves; it only asks about what is doubtful or new. Cash withdrawals and deposits are recognised. It is optional: you can log everything by hand. It also reads the PDF statement and checks each line against the balance.
 
 **How do I manage piggy banks (rename, archive, delete)?**
 → Accounts & Cards › Bank and Cash — each piggy bank has a ⋯: there you rename it, say where the money is (bank, envelope at home, wallet, other) and whether the amount is approximate, set the counted amount, archive or reactivate it, create a plan, say whose it is and move money to another one. An archived piggy bank no longer shows when you log transfers, but its history stays. There is no “delete” because old entries point to it; archiving gives the same result without breaking anything.
+
+**How do I check the month against the bank statement?**
+In Accounts & Cards open “Bank Statement Check” and choose the file from your bank. The app shows the difference in those days and one card for each point that explains it: what is missing, mistyped amounts, duplicates, or what was actually paid in cash. You settle each one with a tap and can always Undo. When none is left, tap “Mark as Checked”. What has not left the bank yet waits for the next statement. The file is not stored: if you close the app halfway, choose it again and carry on where you were.
 
 **How do I log a gift card with an expiry?**
 In Accounts → Gift Cards and Expiry → “New Gift Card”: store, amount, deadline and who gave it. The balance goes into that store’s card and the expiry shows in the Agenda and in the alerts.

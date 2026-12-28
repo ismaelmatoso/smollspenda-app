@@ -57,6 +57,9 @@ Das ist, was du durch Einkäufe ansammelst. Es kann unbefristet sein oder ein Ab
 **Wie funktionieren die Mindestbestände?**
 Jedes Produkt hat einen Mindestbestand. Fällt er darunter, erscheint er in den Hinweisen und wird für die Einkaufsliste vorgeschlagen.
 
+**Bei welchen Haltbarkeiten warnt mich die App?**
+Nur bei denen, die du selbst einträgst, ab 3 Tagen vorher. Ein Produkt ohne eingetragenes Datum hat kein Datum und keine Warnung. Soll die App die anderen berechnen, öffne die Einstellungen, suche „Haltbarkeit im Vorrat“ und schalte „Andere Schätzen“ ein; sie erscheinen mit ≈. Warnungen dafür sind eine zweite Option an derselben Stelle.
+
 **Kann ich Unzen, Pfund und fl oz statt Gramm und Milliliter verwenden?**
 Ja. Wähle das System im Assistenten oder unter Einstellungen › Sprache: Metrisch (gr, kg, ml, cl, L), Imperial USA (oz, lb, fl oz, cup, gal), Imperial Vereinigtes Königreich (oz, lb, fl oz, pt, gal; britische fl oz und Gallone weichen von den amerikanischen ab) oder Gemischt (zeigt metrisch, Eingabe in beiden). Jedes Handy wählt selbst: Die App speichert immer in gr, ml oder Stück und rechnet beim Anzeigen und Eingeben um, so können zwei Personen im selben Haushalt verschiedene Systeme sehen, ohne die Daten zu ändern. Stückprodukte bleiben Stück; du kannst angeben, was eins wiegt oder fasst (Jedes Stück ≈), damit Rezepte es nutzen.
 
@@ -169,10 +172,13 @@ Wähle bei den Buchungen unter der Suche in „Zahlungsart“ die Bank, eine Gel
 Nur wenn du dein Bargeld verfolgst. Wähle in Neuer Eintrag Überweisung: das Bankkonto unter „Von“ und dein Portemonnaie (oder einen anderen Ort) unter „Nach“. Es ist keine Ausgabe: Das Geld wechselt nur von der Bank ins Bargeld, Budgets und Monatssummen ändern sich nicht. Dieselbe Liste gilt für alles andere: einzahlen, vom Sparschwein ins Portemonnaie oder zwischen zwei Portemonnaies. Beim Import des Kontoauszugs werden Abhebungen als Abhebung vorgeschlagen. Seit der letzten Zählung schätzt die App jeden Ort: Zählung + Abhebungen − was du daraus bar bezahlt hast (unter Bezahlt mit Bargeld oder den Ort wählen). Wenn du Barzahlungen nicht erfasst, erfasse die Abhebung einfach als Ausgabe.
 
 **Welche Kontoauszüge kann ich importieren?**
-Die jeder Bank, die Umsätze als CSV, XLS oder XLSX exportiert (auf der Website oder in der App der Bank „Umsätze exportieren“ suchen). Unter Konten & Karten › Kontoauszug Importieren findet die App die Spalten Datum, Buchungstext und Betrag (oder Soll und Haben) über ihre Namen in 9 Sprachen und erkennt, ob das Datum mit Tag oder Monat beginnt. Bereits erfasste Buchungen werden selbst verknüpft; gefragt wird nur nach Unklarem oder Neuem. Bargeldabhebungen und -einzahlungen werden erkannt. Es ist optional: Du kannst alles von Hand erfassen. Sie liest auch den Auszug als PDF und prüft jede Zeile am Saldo.
+Die jeder Bank, die Umsätze als CSV, XLS oder XLSX exportiert (auf der Website oder in der App der Bank „Umsätze exportieren“ suchen). Unter Konten & Karten › Kontoauszug Prüfen findet die App die Spalten Datum, Buchungstext und Betrag (oder Soll und Haben) über ihre Namen in 9 Sprachen und erkennt, ob das Datum mit Tag oder Monat beginnt. Bereits erfasste Buchungen werden selbst verknüpft; gefragt wird nur nach Unklarem oder Neuem. Bargeldabhebungen und -einzahlungen werden erkannt. Es ist optional: Du kannst alles von Hand erfassen. Sie liest auch den Auszug als PDF und prüft jede Zeile am Saldo.
 
 **Wie verwalte ich Sparschweine (umbenennen, archivieren, löschen)?**
 → Konten & Karten › Bank und Bargeld — hat jedes Sparschwein ein ⋯: Dort benennst du es um, sagst, wo das Geld ist (Bank, Umschlag zu Hause, Geldbeutel, anderes) und ob der Betrag ungefähr ist, gibst den gezählten Betrag ein, archivierst oder reaktivierst es, legst einen Plan an, sagst, wem es gehört, und verschiebst Geld in ein anderes. Ein archiviertes Sparschwein erscheint beim Erfassen von Überweisungen nicht mehr, der Verlauf bleibt. Ein „Löschen“ gibt es nicht, weil alte Einträge darauf verweisen; Archivieren hat dasselbe Ergebnis, ohne etwas zu zerstören.
+
+**Wie prüfe ich den Monat mit dem Kontoauszug?**
+Öffne in Konten & Karten „Kontoauszug Prüfen“ und wähle die Datei deiner Bank. Die App zeigt die Abweichung in diesen Tagen und eine Karte für jeden Punkt, der sie erklärt: was fehlt, vertippte Beträge, Doppeltes oder was in Wahrheit bar bezahlt wurde. Du klärst jeden Punkt mit einem Tippen und kannst es immer rückgängig machen. Ist keiner mehr übrig, tippe auf „Als Geprüft Markieren“. Was noch nicht abgebucht ist, wartet auf den nächsten Auszug. Die Datei wird nicht gespeichert: Schließt du die App mittendrin, wähle sie erneut und mach dort weiter.
 
 **Wie erfasse ich eine Geschenkkarte mit Ablauf?**
 In Konten → Geschenkkarten und Ablauf → „Neue Geschenkkarte“: Geschäft, Betrag, Frist und wer sie geschenkt hat. Das Guthaben geht auf die Karte dieses Geschäfts und der Ablauf erscheint im Kalender und in den Hinweisen.

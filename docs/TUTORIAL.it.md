@@ -57,6 +57,9 @@ Sul credito (Pianificazione → Prestiti) e su carte e piattaforme di credito (C
 **Come funzionano i minimi?**
 Ogni prodotto ha una scorta minima. Quando scende sotto, compare negli avvisi e viene suggerito per la lista della spesa.
 
+**Di quali scadenze mi avvisa l’app?**
+Solo di quelle che scrivi a mano, da 3 giorni prima. Un prodotto senza scadenza scritta resta senza data e senza avviso. Se vuoi che l’app calcoli le altre, apri le Impostazioni, cerca «Scadenze della Dispensa» e attiva «Stima le Altre»; appaiono con ≈. Gli avvisi per queste sono una seconda opzione nello stesso punto.
+
 **Posso usare once, libbre e fl oz invece di grammi e millilitri?**
 Sì. Scegli il sistema nell’assistente o in Impostazioni › Lingua: Metrico (gr, kg, ml, cl, L), Imperiale USA (oz, lb, fl oz, cup, gal), Imperiale Regno Unito (oz, lb, fl oz, pt, gal; fl oz e gallone britannici sono diversi da quelli americani) o Misto (mostra in metrico e lascia scrivere in entrambi). Ogni telefono sceglie: l’app salva sempre in gr, ml o unità e converte quando mostra e quando scrivi, quindi due persone della stessa casa possono vedere sistemi diversi senza cambiare i dati. I prodotti a unità restano a unità; puoi indicare quanto pesa o contiene ognuna (Ogni unità ≈) per le ricette.
 
@@ -169,10 +172,13 @@ In Movimenti, sotto la ricerca, scegli in «Metodo» la banca, un portafoglio, u
 Solo se tieni traccia dei contanti. In Nuova voce scegli Trasferimento: il conto bancario in «Da» e il tuo portafoglio (o un altro luogo) in «A». Non è una spesa: il denaro passa solo dalla banca ai contanti, quindi i budget e i totali del mese non cambiano. La stessa lista serve per il resto: versare, passare da un salvadanaio al portafoglio o tra due portafogli. All’importazione dell’estratto conto, le righe di prelievo vengono proposte come prelievi. Dall’ultimo conteggio, l’app stima ogni luogo: conteggio + prelievi − ciò che hai pagato in contanti da lì (in Pagamento scegli Contanti o il luogo). Se non registri ciò che paghi in contanti, registra semplicemente il prelievo come spesa.
 
 **Quali estratti conto posso importare?**
-Quelli di qualsiasi banca che esporti i movimenti in CSV, XLS o XLSX (sul sito o nell’app della banca, cerca «esporta movimenti»). In Conti e Carte › Importa Estratto Conto, l’app trova per nome le colonne data, descrizione e importo (o addebiti e accrediti), in 9 lingue, e capisce se la data inizia dal giorno o dal mese. I movimenti già registrati si collegano da soli; chiede solo ciò che è dubbio o nuovo. Prelievi e versamenti di contanti vengono riconosciuti. È facoltativo: puoi registrare tutto a mano. Legge anche l’estratto in PDF e verifica ogni riga con il saldo.
+Quelli di qualsiasi banca che esporti i movimenti in CSV, XLS o XLSX (sul sito o nell’app della banca, cerca «esporta movimenti»). In Conti e Carte › Controllo dell’Estratto Conto, l’app trova per nome le colonne data, descrizione e importo (o addebiti e accrediti), in 9 lingue, e capisce se la data inizia dal giorno o dal mese. I movimenti già registrati si collegano da soli; chiede solo ciò che è dubbio o nuovo. Prelievi e versamenti di contanti vengono riconosciuti. È facoltativo: puoi registrare tutto a mano. Legge anche l’estratto in PDF e verifica ogni riga con il saldo.
 
 **Come gestisco i salvadanai (rinominare, archiviare, eliminare)?**
 → Conti e Carte › Banca e Contanti — ogni salvadanaio ha un ⋯: lì lo rinomini, indichi dove sono i soldi (banca, busta a casa, portafoglio, altro) e se l'importo è approssimativo, imposti l'importo contato, archivi o riattivi, crei un piano, dici di chi è e sposti denaro in un altro. Un salvadanaio archiviato non compare più quando registri trasferimenti, ma la cronologia resta. Non c'è «elimina» perché le voci vecchie puntano a lui; archiviare dà lo stesso risultato senza rompere nulla.
+
+**Come controllo il mese con l’estratto conto?**
+In Conti e Carte apri «Controllo dell’Estratto Conto» e scegli il file della banca. L’app mostra la differenza in quei giorni e una scheda per ogni punto che la spiega: ciò che manca, importi scritti male, doppioni, o ciò che in realtà è stato pagato in contanti. Risolvi ciascuno con un tocco e puoi sempre Annullare. Quando non ne resta nessuno, tocca «Segna come Verificato». Ciò che non è ancora uscito aspetta il prossimo estratto. Il file non viene salvato: se chiudi l’app a metà, sceglilo di nuovo e riprendi da dove eri.
 
 **Come registro un buono regalo con scadenza?**
 In Conti → Buoni Regalo e Scadenza → “Nuovo Buono Regalo”: negozio, importo, scadenza e chi l’ha regalato. Il saldo va nella carta di quel negozio e la scadenza compare nell’Agenda e negli avvisi.
