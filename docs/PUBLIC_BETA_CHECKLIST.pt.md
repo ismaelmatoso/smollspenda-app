@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 17/30
+## Antes da v1.0 — 18/31
 
 ### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
@@ -290,6 +290,13 @@ _Feito: 2026-12-28_
 ### ✅ U55 · 🛠 Auditoria do extrato: mais formatos de PDF, ficheiros sem nome, e uma amostra sem dados quando um não é reconhecido (v0.100.2)
 
 _Feito: 2026-12-28_
+
+### ✅ U56 · 🛠 Auditoria do extrato: nomes abreviados ou com gralhas, datas da compra, uma transferência dividida em partes, escolher à mão, nomes aprendidos, talões reconhecidos (v0.100.3)
+
+_Feito: 2026-12-28_
+
+1. `src/modules/statement-check.js`: um nome em comum vale mais do que o dia; quando só o valor bate certo a app pergunta, nunca assume.
+2. O que a pessoa diz de uma linha fica em `S.bkl` e ensina os nomes para os próximos extratos.
 
 ### ✅ U44 · 🛠 Verificação do mês com o extrato: o que está confirmado, o que falta, o que foi mal escrito, e o que provavelmente explica a diferença (v0.100.0)
 

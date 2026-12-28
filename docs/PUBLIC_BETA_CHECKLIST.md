@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 17/30
+## Before v1.0 — 18/31
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -290,6 +290,13 @@ _Done: 2026-12-28_
 ### ✅ U55 · 🛠 Statement check: more PDF layouts, files without a name, and a sample without data when one is not recognised (v0.100.2)
 
 _Done: 2026-12-28_
+
+### ✅ U56 · 🛠 Statement check: short or misspelt names, purchase dates, one transfer split into parts, choosing by hand, names learned, receipts told apart (v0.100.3)
+
+_Done: 2026-12-28_
+
+1. `src/modules/statement-check.js`: a name in common is worth more than the day; when only the amount agrees the app asks, never assumes.
+2. What the person says of a line is kept in `S.bkl` and teaches the names for the next statements.
 
 ### ✅ U44 · 🛠 Monthly check with the bank statement: what is confirmed, what is missing, what was typed wrong, and what probably explains the difference (v0.100.0)
 
