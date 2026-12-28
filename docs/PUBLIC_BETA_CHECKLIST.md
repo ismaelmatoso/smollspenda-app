@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 10/24
+## Before v1.0 — 13/27
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -264,6 +264,18 @@ _Done: 2026-12-27_
 _Done: 2026-12-27_
 
 ### ✅ U49 · 🛠 Bank statement in PDF, any bank, each line checked against the balance (v0.99.1)
+
+_Done: 2026-12-27_
+
+### ✅ U50 · 🛠 A transfer is always From → To, with the same places on both sides, also from a piggy bank straight to a wallet (v0.99.3)
+
+_Done: 2026-12-27_
+
+### ✅ U51 · 🛠 A refund settles what a person owes, and refunds already recorded are recognised and asked about (v0.99.3)
+
+_Done: 2026-12-27_
+
+### ✅ U52 · 🛠 One sign-in for the household or one per phone: a single choice instead of a button and a box (v0.99.3)
 
 _Done: 2026-12-27_
 

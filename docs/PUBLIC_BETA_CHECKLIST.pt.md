@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 10/24
+## Antes da v1.0 — 13/27
 
 ### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
@@ -264,6 +264,18 @@ _Feito: 2026-12-27_
 _Feito: 2026-12-27_
 
 ### ✅ U49 · 🛠 Extrato do banco em PDF, de qualquer banco, com cada linha confirmada pelo saldo (v0.99.1)
+
+_Feito: 2026-12-27_
+
+### ✅ U50 · 🛠 A transferência é sempre De → Para, com os mesmos sítios dos dois lados, também de um mealheiro direto para a carteira (v0.99.3)
+
+_Feito: 2026-12-27_
+
+### ✅ U51 · 🛠 Um reembolso salda o que a pessoa deve, e os já lançados são reconhecidos e perguntados (v0.99.3)
+
+_Feito: 2026-12-27_
+
+### ✅ U52 · 🛠 Uma ligação para a casa ou uma por telemóvel: uma escolha única em vez de um botão e uma caixa (v0.99.3)
 
 _Feito: 2026-12-27_
 
