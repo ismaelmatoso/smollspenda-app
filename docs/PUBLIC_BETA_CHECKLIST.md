@@ -291,7 +291,7 @@ _Done: 2026-12-28_
 
 _Done: 2026-12-28_
 
-### ✅ U56 · 🛠 Statement check: short or misspelt names, purchase dates, one transfer split into parts, choosing by hand, names learned, receipts told apart (v0.100.3)
+### ✅ U56 · 🛠 Statement check: short or misspelt names, purchase dates, one transfer split into parts, choosing by hand, names learned, receipts told apart (v0.100.3); search from either side (v0.100.4)
 
 _Done: 2026-12-28_
 

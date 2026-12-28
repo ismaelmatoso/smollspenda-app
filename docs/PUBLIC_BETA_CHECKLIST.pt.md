@@ -291,7 +291,7 @@ _Feito: 2026-12-28_
 
 _Feito: 2026-12-28_
 
-### ✅ U56 · 🛠 Auditoria do extrato: nomes abreviados ou com gralhas, datas da compra, uma transferência dividida em partes, escolher à mão, nomes aprendidos, talões reconhecidos (v0.100.3)
+### ✅ U56 · 🛠 Auditoria do extrato: nomes abreviados ou com gralhas, datas da compra, uma transferência dividida em partes, escolher à mão, nomes aprendidos, talões reconhecidos (v0.100.3); procura a partir dos dois lados (v0.100.4)
 
 _Feito: 2026-12-28_
 
