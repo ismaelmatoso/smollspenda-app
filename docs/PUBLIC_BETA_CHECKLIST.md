@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 16/29
+## Before v1.0 — 17/30
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -284,6 +284,10 @@ _Done: 2026-12-27_
 _Done: 2026-12-28_
 
 ### ✅ U54 · 🛠 Sync: a field taken off an entry stays off on every phone (v0.100.1)
+
+_Done: 2026-12-28_
+
+### ✅ U55 · 🛠 Statement check: more PDF layouts, files without a name, and a sample without data when one is not recognised (v0.100.2)
 
 _Done: 2026-12-28_
 
