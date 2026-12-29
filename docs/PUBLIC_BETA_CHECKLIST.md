@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 19/32
+## Before v1.0 — 20/33
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -311,3 +311,9 @@ _Done: 2026-12-29_
 1. The period already comes from the file's own dates; before, an entry more than 6 days before the first line showed as missing (`src/modules/statement-check.js`).
 2. Match the bank line to an entry dated up to 15 days earlier, not yet settled by a finished check (`bkc`) or still waiting (`bkw`): same amount and alike name matches (up to 20 days apart, so a monthly payment is not taken); amount only is asked (up to 15).
 3. Unmatched earlier entries are never reported: the previous statement may already have them.
+
+### ✅ U58 · 🛠 Statement check: several statement files at once, each movement counted once (v0.101)
+
+_Done: 2026-12-29_
+
+1. Banks limit the days of each export. `bkLoad` takes several files (or adds one later); `scMerge` keeps one copy of a repeated movement and says which days no file covers.
