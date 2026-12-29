@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 18/31
+## Antes da v1.0 — 19/32
 
 ### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
@@ -303,3 +303,11 @@ _Feito: 2026-12-28_
 _Feito: 2026-12-28_
 
 ### ⬜ D25 · 🛠 Um telemóvel com uma versão de dados mais antiga do que a casa para de sincronizar sozinho e pede para atualizar (A: antes de a fase acabar)
+
+### ✅ U57 · 🛠 Auditoria do extrato: confirmar lançamentos até 15 dias antes do início do extrato (cobranças atrasadas) (v0.100.5)
+
+_Feito: 2026-12-29_
+
+1. O período já vem das datas do próprio ficheiro; antes, um lançamento mais de 6 dias antes da primeira linha aparecia como em falta (`src/modules/statement-check.js`).
+2. Ligar a linha do banco a um lançamento até 15 dias antes, ainda não fechado por uma verificação concluída (`bkc`) ou ainda em espera (`bkw`): mesmo valor e nome parecido liga (até 20 dias de distância, para não apanhar uma mensalidade); só o valor, pergunta (até 15).
+3. Lançamentos anteriores sem par nunca são assinalados: o extrato anterior pode já os ter.
