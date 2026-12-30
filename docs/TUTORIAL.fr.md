@@ -143,6 +143,9 @@ L’app n’échoue jamais en silence : elle vous prévient en bas de l’écran
 **Comment transférer mes données vers un autre téléphone ou vers l’app installée ?**
 Dans Réglages → Copies et Récupération, « Exporter la sauvegarde (JSON) » enregistre tout (avec l'historique Excel). Sur l'autre appareil, Restaurer une Copie › Depuis un Fichier de Copie avec ce fichier : dans l'app installée il se trouve dans Documents/SmollSpenda et tu peux le partager. Ensuite relie les deux dans Relier un Appareil pour qu'ils se synchronisent.
 
+**Les comptes ne tombent pas juste : comment envoyer mes données pour vérification ?**
+Dans l’Aide, descendez jusqu’à « Diagnostic », touchez « Enregistrer le Diagnostic avec Données » et envoyez le fichier à la personne qui l’examinera. Les noms des personnes, comptes et opérations sont remplacés par des codes ; le PIN, les clés, la synchronisation, les enfants, les repas et les contacts sont exclus. Les montants et les dates figurent dans le fichier : ne l’envoyez qu’à une personne de confiance. Seuls ceux qui gèrent les réglages voient le bouton.
+
 ## Entrées & Sorties
 
 **Pourquoi les écritures plus tardives du mois sont-elles repliées ?**

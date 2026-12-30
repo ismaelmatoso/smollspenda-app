@@ -143,6 +143,9 @@ La app nunca falla en silencio: avisa en la parte inferior de la pantalla y regi
 **¿Cómo paso mis datos a otro móvil o a la app instalada?**
 En Ajustes → Copias y Recuperación, “Exportar copia (JSON)” guarda todo (con el historial de Excel). En el otro aparato, Restaurar una Copia › De un Archivo de Copia con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después conecta los dos en Conectar un Aparato para que se sincronicen.
 
+**Las cuentas no cuadran: ¿cómo envío los datos para revisarlos?**
+En Ayuda, baja hasta «Diagnóstico», toca «Guardar Diagnóstico con Datos» y envía el archivo a quien lo vaya a revisar. Los nombres de personas, cuentas y movimientos se cambian por códigos; el PIN, las claves, la sincronización, los niños, las comidas y los contactos quedan fuera. Los importes y las fechas van en el archivo, así que envíalo solo a alguien de confianza. Solo quien gestiona los ajustes ve el botón.
+
 ## Entradas y Salidas
 
 **¿Por qué están plegados los registros posteriores de este mes?**

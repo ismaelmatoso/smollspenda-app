@@ -143,6 +143,9 @@ The app never fails silently: it warns you at the bottom of the screen and logs 
 **How do I move my data to another phone or to the installed app?**
 In Settings → Copies and Recovery, “Export Backup (JSON)” saves everything (with the Excel history). On the other device, Restore a Copy › From a Copy File with that file: in the installed app it ends up in Documents/SmollSpenda and you can share it. Then link both in Link a Device so they sync.
 
+**The sums do not add up: how do I send my data to be checked?**
+In Help, scroll down to “Diagnostics”, tap “Save Diagnostics with Data” and send the file to whoever will check it. Names of people, accounts and entries are replaced by codes; PIN, keys, sync, children, meals and contacts are left out. Amounts and dates are in the file, so only send it to someone you trust. Only those who manage the settings see the button.
+
 ## In & Out
 
 **Why are entries later this month folded away?**

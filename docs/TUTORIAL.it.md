@@ -143,6 +143,9 @@ L’app non fallisce mai in silenzio: ti avvisa in fondo allo schermo e registra
 **Come sposto i miei dati su un altro telefono o sull’app installata?**
 In Impostazioni → Copie e Recupero, “Esporta Backup (JSON)” salva tutto (con lo storico di Excel). Sull'altro dispositivo, Ripristina una Copia › Da un File di Copia con quel file: nell'app installata si trova in Documenti/SmollSpenda e puoi condividerlo. Poi collega i due in Collegare un Dispositivo perché si sincronizzino.
 
+**I conti non tornano: come invio i dati per un controllo?**
+Nell’Aiuto, scorri fino a «Diagnostica», tocca «Salva Diagnostica con Dati» e invia il file a chi lo controllerà. I nomi di persone, conti e movimenti sono sostituiti da codici; PIN, chiavi, sincronizzazione, bambini, pasti e contatti restano fuori. Importi e date sono nel file, quindi invialo solo a chi ti fidi. Il pulsante è visibile solo a chi gestisce le impostazioni.
+
 ## Entrate e Uscite
 
 **Perché le voci successive del mese sono ripiegate?**

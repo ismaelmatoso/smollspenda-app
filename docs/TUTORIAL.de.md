@@ -143,6 +143,9 @@ Die App scheitert nie stillschweigend: Sie warnt dich unten am Bildschirm und pr
 **Wie übertrage ich meine Daten auf ein anderes Handy oder in die installierte App?**
 Unter Einstellungen → Kopien und Wiederherstellung speichert „Backup exportieren (JSON)“ alles (mit dem Excel-Verlauf). Auf dem anderen Gerät Eine Kopie Wiederherstellen › Aus einer Kopiedatei mit dieser Datei: In der installierten App liegt sie unter Dokumente/SmollSpenda und du kannst sie teilen. Danach verbinde beide unter Gerät Verbinden, damit sie synchronisieren.
 
+**Die Summen stimmen nicht: Wie sende ich meine Daten zur Prüfung?**
+In der Hilfe bis „Diagnose“ scrollen und dort auf „Diagnose mit Daten Speichern“ tippen und die Datei an die prüfende Person senden. Namen von Personen, Konten und Buchungen werden durch Codes ersetzt; PIN, Schlüssel, Synchronisierung, Kinder, Mahlzeiten und Kontakte bleiben außen vor. Beträge und Daten stehen in der Datei, also nur an Vertrauenspersonen senden. Den Knopf sieht nur, wer die Einstellungen verwaltet.
+
 ## Ein- & Ausgänge
 
 **Warum sind spätere Einträge dieses Monats eingeklappt?**

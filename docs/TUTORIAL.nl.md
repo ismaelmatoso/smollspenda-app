@@ -143,6 +143,9 @@ De app faalt nooit in stilte: ze waarschuwt je onderaan het scherm en legt de fo
 **Hoe verplaats ik mijn gegevens naar een andere telefoon of naar de geïnstalleerde app?**
 In Instellingen → Kopieën en Herstel bewaart “Back-up Exporteren (JSON)” alles (met de Excel-geschiedenis). Op het andere apparaat Een Kopie Terugzetten › Uit een Kopiebestand met dat bestand: in de geïnstalleerde app staat het in Documenten/SmollSpenda en kun je het delen. Koppel daarna beide via Apparaat Koppelen zodat ze synchroniseren.
 
+**De cijfers kloppen niet: hoe stuur ik mijn gegevens om te laten controleren?**
+Scroll in Help naar ‘Diagnostiek’ en tik op ‘Diagnose met Gegevens Opslaan’ en stuur het bestand naar degene die het controleert. Namen van personen, rekeningen en boekingen worden vervangen door codes; pincode, sleutels, synchronisatie, kinderen, maaltijden en contacten blijven erbuiten. Bedragen en datums staan in het bestand, dus stuur het alleen naar iemand die je vertrouwt. Alleen wie de instellingen beheert, ziet de knop.
+
 ## In en Uit
 
 **Waarom zijn latere boekingen van deze maand ingeklapt?**
