@@ -144,7 +144,7 @@ L’app n’échoue jamais en silence : elle vous prévient en bas de l’écran
 Dans Réglages → Copies et Récupération, « Exporter la sauvegarde (JSON) » enregistre tout (avec l'historique Excel). Sur l'autre appareil, Restaurer une Copie › Depuis un Fichier de Copie avec ce fichier : dans l'app installée il se trouve dans Documents/SmollSpenda et tu peux le partager. Ensuite relie les deux dans Relier un Appareil pour qu'ils se synchronisent.
 
 **Les comptes ne tombent pas juste : comment envoyer mes données pour vérification ?**
-Dans l’Aide, descendez jusqu’à « Diagnostic », touchez « Enregistrer le Diagnostic avec Données » et envoyez le fichier à la personne qui l’examinera. Les noms des personnes, comptes et opérations sont remplacés par des codes ; le PIN, les clés, la synchronisation, les enfants, les repas et les contacts sont exclus. Les montants et les dates figurent dans le fichier : ne l’envoyez qu’à une personne de confiance. Seuls ceux qui gèrent les réglages voient le bouton.
+Dans l’Aide, descendez jusqu’à « Diagnostic », touchez « Enregistrer le Diagnostic avec Données » et envoyez le fichier à la personne qui l’examinera. Les noms des personnes, comptes et opérations sont remplacés par des codes ; le PIN, les clés, la synchronisation, les enfants, les repas et les contacts sont exclus. L'historique importé est inclus de la même façon. Les montants et les dates figurent dans le fichier : ne l’envoyez qu’à une personne de confiance. Seuls ceux qui gèrent les réglages voient le bouton.
 
 ## Entrées & Sorties
 
@@ -163,7 +163,7 @@ Où est votre argent : le solde bancaire, les tirelires, les espèces à la mais
 Cela n’entre pas dans la comparaison avec la banque, donc la future connexion bancaire ne crée pas d’écarts. « Approximatif » = pas besoin de compter au centime près ; on ajuste quand l’enveloppe est ouverte (bouton Compter).
 
 **Comment fonctionnent les espèces à la maison ?**
-Facultatif. Si tu veux que le solde réel inclue l’argent liquide que tu gardes, ajoute un lieu (portefeuille, enveloppe, coffre…) et compte-le. Le premier lieu (★) est celui par défaut : les retraits et les paiements en espèces y vont, sauf si tu en choisis un autre. Cet argent est déjà à toi : il ne s’ajoute pas au compte. Les lieux dans une autre devise comptent dans le total une fois le taux indiqué. Pour changer l’ordre, appuie sur « ↕ Trier » : le premier dans la devise du foyer reçoit la ★.
+Facultatif. Si tu veux que le solde réel inclue l’argent liquide que tu gardes, ajoute un lieu (portefeuille, enveloppe, coffre…) et compte-le. Le premier lieu (★) est celui par défaut : les retraits et les paiements en espèces y vont, sauf si tu en choisis un autre. Cet argent est déjà à toi : il ne s’ajoute pas au compte. Le champ de chaque lieu montre ce qui s'y trouve maintenant ; saisis ton comptage pour le corriger. Les dollars comptent 1 pour 1 tant que tu n'indiques pas de taux ; les autres devises entrent dans le total dès que tu en indiques un. Pour changer l’ordre, appuie sur « ↕ Trier » : le premier dans la devise du foyer reçoit la ★.
 
 **On m’a donné des espèces (un pourboire, un cadeau). Comment les noter ?**
 Dans Nouvelle écriture, choisis Revenu, écris le montant et, sous « Reçu sur », choisis le portefeuille. L’argent y compte aussitôt et n’est pas cherché sur le relevé bancaire. La prochaine fois que tu écris la même description, l’app propose déjà le portefeuille. Si tu as compté le portefeuille ce même jour, l’app demande si cet argent était déjà dans le comptage.
@@ -179,6 +179,9 @@ Ceux de toute banque qui exporte les opérations en CSV, XLS ou XLSX (sur le sit
 
 **Comment gérer les tirelires (renommer, archiver, supprimer) ?**
 → Comptes & Cartes › Banque et Espèces — chaque tirelire a un ⋯ : vous y renommez, indiquez où est l'argent (banque, enveloppe à la maison, portefeuille, autre) et si le montant est approximatif, réglez le montant compté, archivez ou réactivez, créez un plan, indiquez à qui elle est et déplacez de l’argent vers une autre. Une tirelire archivée n'apparaît plus lors des virements, mais l'historique reste. Il n'y a pas de « supprimer » car les anciennes écritures y renvoient ; archiver donne le même résultat sans rien casser. Les archivées restent à la fin ; dans ⋯ montez ou descendez avec les flèches, ou touchez « Solde le plus élevé d’abord ».
+
+**Comment le solde de la carte du magasin est-il lu sur un ticket ?**
+Le solde utilisé est enregistré comme moyen de paiement : le total reste celui des achats. Le solde gagné sur cet achat est conservé sur la carte. Ce qui était déjà sur la carte ne compte pas. Dans le Labo de Tickets, tu vois et corriges les deux montants avant de créer le mouvement.
 
 **Comment vérifier le mois avec le relevé bancaire ?**
 Dans Comptes et Cartes, ouvre « Vérification du Relevé » et choisis le fichier de ta banque. L’app montre l’écart sur ces jours et une carte pour chaque point qui l’explique : ce qui manque, les montants mal saisis, les doublons, ou ce qui a en fait été payé en espèces. Tu règles chacun d’un geste et tu peux toujours Annuler. Quand il n’en reste plus, touche « Marquer comme Vérifié ». Ce qui n’a pas encore été débité attend le prochain relevé. Le fichier n’est pas conservé : si tu fermes l’app en cours de route, choisis-le à nouveau et tu reprends où tu en étais. Si une opération que tu as déjà apparaît comme manquante, touche « Chercher dans l’App » et coche-la, ou coche les parties : l’app apprend le nom pour les prochains relevés. Un achat noté jusqu’à 15 jours avant le début du relevé et débité seulement maintenant (fréquent en ligne et à l’étranger) est aussi retrouvé : avec un nom proche il est lié, avec seulement le montant l’app demande. Si la banque ne permet d’exporter que quelques jours, choisissez plusieurs fichiers d’un coup ou utilisez « Ajouter un Autre Fichier » : une opération répétée ne compte qu’une fois, et l’app signale les jours absents de tout fichier.
@@ -482,7 +485,7 @@ En bas de cette aide se trouve Diagnostic. Touchez Copier le Rapport et collez-l
 ## Solde Réel
 
 **Comment le solde réel est-il calculé ?**
-Banque + espèces (celles d’autres devises seulement une fois le taux indiqué) + ce qui reste à recevoir ce mois-ci. Les lieux des espèces sont facultatifs et servent seulement à compter où est l’argent. _(un schéma est disponible dans l’appli)_
+Banque + espèces (les autres devises au taux indiqué ; sans taux, les dollars comptent 1 pour 1 et le reste est exclu) + ce qui reste à recevoir ce mois-ci. Les lieux des espèces sont facultatifs et servent seulement à compter où est l’argent. _(un schéma est disponible dans l’appli)_
 
 ## Sauvegardes et Récupération
 

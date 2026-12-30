@@ -144,7 +144,7 @@ L’app non fallisce mai in silenzio: ti avvisa in fondo allo schermo e registra
 In Impostazioni → Copie e Recupero, “Esporta Backup (JSON)” salva tutto (con lo storico di Excel). Sull'altro dispositivo, Ripristina una Copia › Da un File di Copia con quel file: nell'app installata si trova in Documenti/SmollSpenda e puoi condividerlo. Poi collega i due in Collegare un Dispositivo perché si sincronizzino.
 
 **I conti non tornano: come invio i dati per un controllo?**
-Nell’Aiuto, scorri fino a «Diagnostica», tocca «Salva Diagnostica con Dati» e invia il file a chi lo controllerà. I nomi di persone, conti e movimenti sono sostituiti da codici; PIN, chiavi, sincronizzazione, bambini, pasti e contatti restano fuori. Importi e date sono nel file, quindi invialo solo a chi ti fidi. Il pulsante è visibile solo a chi gestisce le impostazioni.
+Nell’Aiuto, scorri fino a «Diagnostica», tocca «Salva Diagnostica con Dati» e invia il file a chi lo controllerà. I nomi di persone, conti e movimenti sono sostituiti da codici; PIN, chiavi, sincronizzazione, bambini, pasti e contatti restano fuori. Anche lo storico importato è incluso, allo stesso modo. Importi e date sono nel file, quindi invialo solo a chi ti fidi. Il pulsante è visibile solo a chi gestisce le impostazioni.
 
 ## Entrate e Uscite
 
@@ -163,7 +163,7 @@ Dove sono i tuoi soldi: il saldo bancario, i salvadanai, i contanti in casa e i 
 Non fa parte del confronto con la banca, quindi il futuro collegamento bancario non creerà differenze. “Approssimativo” = non serve contare al centesimo; si regola quando la busta viene aperta (pulsante Conta).
 
 **Come funziona il contante in casa?**
-Facoltativo. Se vuoi che il saldo reale includa i contanti che tieni, aggiungi un luogo (portafoglio, busta, cassaforte…) e contali. Il primo luogo (★) è quello predefinito: prelievi e pagamenti in contanti vanno lì, a meno che tu non ne scelga un altro. Quei soldi sono già tuoi: non si sommano al conto. I luoghi in un’altra valuta contano nel totale dopo aver indicato il cambio. Per cambiare l’ordine premi «↕ Ordina»: il primo nella valuta della casa prende la ★.
+Facoltativo. Se vuoi che il saldo reale includa i contanti che tieni, aggiungi un luogo (portafoglio, busta, cassaforte…) e contali. Il primo luogo (★) è quello predefinito: prelievi e pagamenti in contanti vanno lì, a meno che tu non ne scelga un altro. Quei soldi sono già tuoi: non si sommano al conto. Il campo di ogni posto mostra quanto c'è ora; scrivi il tuo conteggio per correggerlo. I dollari contano 1 a 1 finché non indichi il cambio; le altre valute entrano nel totale quando lo indichi. Per cambiare l’ordine premi «↕ Ordina»: il primo nella valuta della casa prende la ★.
 
 **Ho ricevuto contanti (una mancia, un regalo). Come li registro?**
 In una nuova registrazione scegli Entrata, scrivi l’importo e in «Ricevuto su» scegli il portafoglio. I soldi contano subito lì e non vengono cercati nell’estratto conto. La prossima volta che scrivi la stessa descrizione, l’app propone già il portafoglio. Se hai contato il portafoglio lo stesso giorno, l’app chiede se quei soldi erano già nel conteggio.
@@ -179,6 +179,9 @@ Quelli di qualsiasi banca che esporti i movimenti in CSV, XLS o XLSX (sul sito o
 
 **Come gestisco i salvadanai (rinominare, archiviare, eliminare)?**
 → Conti e Carte › Banca e Contanti — ogni salvadanaio ha un ⋯: lì lo rinomini, indichi dove sono i soldi (banca, busta a casa, portafoglio, altro) e se l'importo è approssimativo, imposti l'importo contato, archivi o riattivi, crei un piano, dici di chi è e sposti denaro in un altro. Un salvadanaio archiviato non compare più quando registri trasferimenti, ma la cronologia resta. Non c'è «elimina» perché le voci vecchie puntano a lui; archiviare dà lo stesso risultato senza rompere nulla. Gli archiviati restano in fondo; in ⋯ spostali con le frecce, o tocca «Saldo maggiore prima».
+
+**Come viene letto il saldo della carta del negozio su uno scontrino?**
+Il saldo usato entra come modo di pagamento: il totale resta quello della spesa. Il saldo guadagnato con quell'acquisto resta sulla carta. Quello che c'era già sulla carta non conta. Nel Laboratorio Scontrini vedi e correggi i due importi prima di creare il movimento.
 
 **Come controllo il mese con l’estratto conto?**
 In Conti e Carte apri «Controllo dell’Estratto Conto» e scegli il file della banca. L’app mostra la differenza in quei giorni e una scheda per ogni punto che la spiega: ciò che manca, importi scritti male, doppioni, o ciò che in realtà è stato pagato in contanti. Risolvi ciascuno con un tocco e puoi sempre Annullare. Quando non ne resta nessuno, tocca «Segna come Verificato». Ciò che non è ancora uscito aspetta il prossimo estratto. Il file non viene salvato: se chiudi l’app a metà, sceglilo di nuovo e riprendi da dove eri. Se un movimento che hai già risulta mancante, tocca «Cerca nell’App» e selezionalo, oppure seleziona le parti in cui l’hai diviso: l’app impara il nome per i prossimi estratti. Anche un acquisto registrato fino a 15 giorni prima dell’inizio dell’estratto e addebitato solo ora (comune online e all’estero) viene trovato: con un nome simile viene collegato, se coincide solo l’importo l’app chiede. Se la banca lascia esportare pochi giorni, scegli più file insieme o usa «Aggiungi un Altro File»: un movimento ripetuto conta una sola volta e l’app avvisa se restano giorni senza file.
@@ -482,7 +485,7 @@ In fondo a questo Aiuto c’è la Diagnostica. Tocca Copia il Report e incollalo
 ## Saldo Reale
 
 **Come si calcola il saldo reale?**
-Banca + contanti (quelli in altre valute solo dopo aver indicato il cambio) + ciò che deve ancora entrare questo mese. I luoghi dei contanti sono facoltativi e servono solo a contare dove sono i soldi. _(nell’app c’è uno schema)_
+Banca + contanti (le altre valute al cambio che indichi; senza, i dollari contano 1 a 1 e le altre restano fuori) + ciò che deve ancora entrare questo mese. I luoghi dei contanti sono facoltativi e servono solo a contare dove sono i soldi. _(nell’app c’è uno schema)_
 
 ## Backup e Ripristino
 

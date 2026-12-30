@@ -144,7 +144,7 @@ Die App scheitert nie stillschweigend: Sie warnt dich unten am Bildschirm und pr
 Unter Einstellungen → Kopien und Wiederherstellung speichert „Backup exportieren (JSON)“ alles (mit dem Excel-Verlauf). Auf dem anderen Gerät Eine Kopie Wiederherstellen › Aus einer Kopiedatei mit dieser Datei: In der installierten App liegt sie unter Dokumente/SmollSpenda und du kannst sie teilen. Danach verbinde beide unter Gerät Verbinden, damit sie synchronisieren.
 
 **Die Summen stimmen nicht: Wie sende ich meine Daten zur Prüfung?**
-In der Hilfe bis „Diagnose“ scrollen und dort auf „Diagnose mit Daten Speichern“ tippen und die Datei an die prüfende Person senden. Namen von Personen, Konten und Buchungen werden durch Codes ersetzt; PIN, Schlüssel, Synchronisierung, Kinder, Mahlzeiten und Kontakte bleiben außen vor. Beträge und Daten stehen in der Datei, also nur an Vertrauenspersonen senden. Den Knopf sieht nur, wer die Einstellungen verwaltet.
+In der Hilfe bis „Diagnose“ scrollen und dort auf „Diagnose mit Daten Speichern“ tippen und die Datei an die prüfende Person senden. Namen von Personen, Konten und Buchungen werden durch Codes ersetzt; PIN, Schlüssel, Synchronisierung, Kinder, Mahlzeiten und Kontakte bleiben außen vor. Die importierte Historie ist auf dieselbe Weise enthalten. Beträge und Daten stehen in der Datei, also nur an Vertrauenspersonen senden. Den Knopf sieht nur, wer die Einstellungen verwaltet.
 
 ## Ein- & Ausgänge
 
@@ -163,7 +163,7 @@ Wo dein Geld ist: Banksaldo, Sparschweine, Bargeld zu Hause und Schulden. Karten
 Es fließt nicht in den Bankvergleich ein, daher entstehen durch die künftige Bankanbindung keine Differenzen. „Ungefähr“ = es muss nicht auf den Cent gezählt werden; es wird beim Öffnen des Umschlags abgeglichen (Schaltfläche Zählen).
 
 **Wie funktioniert Bargeld zu Hause?**
-Optional. Wenn der reale Kontostand dein Bargeld einschließen soll, füge einen Ort hinzu (Geldbörse, Umschlag, Tresor…) und zähle es. Der erste Ort (★) ist der Standard: Abhebungen und Barzahlungen gehen dorthin, außer du wählst einen anderen. Dieses Geld gehört dir schon: Es wird nicht zum Konto addiert. Orte in einer anderen Währung zählen zur Summe, sobald du den Kurs angibst. Die Reihenfolge änderst du mit „↕ Sortieren“: Der erste in der Haushaltswährung bekommt den ★.
+Optional. Wenn der reale Kontostand dein Bargeld einschließen soll, füge einen Ort hinzu (Geldbörse, Umschlag, Tresor…) und zähle es. Der erste Ort (★) ist der Standard: Abhebungen und Barzahlungen gehen dorthin, außer du wählst einen anderen. Dieses Geld gehört dir schon: Es wird nicht zum Konto addiert. Das Feld jedes Orts zeigt, was jetzt dort ist; gib deine Zählung ein, um es zu korrigieren. Dollar zählen 1 zu 1, bis du einen Kurs angibst; andere Währungen zählen mit, sobald du einen angibst. Die Reihenfolge änderst du mit „↕ Sortieren“: Der erste in der Haushaltswährung bekommt den ★.
 
 **Ich habe bar Geld bekommen (Trinkgeld, Geschenk). Wie buche ich das?**
 Wähle bei einer neuen Buchung Einnahme, gib den Betrag ein und wähle bei „Eingegangen auf“ die Geldbörse. Das Geld zählt sofort dort und wird nicht im Kontoauszug gesucht. Bei derselben Beschreibung schlägt die App die Geldbörse beim nächsten Mal schon vor. Hast du die Geldbörse am selben Tag gezählt, fragt die App, ob das Geld schon mitgezählt war.
@@ -179,6 +179,9 @@ Die jeder Bank, die Umsätze als CSV, XLS oder XLSX exportiert (auf der Website 
 
 **Wie verwalte ich Sparschweine (umbenennen, archivieren, löschen)?**
 → Konten & Karten › Bank und Bargeld — hat jedes Sparschwein ein ⋯: Dort benennst du es um, sagst, wo das Geld ist (Bank, Umschlag zu Hause, Geldbeutel, anderes) und ob der Betrag ungefähr ist, gibst den gezählten Betrag ein, archivierst oder reaktivierst es, legst einen Plan an, sagst, wem es gehört, und verschiebst Geld in ein anderes. Ein archiviertes Sparschwein erscheint beim Erfassen von Überweisungen nicht mehr, der Verlauf bleibt. Ein „Löschen“ gibt es nicht, weil alte Einträge darauf verweisen; Archivieren hat dasselbe Ergebnis, ohne etwas zu zerstören. Archivierte stehen am Ende; unter ⋯ verschiebst du sie mit den Pfeilen oder tippst auf „Höchster Saldo zuerst“.
+
+**Wie wird das Kartenguthaben auf einem Kassenbon gelesen?**
+Genutztes Guthaben wird als Zahlungsart erfasst: die Summe bleibt der Preis des Einkaufs. Bei diesem Einkauf gesammeltes Guthaben bleibt auf der Karte. Was schon auf der Karte war, zählt nicht. Im Bon-Labor siehst und korrigierst du beide Beträge, bevor du die Buchung anlegst.
 
 **Wie prüfe ich den Monat mit dem Kontoauszug?**
 Öffne in Konten & Karten „Kontoauszug Prüfen“ und wähle die Datei deiner Bank. Die App zeigt die Abweichung in diesen Tagen und eine Karte für jeden Punkt, der sie erklärt: was fehlt, vertippte Beträge, Doppeltes oder was in Wahrheit bar bezahlt wurde. Du klärst jeden Punkt mit einem Tippen und kannst es immer rückgängig machen. Ist keiner mehr übrig, tippe auf „Als Geprüft Markieren“. Was noch nicht abgebucht ist, wartet auf den nächsten Auszug. Die Datei wird nicht gespeichert: Schließt du die App mittendrin, wähle sie erneut und mach dort weiter. Wird ein Eintrag, den du schon hast, als fehlend angezeigt, tippe auf „In der App Suchen“ und markiere ihn oder seine Teile: Die App merkt sich den Namen für die nächsten Auszüge. Ein Einkauf, der bis zu 15 Tage vor Beginn des Auszugs eingetragen und erst jetzt abgebucht wurde (häufig online und im Ausland), wird ebenfalls gefunden: Bei ähnlichem Namen wird er verknüpft, stimmt nur der Betrag, fragt die App. Erlaubt die Bank nur wenige Tage pro Export, wähle mehrere Dateien auf einmal oder nutze „Weitere Datei Hinzufügen“: Ein doppelter Umsatz zählt nur einmal, und die App meldet Tage, die in keiner Datei sind.
@@ -482,7 +485,7 @@ Am Ende dieser Hilfe steht Diagnose. Tippe auf Bericht Kopieren und füge ihn in
 ## Echter Saldo
 
 **Wie wird der echte Saldo berechnet?**
-Bank + Bargeld (Bargeld in anderen Währungen erst, wenn du den Kurs angibst) + was diesen Monat noch eingeht. Die Bargeldorte sind optional und zählen nur, wo das Geld ist. _(in der App gibt es dazu ein Schema)_
+Bank + Bargeld (andere Währungen mit dem angegebenen Kurs; ohne Kurs zählen Dollar 1 zu 1, der Rest fehlt) + was diesen Monat noch eingeht. Die Bargeldorte sind optional und zählen nur, wo das Geld ist. _(in der App gibt es dazu ein Schema)_
 
 ## Backups und Wiederherstellung
 

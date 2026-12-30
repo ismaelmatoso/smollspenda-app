@@ -144,7 +144,7 @@ De app faalt nooit in stilte: ze waarschuwt je onderaan het scherm en legt de fo
 In Instellingen → Kopieën en Herstel bewaart “Back-up Exporteren (JSON)” alles (met de Excel-geschiedenis). Op het andere apparaat Een Kopie Terugzetten › Uit een Kopiebestand met dat bestand: in de geïnstalleerde app staat het in Documenten/SmollSpenda en kun je het delen. Koppel daarna beide via Apparaat Koppelen zodat ze synchroniseren.
 
 **De cijfers kloppen niet: hoe stuur ik mijn gegevens om te laten controleren?**
-Scroll in Help naar ‘Diagnostiek’ en tik op ‘Diagnose met Gegevens Opslaan’ en stuur het bestand naar degene die het controleert. Namen van personen, rekeningen en boekingen worden vervangen door codes; pincode, sleutels, synchronisatie, kinderen, maaltijden en contacten blijven erbuiten. Bedragen en datums staan in het bestand, dus stuur het alleen naar iemand die je vertrouwt. Alleen wie de instellingen beheert, ziet de knop.
+Scroll in Help naar ‘Diagnostiek’ en tik op ‘Diagnose met Gegevens Opslaan’ en stuur het bestand naar degene die het controleert. Namen van personen, rekeningen en boekingen worden vervangen door codes; pincode, sleutels, synchronisatie, kinderen, maaltijden en contacten blijven erbuiten. De geïmporteerde geschiedenis gaat op dezelfde manier mee. Bedragen en datums staan in het bestand, dus stuur het alleen naar iemand die je vertrouwt. Alleen wie de instellingen beheert, ziet de knop.
 
 ## In en Uit
 
@@ -163,7 +163,7 @@ Waar je geld is: het banksaldo, spaarpotjes, contant geld thuis en schulden. Kaa
 Het maakt geen deel uit van de vergelijking met de bank, dus de toekomstige bankkoppeling maakt geen verschillen. “Bij benadering” = niet op de cent tellen; het wordt geregeld wanneer de envelop wordt geopend (knop Tellen).
 
 **Hoe werkt contant geld thuis?**
-Optioneel. Wil je dat het werkelijke saldo je contant geld meetelt, voeg dan een plek toe (portemonnee, envelop, kluis…) en tel het. De eerste plek (★) is de standaard: opnames en contante betalingen gaan daarheen, tenzij je een andere kiest. Dat geld is al van jou: het komt niet bij de rekening. Plekken in een andere valuta tellen mee zodra je de koers invult. Volgorde wijzigen doe je met ‘↕ Sorteren’: de eerste in de munt van het huishouden krijgt de ★.
+Optioneel. Wil je dat het werkelijke saldo je contant geld meetelt, voeg dan een plek toe (portemonnee, envelop, kluis…) en tel het. De eerste plek (★) is de standaard: opnames en contante betalingen gaan daarheen, tenzij je een andere kiest. Dat geld is al van jou: het komt niet bij de rekening. Het veld van elke plek toont wat er nu ligt; typ je eigen telling om het te corrigeren. Dollars tellen 1 op 1 tot je een koers opgeeft; andere valuta tellen mee zodra je er een opgeeft. Volgorde wijzigen doe je met ‘↕ Sorteren’: de eerste in de munt van het huishouden krijgt de ★.
 
 **Ik kreeg contant geld (een fooi, een cadeau). Hoe boek ik dat?**
 Kies bij een nieuwe boeking Inkomst, vul het bedrag in en kies bij ‘Ontvangen op’ de portemonnee. Het geld telt daar meteen mee en wordt niet op het bankafschrift gezocht. De volgende keer dat je dezelfde omschrijving typt, stelt de app de portemonnee al voor. Heb je de portemonnee op dezelfde dag geteld, dan vraagt de app of dat geld al in de telling zat.
@@ -179,6 +179,9 @@ Die van elke bank die transacties exporteert als CSV, XLS of XLSX (zoek op de we
 
 **Hoe beheer ik spaarpotjes (hernoemen, archiveren, verwijderen)?**
 → Rekeningen en Kaarten › Bank en Contant — heeft elk spaarpotje een ⋯: daar hernoem je het, geef je aan waar het geld is (bank, envelop thuis, portemonnee, anders) en of het bedrag bij benadering is, stel je het getelde bedrag in, archiveer of heractiveer je het, maak je een plan, geef je aan van wie het is en verplaats je geld naar een ander. Een gearchiveerd spaarpotje verschijnt niet meer bij overboekingen, maar de geschiedenis blijft. Verwijderen kan niet omdat oude boekingen ernaar verwijzen; archiveren geeft hetzelfde resultaat zonder iets te breken. Gearchiveerde staan achteraan; in ⋯ schuif je ze met de pijlen, of tik op “Hoogste saldo eerst”.
+
+**Hoe wordt het tegoed van de winkelkaart op een bon gelezen?**
+Gebruikt tegoed wordt als betaalwijze geboekt: het totaal blijft de prijs van de boodschappen. Het bij die aankoop gespaarde tegoed blijft op de kaart. Wat er al op de kaart stond telt niet. In het Bonnenlab zie en corrigeer je beide bedragen voordat je de boeking maakt.
 
 **Hoe controleer ik de maand met het bankafschrift?**
 Open in Rekeningen & Kaarten ‘Afschrift Controleren’ en kies het bestand van je bank. De app toont het verschil in die dagen en een kaart voor elk punt dat het verklaart: wat ontbreekt, verkeerd getypte bedragen, dubbele, of wat eigenlijk contant is betaald. Je lost elk punt met één tik op en kunt het altijd ongedaan maken. Is er niets meer over, tik dan op ‘Markeren als Gecontroleerd’. Wat nog niet is afgeschreven wacht op het volgende afschrift. Het bestand wordt niet bewaard: sluit je de app halverwege, kies het dan opnieuw en ga verder waar je was. Staat een boeking die je al hebt als ontbrekend, tik dan op ‘Zoeken in de App’ en vink die aan, of vink de delen aan: de app onthoudt de naam voor de volgende afschriften. Een aankoop die tot 15 dagen vóór het begin van het afschrift is genoteerd en pas nu is afgeschreven (vaak online en in het buitenland) wordt ook gevonden: bij een vergelijkbare naam wordt ze gekoppeld, bij alleen hetzelfde bedrag vraagt de app het. Staat de bank maar een paar dagen per export toe, kies dan meerdere bestanden tegelijk of gebruik ‘Nog een Bestand Toevoegen’: een dubbele boeking telt maar één keer, en de app meldt dagen die in geen bestand staan.
@@ -482,7 +485,7 @@ Onderaan deze Help staat Diagnostiek. Tik op Rapport Kopiëren en plak het in ee
 ## Werkelijk Saldo
 
 **Hoe wordt het werkelijke saldo berekend?**
-Bank + contant geld (in andere valuta pas als je de koers invult) + wat deze maand nog binnenkomt. De plekken voor contant geld zijn optioneel en tellen alleen waar het geld is. _(in de app staat hier een schema voor)_
+Bank + contant geld (andere valuta met de koers die je opgeeft; zonder koers tellen dollars 1 op 1 en de rest niet mee) + wat deze maand nog binnenkomt. De plekken voor contant geld zijn optioneel en tellen alleen waar het geld is. _(in de app staat hier een schema voor)_
 
 ## Back-ups en Herstel
 

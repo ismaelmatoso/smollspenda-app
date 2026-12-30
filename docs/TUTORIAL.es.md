@@ -144,7 +144,7 @@ La app nunca falla en silencio: avisa en la parte inferior de la pantalla y regi
 En Ajustes → Copias y Recuperación, “Exportar copia (JSON)” guarda todo (con el historial de Excel). En el otro aparato, Restaurar una Copia › De un Archivo de Copia con ese archivo: en la app instalada queda en Documentos/SmollSpenda y puedes compartirlo. Después conecta los dos en Conectar un Aparato para que se sincronicen.
 
 **Las cuentas no cuadran: ¿cómo envío los datos para revisarlos?**
-En Ayuda, baja hasta «Diagnóstico», toca «Guardar Diagnóstico con Datos» y envía el archivo a quien lo vaya a revisar. Los nombres de personas, cuentas y movimientos se cambian por códigos; el PIN, las claves, la sincronización, los niños, las comidas y los contactos quedan fuera. Los importes y las fechas van en el archivo, así que envíalo solo a alguien de confianza. Solo quien gestiona los ajustes ve el botón.
+En Ayuda, baja hasta «Diagnóstico», toca «Guardar Diagnóstico con Datos» y envía el archivo a quien lo vaya a revisar. Los nombres de personas, cuentas y movimientos se cambian por códigos; el PIN, las claves, la sincronización, los niños, las comidas y los contactos quedan fuera. El historial importado también va, de la misma forma. Los importes y las fechas van en el archivo, así que envíalo solo a alguien de confianza. Solo quien gestiona los ajustes ve el botón.
 
 ## Entradas y Salidas
 
@@ -163,7 +163,7 @@ Dónde está tu dinero: el saldo del banco, las huchas, el efectivo en casa y la
 No entra en la comparación con el banco, así que la futura conexión con el banco no crea diferencias. «Aproximado» = no hace falta contar al céntimo; se ajusta cuando se abra el sobre (botón Contar).
 
 **¿Cómo funciona el efectivo en casa?**
-Opcional. Si quieres que el saldo real incluya el efectivo que guardas, añade un lugar (cartera, sobre, caja fuerte…) y cuéntalo. El primer lugar (★) es el predeterminado: las retiradas y los pagos en efectivo van allí salvo que elijas otro. Ese dinero ya es tuyo: no se suma a la cuenta. Los lugares en otra moneda cuentan en el total cuando indiques el cambio. Para cambiar el orden, pulsa «↕ Ordenar»: el primero en la moneda de la casa se queda con la ★.
+Opcional. Si quieres que el saldo real incluya el efectivo que guardas, añade un lugar (cartera, sobre, caja fuerte…) y cuéntalo. El primer lugar (★) es el predeterminado: las retiradas y los pagos en efectivo van allí salvo que elijas otro. Ese dinero ya es tuyo: no se suma a la cuenta. El campo de cada lugar muestra lo que hay ahora; escribe tu recuento para corregirlo. Los dólares cuentan 1 a 1 hasta que indiques el cambio; las demás monedas entran en el total cuando lo indiques. Para cambiar el orden, pulsa «↕ Ordenar»: el primero en la moneda de la casa se queda con la ★.
 
 **Me han dado dinero en mano (una propina, un regalo). ¿Cómo lo registro?**
 En Nuevo registro elige Ingreso, escribe el importe y en «Recibido en» elige la cartera. El dinero cuenta allí al momento y no se busca en el extracto del banco. La próxima vez que escribas la misma descripción, la app ya propone la cartera. Si contaste la cartera ese mismo día, la app pregunta si ese dinero ya estaba en el recuento.
@@ -179,6 +179,9 @@ Los de cualquier banco que exporte los movimientos en CSV, XLS o XLSX (en la web
 
 **¿Cómo gestiono las huchas (cambiar el nombre, archivar, borrar)?**
 → Cuentas y Tarjetas › Banco y Efectivo — cada hucha tiene un ⋯: ahí cambias el nombre, dónde está el dinero (banco, sobre en casa, cartera, otro) y si el importe es aproximado, ajustas el importe contado, archivas o reactivas, creas un plan, dices de quién es y pasas dinero a otra. Una hucha archivada deja de aparecer al registrar transferencias, pero el historial se mantiene. No hay «borrar» porque los apuntes antiguos apuntan a ella; archivar da el mismo resultado sin romper nada. Las archivadas quedan al final; en ⋯ sube o baja cada una con las flechas, o toca «Mayor saldo primero».
+
+**¿Cómo se lee el saldo de la tarjeta de la tienda en un tique?**
+El saldo usado entra como forma de pago: el total sigue siendo el de la compra. El saldo ganado en esa compra se guarda en la tarjeta. Lo que ya había en la tarjeta no cuenta. En el Laboratorio de Tiques ves y corriges los dos importes antes de crear el movimiento.
 
 **¿Cómo reviso el mes con el extracto del banco?**
 En Cuentas y Tarjetas abre «Revisión del Extracto» y elige el archivo del banco. La app muestra la diferencia en esos días y una tarjeta por cada punto que la explica: lo que falta por registrar, importes mal escritos, repetidos, o lo que en realidad se pagó en efectivo. Resuelves cada uno con un toque y siempre puedes Deshacer. Cuando no quede ninguno, pulsa «Marcar como Revisado». Lo que aún no ha salido del banco espera al próximo extracto. El archivo no se guarda: si cierras la app a medias, elígelo otra vez y sigues donde estabas. Si un movimiento que ya tienes aparece como pendiente, toca «Buscar en la App» y márcalo, o marca las partes en que lo dividiste: la app aprende el nombre para los próximos extractos. Una compra anotada hasta 15 días antes del inicio del extracto y cobrada ahora (habitual en línea y en el extranjero) también se encuentra: con un nombre parecido queda enlazada; si solo coincide el importe, la app pregunta. Si el banco solo deja exportar pocos días, elige varios archivos a la vez o usa «Añadir Otro Archivo»: un movimiento repetido cuenta una sola vez y la app avisa si quedan días sin archivo.
@@ -482,7 +485,7 @@ Al final de esta Ayuda está Diagnóstico. Toca Copiar Informe y pégalo en un m
 ## Saldo Real
 
 **¿Cómo se calcula el saldo real?**
-Banco + efectivo (el de otras monedas solo cuando indiques el cambio) + lo que falta cobrar este mes. Los lugares del efectivo son opcionales y solo sirven para contar dónde está. _(en la app hay un esquema)_
+Banco + efectivo (las otras monedas con el cambio que indiques; sin él, los dólares cuentan 1 a 1 y el resto queda fuera) + lo que falta cobrar este mes. Los lugares del efectivo son opcionales y solo sirven para contar dónde está. _(en la app hay un esquema)_
 
 ## Copias y Recuperación
 

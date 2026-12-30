@@ -144,7 +144,7 @@ The app never fails silently: it warns you at the bottom of the screen and logs 
 In Settings → Copies and Recovery, “Export Backup (JSON)” saves everything (with the Excel history). On the other device, Restore a Copy › From a Copy File with that file: in the installed app it ends up in Documents/SmollSpenda and you can share it. Then link both in Link a Device so they sync.
 
 **The sums do not add up: how do I send my data to be checked?**
-In Help, scroll down to “Diagnostics”, tap “Save Diagnostics with Data” and send the file to whoever will check it. Names of people, accounts and entries are replaced by codes; PIN, keys, sync, children, meals and contacts are left out. Amounts and dates are in the file, so only send it to someone you trust. Only those who manage the settings see the button.
+In Help, scroll down to “Diagnostics”, tap “Save Diagnostics with Data” and send the file to whoever will check it. Names of people, accounts and entries are replaced by codes; PIN, keys, sync, children, meals and contacts are left out. Imported history goes in too, the same way. Amounts and dates are in the file, so only send it to someone you trust. Only those who manage the settings see the button.
 
 ## In & Out
 
@@ -163,7 +163,7 @@ Where your money is: the bank balance, piggy banks, cash at home and debts. Card
 It isn’t part of the comparison with the bank, so the future bank connection won’t create differences. “Approximate” = no need to count to the cent; it’s settled when the envelope is opened (Count button).
 
 **How does cash at home work?**
-Optional. If you want the real balance to include the cash you keep, add a place (wallet, envelope, safe…) and count it. The first place (★) is the default: withdrawals and cash payments go there unless you choose another. That cash is already yours: it is not added to the bank account. Places in another currency count in the total once you give the rate. To change the order, press “↕ Sort”: the first one in the household currency gets the ★.
+Optional. If you want the real balance to include the cash you keep, add a place (wallet, envelope, safe…) and count it. The first place (★) is the default: withdrawals and cash payments go there unless you choose another. That cash is already yours: it is not added to the bank account. The field of each place shows what is there now; type your own count to correct it. Dollars count 1 to 1 until you give a rate; other currencies join the total once you give one. To change the order, press “↕ Sort”: the first one in the household currency gets the ★.
 
 **I was given cash (a tip, a gift). How do I record it?**
 In New Entry choose Income, write the amount and under “Received in” choose the wallet. The money counts there right away and is not looked for on the bank statement. The next time you write the same description, the app already suggests the wallet. If you counted the wallet on that same day, the app asks whether that money was already in the count.
@@ -179,6 +179,9 @@ Those of any bank that exports transactions as CSV, XLS or XLSX (on the bank’s
 
 **How do I manage piggy banks (rename, archive, delete)?**
 → Accounts & Cards › Bank and Cash — each piggy bank has a ⋯: there you rename it, say where the money is (bank, envelope at home, wallet, other) and whether the amount is approximate, set the counted amount, archive or reactivate it, create a plan, say whose it is and move money to another one. An archived piggy bank no longer shows when you log transfers, but its history stays. There is no “delete” because old entries point to it; archiving gives the same result without breaking anything. Archived ones stay at the end; in ⋯ move each up or down with the arrows, or tap “Highest Balance First”.
+
+**How is the store card balance on a receipt read?**
+The balance you used goes in as a way of paying: the total stays the price of the shopping. The balance earned on that purchase is kept on the card. What was already on the card does not count. In the Receipt Lab you see and correct both amounts before creating the entry.
 
 **How do I check the month against the bank statement?**
 In Accounts & Cards open “Bank Statement Check” and choose the file from your bank. The app shows the difference in those days and one card for each point that explains it: what is missing, mistyped amounts, duplicates, or what was actually paid in cash. You settle each one with a tap and can always Undo. When none is left, tap “Mark as Checked”. What has not left the bank yet waits for the next statement. The file is not stored: if you close the app halfway, choose it again and carry on where you were. If an entry you already have shows up as missing, tap “Search in the App” and tick it, or tick the parts you split it into: the app learns the name for the next statements. A purchase recorded up to 15 days before the statement starts and only charged now (common online and abroad) is found too: with a matching name it is linked, with only the amount the app asks. If the bank only lets you export a few days, choose several files at once or use “Add Another File”: a repeated movement counts only once, and the app says if some days are in no file.
@@ -482,7 +485,7 @@ At the bottom of this Help is Diagnostics. Tap Copy Report and paste it into a m
 ## Real Balance
 
 **How is the real balance calculated?**
-Bank + physical cash (cash in other currencies only once you give the rate) + what is due this month. Cash places are optional and only count where the money is. _(the app has a diagram for this)_
+Bank + physical cash (other currencies at the rate you give; without one, dollars count 1 to 1 and the rest are left out) + what is due this month. Cash places are optional and only count where the money is. _(the app has a diagram for this)_
 
 ## Backups and Recovery
 

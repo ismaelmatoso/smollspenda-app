@@ -144,7 +144,7 @@ A app nunca falha em silêncio: avisa no fundo do ecrã e regista o erro em Ajud
 Em Configurações → Cópias e Recuperação, “Exportar Cópia (JSON)” guarda tudo (com o histórico do Excel). No outro aparelho, Restaurar uma Cópia › De um Ficheiro de Cópia com esse ficheiro: na app instalada fica em Documentos/SmollSpenda e podes partilhá-lo. Depois liga os dois em Ligar um Aparelho para sincronizarem.
 
 **As contas não batem certo: como envio os dados para serem analisados?**
-Na Ajuda, desça até «Diagnóstico», toque em «Guardar Diagnóstico com Dados» e envie o ficheiro a quem o vai analisar. Os nomes das pessoas, contas e movimentos são trocados por códigos; PIN, chaves, sincronização, crianças, refeições e contactos ficam de fora. Os valores e as datas vão no ficheiro, por isso envie-o só a quem confia. Só quem gere as definições vê o botão.
+Na Ajuda, desça até «Diagnóstico», toque em «Guardar Diagnóstico com Dados» e envie o ficheiro a quem o vai analisar. Os nomes das pessoas, contas e movimentos são trocados por códigos; PIN, chaves, sincronização, crianças, refeições e contactos ficam de fora. O histórico importado também vai, da mesma forma. Os valores e as datas vão no ficheiro, por isso envie-o só a quem confia. Só quem gere as definições vê o botão.
 
 ## Entradas & Saídas
 
@@ -163,7 +163,7 @@ Onde está o teu dinheiro: o saldo do banco, os mealheiros, o dinheiro em casa e
 Não entra na comparação com o banco, por isso a futura ligação ao banco não cria diferenças. “Aproximado” = não é preciso contar ao cêntimo; acerta-se quando se abrir o envelope (botão Contar).
 
 **Como funciona o dinheiro físico em casa?**
-Opcional. Se quiseres que o saldo real inclua o dinheiro que tens em mão, acrescenta um local (carteira, envelope, cofre…) e conta-o. O primeiro local (★) é o predefinido: levantamentos e pagamentos em dinheiro vão para lá, a não ser que escolhas outro. Esse dinheiro já é teu: não se soma à conta bancária. Locais noutra moeda entram no total quando indicares a taxa. Para mudar a ordem, carrega em «↕ Ordenar»: o primeiro na moeda da casa fica com a ★.
+Opcional. Se quiseres que o saldo real inclua o dinheiro que tens em mão, acrescenta um local (carteira, envelope, cofre…) e conta-o. O primeiro local (★) é o predefinido: levantamentos e pagamentos em dinheiro vão para lá, a não ser que escolhas outro. Esse dinheiro já é teu: não se soma à conta bancária. O campo de cada local mostra o que lá está agora; escreve a tua contagem para corrigir. Os dólares contam 1 para 1 até indicares o câmbio; as outras moedas entram no total quando o indicares. Para mudar a ordem, carrega em «↕ Ordenar»: o primeiro na moeda da casa fica com a ★.
 
 **Recebi dinheiro em mão (uma gorjeta, uma prenda). Como registo?**
 Em Novo Lançamento escolhe Receita, escreve o valor e em «Recebido em» escolhe a carteira. O dinheiro conta logo nela e não é procurado no extrato do banco. Da próxima vez que escreveres a mesma descrição, a app já propõe a carteira. Se contaste a carteira nesse mesmo dia, a app pergunta se esse dinheiro já estava na contagem.
@@ -179,6 +179,9 @@ Os de qualquer banco que exporte os movimentos em CSV, XLS ou XLSX (no site ou n
 
 **Como giro os mealheiros (mudar o nome, arquivar, apagar)?**
 → Contas & Cartões › Banco e Dinheiro — cada mealheiro tem um ⋯: aí mudas o nome, onde está o dinheiro (banco, envelope em casa, carteira, outro) e se o valor é aproximado, acertas o valor contado, arquivas ou reativas, crias um plano, dizes de quem é e passas dinheiro para outro. Um mealheiro arquivado deixa de aparecer ao lançar transferências, mas o histórico fica. Não há «apagar» porque os lançamentos antigos apontam para ele; arquivar dá o mesmo resultado sem estragar nada. Os arquivados ficam no fim; em ⋯ sobes ou desces cada um com as setas, ou tocas em «Maior Saldo Primeiro».
+
+**Como é lido o saldo do cartão de loja num talão?**
+O saldo que usaste (por exemplo «Desconto Cartão Utilizado») entra como forma de pagamento: o total continua a ser o das compras. O saldo que ganhaste nessa compra fica guardado no cartão. O que já tinhas no cartão não conta. No Laboratório de Talões vês e corriges os dois valores antes de criar o movimento.
 
 **Como confiro o mês com o extrato do banco?**
 Em Contas & Cartões abre «Auditoria do Extrato» e escolhe o ficheiro do banco. A app mostra a diferença nesses dias e um cartão por cada ponto que a explica: o que falta registar, valores mal escritos, repetidos, ou o que afinal foi pago em dinheiro. Resolves cada um com um toque e podes sempre Desfazer. Quando não sobrar nenhum, carrega em «Marcar como Verificado». O que ainda não saiu do banco fica à espera do próximo extrato. O ficheiro não é guardado: se fechares a app a meio, escolhe-o outra vez e continuas onde estavas. Se um movimento que já tens aparecer como em falta, carrega em «Procurar na App» e marca-o, ou marca as partes em que o dividiste: a app aprende o nome para os próximos extratos. Uma compra lançada até 15 dias antes do início do extrato e só cobrada agora (comum online e no estrangeiro) também é encontrada: com o nome parecido fica ligada, só com o valor a app pergunta. Se o banco só deixa exportar poucos dias, escolhe vários ficheiros de uma vez ou usa «Juntar Outro Ficheiro»: cada movimento repetido conta uma só vez, e a app avisa se ficarem dias sem nenhum ficheiro.
@@ -482,7 +485,7 @@ Ao fundo desta Ajuda está o Diagnóstico. Toca em Copiar Relatório e cola-o nu
 ## Saldo Real
 
 **Como se calcula o saldo real?**
-Banco + dinheiro físico (o de outras moedas só depois de indicares a taxa) + o que está para receber este mês. Os locais do dinheiro são opcionais e só servem para contar onde ele está. _(na app há um esquema)_
+Banco + dinheiro físico (o de outras moedas com o câmbio que indicares; sem ele, os dólares contam 1 para 1 e as restantes ficam de fora) + o que está para receber este mês. Os locais do dinheiro são opcionais e só servem para contar onde ele está. _(na app há um esquema)_
 
 ## Cópias e Recuperação
 
