@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 20/33
+## Antes da v1.0 — 27/36
 
 ### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
@@ -147,7 +147,9 @@ _Feito: 2026-12-07_
 
 Fontes: <https://developer.android.com/blog/posts/android-developer-verification-2027> · <https://developer.android.com/developer-verification/guides>
 
-### ⬜ V01 · 👤 Testar em telemóveis a sério: o que falta (A: antes de a fase acabar)
+### ✅ V01 · 👤 Testar em telemóveis a sério: o que falta
+
+_Feito: 2026-12-30_
 
 1. Feito por ti e visto nos relatórios: primeiro arranque, movimentos, listas e despensa em três telemóveis, entrada por QR, versão web ligada ao telemóvel.
 2. v0.98.1 nos três telemóveis: abre, desbloqueia com o **dedo errado várias vezes e depois o padrão**, vê se está tudo lá e sincroniza.
@@ -167,12 +169,16 @@ Fontes: <https://developer.android.com/blog/posts/android-developer-verification
 
 1. Inclui um telemóvel modesto. No fim, pede o registo de erros (Configurações → Dados).
 
-### ⬜ V12 · 👤 ✋ Aprovar congelar o modelo de dados (A: antes de a fase acabar)
+### ✅ V12 · 👤 ✋ Aprovar congelar o modelo de dados
+
+_Feito: 2026-12-30_
 
 1. Preparado: uma página com tudo o que a app guarda, `docs/DATA_MODEL.pt.md`.
 2. Decidido a 25 dez 2026: as contas e os mealheiros passam a ter números fixos (v0.99.0). Com a v0.99.0 a funcionar nos três telemóveis, marca este ponto para aprovar congelar o modelo de dados.
 
-### ⬜ V02 · 👤 Google Drive: publicar a app (um botão) (A: antes de a fase acabar)
+### ✅ V02 · 👤 Google Drive: publicar a app (um botão)
+
+_Feito: 2026-12-30_
 
 1. Feito: projeto, Branding, permissão do Drive, cliente Android e o início de sessão a funcionar nos teus telemóveis.
 2. **Audience → Publicar app** (de Teste para Em produção). Enquanto está em Teste, só entram as pessoas que puseste na lista e **cada sessão expira ao fim de 7 dias**.
@@ -207,7 +213,9 @@ _Feito: 2026-12-25_
 
 1. Google Drive e OneDrive: IDs na app, início de sessão em uso nos telemóveis do dono desde 21 dez 2026 e partilhado com os outros telemóveis da casa (v0.92). O Dropbox entra quando o V04 estiver feito.
 
-### ⬜ V08 · 🤝 Página inicial e política de privacidade (para a verificação da marca da Google e lojas) (B: logo a seguir)
+### ✅ V08 · 🤝 Página inicial e política de privacidade (para a verificação da marca da Google e lojas)
+
+_Feito: 2026-12-30_
 
 1. Feito (v0.78.4): a Política de Privacidade e os Termos de Utilização estão no site (`privacy.html`, `terms.html`) nos 9 idiomas, a cobrir Google Drive, OneDrive, Dropbox, Nextcloud/WebDAV, S3 e os fornecedores de IA; com ligação nas Definições e na página inicial. Texto em `tools/legal_text*.py`, gerado com `python3 tools/gen_legal.py`.
 2. Tu verificas o domínio no Google Search Console e juntas-o em **Branding → Domínios autorizados**. O Google pode não aceitar um endereço `github.io` como domínio autorizado (pertence ao GitHub), por isso um domínio teu (V07) é o caminho limpo.
@@ -317,3 +325,44 @@ _Feito: 2026-12-29_
 _Feito: 2026-12-29_
 
 1. Os bancos limitam os dias de cada exportação. O `bkLoad` aceita vários ficheiros (ou junta um depois); o `scMerge` fica com uma cópia de cada movimento repetido e diz que dias nenhum ficheiro cobre.
+
+### ✅ AL1 · 👤 ✋ Auditoria à lógica: corrigido na v0.104 (errado hoje, em uso normal)
+
+_Feito: 2026-12-30_
+
+1. **L01** «Diferença por Explicar» compara dias diferentes: lançamentos com data futura (deste mês ou do próximo), ou posteriores ao dia do saldo do banco, contam como diferença. Teste: renda de 400 € para dia 28 → diferença falsa de 400 €.
+2. **L02** Talão do Continente (a tua fatura de 23/12): o saldo acumulado impresso duas vezes é somado (1,85 € passa a 3,70 €) e «SALDO NO CARTAO», quando aparece no meio do talão, entra como artigo de 1,85 €.
+3. **L03** Recorrentes: aceita sem avisar uma 2.ª regra igual (é assim que nascem duas de 1300 €) e, ao lançar, não vê se o mesmo valor já lá está (extrato, ou regra com outro nome). Teste: 1300 € lançados duas vezes.
+4. **L04** A mesma pessoa em dois telemóveis: a mesma regra, ou o mesmo lançamento, feito nos dois fica a dobrar sem aviso (o aviso só compara pessoas diferentes).
+5. **L05** Importar talões: «Corrigir Talão» desliga a verificação de repetidos e a compra fica duas vezes.
+6. **L06** Completar um movimento com um talão que difere uns cêntimos apaga o pagamento dividido: a parte paga em dinheiro passa toda para o banco.
+7. **L08** Dízimo: corrigir o valor de um envelope já entregue não muda o que falta. Teste: envelope de 100 € corrigido para 60 € → continua a dizer 0 € em falta (deviam ser 40 €).
+
+### ✅ AL2 · 👤 ✋ Auditoria à lógica: corrigido na v0.104 (acontece em situações específicas)
+
+_Feito: 2026-12-30_
+
+1. **L07** Recorrente paga com cartão de crédito: fica sempre no extrato do cartão do 1.º mês.
+2. **L09** Arquivar um mealheiro (no banco) ainda com dinheiro cria uma diferença falsa do mesmo valor.
+3. **L10** Dízimo: mudar a percentagem reabre meses já entregues; escondê-lo ou mudar «Contar a partir de» altera o saldo dos mealheiros. Precisa da tua decisão: a mudança vale só daí em diante?.
+4. **L11** Dízimo: uma receita com data futura já conta como dízimo em falta. Precisa da tua decisão: só a partir do dia em que entra?.
+5. **L12** Receita recorrente para um mealheiro físico: ao lançar, esquece de onde sai o dízimo e tira-o do mealheiro.
+6. **L13** Dinheiro físico: o valor de «agora» já desconta movimentos com data futura.
+7. **L14** Editar um movimento de outro mês e carregar em «Hoje» grava o dia de hoje no mês antigo. Teste: 5/11 → 15/11 em vez de 15/12.
+8. **L15** O aviso de repetido não atravessa a mudança de mês (30/11 e 1/12 passam como compras diferentes).
+9. **L16** Recorrentes reconhecidas pelo nome: duas diferentes com o mesmo nome escondem-se uma à outra; mudar o nome volta a propor o que já foi lançado.
+10. **L18** Contar duas carteiras ao mesmo tempo em dois telemóveis: perde-se uma das contagens, sem aviso.
+11. **L19** Criar rubricas próprias ao mesmo tempo em dois telemóveis: uma desaparece e os movimentos dela ficam com o nome da outra.
+12. **L20** «cloud-share: conflito»: não toca em dinheiro nem movimentos, só no ficheiro que partilha a ligação à nuvem. Se dois telemóveis escrevem ao mesmo tempo, resolve-se na sincronização seguinte. Mas, se um destino não responder, a app assume que o ficheiro não existe e as cópias ficam diferentes para sempre.
+13. **L22** Saldo de cartão conta como disponível antes do dia impresso no talão («Disp. a partir de 27/12/2026»).
+
+### ✅ AL3 · 👤 ✋ Auditoria à lógica: corrigido na v0.104 (raro ou sem dano)
+
+_Feito: 2026-12-30_
+
+1. **L17** Apagar um recorrente lançado não o volta a propor nesse mês.
+2. **L21** Compra conjunta paga quase toda com saldo de cartão dá «Saídas» negativas no mês.
+3. **L23** Recorrente com valor negativo é lançada como dinheiro recebido.
+4. **L24** Recorrente ou prestação de dia 31 fica com data 31 de fevereiro.
+5. **L25** Saldo de cartão ganho e usado no mesmo dia depende da ordem em que escreveste.
+6. **L26** A regra que trocava o movimento do extrato pelo escrito à mão deixou de funcionar; a app pergunta em vez de trocar (sem dano).

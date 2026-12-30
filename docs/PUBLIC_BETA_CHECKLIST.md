@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 20/33
+## Before v1.0 — 27/36
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -147,7 +147,9 @@ _Done: 2026-12-07_
 
 Sources: <https://developer.android.com/blog/posts/android-developer-verification-2027> · <https://developer.android.com/developer-verification/guides>
 
-### ⬜ V01 · 👤 Test on real phones: what is left (A: before the phase ends)
+### ✅ V01 · 👤 Test on real phones: what is left
+
+_Done: 2026-12-30_
 
 1. Done by you and seen in the reports: first start, entries, lists and pantry on three phones, joining by QR, the web version linked to the phone.
 2. v0.98.1 on the three phones: open, unlock with a **wrong finger several times and then the pattern**, see that everything is there and sync.
@@ -167,12 +169,16 @@ Sources: <https://developer.android.com/blog/posts/android-developer-verificatio
 
 1. Include a modest phone. At the end, ask for the error log (Settings → Data).
 
-### ⬜ V12 · 👤 ✋ Approve freezing the data model (A: before the phase ends)
+### ✅ V12 · 👤 ✋ Approve freezing the data model
+
+_Done: 2026-12-30_
 
 1. Prepared: one page with everything the app stores, `docs/DATA_MODEL.md`.
 2. Decided on 25 Dec 2026: accounts and piggy banks get fixed numbers (v0.99.0). With v0.99.0 working on the three phones, mark this item to approve freezing the data model.
 
-### ⬜ V02 · 👤 Google Drive: publish the app (one button) (A: before the phase ends)
+### ✅ V02 · 👤 Google Drive: publish the app (one button)
+
+_Done: 2026-12-30_
 
 1. Done: project, Branding, Drive permission, Android client, and the sign-in working on your phones.
 2. **Audience → Publish app** (from Testing to In production). While it is in Testing only the people you listed can sign in and **each sign-in expires after 7 days**.
@@ -207,7 +213,9 @@ _Done: 2026-12-25_
 
 1. Google Drive and OneDrive: IDs in the app, sign-in used on the owner's phones since 21 Dec 2026 and shared with the household's other phones (v0.92). Dropbox goes in when V04 is done.
 
-### ⬜ V08 · 🤝 Home page and privacy policy (for Google brand verification and app stores) (B: soon after)
+### ✅ V08 · 🤝 Home page and privacy policy (for Google brand verification and app stores)
+
+_Done: 2026-12-30_
 
 1. Done (v0.78.4): the Privacy Policy and the Terms of Service are on the site (`privacy.html`, `terms.html`) in the 9 languages, covering Google Drive, OneDrive, Dropbox, Nextcloud/WebDAV, S3 and the AI providers; linked from Settings and the home page. Text in `tools/legal_text*.py`, generated with `python3 tools/gen_legal.py`.
 2. You verify the domain in Google Search Console and add it to **Branding → Authorised domains**. Google may not accept a `github.io` address as an authorised domain (it belongs to GitHub), so a domain of your own (V07) is the clean way.
@@ -317,3 +325,44 @@ _Done: 2026-12-29_
 _Done: 2026-12-29_
 
 1. Banks limit the days of each export. `bkLoad` takes several files (or adds one later); `scMerge` keeps one copy of a repeated movement and says which days no file covers.
+
+### ✅ AL1 · 👤 ✋ Logic audit: fixed in v0.104 (wrong today, in normal use)
+
+_Done: 2026-12-30_
+
+1. L01: "Unexplained difference" compares different days: entries dated later (this month or next), or after the day of the bank balance typed in, count as a difference.
+2. L02: Receipt: card balance printed twice is added up (1.85 becomes 3.70), and "SALDO NO CARTAO" printed among the items becomes an item.
+3. L03: Monthly rules: an identical second rule is accepted without a word, and posting a rule does not check whether the same amount is already there (statement, or a rule with another name).
+4. L04: One person on two phones: the same rule, or its entry, made on both stays twice and nobody is told (the warning only compares different people).
+5. L05: Receipt import: "Correct Receipt" before importing switches the repeated-entry check off.
+6. L06: Completing an entry with a receipt whose total differs by cents erases the split payment: the cash part goes to the bank.
+7. L08: Tithe: correcting the amount of an envelope does not change what is owed.
+
+### ✅ AL2 · 👤 ✋ Logic audit: fixed in v0.104 (happens in specific situations)
+
+_Done: 2026-12-30_
+
+1. L07: A monthly rule paid by credit card keeps the bill month of the first time.
+2. L09: Archiving a piggy bank at the bank that still has money creates a false difference.
+3. L10: Tithe settings rewrite the past: a new percentage reopens delivered months; hiding it or moving "count from" changes piggy bank balances (needs a decision).
+4. L11: Income dated in the future already owes tithe (needs a decision).
+5. L12: A monthly income into a piggy bank outside the bank forgets where its tithe comes from.
+6. L13: A cash place counts entries that have not happened yet, against DECISIONS ("what is there now").
+7. L14: Editing an entry of another month and pressing Today keeps the old month with today's day.
+8. L15: The repeated-entry warning stops at the turn of the month.
+9. L16: Rules are recognised by name: two different ones with one name hide each other, and renaming one offers again what was posted.
+10. L18: Two cash places counted at the same time on two phones: one count is lost without a warning.
+11. L19: Two custom categories created at the same time on two phones: one disappears and its entries show under the other.
+12. L20: "cloud-share: conflito": a destination that did not answer is taken as "no file"; the copies stay different and are never made equal.
+13. L22: Card balance counts as usable before the day printed on the receipt.
+
+### ✅ AL3 · 👤 ✋ Logic audit: fixed in v0.104 (rare or harmless)
+
+_Done: 2026-12-30_
+
+1. L17: Deleting the entry of a posted rule does not offer it again.
+2. L21: A joint purchase paid mostly with a store card gives negative outflows for the month.
+3. L23: A rule with a negative amount is posted as money received.
+4. L24: A rule or instalment of day 31 is dated 31 February.
+5. L25: Card balance earned and used on the same day depends on the order written.
+6. L26: The rule that lets a hand-written entry replace the one brought by the statement never runs since tags became codes; the app asks instead.
