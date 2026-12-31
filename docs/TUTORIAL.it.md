@@ -143,9 +143,6 @@ L’app non fallisce mai in silenzio: ti avvisa in fondo allo schermo e registra
 **Come sposto i miei dati su un altro telefono o sull’app installata?**
 In Impostazioni → Copie e Recupero, “Esporta Backup (JSON)” salva tutto (con lo storico di Excel). Sull'altro dispositivo, Ripristina una Copia › Da un File di Copia con quel file: nell'app installata si trova in Documenti/SmollSpenda e puoi condividerlo. Poi collega i due in Collegare un Dispositivo perché si sincronizzino.
 
-**I conti non tornano: come invio i dati per un controllo?**
-Nell’Aiuto, scorri fino a «Diagnostica», tocca «Salva Diagnostica con Dati» e invia il file a chi lo controllerà. I nomi di persone, conti e movimenti sono sostituiti da codici; PIN, chiavi, sincronizzazione, bambini, pasti e contatti restano fuori. Anche lo storico importato è incluso, allo stesso modo. Importi e date sono nel file, quindi invialo solo a chi ti fidi. Il pulsante è visibile solo a chi gestisce le impostazioni.
-
 ## Entrate e Uscite
 
 **Perché le voci successive del mese sono ripiegate?**
@@ -494,6 +491,14 @@ Banca + contanti (le altre valute al cambio che indichi; senza, i dollari contan
 
 **Dove sono i backup e il ripristino?**
 In Impostazioni → Copie e Recupero, tutto nello stesso posto: lo stato della protezione con Esegui Backup Ora (file e destinazioni insieme), Ripristina una Copia (copie automatiche, un file, la cassaforte o la copia di un altro membro) e Ho Perso un Telefono. Eliminare dati non elimina le copie già fatte.
+
+## SmollSpeak
+
+**Che cos’è SmollSpeak?**
+È il linguaggio dell’app: ogni schermata, scheda, pulsante e movimento ha un nome che non cambia con la lingua né con la versione, per esempio accounts/bank. Serve a dire a un’altra persona, o a un’IA, dove si trova esattamente qualcosa. Incolla uno di questi nomi nella ricerca di questo Aiuto e l’app apre il punto; puoi anche scrivere le parole, per esempio «portafoglio». Esporta Skill crea un file che insegna questi nomi a un’IA (Claude o un’altra compatibile con Agent Skills). La skill non contiene dati della casa. Dopo un aggiornamento dell’app, esportala di nuovo perché conosca le novità.
+
+**I conti non tornano: come invio i dati per un controllo?**
+Nell’Aiuto, in SmollSpeak, tocca Salva Rapporto e invia il file a chi lo controllerà, per esempio insieme all’estratto conto. Il rapporto indica la versione dell’app e spiega ogni campo, quindi resta comprensibile anche in seguito. Contiene persone, conti, carte, regole e movimenti; restano fuori chiavi, PIN, password, numeri di carta, sincronizzazione, bambini, pasti e salute. Se chi lo riceve non ha bisogno dei nomi, spunta «Sostituisci Nomi con Codici» prima di salvare: importi e date restano. Solo chi gestisce le impostazioni vede questo pulsante.
 
 ## Aggiornamenti
 

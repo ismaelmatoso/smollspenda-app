@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <b>Português</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.104-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/vers%C3%A3o-v0.105.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -77,6 +77,7 @@ Cada família é dona dos seus dados: ficam no telemóvel, cifrados, e só vão 
 | 🧭 **Ecrãs arrumados** | O essencial à vista em 360 px e em todas as línguas: um lançamento novo cabe num ecrã com o Guardar sempre à mão; as explicações estão no **?** de cada secção, que abre a Ajuda nessa pergunta. |
 | 🏧 **Dinheiro físico, opcional** | Só se quiseres: locais como Carteira ou um envelope, cada um na sua moeda. Os levantamentos são uma Transferência para Dinheiro, não uma despesa; a app estima cada local e podes passar dinheiro entre eles. Ninguém é obrigado a dizer como pagou. |
 | 🏦 **Auditoria do extrato, de qualquer banco** | Uma vez por mês, carrega o PDF, CSV ou Excel do teu banco: a app mostra a diferença exata e o que a explica (em falta, mal escrito, repetido ou pago em dinheiro), e cada ponto resolve-se com um toque. As colunas são encontradas pelo nome em 9 línguas; o ficheiro nunca é guardado. |
+| 🗣️ **SmollSpeak** | Cada ecrã, botão e movimento tem um nome fixo: escreve-o, ou as palavras, na Ajuda e a app abre o sítio. Guarda um relatório do dinheiro, sem chaves nem palavras-passe, e exporta uma skill que ensina a app à tua IA. |
 
 ## Idiomas e moeda
 

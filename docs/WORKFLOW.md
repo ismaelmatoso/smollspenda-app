@@ -34,6 +34,7 @@ Version, what is open for the owner and for development, and every `TODO(area)` 
 | Texts in 9 languages | one JSON file → `python3 tools/i18n_add.py file.json` (plural `.few`/`.many` only for uk and ru) |
 | Build | `python3 tools/build.py` (once per batch; never while UI tests run) |
 | Help and tutorial | add the FAQ entry with the feature; `node tools/gen_tutorial.js` |
+| Names of screens and buttons (SmollSpeak) | after a build that adds or moves them: `node tools/speak.cjs --since v0.NN` ([SMOLLSPEAK.md](SMOLLSPEAK.md)) |
 | Screenshots | `node tools/shots.cjs` (`LANGX=<lang>` for one language) |
 | Upgrade from an old install | `node tools/upgrade_check.cjs <old www/index.html>` |
 

@@ -136,7 +136,7 @@ _Feito: 2026-12-07_
 4. Marcado como resolvido pelo dono a 7 dez 2026.
 5. Causa real encontrada e corrigida na v0.80.0: na app Android, o HTTP nativo do Capacitor falha numa resposta 304 (Não Modificado), por isso cada sincronização em que os ficheiros não tinham mudado falhava como "sem resposta"; o teste de ligação passava porque não envia ETag. Os ficheiros sem alterações passam a ser detetados com HEAD.
 
-## Antes da v1.0 — 27/36
+## Antes da v1.0 — 28/40
 
 ### ⬜ V06 · 👤 Verificação de programador Android: decidir antes de dar a app a qualquer pessoa (não é urgente para a família) (B: logo a seguir)
 
@@ -366,3 +366,27 @@ _Feito: 2026-12-30_
 4. **L24** Recorrente ou prestação de dia 31 fica com data 31 de fevereiro.
 5. **L25** Saldo de cartão ganho e usado no mesmo dia depende da ordem em que escreveste.
 6. **L26** A regra que trocava o movimento do extrato pelo escrito à mão deixou de funcionar; a app pergunta em vez de trocar (sem dano).
+
+### ✅ SX1 · 🛠 SmollSpeak: nomes fixos para ecrãs, botões e dados da app, relatório exportável e skill para outros agentes
+
+_Feito: 2026-12-31_
+
+1. Cada elemento da app tem um nome fixo; o relatório diz a versão e o esquema, por isso lê também versões anteriores.
+2. O relatório leva movimentos, contas, carteiras, cartões e regras; nunca chaves, PINs ou palavras-passe.
+
+### ⬜ SX2 · 🛠 Ficheiro de acertos: importar correções sem duplicar nem repetir (A: antes de a fase acabar)
+
+1. Mostra o que vai mudar antes de aplicar; aplica tudo ou nada; o mesmo ficheiro não entra duas vezes; dá para desfazer.
+2. Os movimentos sem número permanente (criados por uma regra mensal, acertos) procuram-se por data, valor e nome; os valores antigos confirmam-se antes de mudar. O ficheiro diz a versão do SmollSpeak.
+
+### ⬜ SX3 · 🤝 Auditoria do dinheiro: relatório da app contra os extratos de 2/11 a 31/12 (A: antes de a fase acabar)
+
+1. O extrato de todo o período é um só ficheiro (132 linhas, saldos sem falhas); os outros dois são páginas dele. Falta o relatório da app.
+2. Procura faltas, erros e gastos pagos em numerário; compras em Espanha podem sair do banco dias depois.
+
+### ⬜ RC1 · 🛠 Talões: um só Guardar, que também aprende (A: antes de a fase acabar)
+
+1. Depois da SX3. Laboratório de Talões: sai o «Guardar Correções e Aprender»; um só Guardar cria o movimento, regista o teste e aprende as rubricas (hoje: labOk, depois labMk abre o formulário, depois sv).
+2. Nada se guarda enquanto um artigo não tiver rubrica: a app vai ao primeiro em falta. O mesmo no formulário do movimento quando veio de um talão.
+3. Loja, data e como foi pago veem-se e mudam-se antes de Guardar, porque o formulário deixa de vir a seguir. Artigos da despensa e outros pormenores: «Mais Detalhes» leva a leitura para o formulário, que passa a ser o único Guardar.
+4. Manter o aviso de talão repetido (número, data e total) e a aprendizagem quando só a rubrica mudou.

@@ -143,9 +143,6 @@ Die App scheitert nie stillschweigend: Sie warnt dich unten am Bildschirm und pr
 **Wie übertrage ich meine Daten auf ein anderes Handy oder in die installierte App?**
 Unter Einstellungen → Kopien und Wiederherstellung speichert „Backup exportieren (JSON)“ alles (mit dem Excel-Verlauf). Auf dem anderen Gerät Eine Kopie Wiederherstellen › Aus einer Kopiedatei mit dieser Datei: In der installierten App liegt sie unter Dokumente/SmollSpenda und du kannst sie teilen. Danach verbinde beide unter Gerät Verbinden, damit sie synchronisieren.
 
-**Die Summen stimmen nicht: Wie sende ich meine Daten zur Prüfung?**
-In der Hilfe bis „Diagnose“ scrollen und dort auf „Diagnose mit Daten Speichern“ tippen und die Datei an die prüfende Person senden. Namen von Personen, Konten und Buchungen werden durch Codes ersetzt; PIN, Schlüssel, Synchronisierung, Kinder, Mahlzeiten und Kontakte bleiben außen vor. Die importierte Historie ist auf dieselbe Weise enthalten. Beträge und Daten stehen in der Datei, also nur an Vertrauenspersonen senden. Den Knopf sieht nur, wer die Einstellungen verwaltet.
-
 ## Ein- & Ausgänge
 
 **Warum sind spätere Einträge dieses Monats eingeklappt?**
@@ -494,6 +491,14 @@ Bank + Bargeld (andere Währungen mit dem angegebenen Kurs; ohne Kurs zählen Do
 
 **Wo sind Backups und Wiederherstellung?**
 Unter Einstellungen → Kopien und Wiederherstellung, alles an einem Ort: der Schutzstatus mit Jetzt Sichern (Datei und Ziele auf einmal), Eine Kopie Wiederherstellen (automatische Kopien, eine Datei, der Tresor oder die Kopie eines anderen Mitglieds) und Handy Verloren. Daten zu löschen löscht keine bereits gemachten Kopien.
+
+## SmollSpeak
+
+**Was ist SmollSpeak?**
+Es ist die Sprache der App: Jeder Bildschirm, jede Karte, jede Schaltfläche und jede Buchung hat einen Namen, der sich weder mit der Sprache noch mit der Version ändert, zum Beispiel accounts/bank. Damit sagen Sie jemandem oder einer KI genau, wo etwas ist. Fügen Sie einen dieser Namen in die Suche dieser Hilfe ein, und die App öffnet die Stelle; Sie können auch die Wörter eingeben, zum Beispiel „Geldbörse“. Skill Exportieren erstellt eine Datei, die einer KI (Claude oder einer anderen, die Agent Skills versteht) diese Namen beibringt. Die Skill enthält keine Daten des Haushalts. Exportieren Sie sie nach einem Update der App erneut, damit sie die Neuerungen kennt.
+
+**Die Summen stimmen nicht: Wie sende ich meine Daten zur Prüfung?**
+Tippen Sie in der Hilfe unter SmollSpeak auf Bericht Speichern und senden Sie die Datei an die prüfende Person, zum Beispiel zusammen mit dem Kontoauszug. Der Bericht nennt die Version der App und erklärt jedes Feld, bleibt also auch später lesbar. Er enthält Personen, Konten, Karten, Regeln und Buchungen; Schlüssel, PINs, Passwörter, Kartennummern, Synchronisierung, Kinder, Mahlzeiten und Gesundheit bleiben außen vor. Braucht der Empfänger die Namen nicht, setzen Sie vor dem Speichern das Häkchen bei „Namen durch Codes Ersetzen“: Beträge und Daten bleiben. Nur wer die Einstellungen verwaltet, sieht diese Schaltfläche.
 
 ## Updates
 

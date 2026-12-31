@@ -143,9 +143,6 @@ L’app n’échoue jamais en silence : elle vous prévient en bas de l’écran
 **Comment transférer mes données vers un autre téléphone ou vers l’app installée ?**
 Dans Réglages → Copies et Récupération, « Exporter la sauvegarde (JSON) » enregistre tout (avec l'historique Excel). Sur l'autre appareil, Restaurer une Copie › Depuis un Fichier de Copie avec ce fichier : dans l'app installée il se trouve dans Documents/SmollSpenda et tu peux le partager. Ensuite relie les deux dans Relier un Appareil pour qu'ils se synchronisent.
 
-**Les comptes ne tombent pas juste : comment envoyer mes données pour vérification ?**
-Dans l’Aide, descendez jusqu’à « Diagnostic », touchez « Enregistrer le Diagnostic avec Données » et envoyez le fichier à la personne qui l’examinera. Les noms des personnes, comptes et opérations sont remplacés par des codes ; le PIN, les clés, la synchronisation, les enfants, les repas et les contacts sont exclus. L'historique importé est inclus de la même façon. Les montants et les dates figurent dans le fichier : ne l’envoyez qu’à une personne de confiance. Seuls ceux qui gèrent les réglages voient le bouton.
-
 ## Entrées & Sorties
 
 **Pourquoi les écritures plus tardives du mois sont-elles repliées ?**
@@ -494,6 +491,14 @@ Banque + espèces (les autres devises au taux indiqué ; sans taux, les dollars 
 
 **Où sont les sauvegardes et la récupération ?**
 Dans Réglages → Copies et Récupération, tout au même endroit : l'état de la protection avec Sauvegarder Maintenant (fichier et destinations en une fois), Restaurer une Copie (copies automatiques, un fichier, le coffre ou la copie d'un autre membre) et J'ai Perdu un Téléphone. Supprimer des données ne supprime pas les copies déjà faites.
+
+## SmollSpeak
+
+**Qu’est-ce que SmollSpeak ?**
+C’est le langage de l’app : chaque écran, carte, bouton et opération a un nom qui ne change ni avec la langue ni avec la version, par exemple accounts/bank. Il sert à dire à une personne, ou à une IA, où se trouve exactement quelque chose. Collez un de ces noms dans la recherche de cette Aide et l’app ouvre l’endroit ; vous pouvez aussi saisir les mots, par exemple « portefeuille ». Exporter la Skill crée un fichier qui apprend ces noms à une IA (Claude ou une autre compatible avec Agent Skills). La skill ne contient aucune donnée du foyer. Après une mise à jour de l’app, exportez-la de nouveau pour qu’elle connaisse les nouveautés.
+
+**Les comptes ne tombent pas juste : comment envoyer mes données pour vérification ?**
+Dans l’Aide, sous SmollSpeak, touchez Enregistrer le Rapport et envoyez le fichier à la personne qui l’examinera, par exemple avec le relevé bancaire. Le rapport indique la version de l’app et explique chaque champ : il reste donc lisible plus tard. Il contient les personnes, comptes, cartes, règles et opérations ; les clés, PIN, mots de passe, numéros de carte, la synchronisation, les enfants, les repas et la santé sont exclus. Si le destinataire n’a pas besoin des noms, cochez « Remplacer les Noms par des Codes » avant d’enregistrer : les montants et les dates restent. Seules les personnes qui gèrent les réglages voient ce bouton.
 
 ## Mises à Jour
 

@@ -143,9 +143,6 @@ The app never fails silently: it warns you at the bottom of the screen and logs 
 **How do I move my data to another phone or to the installed app?**
 In Settings → Copies and Recovery, “Export Backup (JSON)” saves everything (with the Excel history). On the other device, Restore a Copy › From a Copy File with that file: in the installed app it ends up in Documents/SmollSpenda and you can share it. Then link both in Link a Device so they sync.
 
-**The sums do not add up: how do I send my data to be checked?**
-In Help, scroll down to “Diagnostics”, tap “Save Diagnostics with Data” and send the file to whoever will check it. Names of people, accounts and entries are replaced by codes; PIN, keys, sync, children, meals and contacts are left out. Imported history goes in too, the same way. Amounts and dates are in the file, so only send it to someone you trust. Only those who manage the settings see the button.
-
 ## In & Out
 
 **Why are entries later this month folded away?**
@@ -494,6 +491,14 @@ Bank + physical cash (other currencies at the rate you give; without one, dollar
 
 **Where are the backups and recovery?**
 In Settings → Copies and Recovery, all in one place: the protection status with Back Up Now (file and destinations at once), Restore a Copy (automatic copies, a file, the vault or another member's copy) and Lost a Phone. Deleting data does not delete copies already made.
+
+## SmollSpeak
+
+**What is SmollSpeak?**
+It is the language of the app: every screen, card, button and entry has a name that does not change with the language or the version, for example accounts/bank. Use it to tell someone, or an AI, exactly where something is. Paste one of those names in the search of this Help and the app opens the place; you can also type the words, for example “wallet”. Export Skill makes a file that teaches these names to an AI (Claude or another one compatible with Agent Skills). The skill has no household data. After updating the app, export it again so that it knows what is new.
+
+**The sums do not add up: how do I send my data to be checked?**
+In Help, under SmollSpeak, tap Save Report and send the file to whoever will check it, for example with the bank statement. The report says the version of the app and explains every field, so it can still be read later. It has people, accounts, cards, rules and entries; keys, PINs, passwords, card numbers, sync, children, meals and health are left out. If whoever gets it does not need the names, tick “Replace Names with Codes” before saving: amounts and dates stay. Only those who manage the settings see this button.
 
 ## Updates
 

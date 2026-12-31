@@ -34,6 +34,7 @@ Versão, o que está por fazer para o dono e para o desenvolvimento, e todas as 
 | Textos em 9 idiomas | um ficheiro JSON → `python3 tools/i18n_add.py ficheiro.json` (plurais `.few`/`.many` só em uk e ru) |
 | Compilar | `python3 tools/build.py` (uma vez por lote; nunca durante os testes de interface) |
 | Ajuda e tutorial | a entrada da FAQ vai com a funcionalidade; `node tools/gen_tutorial.js` |
+| Nomes de ecrãs e botões (SmollSpeak) | depois de compilar algo que os junte ou mude: `node tools/speak.cjs --since v0.NN` ([SMOLLSPEAK.pt.md](SMOLLSPEAK.pt.md)) |
 | Capturas de ecrã | `node tools/shots.cjs` (`LANGX=<idioma>` para um só idioma) |
 | Atualizar a partir de uma instalação antiga | `node tools/upgrade_check.cjs <www/index.html antigo>` |
 

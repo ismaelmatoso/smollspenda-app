@@ -143,9 +143,6 @@ De app faalt nooit in stilte: ze waarschuwt je onderaan het scherm en legt de fo
 **Hoe verplaats ik mijn gegevens naar een andere telefoon of naar de geïnstalleerde app?**
 In Instellingen → Kopieën en Herstel bewaart “Back-up Exporteren (JSON)” alles (met de Excel-geschiedenis). Op het andere apparaat Een Kopie Terugzetten › Uit een Kopiebestand met dat bestand: in de geïnstalleerde app staat het in Documenten/SmollSpenda en kun je het delen. Koppel daarna beide via Apparaat Koppelen zodat ze synchroniseren.
 
-**De cijfers kloppen niet: hoe stuur ik mijn gegevens om te laten controleren?**
-Scroll in Help naar ‘Diagnostiek’ en tik op ‘Diagnose met Gegevens Opslaan’ en stuur het bestand naar degene die het controleert. Namen van personen, rekeningen en boekingen worden vervangen door codes; pincode, sleutels, synchronisatie, kinderen, maaltijden en contacten blijven erbuiten. De geïmporteerde geschiedenis gaat op dezelfde manier mee. Bedragen en datums staan in het bestand, dus stuur het alleen naar iemand die je vertrouwt. Alleen wie de instellingen beheert, ziet de knop.
-
 ## In en Uit
 
 **Waarom zijn latere boekingen van deze maand ingeklapt?**
@@ -494,6 +491,14 @@ Bank + contant geld (andere valuta met de koers die je opgeeft; zonder koers tel
 
 **Waar staan de back-ups en het herstel?**
 In Instellingen → Kopieën en Herstel, alles op één plek: de beschermingsstatus met Nu Back-up Maken (bestand en bestemmingen in één keer), Een Kopie Terugzetten (automatische kopieën, een bestand, de kluis of de kopie van een ander lid) en Ik Ben Een Telefoon Kwijt. Gegevens verwijderen verwijdert geen kopieën die al gemaakt zijn.
+
+## SmollSpeak
+
+**Wat is SmollSpeak?**
+Het is de taal van de app: elk scherm, elke kaart, knop en boeking heeft een naam die niet verandert met de taal of de versie, bijvoorbeeld accounts/bank. Zo vertel je iemand, of een AI, precies waar iets staat. Plak zo’n naam in de zoekbalk van deze Help en de app opent de plek; je kunt ook de woorden typen, bijvoorbeeld ‘portemonnee’. Skill Exporteren maakt een bestand dat deze namen aan een AI leert (Claude of een andere die Agent Skills ondersteunt). De skill bevat geen gegevens van het huishouden. Exporteer hem opnieuw na een update van de app, zodat hij het nieuwe kent.
+
+**De cijfers kloppen niet: hoe stuur ik mijn gegevens om te laten controleren?**
+Tik in Help, onder SmollSpeak, op Rapport Opslaan en stuur het bestand naar degene die het controleert, bijvoorbeeld samen met het bankafschrift. Het rapport noemt de versie van de app en legt elk veld uit, dus het blijft later leesbaar. Er staan personen, rekeningen, kaarten, regels en boekingen in; sleutels, pincodes, wachtwoorden, kaartnummers, synchronisatie, kinderen, maaltijden en gezondheid blijven erbuiten. Heeft de ontvanger de namen niet nodig, vink dan ‘Namen Verbergen’ aan voordat je opslaat: bedragen en datums blijven. Alleen wie de instellingen beheert, ziet deze knop.
 
 ## Updates
 

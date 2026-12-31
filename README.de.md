@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.104-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/Version-v0.105.1-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="Plattformen" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -77,6 +77,7 @@ Jede Familie besitzt ihre Daten: Sie bleiben verschlüsselt auf dem Handy und ge
 | 🧭 **Aufgeräumte Bildschirme** | Das Wesentliche auf 360 px und in jeder Sprache sichtbar: eine neue Buchung passt auf einen Bildschirm, Speichern ist immer erreichbar; Erklärungen stecken hinter dem **?** jedes Abschnitts, das die Hilfe bei genau dieser Frage öffnet. |
 | 🏧 **Bargeld, optional** | Nur wenn du willst: Orte wie Geldbörse oder ein Umschlag, jeder in seiner Währung. Abhebungen sind eine Überweisung auf Bargeld, keine Ausgabe; die App schätzt jeden Ort, und du kannst Geld zwischen ihnen verschieben. Niemand muss angeben, wie er bezahlt hat. |
 | 🏦 **Kontoauszug prüfen, jede Bank** | Lade einmal im Monat PDF, CSV oder Excel deiner Bank: Die App zeigt die genaue Abweichung und was sie erklärt (fehlend, vertippt, doppelt oder bar bezahlt), jeder Punkt ist mit einem Tippen geklärt. Spalten werden über ihre Namen in 9 Sprachen gefunden; die Datei wird nie gespeichert. |
+| 🗣️ **SmollSpeak** | Jeder Bildschirm, jede Schaltfläche und jede Buchung hat einen festen Namen: In der Hilfe eingeben, auch als Wörter, und die App öffnet die Stelle. Dazu ein Bericht über das Geld ohne Schlüssel und Passwörter und eine Skill, die Ihrer KI die App beibringt. |
 
 ## Sprachen und Währung
 
