@@ -24,10 +24,10 @@ Ja, in Instellingen → Categorieën → Eigen Categorie Aanmaken. Geef een groe
 ## Bonnen
 
 **Hoe lees ik een bon?**
-Gebruik Bon Lezen met een foto of pdf, of plak de tekst. Bevestig categorieën en artikelen voordat je opslaat. In het Bonnenlab kun je testen, corrigeren en de app iets leren.
+Gebruik Bon Lezen met een foto of pdf, of plak de tekst. Bevestig categorieën en artikelen voordat je opslaat: er wordt niets opgeslagen zolang een artikel geen categorie heeft, en de app brengt je ernaartoe. In het Bonnenlab zie je de winkel, de dag, hoe er is betaald en het totaal, en één keer Opslaan maakt de boeking en leert de app. Voor gesplitste betalingen, hoeveelheden voor de voorraad of tags tik je op Meer details: de lezing gaat naar het boekingsformulier en wordt daar opgeslagen.
 
 **Waarom is een bon mislukt?**
-Probeer een pdf in plaats van een foto, of plak de tekst. Komt de som van de regels niet overeen met het totaal, corrigeer dat dan in het Lab en tik op Correcties Opslaan.
+Probeer een pdf in plaats van een foto, of plak de tekst. Komt de som van de regels niet overeen met het totaal, corrigeer dat dan in het Lab en tik op Opslaan.
 
 **Kunnen de Bonnetjeslezer en de app QR-codes gebruiken?**
 Ja, in beide richtingen. Bij Importeren: QR voor de Lezer Tonen zet de eenmalige sleutel en je categorieën in één code; in de Lezer opent „Ler QR da App” een schermafbeelding of foto ervan (niets te typen). Terug, met de Lezer op een computer: „Mostrar QR Para a App” toont de versleutelde bonnetjes in codes die vanzelf wisselen; in de app QR van de Lezer Lezen met de camera. Bestanden en kopiëren-plakken werken nog steeds; meldingen over boekingen die er al zijn vragen het contextbestand.
@@ -499,6 +499,9 @@ Het is de taal van de app: elk scherm, elke kaart, knop en boeking heeft een naa
 
 **De cijfers kloppen niet: hoe stuur ik mijn gegevens om te laten controleren?**
 Tik in Help, onder SmollSpeak, op Rapport Opslaan en stuur het bestand naar degene die het controleert, bijvoorbeeld samen met het bankafschrift. Het rapport noemt de versie van de app en legt elk veld uit, dus het blijft later leesbaar. Er staan personen, rekeningen, kaarten, regels en boekingen in; sleutels, pincodes, wachtwoorden, kaartnummers, synchronisatie, kinderen, maaltijden en gezondheid blijven erbuiten. Heeft de ontvanger de namen niet nodig, vink dan ‘Namen Verbergen’ aan voordat je opslaat: bedragen en datums blijven. Alleen wie de instellingen beheert, ziet deze knop.
+
+**Ik kreeg een correctiebestand: wat doet het?**
+Het brengt de correcties die iemand, of een AI, op basis van je rapport heeft voorbereid. Tik in Help, onder SmollSpeak, op Correctiebestand Openen. De app toont elke correctie met wat er nu staat en wat het wordt, en hoe de saldi veranderen. Er verandert niets totdat je op de knop tikt om ze door te voeren, en het is alles of niets: past er een niet meer omdat de boeking na het rapport is gewijzigd, dan wordt er geen enkele doorgevoerd. Hetzelfde bestand gaat er niet twee keer in. Ongedaan maken blijft op dezelfde plek tot je een ander bestand toepast, op de telefoon waar je het toepaste. Alleen beheerders en managers die de financiën zien, hebben deze knop.
 
 ## Updates
 

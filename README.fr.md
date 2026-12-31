@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.105.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/version-v0.106-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plateformes" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -77,7 +77,7 @@ Chaque famille est propriétaire de ses données : elles restent sur le téléph
 | 🧭 **Écrans épurés** | L’essentiel visible en 360 px et dans toutes les langues : une nouvelle écriture tient sur un écran avec Enregistrer toujours à portée ; les explications sont derrière le **?** de chaque section, qui ouvre l’Aide à cette question. |
 | 🏧 **Espèces, facultatif** | Seulement si vous le voulez : des lieux comme Portefeuille ou une enveloppe, chacun dans sa devise. Les retraits sont un Virement vers Espèces, pas une dépense ; l’appli estime chaque lieu et vous pouvez déplacer l’argent entre eux. Personne n’est obligé de dire comment il a payé. |
 | 🏦 **Vérification du relevé, toute banque** | Une fois par mois, chargez le PDF, CSV ou Excel de votre banque : l’app montre l’écart exact et ce qui l’explique (manquant, mal saisi, en double ou payé en espèces), chaque point se réglant d’un geste. Les colonnes sont trouvées par leur nom en 9 langues ; le fichier n’est jamais conservé. |
-| 🗣️ **SmollSpeak** | Chaque écran, bouton et opération a un nom fixe : saisissez-le, ou les mots, dans l’Aide et l’app ouvre l’endroit. Enregistrez un rapport de l’argent, sans clés ni mots de passe, et exportez une skill qui apprend l’app à votre IA. |
+| 🗣️ **SmollSpeak** | Chaque écran, bouton et opération a un nom fixe : saisissez-le, ou les mots, dans l’Aide et l’app ouvre l’endroit. Enregistrez un rapport de l’argent, sans clés ni mots de passe, et exportez une skill qui apprend l’app à votre IA. Les corrections préparées à partir du rapport reviennent dans un fichier : vous voyez chacune d’abord, toutes entrent ou aucune, et vous pouvez annuler. |
 
 ## Langues et monnaie
 

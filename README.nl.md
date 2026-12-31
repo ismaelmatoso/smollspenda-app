@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <b>Nederlands</b></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.105.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versie-v0.106-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -77,7 +77,7 @@ Elk gezin is eigenaar van zijn gegevens: ze blijven versleuteld op de telefoon e
 | 🧭 **Opgeruimde schermen** | Het belangrijkste in beeld op 360 px en in elke taal: een nieuwe boeking past op één scherm met Opslaan altijd binnen bereik; uitleg zit achter het **?** van elke sectie, dat de Help bij die vraag opent. |
 | 🏧 **Contant geld, optioneel** | Alleen als je wilt: plekken als Portemonnee of een envelop, elk in zijn eigen valuta. Opnames zijn een Overboeking naar Contant, geen uitgave; de app schat elke plek en je kunt geld tussen plekken verplaatsen. Niemand hoeft te zeggen hoe hij betaalde. |
 | 🏦 **Afschrift controleren, elke bank** | Laad één keer per maand de pdf, CSV of Excel van je bank: de app toont het exacte verschil en wat het verklaart (ontbreekt, verkeerd getypt, dubbel of contant betaald), elk punt los je met één tik op. Kolommen worden op naam gevonden in 9 talen; het bestand wordt nooit bewaard. |
-| 🗣️ **SmollSpeak** | Elk scherm, elke knop en elke boeking heeft een vaste naam: typ hem, of de woorden, in Help en de app opent de plek. Sla een rapport van het geld op, zonder sleutels of wachtwoorden, en exporteer een skill die je AI de app leert. |
+| 🗣️ **SmollSpeak** | Elk scherm, elke knop en elke boeking heeft een vaste naam: typ hem, of de woorden, in Help en de app opent de plek. Sla een rapport van het geld op, zonder sleutels of wachtwoorden, en exporteer een skill die je AI de app leert. Correcties op basis van het rapport komen terug in een bestand: je ziet ze eerst allemaal, het is alles of niets, en je kunt ze ongedaan maken. |
 
 ## Talen en valuta
 

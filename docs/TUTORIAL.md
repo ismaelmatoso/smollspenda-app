@@ -24,10 +24,10 @@ Yes, in Settings → Categories → Create Custom Category. Give it a group, a n
 ## Receipts
 
 **How do I read a receipt?**
-Use Read Receipt with a photo or PDF, or paste the text. Confirm categories and items before saving. In the Receipt Lab you can test, correct and teach the app.
+Use Read Receipt with a photo or PDF, or paste the text. Confirm categories and items before saving: nothing is saved while an item has no category, and the app takes you to it. In the Receipt Lab you see the shop, the day, how it was paid and the total, and one Save makes the entry and teaches the app. For split payments, pantry sizes or tags, tap More Details: the reading goes to the entry form and is saved there.
 
 **Why did a receipt fail?**
-Try a PDF instead of a photo, or paste the text. If the sum of the lines does not match the total, correct it in the Lab and tap Save Corrections.
+Try a PDF instead of a photo, or paste the text. If the sum of the lines does not match the total, correct it in the Lab and tap Save.
 
 **Can the Receipt Reader and the app use QR codes?**
 Yes, both ways. In Import: Show QR for the Reader puts the one-time key and your categories in one code; in the Reader, «Ler QR da App» opens a screenshot or a photo of it (nothing to type). Back, with the Reader on a computer: «Mostrar QR Para a App» shows the encrypted receipts in codes that change by themselves; in the app, Read the Reader's QR with the camera. Files and copy-paste still work; the warnings about entries already in Movements need the context file.
@@ -499,6 +499,9 @@ It is the language of the app: every screen, card, button and entry has a name t
 
 **The sums do not add up: how do I send my data to be checked?**
 In Help, under SmollSpeak, tap Save Report and send the file to whoever will check it, for example with the bank statement. The report says the version of the app and explains every field, so it can still be read later. It has people, accounts, cards, rules and entries; keys, PINs, passwords, card numbers, sync, children, meals and health are left out. If whoever gets it does not need the names, tick “Replace Names with Codes” before saving: amounts and dates stay. Only those who manage the settings see this button.
+
+**I was sent an adjustment file: what does it do?**
+It brings the corrections that someone, or an AI, worked out from your report. In Help, under SmollSpeak, tap Open Adjustment File. The app shows each correction with what is there now and what it will be, and how the balances change. Nothing is touched until you tap the button to make them, and it is all or nothing: if one no longer fits, because the entry changed after the report, none is made. The same file does not go in twice. Undo stays in the same place until you apply another file, on the phone where you applied it. Only administrators and managers who see the finances have this button.
 
 ## Updates
 

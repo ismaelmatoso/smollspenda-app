@@ -24,10 +24,10 @@ Sim, em Configurações → Rubricas → Criar rubrica própria. Dá-lhe grupo, 
 ## Talões
 
 **Como leio um talão?**
-Usa Ler talão com foto ou PDF, ou cola o texto. Confirma rubricas e artigos antes de guardar. No Laboratório de talões podes testar, corrigir e ensinar a app.
+Usa Ler talão com foto ou PDF, ou cola o texto. Confirma rubricas e artigos antes de guardar: nada se guarda enquanto um artigo não tiver rubrica, e a app leva-te até ele. No Laboratório de talões vês a loja, o dia, como foi pago e o total, e um só Guardar cria o movimento e ensina a app. Para pagamentos divididos, quantidades da despensa ou etiquetas, toca em Mais Detalhes: a leitura passa para o formulário do movimento e guarda-se lá.
 
 **Porque falhou um talão?**
-Experimenta um PDF em vez de foto, ou cola o texto. Se a soma das linhas não bate com o total, corrige no Laboratório e carrega em Guardar correções.
+Experimenta um PDF em vez de foto, ou cola o texto. Se a soma das linhas não bate com o total, corrige no Laboratório e toca em Guardar.
 
 **O Leitor de Talões e a app podem usar códigos QR?**
 Sim, nos dois sentidos. Em Importar: Mostrar QR para o Leitor põe a chave de uso único e as tuas rubricas num só código; no Leitor, «Ler QR da App» abre uma captura de ecrã ou fotografia dele (nada para escrever). No regresso, com o Leitor num computador: «Mostrar QR Para a App» mostra os talões cifrados em códigos que mudam sozinhos; na app, Ler o QR do Leitor com a câmara. Os ficheiros e o copiar-colar continuam a funcionar; os avisos de lançamentos que já estão nos Movimentos precisam do ficheiro de contexto.
@@ -499,6 +499,9 @@ Em Configurações → Cópias e Recuperação, tudo no mesmo sítio: o estado d
 
 **As contas não batem certo: como envio os dados para serem analisados?**
 Na Ajuda, em SmollSpeak, toca em Guardar Relatório e envia o ficheiro a quem o vai analisar, por exemplo com o extrato do banco. O relatório diz a versão da app e explica cada campo, por isso continua a perceber-se mais tarde. Leva pessoas, contas, cartões, regras e movimentos; ficam de fora chaves, PIN, palavras-passe, números de cartão, sincronização, crianças, refeições e saúde. Se quem o recebe não precisa dos nomes, marca «Trocar Nomes por Códigos» antes de guardar: valores e datas ficam. Só quem gere as configurações vê este botão.
+
+**Enviaram-me um ficheiro de acertos: o que faz?**
+Traz as correções que alguém, ou uma IA, preparou a partir do teu relatório. Na Ajuda, em SmollSpeak, toca em Abrir Ficheiro de Acertos. A app mostra cada correção com o que está agora e como vai ficar, e quanto mudam os saldos. Não mexe em nada até tocares no botão para as fazer, e é tudo ou nada: se uma já não servir, porque o movimento mudou depois do relatório, não se faz nenhuma. O mesmo ficheiro não entra duas vezes. Desfazer fica no mesmo sítio até aplicares outro ficheiro, no telemóvel onde o aplicaste. Só administradores e gestores que veem as finanças têm este botão.
 
 ## Atualizações
 

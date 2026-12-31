@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <b>Español</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.105.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versi%C3%B3n-v0.106-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -77,7 +77,7 @@ Cada familia es dueña de sus datos: se quedan en el móvil, cifrados, y solo va
 | 🧭 **Pantallas ordenadas** | Lo esencial a la vista en 360 px y en todos los idiomas: un movimiento nuevo cabe en una pantalla con Guardar siempre a mano; las explicaciones están en el **?** de cada sección, que abre la Ayuda en esa pregunta. |
 | 🏧 **Efectivo, opcional** | Solo si quieres: lugares como Cartera o un sobre, cada uno en su moneda. Las retiradas son una Transferencia a Efectivo, no un gasto; la app estima cada lugar y puedes mover dinero entre ellos. Nadie tiene que decir cómo pagó. |
 | 🏦 **Revisión del extracto, de cualquier banco** | Una vez al mes, carga el PDF, CSV o Excel de tu banco: la app muestra la diferencia exacta y lo que la explica (falta, mal escrito, repetido o pagado en efectivo), y cada punto se resuelve con un toque. Las columnas se encuentran por su nombre en 9 idiomas; el archivo nunca se guarda. |
-| 🗣️ **SmollSpeak** | Cada pantalla, botón y movimiento tiene un nombre fijo: escríbelo, o las palabras, en la Ayuda y la app abre el lugar. Guarda un informe del dinero, sin claves ni contraseñas, y exporta una skill que enseña la app a tu IA. |
+| 🗣️ **SmollSpeak** | Cada pantalla, botón y movimiento tiene un nombre fijo: escríbelo, o las palabras, en la Ayuda y la app abre el lugar. Guarda un informe del dinero, sin claves ni contraseñas, y exporta una skill que enseña la app a tu IA. Las correcciones preparadas a partir del informe vuelven en un archivo: ves cada una antes, entran todas o ninguna, y puedes deshacer. |
 
 ## Idiomas y moneda
 

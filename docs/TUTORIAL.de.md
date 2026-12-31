@@ -24,10 +24,10 @@ Ja, unter Einstellungen → Kategorien → Eigene Kategorie erstellen. Gib ihr e
 ## Kassenbons
 
 **Wie lese ich einen Kassenbon?**
-Nutze Kassenbon lesen mit Foto oder PDF, oder füge den Text ein. Bestätige Kategorien und Artikel vor dem Speichern. Im Kassenbon-Labor kannst du testen, korrigieren und der App etwas beibringen.
+Nutze Kassenbon lesen mit Foto oder PDF, oder füge den Text ein. Bestätige Kategorien und Artikel vor dem Speichern: Solange ein Artikel keine Kategorie hat, wird nichts gespeichert, und die App bringt dich dorthin. Im Kassenbon-Labor siehst du Geschäft, Tag, Zahlungsart und Gesamtsumme, und ein einziges Speichern legt die Buchung an und bringt der App etwas bei. Für geteilte Zahlungen, Vorratsmengen oder Tags tippe auf Mehr Details: Die Lesung geht ins Buchungsformular und wird dort gespeichert.
 
 **Warum ist ein Kassenbon fehlgeschlagen?**
-Probiere ein PDF statt eines Fotos oder füge den Text ein. Wenn die Summe der Zeilen nicht mit der Gesamtsumme übereinstimmt, korrigiere sie im Labor und tippe auf Korrekturen speichern.
+Probiere ein PDF statt eines Fotos oder füge den Text ein. Wenn die Summe der Zeilen nicht mit der Gesamtsumme übereinstimmt, korrigiere sie im Labor und tippe auf Speichern.
 
 **Können der Beleg-Leser und die App QR-Codes nutzen?**
 Ja, in beide Richtungen. Unter Importieren: QR für den Leser Zeigen packt den Einmalschlüssel und deine Kategorien in einen Code; im Leser öffnet „Ler QR da App“ einen Screenshot oder ein Foto davon (nichts zu tippen). Zurück, mit dem Leser am Computer: „Mostrar QR Para a App“ zeigt die verschlüsselten Belege in Codes, die sich von selbst ändern; in der App QR des Lesers Lesen mit der Kamera. Dateien und Kopieren-Einfügen funktionieren weiter; die Hinweise auf schon vorhandene Buchungen brauchen die Kontextdatei.
@@ -498,7 +498,10 @@ Unter Einstellungen → Kopien und Wiederherstellung, alles an einem Ort: der Sc
 Es ist die Sprache der App: Jeder Bildschirm, jede Karte, jede Schaltfläche und jede Buchung hat einen Namen, der sich weder mit der Sprache noch mit der Version ändert, zum Beispiel accounts/bank. Damit sagen Sie jemandem oder einer KI genau, wo etwas ist. Fügen Sie einen dieser Namen in die Suche dieser Hilfe ein, und die App öffnet die Stelle; Sie können auch die Wörter eingeben, zum Beispiel „Geldbörse“. Skill Exportieren erstellt eine Datei, die einer KI (Claude oder einer anderen, die Agent Skills versteht) diese Namen beibringt. Die Skill enthält keine Daten des Haushalts. Exportieren Sie sie nach einem Update der App erneut, damit sie die Neuerungen kennt.
 
 **Die Summen stimmen nicht: Wie sende ich meine Daten zur Prüfung?**
-Tippen Sie in der Hilfe unter SmollSpeak auf Bericht Speichern und senden Sie die Datei an die prüfende Person, zum Beispiel zusammen mit dem Kontoauszug. Der Bericht nennt die Version der App und erklärt jedes Feld, bleibt also auch später lesbar. Er enthält Personen, Konten, Karten, Regeln und Buchungen; Schlüssel, PINs, Passwörter, Kartennummern, Synchronisierung, Kinder, Mahlzeiten und Gesundheit bleiben außen vor. Braucht der Empfänger die Namen nicht, setzen Sie vor dem Speichern das Häkchen bei „Namen durch Codes Ersetzen“: Beträge und Daten bleiben. Nur wer die Einstellungen verwaltet, sieht diese Schaltfläche.
+Tippen Sie in der Hilfe unter SmollSpeak auf Bericht Speichern und senden Sie die Datei an die prüfende Person, zum Beispiel zusammen mit dem Kontoauszug. Der Bericht nennt die Version der App und erklärt jedes Feld, bleibt also auch später lesbar. Er enthält Personen, Konten, Karten, Regeln und Buchungen; Schlüssel, PINs, Passwörter, Kartennummern, Synchronisierung, Kinder, Mahlzeiten und Gesundheit bleiben außen vor. Braucht der Empfänger die Namen nicht, setzen Sie vor dem Speichern das Häkchen bei „Namen Ausblenden“: Beträge und Daten bleiben. Nur wer die Einstellungen verwaltet, sieht diese Schaltfläche.
+
+**Ich habe eine Korrekturdatei bekommen: Was macht sie?**
+Sie bringt die Korrekturen, die jemand oder eine KI anhand deines Berichts vorbereitet hat. Tippe in der Hilfe unter SmollSpeak auf „Korrekturdatei Öffnen“. Die App zeigt jede Korrektur mit dem jetzigen und dem neuen Stand und wie sich die Salden ändern. Nichts wird angefasst, bis du auf die Schaltfläche zum Übernehmen tippst, und es gilt alles oder nichts: Passt eine nicht mehr, weil sich die Buchung nach dem Bericht geändert hat, wird keine übernommen. Dieselbe Datei wird nicht zweimal übernommen. Rückgängig bleibt an derselben Stelle, bis du eine andere Datei anwendest, auf dem Handy, auf dem du sie angewendet hast. Nur Administratoren und Verwalter, die die Finanzen sehen, haben diese Schaltfläche.
 
 ## Updates
 

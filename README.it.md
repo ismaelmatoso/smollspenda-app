@@ -8,7 +8,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.nl.md">Nederlands</a></p>
 
 <p align="center">
-<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.105.1-1d4ed8?style=flat-square"></a>
+<a href="../../releases"><img alt="version" src="https://img.shields.io/badge/versione-v0.106-1d4ed8?style=flat-square"></a>
 <a href="../../releases"><img alt="download APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20download-APK-16a34a?style=flat-square"></a>
 <img alt="piattaforme" src="https://img.shields.io/badge/Android%20%C2%B7%20PWA-%F0%9F%93%B1-06b6d4?style=flat-square">
 <img alt="offline" src="https://img.shields.io/badge/100%20%25-offline-0f766e?style=flat-square">
@@ -77,7 +77,7 @@ Ogni famiglia è proprietaria dei suoi dati: restano sul telefono, cifrati, e va
 | 🧭 **Schermate ordinate** | L’essenziale in vista a 360 px e in ogni lingua: un nuovo movimento sta in una schermata con Salva sempre a portata; le spiegazioni sono dietro il **?** di ogni sezione, che apre l’Aiuto a quella domanda. |
 | 🏧 **Contanti, facoltativi** | Solo se vuoi: luoghi come Portafoglio o una busta, ognuno nella sua valuta. I prelievi sono un Trasferimento verso Contanti, non una spesa; l’app stima ogni luogo e puoi spostare denaro tra di essi. Nessuno deve dire come ha pagato. |
 | 🏦 **Controllo dell’estratto conto, qualsiasi banca** | Una volta al mese carica il PDF, CSV o Excel della tua banca: l’app mostra la differenza esatta e ciò che la spiega (mancante, scritto male, doppio o pagato in contanti), e ogni punto si risolve con un tocco. Le colonne vengono trovate per nome in 9 lingue; il file non viene mai salvato. |
-| 🗣️ **SmollSpeak** | Ogni schermata, pulsante e movimento ha un nome fisso: scrivilo, o scrivi le parole, nell’Aiuto e l’app apre il punto. Salva un rapporto del denaro, senza chiavi né password, ed esporta una skill che insegna l’app alla tua IA. |
+| 🗣️ **SmollSpeak** | Ogni schermata, pulsante e movimento ha un nome fisso: scrivilo, o scrivi le parole, nell’Aiuto e l’app apre il punto. Salva un rapporto del denaro, senza chiavi né password, ed esporta una skill che insegna l’app alla tua IA. Le correzioni preparate dal rapporto tornano in un file: le vedi prima una per una, entrano tutte o nessuna, e puoi annullare. |
 
 ## Lingue e valuta
 

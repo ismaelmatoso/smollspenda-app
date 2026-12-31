@@ -24,10 +24,10 @@ Oui, dans Réglages → Rubriques → Créer une rubrique personnalisée. Donnez
 ## Tickets de Caisse
 
 **Comment lire un ticket ?**
-Utilisez Lire le ticket avec une photo ou un PDF, ou collez le texte. Confirmez les rubriques et les articles avant d’enregistrer. Dans le Laboratoire de tickets, vous pouvez tester, corriger et former l’app.
+Utilisez Lire le ticket avec une photo ou un PDF, ou collez le texte. Confirmez les rubriques et les articles avant d’enregistrer : rien n’est enregistré tant qu’un article n’a pas de rubrique, et l’app vous y amène. Dans le Laboratoire de tickets, vous voyez le magasin, le jour, le mode de paiement et le total, et un seul Enregistrer crée le mouvement et forme l’app. Pour des paiements partagés, des quantités du garde-manger ou des étiquettes, touchez Plus de détails : la lecture passe dans le formulaire du mouvement et s’enregistre là.
 
 **Pourquoi un ticket a-t-il échoué ?**
-Essayez un PDF au lieu d’une photo, ou collez le texte. Si la somme des lignes ne correspond pas au total, corrigez dans le Laboratoire et appuyez sur Enregistrer les corrections.
+Essayez un PDF au lieu d’une photo, ou collez le texte. Si la somme des lignes ne correspond pas au total, corrigez dans le Laboratoire et appuyez sur Enregistrer.
 
 **Le Lecteur de Tickets et l’appli peuvent-ils utiliser des codes QR ?**
 Oui, dans les deux sens. Dans Importer : Afficher le QR pour le Lecteur met la clé à usage unique et tes catégories dans un seul code ; dans le Lecteur, « Ler QR da App » ouvre une capture ou une photo de ce code (rien à taper). Au retour, avec le Lecteur sur un ordinateur : « Mostrar QR Para a App » montre les tickets chiffrés en codes qui changent tout seuls ; dans l’appli, Lire le QR du Lecteur avec la caméra. Les fichiers et le copier-coller marchent toujours ; les alertes sur les écritures déjà présentes demandent le fichier de contexte.
@@ -499,6 +499,9 @@ C’est le langage de l’app : chaque écran, carte, bouton et opération a un 
 
 **Les comptes ne tombent pas juste : comment envoyer mes données pour vérification ?**
 Dans l’Aide, sous SmollSpeak, touchez Enregistrer le Rapport et envoyez le fichier à la personne qui l’examinera, par exemple avec le relevé bancaire. Le rapport indique la version de l’app et explique chaque champ : il reste donc lisible plus tard. Il contient les personnes, comptes, cartes, règles et opérations ; les clés, PIN, mots de passe, numéros de carte, la synchronisation, les enfants, les repas et la santé sont exclus. Si le destinataire n’a pas besoin des noms, cochez « Remplacer les Noms par des Codes » avant d’enregistrer : les montants et les dates restent. Seules les personnes qui gèrent les réglages voient ce bouton.
+
+**On m’a envoyé un fichier de corrections : que fait-il ?**
+Il apporte les corrections que quelqu’un, ou une IA, a préparées à partir de ton rapport. Dans l’Aide, sous SmollSpeak, touche Ouvrir le Fichier de Corrections. L’appli montre chaque correction avec ce qu’il y a maintenant et ce qu’il y aura, et l’effet sur les soldes. Rien n’est modifié avant que tu touches le bouton pour les faire, et c’est tout ou rien : si l’une ne convient plus, parce que le mouvement a changé après le rapport, aucune n’est faite. Le même fichier n’entre pas deux fois. Annuler reste au même endroit jusqu’au prochain fichier, sur le téléphone où tu l’as appliqué. Seuls les administrateurs et gestionnaires qui voient les finances ont ce bouton.
 
 ## Mises à Jour
 

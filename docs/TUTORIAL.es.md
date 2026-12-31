@@ -24,10 +24,10 @@ Sí, en Ajustes → Categorías → Crear categoría propia. Dale grupo, nombre 
 ## Tickets
 
 **¿Cómo leo un ticket?**
-Usa Leer ticket con foto o PDF, o pega el texto. Confirma categorías y artículos antes de guardar. En el Laboratorio de tickets puedes probar, corregir y enseñar a la app.
+Usa Leer ticket con foto o PDF, o pega el texto. Confirma categorías y artículos antes de guardar: no se guarda nada mientras un artículo no tenga categoría, y la app te lleva hasta él. En el Laboratorio de tickets ves la tienda, el día, cómo se pagó y el total, y un solo Guardar crea el movimiento y enseña a la app. Para pagos divididos, cantidades de la despensa o etiquetas, toca Más detalles: la lectura pasa al formulario del movimiento y se guarda allí.
 
 **¿Por qué falló un ticket?**
-Prueba con un PDF en vez de una foto, o pega el texto. Si la suma de las líneas no coincide con el total, corrígelo en el Laboratorio y pulsa Guardar correcciones.
+Prueba con un PDF en vez de una foto, o pega el texto. Si la suma de las líneas no coincide con el total, corrígelo en el Laboratorio y pulsa Guardar.
 
 **¿El Lector de Tickets y la app pueden usar códigos QR?**
 Sí, en los dos sentidos. En Importar: Mostrar QR para el Lector pone la clave de un solo uso y tus categorías en un solo código; en el Lector, «Ler QR da App» abre una captura o una foto de él (nada que escribir). De vuelta, con el Lector en un ordenador: «Mostrar QR Para a App» muestra los tickets cifrados en códigos que cambian solos; en la app, Leer el QR del Lector con la cámara. Los archivos y el copiar-pegar siguen funcionando; los avisos de movimientos que ya existen necesitan el archivo de contexto.
@@ -499,6 +499,9 @@ Es el lenguaje de la app: cada pantalla, tarjeta, botón y movimiento tiene un n
 
 **Las cuentas no cuadran: ¿cómo envío los datos para revisarlos?**
 En Ayuda, en SmollSpeak, toca Guardar Informe y envía el archivo a quien lo vaya a revisar, por ejemplo con el extracto del banco. El informe dice la versión de la app y explica cada campo, así que se sigue entendiendo más adelante. Lleva personas, cuentas, tarjetas, reglas y movimientos; quedan fuera claves, PIN, contraseñas, números de tarjeta, sincronización, niños, comidas y salud. Si quien lo recibe no necesita los nombres, marca «Cambiar Nombres por Códigos» antes de guardar: los importes y las fechas se mantienen. Solo quien gestiona los ajustes ve este botón.
+
+**Me enviaron un archivo de ajustes: ¿qué hace?**
+Trae las correcciones que alguien, o una IA, preparó a partir de tu informe. En Ayuda, en SmollSpeak, toca Abrir Archivo de Ajustes. La app muestra cada corrección con lo que hay ahora y cómo quedará, y cuánto cambian los saldos. No toca nada hasta que pulses el botón para hacerlas, y es todo o nada: si una ya no sirve, porque el movimiento cambió después del informe, no se hace ninguna. El mismo archivo no entra dos veces. Deshacer queda en el mismo sitio hasta que apliques otro archivo, en el móvil donde lo aplicaste. Solo los administradores y gestores que ven las finanzas tienen este botón.
 
 ## Actualizaciones
 

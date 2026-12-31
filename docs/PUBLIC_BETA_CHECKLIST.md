@@ -136,7 +136,7 @@ _Done: 2026-12-07_
 4. Marked as solved by the owner on 7 Dec 2026.
 5. Real cause found and fixed in v0.80.0: in the Android app, Capacitor's native HTTP throws on a 304 (Not Modified) reply, so every sync whose files had not changed failed as "no response"; the connection test passed because it sends no ETag. Unchanged files are now detected with HEAD.
 
-## Before v1.0 — 28/40
+## Before v1.0 — 31/40
 
 ### ⬜ V06 · 👤 Android developer verification: decide before giving the app to anyone (not urgent for the family) (B: soon after)
 
@@ -374,19 +374,23 @@ _Done: 2026-12-31_
 1. Every part of the app has a stable name; the report states version and schema, so older versions can be read.
 2. The report carries entries, accounts, wallets, cards and rules; never keys, PINs or passwords.
 
-### ⬜ SX2 · 🛠 Adjustment file: import corrections with no duplicates and no repeats (A: before the phase ends)
+### ✅ SX2 · 🛠 Adjustment file: import corrections with no duplicates and no repeats
 
-1. Shows what will change before applying; all or nothing; the same file never applies twice; can be undone.
-2. Entries without a permanent id (posted by a monthly rule, adjustments) are found by date, amount and name; the old values are checked before any change. The file says its SmollSpeak version.
+_Done: 2026-12-31_
 
-### ⬜ SX3 · 🤝 Money audit: app report against the statements from 2 Nov to 31 Dec (A: before the phase ends)
+1. Help › SmollSpeak › Open Adjustment File: shows what will change before applying; all or nothing; the same file never applies twice; can be undone.
+2. Entries without a permanent id are found by date, amount and name; the old values are checked before any change; monthly rules can be deleted. Format: SMOLLSPEAK.md.
 
-1. The statement of the whole period is one file (132 lines, balances unbroken); the other two are pages of it. The app report is still missing.
-2. Looks for gaps, errors and purchases paid in cash; purchases in Spain may leave the bank days later.
+### ✅ SX3 · 🤝 Money audit: app report against the statements from 2 Nov to 31 Dec
 
-### ⬜ RC1 · 🛠 Receipts: one Save, which also learns (A: before the phase ends)
+_Done: 2026-12-31_
 
-1. After SX3. Receipt Lab: "Save Corrections and Learn" goes away; one Save makes the entry, records the test and learns the categories (today: labOk, then labMk opens the form, then sv).
-2. Nothing is saved while an item has no category: the app goes to the first one missing. The same in the entry form when it came from a receipt.
-3. Shop, date and how it was paid are seen and changed before Save, because the form no longer comes after. Pantry items and other details: "More Details" takes the reading to the form, which is then the only Save.
-4. Keep the repeated receipt check (number, date and total) and the learning when only the category changed.
+1. Every one of the 132 lines of the statement has its entry or an explanation; the owner approved the list and the adjustment file was made.
+2. It also gave the statement check two cases it did not catch: charges two weeks late and orders charged together.
+
+### ✅ RC1 · 🛠 Receipts: one Save, which also learns
+
+_Done: 2026-12-31_
+
+1. Receipt Lab: one Save makes the entry, records the test and learns the categories; shop, day, payment and total are there to check.
+2. Nothing is saved while an item has no category: the app goes to the first one missing, in the Lab and in the form. More Details takes the reading to the form.

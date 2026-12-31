@@ -24,10 +24,10 @@ Sì, in Impostazioni → Categorie → Crea Categoria Personalizzata. Dai un gru
 ## Scontrini
 
 **Come leggo uno scontrino?**
-Usa Leggi Scontrino con una foto o un PDF, oppure incolla il testo. Conferma categorie e articoli prima di salvare. Nel Laboratorio Scontrini puoi provare, correggere e insegnare all’app.
+Usa Leggi Scontrino con una foto o un PDF, oppure incolla il testo. Conferma categorie e articoli prima di salvare: non si salva nulla finché un articolo non ha categoria, e l’app ti porta lì. Nel Laboratorio Scontrini vedi il negozio, il giorno, come hai pagato e il totale, e un solo Salva crea il movimento e insegna all’app. Per pagamenti divisi, quantità della dispensa o etichette, tocca Altri dettagli: la lettura passa al modulo del movimento e si salva lì.
 
 **Perché uno scontrino non è stato letto?**
-Prova un PDF invece di una foto, o incolla il testo. Se la somma delle righe non corrisponde al totale, correggila nel Laboratorio e tocca Salva Correzioni.
+Prova un PDF invece di una foto, o incolla il testo. Se la somma delle righe non corrisponde al totale, correggila nel Laboratorio e tocca Salva.
 
 **Il Lettore di Scontrini e l’app possono usare codici QR?**
 Sì, in entrambi i versi. In Importa: Mostra il QR per il Lettore mette la chiave monouso e le tue categorie in un solo codice; nel Lettore, «Ler QR da App» apre uno screenshot o una foto del codice (niente da scrivere). Al ritorno, con il Lettore su un computer: «Mostrar QR Para a App» mostra gli scontrini cifrati in codici che cambiano da soli; nell’app, Leggi il QR del Lettore con la fotocamera. I file e il copia-incolla funzionano ancora; gli avvisi sui movimenti già presenti richiedono il file di contesto.
@@ -499,6 +499,9 @@ In Impostazioni → Copie e Recupero, tutto nello stesso posto: lo stato della p
 
 **I conti non tornano: come invio i dati per un controllo?**
 Nell’Aiuto, in SmollSpeak, tocca Salva Rapporto e invia il file a chi lo controllerà, per esempio insieme all’estratto conto. Il rapporto indica la versione dell’app e spiega ogni campo, quindi resta comprensibile anche in seguito. Contiene persone, conti, carte, regole e movimenti; restano fuori chiavi, PIN, password, numeri di carta, sincronizzazione, bambini, pasti e salute. Se chi lo riceve non ha bisogno dei nomi, spunta «Sostituisci Nomi con Codici» prima di salvare: importi e date restano. Solo chi gestisce le impostazioni vede questo pulsante.
+
+**Mi hanno mandato un file di correzioni: che cosa fa?**
+Porta le correzioni che qualcuno, o un’IA, ha preparato a partire dal tuo rapporto. In Aiuto, sotto SmollSpeak, tocca Apri File di Correzioni. L’app mostra ogni correzione con quello che c’è adesso e come sarà, e quanto cambiano i saldi. Non tocca nulla finché non premi il pulsante per farle, ed è tutto o niente: se una non va più bene, perché il movimento è cambiato dopo il rapporto, non se ne fa nessuna. Lo stesso file non entra due volte. Annulla resta nello stesso posto finché non applichi un altro file, sul telefono dove l’hai applicato. Solo gli amministratori e i gestori che vedono le finanze hanno questo pulsante.
 
 ## Aggiornamenti
 
